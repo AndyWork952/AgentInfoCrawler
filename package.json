@@ -2,7 +2,7 @@
   "name": "agent-info-crawler",
   "version": "0.1.0",
   "private": true,
-  "description": "AI 情报看板 — 每日自动搜罗国内外 AI 产品更新，按主题与厂商分层浏览",
+  "description": "AI 情报站 — 每日自动搜罗国内外 AI 产品更新，按主题与厂商分层浏览",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

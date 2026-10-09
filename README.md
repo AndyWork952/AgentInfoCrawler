@@ -1,4 +1,4 @@
-# AgentInfoCrawler · AI 情报看板
+# AgentInfoCrawler · AI 情报站
 
 每天定时搜罗过去 24 小时内国内外 AI 产品的更新，按「**主题 → 厂商**」两级 Tab 分层浏览，用于竞品调研。
 
@@ -233,7 +233,7 @@ data/
 - **日期字段一定要按北京时间手动解析**。CI 跑在 UTC 机器上，`Date.parse('2026-10-09 07:05:58')` 会按 UTC 解释，整体偏移 8 小时，窗口过滤就错了。凡是 `YYYY-MM-DD HH:mm:ss` 这种非标准格式，都走 `parseBeijingTime` 手动拼 `+08:00`。
 - **媒体源要滤掉「早报 / 早知道 / 盘点」这类栏目**。一条带过 N 条资讯，命中关键词也只是顺带提一句，收进来就是噪音。
 - **RSS 只能回溯到 feed 当前窗口内**（通常几天）。别指望用 `--hours=720` 把媒体源回填到一个月前——想补历史只能靠带归档列表的源（如 IT之家标签页、财富号接口）。
-- **IT之家 2026-10 做了一次标签重组**：`codex / claude / gemini / workbuddy / qwen / qoder / mimo / cursor / trae / vscode` 等一批产品标签已 404 下线，现在（复核于 2026-10）**能用的只剩 `doubao / chatgpt / anthropic / copilot / qwen / hunyuan / 智谱`**。**不要拿公司词兜底**——实测 `google` 标签全是 Passkey / Bing / Edge 这类公司新闻、`xiaomi` 全是家电开售，加进来只会污染看板；这些厂商的媒体广度改由 `media.ts` 的关键词聚合承担（Cursor 就是被下线后改走英文媒体聚合的例子）。
+- **IT之家 2026-10 做了一次标签重组**：`codex / claude / gemini / workbuddy / qwen / qoder / mimo / cursor / trae / vscode` 等一批产品标签已 404 下线，现在（复核于 2026-10）**能用的只剩 `doubao / chatgpt / anthropic / copilot / qwen / hunyuan / 智谱`**。**不要拿公司词兜底**——实测 `google` 标签全是 Passkey / Bing / Edge 这类公司新闻、`xiaomi` 全是家电开售，加进来只会污染情报站；这些厂商的媒体广度改由 `media.ts` 的关键词聚合承担（Cursor 就是被下线后改走英文媒体聚合的例子）。
 - **澎湃号的列表接口要「cookie + 自定义头」两件套**：先访问移动端作者页拿 `route` cookie，再 `POST` 列表接口并带 `client-type: 1`；少任一个都会返回 `code:99998`「系统繁忙」（很容易误判成被反爬）。翻页不是 `pageNum` 而是 `contStartTime` 游标。好消息是详情页正文是 SSR 直出的 `__NEXT_DATA__`，不用上浏览器。
 - **「日期在正文里」是常态，详情页 meta 靠不住**。Kimi / Trae / World Labs 这类博客没有 `<meta property="article:published_time">`、也没有 `<time datetime>`，日期就印在正文头部——所以取日期要「meta → time → JSON-LD → 正文前 1200 字」四段兜底。反过来，World Labs 这类**完全不公开日期**的站点就别硬编日期。
 - **sitemap 的 `lastmod` 不能当发布时间**。除了 Qoder，World Labs 也踩同一个坑：整站 15 个博客 URL 共用同一个构建时间戳，拿来当发布时间会让「更新」凭空暴涨。详情页里找不到真日期时，宁可放弃这个源。

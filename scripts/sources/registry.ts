@@ -53,7 +53,7 @@ const MAX_BLOG_POSTS = 12;
 
 /**
  * OpenAI 的 news feed 是「产品公告 + 客户案例 + 政策/研究/安全」混在一起的，
- * 一个 7 天窗口里七成是「XX 公司用 ChatGPT 做了什么」这类客户故事，对竞品看板是噪音。
+ * 一个 7 天窗口里七成是「XX 公司用 ChatGPT 做了什么」这类客户故事，对竞品情报站是噪音。
  * 实测只有 category=Product 才是真正的产品更新，其余（含无分类的客户案例）一律丢掉。
  */
 const OPENAI_PRODUCT_CATEGORY = 'product';

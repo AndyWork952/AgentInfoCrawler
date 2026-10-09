@@ -96,7 +96,7 @@ async function main() {
   const runDay = beijingDayKey(new Date(nowMs).toISOString());
 
   console.log('━'.repeat(66));
-  console.log(`AI 情报看板 · 抓取开始`);
+  console.log(`AI 情报站 · 抓取开始`);
   console.log(`窗口：过去 ${opts.hours} 小时（${logTime(new Date(sinceMs).toISOString())} 起）`);
   console.log(`批次日期：${runDay}${opts.dryRun ? '   [DRY RUN 不写文件]' : ''}`);
   console.log('━'.repeat(66));

@@ -16,7 +16,7 @@ export default function BrandMark({ size = 44 }: { size?: number }) {
       height={size}
       viewBox="0 0 44 44"
       role="img"
-      aria-label="AI 情报看板"
+      aria-label="AI 情报站"
     >
       <defs>
         <linearGradient id="brandMarkBg" x1="0" y1="0" x2="1" y2="1">

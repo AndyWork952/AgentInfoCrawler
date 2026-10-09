@@ -330,7 +330,7 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
         <div className="brand">
           <BrandMark />
           <div>
-            <h1 className="brand-title">AI 情报看板</h1>
+            <h1 className="brand-title">AI 情报站</h1>
             <p className="brand-sub">每日自动搜罗国内外 AI 产品更新 · 按主题与厂商分层</p>
           </div>
         </div>

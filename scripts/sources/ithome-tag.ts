@@ -33,7 +33,7 @@ const ithome = (slug: string): TagPage => ({
  * ⚠️ 2026-10 起 IT之家做了一次标签重组：codex / claude / gemini / workbuddy /
  * qwen / qoder / mimo / cursor / trae / vscode 等一批产品标签已 404 下线。
  * 不要往这里补「公司词」兜底——实测 `google` 标签全是 Passkey / Bing / Edge
- * 这类公司新闻、`xiaomi` 全是家电开售，与 AI 产品更新无关，加进来只会污染看板。
+ * 这类公司新闻、`xiaomi` 全是家电开售，与 AI 产品更新无关，加进来只会污染情报站。
  * 这些厂商的媒体侧广度改由 media.ts 的关键词聚合承担。
  *
  * 实测仍可用的产品标签（2026-10 复核）：doubao / chatgpt / anthropic / copilot /
