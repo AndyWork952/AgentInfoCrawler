@@ -1,0 +1,302 @@
+'use client';
+
+import { useMemo, useState } from 'react';
+import BrandMark from '@/components/BrandMark';
+import { SOURCE_TYPE_LABEL, TOPICS, getVendor } from '@/lib/catalog';
+import {
+  beijingDayKey,
+  beijingWeekday,
+  displayTime,
+  formatDateTime,
+  formatMonthDay,
+  windowLabel,
+} from '@/lib/format';
+import type { Feed, NewsItem, TopicId, VendorId } from '@/lib/types';
+
+type VendorFilter = VendorId | 'all';
+
+const HOUR = 3600 * 1000;
+
+const WINDOWS = [
+  { key: '24h', hours: 24, label: '24 小时' },
+  { key: '3d', hours: 72, label: '3 天' },
+  { key: '7d', hours: 168, label: '7 天' },
+  { key: 'all', hours: 'all' as const, label: '全部' },
+] as const;
+
+interface DayGroup {
+  key: string;
+  label: string;
+  dateText: string;
+  items: NewsItem[];
+}
+
+function groupByDay(items: NewsItem[], nowIso: string): DayGroup[] {
+  const todayKey = beijingDayKey(nowIso);
+  const todayStart = Date.parse(`${todayKey}T00:00:00+08:00`);
+
+  const map = new Map<string, NewsItem[]>();
+  for (const item of items) {
+    const key = beijingDayKey(item.publishedAt);
+    const list = map.get(key);
+    if (list) list.push(item);
+    else map.set(key, [item]);
+  }
+
+  return [...map.entries()]
+    .sort((a, b) => b[0].localeCompare(a[0]))
+    .map(([key, list]) => {
+      // 注意方向：过去的天数 = 今天零点 - 该组零点（正数）
+      const daysAgo = Math.round((todayStart - Date.parse(`${key}T00:00:00+08:00`)) / (24 * HOUR));
+      const label =
+        daysAgo === 0 ? '今天' : daysAgo === 1 ? '昨天' : daysAgo === 2 ? '前天' : '更早';
+      return {
+        key,
+        label,
+        dateText: `${formatMonthDay(list[0].publishedAt)} ${beijingWeekday(list[0].publishedAt)}`,
+        items: list,
+      };
+    });
+}
+
+function NewsCard({ item, nowIso }: { item: NewsItem; nowIso: string }) {
+  const vendor = getVendor(item.vendorId);
+  const showOriginalTitle = item.titleZh !== item.title;
+
+  return (
+    <a
+      className="card"
+      href={item.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      style={
+        {
+          '--vendor-color': vendor.color,
+          '--vendor-tint': vendor.tint,
+        } as React.CSSProperties
+      }
+    >
+      <div className="card-head">
+        <span className="vendor-chip">
+          <span className="vdot" />
+          {vendor.name}
+        </span>
+        <span className="card-company">{vendor.company}</span>
+        <span className="src-tag">{SOURCE_TYPE_LABEL[item.sourceType]}</span>
+        <span className="card-time">{displayTime(item.publishedAt, nowIso)}</span>
+      </div>
+
+      <h3 className="card-title">
+        {item.titleZh}
+        <span className="arrow">↗</span>
+      </h3>
+
+      {item.summaryZh ? <p className="card-summary">{item.summaryZh}</p> : null}
+
+      {showOriginalTitle ? <span className="card-original">原文：{item.title}</span> : null}
+    </a>
+  );
+}
+
+export default function NewsDashboard({ feed }: { feed: Feed }) {
+  const [topicId, setTopicId] = useState<TopicId>('super-agent');
+  const [vendorFilter, setVendorFilter] = useState<VendorFilter>('all');
+  const [windowKey, setWindowKey] = useState<string>('24h');
+
+  const nowMs = Date.parse(feed.now);
+  const activeWindow = WINDOWS.find((w) => w.key === windowKey) ?? WINDOWS[0];
+  const freshLimit = activeWindow.hours === 'all' ? -Infinity : nowMs - activeWindow.hours * HOUR;
+
+  const topic = TOPICS.find((t) => t.id === topicId) ?? TOPICS[0];
+
+  const inWindow = useMemo(
+    () => feed.items.filter((item) => Date.parse(item.publishedAt) >= freshLimit),
+    [feed.items, freshLimit],
+  );
+
+  const topicCounts = useMemo(() => {
+    const counts = new Map<TopicId, number>();
+    for (const item of inWindow) {
+      counts.set(item.topicId, (counts.get(item.topicId) ?? 0) + 1);
+    }
+    return counts;
+  }, [inWindow]);
+
+  const scoped = useMemo(
+    () => inWindow.filter((item) => item.topicId === topic.id),
+    [inWindow, topic.id],
+  );
+
+  const vendorCounts = useMemo(() => {
+    const counts = new Map<VendorId, number>();
+    for (const item of scoped) {
+      counts.set(item.vendorId, (counts.get(item.vendorId) ?? 0) + 1);
+    }
+    return counts;
+  }, [scoped]);
+
+  const visible = useMemo(
+    () => (vendorFilter === 'all' ? scoped : scoped.filter((i) => i.vendorId === vendorFilter)),
+    [scoped, vendorFilter],
+  );
+
+  const groups = useMemo(() => groupByDay(visible, feed.now), [visible, feed.now]);
+  const coveredVendors = useMemo(() => new Set(visible.map((i) => i.vendorId)).size, [visible]);
+  const activeVendor = vendorFilter === 'all' ? null : getVendor(vendorFilter);
+
+  function selectTopic(id: TopicId) {
+    setTopicId(id);
+    setVendorFilter('all');
+  }
+
+  return (
+    <div className="shell">
+      <header className="topbar">
+        <div className="brand">
+          <BrandMark />
+          <div>
+            <h1 className="brand-title">AI 情报看板</h1>
+            <p className="brand-sub">每日自动搜罗国内外 AI 产品更新 · 按主题与厂商分层</p>
+          </div>
+        </div>
+
+        <div className="topbar-meta">
+          <span className="meta-pill">
+            <span className="dot" />
+            数据更新于 {feed.latestGeneratedAt ? formatDateTime(feed.latestGeneratedAt) : '暂无'}
+          </span>
+          {feed.isDemo ? <span className="meta-pill is-demo">示例数据</span> : null}
+        </div>
+      </header>
+
+      <nav className="tabs" aria-label="筛选">
+        <div className="tabs-row">
+          <span className="tabs-hint">主题</span>
+          <div className="tab-list" role="tablist" aria-label="主题">
+            {TOPICS.map((t) => {
+              const selected = t.id === topic.id;
+              const count = topicCounts.get(t.id) ?? 0;
+              return (
+                <button
+                  key={t.id}
+                  role="tab"
+                  aria-selected={selected}
+                  aria-disabled={!t.available}
+                  disabled={!t.available}
+                  className={`tab${t.available ? '' : ' is-disabled'}`}
+                  onClick={() => selectTopic(t.id)}
+                  title={t.available ? t.description : `${t.description} · 筹备中`}
+                >
+                  {t.name}
+                  {t.available && count > 0 ? <span className="count">{count}</span> : null}
+                  {!t.available ? <span className="count">筹备中</span> : null}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {topic.available && topic.vendors.length > 0 ? (
+          <div className="tabs-row is-vendor">
+            <span className="tabs-hint">厂商</span>
+            <div className="tab-list" role="tablist" aria-label="厂商">
+              <button
+                role="tab"
+                aria-selected={vendorFilter === 'all'}
+                className="tab tab-vendor"
+                onClick={() => setVendorFilter('all')}
+              >
+                全部
+                <span className="count">{scoped.length}</span>
+              </button>
+              {topic.vendors.map((id) => {
+                const vendor = getVendor(id);
+                const selected = vendorFilter === id;
+                const count = vendorCounts.get(id) ?? 0;
+                return (
+                  <button
+                    key={id}
+                    role="tab"
+                    aria-selected={selected}
+                    className="tab tab-vendor"
+                    onClick={() => setVendorFilter(id)}
+                    style={{ '--vendor-color': vendor.color } as React.CSSProperties}
+                  >
+                    <span className="vdot" style={{ background: vendor.color }} />
+                    {vendor.name}
+                    {count > 0 ? <span className="count">{count}</span> : null}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        ) : null}
+      </nav>
+
+      {!topic.available ? (
+        <section className="placeholder">
+          <span className="badge">筹备中</span>
+          <h2>{topic.name}</h2>
+          <p>{topic.description}。这个主题还没有接入信源，先按「超级智能体」跑通链路，后续再逐个补齐。</p>
+        </section>
+      ) : (
+        <>
+          <div className="toolbar">
+            <div className="toolbar-stats">
+              <strong>{visible.length}</strong> 条更新 · 覆盖 <strong>{coveredVendors}</strong> 家厂商
+              <span style={{ color: 'var(--text-3)' }}>
+                {' '}
+                · {windowLabel(activeWindow.hours)}（截至 {formatDateTime(feed.now)}）
+              </span>
+            </div>
+            <div className="window-switch" role="group" aria-label="时间范围">
+              {WINDOWS.map((w) => (
+                <button
+                  key={w.key}
+                  aria-pressed={w.key === activeWindow.key}
+                  onClick={() => setWindowKey(w.key)}
+                >
+                  {w.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {visible.length === 0 ? (
+            <section className="empty">
+              <div className="empty-mark">∅</div>
+              <h3>这个范围内没有更新</h3>
+              <p>
+                {activeVendor ? `${activeVendor.name} ` : ''}
+                在{windowLabel(activeWindow.hours)}内没有新动态，换个时间范围试试。
+              </p>
+            </section>
+          ) : (
+            groups.map((group) => (
+              <section className="day-group" key={group.key}>
+                <div className="day-head">
+                  <span className="day-label">{group.label}</span>
+                  <span className="day-date">{group.dateText}</span>
+                  <span className="day-line" />
+                  <span className="day-date">{group.items.length} 条</span>
+                </div>
+                <div className="feed">
+                  {group.items.map((item) => (
+                    <NewsCard key={item.id} item={item} nowIso={feed.now} />
+                  ))}
+                </div>
+              </section>
+            ))
+          )}
+        </>
+      )}
+
+      <footer className="footer">
+        <span>
+          抓取窗口：北京时间每日 06:00 · 覆盖此前 24 小时 · 信源为各厂商官方博客 / 更新日志 / 模型公告
+        </span>
+        <span>AgentInfoCrawler · 共 {feed.snapshotCount} 个数据批次</span>
+      </footer>
+    </div>
+  );
+}

@@ -1,0 +1,111 @@
+{
+  "date": "2026-10-08",
+  "generatedAt": "2026-10-08T06:02:00+08:00",
+  "source": "demo",
+  "items": [
+    {
+      "id": "anthropic-20261008-claude-code-marketplace",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Claude Code adds a plugin marketplace and shared team skills",
+      "titleZh": "Claude Code 新增插件市场与团队共享技能",
+      "summaryZh": "Claude Code 推出插件市场，团队成员可发布并复用自定义技能与命令；企业侧支持统一管理可用插件范围。",
+      "url": "https://www.anthropic.com/news",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-10-08T05:10:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "perplexity-20261007-enterprise-connectors",
+      "topicId": "super-agent",
+      "vendorId": "perplexity",
+      "title": "Perplexity Enterprise adds knowledge base connectors",
+      "titleZh": "Perplexity 企业版推出知识库连接器",
+      "summaryZh": "企业版可接入内部知识库与网盘，回答时优先引用企业自有资料，并对无权限内容做隔离。",
+      "url": "https://www.perplexity.ai/hub",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-10-07T22:30:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "openai-20261007-agent-safety-eval",
+      "topicId": "super-agent",
+      "vendorId": "openai",
+      "title": "OpenAI publishes an evaluation framework for agent safety",
+      "titleZh": "OpenAI 发布 Agent 安全评估框架",
+      "summaryZh": "面向具备工具调用能力的 Agent，给出可复现的评测方法，覆盖越权操作、提示注入与高风险动作确认等场景。",
+      "url": "https://openai.com/news/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-10-07T19:15:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "qwen-20261007-open-weights",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "通义千问开源新一代模型权重",
+      "titleZh": "通义千问开源新一代模型权重",
+      "summaryZh": "新一代模型权重在多个开源社区同步发布，重点提升工具调用与长上下文能力，允许商用。",
+      "url": "https://tongyi.aliyun.com",
+      "sourceName": "模型公告",
+      "sourceType": "release-note",
+      "publishedAt": "2026-10-07T16:40:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "doubao-20261007-ark-seed-2-1",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "火山方舟上线豆包 Seed 2.1 系列模型",
+      "titleZh": "火山方舟上线豆包 Seed 2.1 系列模型",
+      "summaryZh": "Seed 2.1 系列在方舟平台上线，包含旗舰与轻量两档，面向 Coding 与 Agent 场景优化，可用统一 Model ID 调用。",
+      "url": "https://www.volcengine.com/docs/82379/2578669",
+      "sourceName": "模型公告",
+      "sourceType": "release-note",
+      "publishedAt": "2026-10-07T14:05:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "google-20261007-agent-toolkit",
+      "topicId": "super-agent",
+      "vendorId": "google",
+      "title": "Google ships a toolkit for building Gemini agents",
+      "titleZh": "Google 发布 Gemini Agent 开发套件",
+      "summaryZh": "提供工具注册、执行轨迹可视化的统一开发套件，降低多工具 Agent 的搭建与调试成本。",
+      "url": "https://deepmind.google/blog/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-10-07T11:20:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "workbuddy-20261007-wechat-import",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "WorkBuddy 支持从微信直接导入聊天记录",
+      "titleZh": "WorkBuddy 支持从微信直接导入聊天记录",
+      "summaryZh": "通过系统分享入口可把微信聊天记录发送到 WorkBuddy，导入前可预览待处理内容，便于从对话中直接起任务。",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-10-07T09:35:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "coze-20261007-async-task",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-coze",
+      "title": "扣子开发平台支持工作流异步执行",
+      "titleZh": "扣子开发平台支持工作流异步执行",
+      "summaryZh": "工作流可转为异步任务执行，长耗时流程不再阻塞会话，并提供任务中心查看执行状态与结果。",
+      "url": "https://docs.coze.cn/recent-updates",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-10-07T08:10:00+08:00",
+      "lang": "zh"
+    }
+  ]
+}
