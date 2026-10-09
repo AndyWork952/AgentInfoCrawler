@@ -1,6 +1,6 @@
 {
   "date": "2026-10-09",
-  "generatedAt": "2026-10-09T05:29:54.863Z",
+  "generatedAt": "2026-10-09T06:12:54.600Z",
   "source": "live",
   "items": [
     {
@@ -74,6 +74,20 @@
       "lang": "en"
     },
     {
+      "id": "anthropic-4bb428a07b2a",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Introducing Claude Haiku 5.5",
+      "titleZh": "Introducing Claude Haiku 5.5",
+      "summary": "Our fastest, cheapest, and most capable small model yet. It’s designed for high-volume, cost-sensitive work.",
+      "summaryZh": "",
+      "url": "https://www.anthropic.com/claude-haiku-5-5",
+      "sourceName": "Newsroom",
+      "sourceType": "changelog",
+      "publishedAt": "2026-10-07T00:00:00.000Z",
+      "lang": "en"
+    },
+    {
       "id": "google-4dd290070848",
       "topicId": "super-agent",
       "vendorId": "google",
@@ -88,20 +102,6 @@
       "lang": "en"
     },
     {
-      "id": "anthropic-4bb428a07b2a",
-      "topicId": "super-agent",
-      "vendorId": "anthropic",
-      "title": "Introducing Claude Haiku 5.5",
-      "titleZh": "Introducing Claude Haiku 5.5",
-      "summary": "Our fastest, cheapest, and most capable small model yet. It’s designed for high-volume, cost-sensitive work.",
-      "summaryZh": "",
-      "url": "https://www.anthropic.com/claude-haiku-5-5",
-      "sourceName": "Newsroom",
-      "sourceType": "changelog",
-      "publishedAt": "2026-10-06T16:00:00.000Z",
-      "lang": "en"
-    },
-    {
       "id": "anthropic-a22a6ca92e5c",
       "topicId": "super-agent",
       "vendorId": "anthropic",
@@ -112,7 +112,7 @@
       "url": "https://www.anthropic.com/news/cyber-verification-program",
       "sourceName": "Newsroom",
       "sourceType": "changelog",
-      "publishedAt": "2026-10-05T16:00:00.000Z",
+      "publishedAt": "2026-10-06T00:00:00.000Z",
       "lang": "en"
     },
     {
