@@ -158,9 +158,10 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
   },
   'tencent-hunyuan': {
     status: 'active',
-    label: 'IT之家',
-    url: 'https://www.ithome.com/tag/hunyuan/',
-    caveat: '腾讯云混元产品动态文档（product/1729）已下线、官网无可静态抓取的发布页，改抓 IT之家「混元」标签页',
+    label: '科技媒体',
+    url: 'https://www.ithome.com/rss/',
+    caveat:
+      '腾讯云混元产品动态文档已下线、官网无可静态抓取的发布页，IT之家「混元」标签页也已 404，改走科技媒体关键词聚合（只用产品名「混元」）',
   },
   'baidu-ernie': {
     status: 'active',

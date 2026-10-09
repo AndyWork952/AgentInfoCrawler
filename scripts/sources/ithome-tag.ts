@@ -30,14 +30,19 @@ const ithome = (slug: string): TagPage => ({
  * slug 选取原则：用该站在用的「产品词」而不是「公司词」——
  * 例如豆包用 doubao、Claude 用 anthropic。
  *
- * ⚠️ 2026-10 起 IT之家做了一次标签重组：codex / claude / gemini / workbuddy /
- * qwen / qoder / mimo / cursor / trae / vscode 等一批产品标签已 404 下线。
- * 不要往这里补「公司词」兜底——实测 `google` 标签全是 Passkey / Bing / Edge
- * 这类公司新闻、`xiaomi` 全是家电开售，与 AI 产品更新无关，加进来只会污染情报站。
- * 这些厂商的媒体侧广度改由 media.ts 的关键词聚合承担。
+ * ⚠️ 2026-10 起 IT之家做了一次标签重组，产品标签的可用性变化很大。
+ * 2026-10 逐 slug 复核（curL 实测最终状态码）——
+ *   仍返回 200：doubao / chatgpt / anthropic / claude / copilot / tongyi /
+ *               glm / zhipu / wenxin / gemini / openai
+ *   已 404：cursor / qwen / hunyuan（连 /tags/混元/ 都没有）/ 混元 / deepseek /
+ *           kimi / minimax / ernie / trae / vscode / replit / worldlabs /
+ *           mimo / workbuddy / codex / coze / 智谱
+ * 注意 slug 会被换名：通义是 tongyi 不是 qwen、文心是 wenxin 不是 ernie。
+ * 不要拿「公司词」兜底——实测 `google` 标签全是 Passkey / Bing / Edge 这类公司新闻、
+ * `xiaomi` 全是家电开售、`openai` / `tencent` 也偏公司新闻，加进来只会污染情报站。
+ * 这些厂商的媒体侧广度改由 media.ts 的关键词聚合承担（混元就是一例，见 models.ts）。
  *
- * 实测仍可用的产品标签（2026-10 复核）：doubao / chatgpt / anthropic / copilot /
- * qwen / hunyuan / 智谱。混元的标签在 models.ts 里单独挂（要补模型类型标签）。
+ * 本表只登记「官方标签页」这一路。
  */
 export const ITHOME_TAGS: Partial<Record<VendorId, TagPage>> = {
   'bytedance-doubao': ithome('doubao'),

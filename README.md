@@ -73,6 +73,8 @@ npm run crawl -- --no-summarize      # 显式关闭 AI 摘要
 
 抓完会打印每个信源的「窗口内 N 条 / 抓到 M 条」，以及未接入信源的原因。
 
+> `crawl` / `crawl:dry` 会自动读取项目根目录的 `.env`（不存在也不报错）。想让本地也出中文摘要，照着 `.env.example` 建一个 `.env` 填 Key 即可。
+
 ### 目录结构
 
 ```
@@ -150,7 +152,7 @@ data/
 | Kimi | `kimi.com/blog/` | 列表取链接 + 详情页取日期 |
 | 智谱 GLM | `docs.bigmodel.cn/cn/update/new-releases` | `div.update[id=日期]` + `update-description` 取标题 |
 | MiniMax | `minimax.cn/blog` | 卡片自带 `h3` 标题与日期（官网 `/news` 是客户端渲染，抓不到） |
-| 腾讯混元 | `ithome.com/tag/hunyuan/` | 官方产品动态文档已下线，改抓 IT之家标签页 |
+| 腾讯混元 | 科技媒体关键词聚合 | 官方产品动态文档与 IT之家「混元」标签页均已失效，改按产品名「混元 / Hunyuan」检索科技媒体 |
 | 文心 ERNIE | `ernie.baidu.com/blog/index.xml` | Hugo 标准 RSS |
 | World Labs | `worldlabs.ai/blog` | 列表 + 详情页取日期（多数文章不公开日期，条目偏少） |
 | ChatGPT / Claude / Gemini | 同「超级智能体」的官方 feed | 换挂到「模型公告」下，只留模型发版 |
@@ -191,8 +193,8 @@ data/
 
 | 类型 | 覆盖厂商 | 说明 |
 | --- | --- | --- |
-| IT之家产品标签页 | 豆包、ChatGPT、Anthropic（混元在 `models.ts` 里单挂） | `ithome.com/tag/<slug>/`，列表本身就是「该产品的新闻流」，每条都讲这个产品，自带精确到秒的北京时间。只有一页约 20 条，适合日更窗口 |
-| 国内科技媒体聚合 | 豆包、WorkBuddy、扣子 Coze、通义千问、QoderWake、MiMo | 9 家媒体 RSS（爱范儿/IT之家/量子位/雷峰网/钛媒体/极客公园/InfoQ/新浪科技/少数派）按产品关键词过滤 |
+| IT之家产品标签页 | 豆包、ChatGPT、Anthropic | `ithome.com/tag/<slug>/`，列表本身就是「该产品的新闻流」，每条都讲这个产品，自带精确到秒的北京时间。只有一页约 20 条，适合日更窗口 |
+| 国内科技媒体聚合 | 豆包、WorkBuddy、扣子 Coze、通义千问、QoderWake、MiMo、腾讯混元 | 9 家媒体 RSS（爱范儿/IT之家/量子位/雷峰网/钛媒体/极客公园/InfoQ/新浪科技/少数派）按产品关键词过滤 |
 | 海外科技媒体聚合 | ChatGPT、Codex、Cursor、Claude、Gemini | TechCrunch / The Verge / Ars Technica / Wired 的 AI 频道 RSS，补英文一手报道 |
 
 扣子 Coze 和妙想 Work 的媒体报道太少（实测 7 天 0 条），所以它们的补充来源挂了也基本不出数据，属于「有备无患」。
@@ -233,7 +235,7 @@ data/
 - **日期字段一定要按北京时间手动解析**。CI 跑在 UTC 机器上，`Date.parse('2026-10-09 07:05:58')` 会按 UTC 解释，整体偏移 8 小时，窗口过滤就错了。凡是 `YYYY-MM-DD HH:mm:ss` 这种非标准格式，都走 `parseBeijingTime` 手动拼 `+08:00`。
 - **媒体源要滤掉「早报 / 早知道 / 盘点」这类栏目**。一条带过 N 条资讯，命中关键词也只是顺带提一句，收进来就是噪音。
 - **RSS 只能回溯到 feed 当前窗口内**（通常几天）。别指望用 `--hours=720` 把媒体源回填到一个月前——想补历史只能靠带归档列表的源（如 IT之家标签页、财富号接口）。
-- **IT之家 2026-10 做了一次标签重组**：`codex / claude / gemini / workbuddy / qwen / qoder / mimo / cursor / trae / vscode` 等一批产品标签已 404 下线，现在（复核于 2026-10）**能用的只剩 `doubao / chatgpt / anthropic / copilot / qwen / hunyuan / 智谱`**。**不要拿公司词兜底**——实测 `google` 标签全是 Passkey / Bing / Edge 这类公司新闻、`xiaomi` 全是家电开售，加进来只会污染情报站；这些厂商的媒体广度改由 `media.ts` 的关键词聚合承担（Cursor 就是被下线后改走英文媒体聚合的例子）。
+- **IT之家 2026-10 做了一次标签重组，且 slug 会被换名**。逐 slug 复核（2026-10）后：① 产品词标签 `doubao / chatgpt / anthropic / claude / copilot / tongyi / glm / zhipu / wenxin` 可用；② 但通义是 **`tongyi` 不是 `qwen`**、文心是 **`wenxin` 不是 `ernie`**（旧 slug 已 404）；③ `cursor / qwen / hunyuan / 混元 / deepseek / kimi / minimax / ernie / trae / vscode / replit / worldlabs / mimo / workbuddy / codex / coze` 全部 404 下线。**不要拿公司词兜底**——实测 `google` 标签全是 Passkey / Bing / Edge 这类公司新闻、`xiaomi` 全是家电开售、`openai` / `tencent` 也偏公司新闻，加进来只会污染情报站。被下线的厂商改由 `media.ts` 的关键词聚合承担（Cursor 与腾讯混元都是被下线后改走媒体聚合的例子）。
 - **澎湃号的列表接口要「cookie + 自定义头」两件套**：先访问移动端作者页拿 `route` cookie，再 `POST` 列表接口并带 `client-type: 1`；少任一个都会返回 `code:99998`「系统繁忙」（很容易误判成被反爬）。翻页不是 `pageNum` 而是 `contStartTime` 游标。好消息是详情页正文是 SSR 直出的 `__NEXT_DATA__`，不用上浏览器。
 - **「日期在正文里」是常态，详情页 meta 靠不住**。Kimi / Trae / World Labs 这类博客没有 `<meta property="article:published_time">`、也没有 `<time datetime>`，日期就印在正文头部——所以取日期要「meta → time → JSON-LD → 正文前 1200 字」四段兜底。反过来，World Labs 这类**完全不公开日期**的站点就别硬编日期。
 - **sitemap 的 `lastmod` 不能当发布时间**。除了 Qoder，World Labs 也踩同一个坑：整站 15 个博客 URL 共用同一个构建时间戳，拿来当发布时间会让「更新」凭空暴涨。详情页里找不到真日期时，宁可放弃这个源。
@@ -276,18 +278,30 @@ data/
 
 ## AI 摘要（可选）
 
-见 `.env.example`。改一行环境变量即可切换供应商，爬虫和页面都不用动：
+开启后每条资讯会多出 `titleZh`（中文标题，专有名词保留原文）与 `summaryZh`（≤70 字中文摘要）。改一个环境变量即可切换供应商，爬虫和页面都不用动：
 
 ```
 LLM_PROVIDER=none        # 默认，只聚合不摘要
+LLM_PROVIDER=qwen        # 需要 DASHSCOPE_API_KEY（阿里百炼 / DashScope）
 LLM_PROVIDER=deepseek    # 需要 DEEPSEEK_API_KEY
-LLM_PROVIDER=qwen        # 需要 DASHSCOPE_API_KEY
 LLM_PROVIDER=openai      # 需要 OPENAI_API_KEY
 ```
 
 三家都走 OpenAI 兼容的 `/chat/completions`，共用一套调用代码。**没配 Key 时自动降级为 `none`，不会报错也不会阻塞抓取**。摘要结果写进当天快照和原文一起存档，所以以后换模型只影响新抓的资讯，历史记录不会"变脸"。
 
-在 GitHub Actions 里开启：仓库 Settings → Secrets and variables → Actions，加变量 `LLM_PROVIDER` 和对应的 `*_API_KEY`。
+### 两个场景，配置位置不同
+
+| 场景 | 配在哪里 | 怎么配 |
+| --- | --- | --- |
+| **线上每日自动抓取** | GitHub 仓库设置（**不是**文件） | Settings → Secrets and variables → Actions：**Variables** 加 `LLM_PROVIDER=qwen`；**Secrets** 加 `DASHSCOPE_API_KEY=sk-xxx`。下次定时任务自动生效 |
+| **本地手动跑** | 项目根目录的 `.env` | `cp .env.example .env`，填上面两行即可。`crawl` / `crawl:dry` 会自动读取（`.env` 已 gitignore，不会外泄） |
+
+> 本地这条靠 Node 内置的 `--env-file-if-exists`，**需要 Node ≥ 22.9**，不需要额外依赖；`.env` 不存在时静默跳过。
+
+### 两点注意
+
+- **只影响"新抓到"的条目**。已存档的历史条目不会自动补摘要；要补就跑一次长窗口回填（`--hours=168` 等），单轮摘要上限由 `--limit` 控制（默认 200 条）。
+- 单条调用失败只记日志、不中断整批，跑完会打印「成功 N 条 / 失败 N 条」——首次配好后建议看一眼这个数字。
 
 ## 新增一个厂商
 

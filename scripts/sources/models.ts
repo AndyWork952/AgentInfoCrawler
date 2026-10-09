@@ -14,7 +14,7 @@ import type { VendorId } from '../../lib/types';
 import { fetchText } from '../lib/http';
 import { parseDate, partsToIso, parseFeedDate, beijingIso } from '../lib/dates';
 import { parseFeed } from './rss';
-import { collectTagPage } from './ithome-tag';
+import { collectFromMedia, type MediaRule } from './media';
 import type { CollectContext, RawItem } from './types';
 
 const clean = (s: string) => s.replace(/\u200b/g, '').replace(/\s+/g, ' ').trim();
@@ -299,16 +299,19 @@ export async function collectMiniMax(ctx: CollectContext): Promise<RawItem[]> {
 /* ─────────────── 腾讯混元 ─────────────── */
 
 /**
- * 腾讯云混元的产品动态文档（product/1729）已下线——现在 1729 会 302 到别的产品，
- * 原抓取地址失效。官方又没有独立的、可静态抓取的模型发布页，
- * 因此改走 IT之家「混元」标签页（与豆包同一套思路），再补一个模型类型标签。
+ * 腾讯云混元：官方产品动态文档（product/1729）早已下线、官网无可静态抓取的发布页；
+ * 曾补挂的 IT之家「混元」标签页也在 2026-10 的标签重组中 404（连 /tags/混元/ 都没了）。
+ * 因此改走科技媒体关键词聚合（只用产品名「混元 / Hunyuan」），再补一个模型类型标签。
  */
+const HUNYUAN_MEDIA_RULE: MediaRule = {
+  vendorId: 'tencent-hunyuan',
+  keywords: ['混元', 'Hunyuan'],
+  matchIn: 'title',
+  locale: 'zh',
+};
+
 export async function collectHunyuan(ctx: CollectContext): Promise<RawItem[]> {
-  const items = await collectTagPage(
-    { label: 'IT之家', url: 'https://www.ithome.com/tag/hunyuan/' },
-    'tencent-hunyuan',
-    ctx,
-  );
+  const items = await collectFromMedia(HUNYUAN_MEDIA_RULE, ctx);
   return items.map((it) => ({ ...it, tags: classifyModelType(it.title, it.summary ?? '') }));
 }
 
