@@ -164,6 +164,65 @@ async function main() {
       results.push(['切厂商后失效来源回落', dropped && chipGone]);
     }
 
+    // ⑥ 大模型更新：模型类型筛选（仅该主题出现）
+    const clickTopic = (name) => evalJs(`(() => {
+      const tab = [...document.querySelectorAll('.tab')].find(b => b.textContent.includes(${JSON.stringify(name)}));
+      if (!tab) return false; tab.click(); return true; })()`);
+    // 新主题在默认 24h 窗口常常没内容，先把时间范围放宽到「全部」（用户视角的真实操作）
+    const pickWindow = (label) => evalJs(`(() => {
+      const group = document.querySelector('.window-switch[aria-label="时间范围"]');
+      const b = [...group.querySelectorAll('button')].find(x => x.textContent.trim() === ${JSON.stringify(label)});
+      if (!b) return false; b.click(); return true; })()`);
+    await clickTopic('大模型更新');
+    await pickWindow('全部');
+    await settle(); await sleep(600);
+    const mt = await evalJs(`(() => ({
+      hasFilter: !!document.querySelector('.model-filter'),
+      labels: [...document.querySelectorAll('.model-filter .window-switch button')].map(b => b.textContent.trim()),
+      cards: document.querySelectorAll('a.card').length,
+    }))()`);
+    console.log(`\n⑥ 大模型更新：模型类型筛选=${mt.hasFilter} 按钮=${JSON.stringify(mt.labels)} 卡片=${mt.cards}`);
+    results.push(['大模型更新出现模型类型筛选', mt.hasFilter && mt.labels.length === 4]);
+
+    const mmCount = Number((mt.labels.find((l) => l.startsWith('多模态')) ?? '').match(/\d+/)?.[0] ?? 0);
+    if (mt.hasFilter && mmCount > 0) {
+      await evalJs(`(() => {
+        const b = [...document.querySelectorAll('.model-filter .window-switch button')].find(b => b.textContent.includes('多模态'));
+        b?.click(); return 'ok'; })()`);
+      await settle(); await sleep(400);
+      const mm = await evalJs(`(() => ({
+        cards: document.querySelectorAll('a.card').length,
+        tags: [...document.querySelectorAll('a.card .type-tag')].map(t => t.textContent.trim()),
+        stats: document.querySelector('.toolbar-stats')?.textContent?.replace(/\\s+/g,' ').trim() ?? '',
+      }))()`);
+      console.log(`\n⑥ 多模态：${mm.cards} 张卡片 类型标签=${JSON.stringify([...new Set(mm.tags)])} 统计=${mm.stats}`);
+      results.push(['按多模态筛选只留多模态', mm.cards > 0 && mm.tags.every((t) => t === '多模态')]);
+    } else {
+      console.log('\n⑥（当前范围没有多模态条目，跳过类型筛选断言）');
+    }
+
+    // ⑦ AI 漫剧：卡片带热度指标（榜单数据）
+    await clickTopic('AI 漫剧');
+    await pickWindow('全部');
+    await settle(); await sleep(600);
+    const drama = await evalJs(`(() => ({
+      cards: document.querySelectorAll('a.card').length,
+      metrics: document.querySelectorAll('a.card .card-metrics .metric').length,
+      sample: [...document.querySelectorAll('a.card .card-metrics .metric')].slice(0, 3).map(m => m.textContent.trim()),
+    }))()`);
+    console.log(`\n⑦ AI 漫剧：${drama.cards} 张卡片 · ${drama.metrics} 个热度指标 例=${JSON.stringify(drama.sample)}`);
+    results.push(['AI 漫剧卡片带热度指标', drama.cards > 0 && drama.metrics > 0]);
+
+    // ⑧ 切回超级智能体，模型类型筛选应消失（主题专属）
+    await clickTopic('超级智能体');
+    await settle(); await sleep(400);
+    const back = await evalJs(`(() => ({
+      cards: document.querySelectorAll('a.card').length,
+      hasModelFilter: !!document.querySelector('.model-filter'),
+    }))()`);
+    console.log(`\n⑧ 切回超级智能体：${back.cards} 张卡片 模型类型筛选=${back.hasModelFilter}`);
+    results.push(['模型类型筛选仅大模型更新主题出现', !back.hasModelFilter]);
+
     // 截一张最终整页图
     writeFileSync('/tmp/board-final.png',
       Buffer.from((await send('Page.captureScreenshot', { format: 'png' })).data, 'base64'));

@@ -3,6 +3,7 @@ export type TopicId = 'super-agent' | 'ai-drama' | 'llm-update' | 'ai-coding';
 
 /** 厂商（二级 Tab）标识 */
 export type VendorId =
+  /* 超级智能体 */
   | 'openai'
   | 'codex'
   | 'anthropic'
@@ -13,10 +14,48 @@ export type VendorId =
   | 'alibaba-qwen'
   | 'qoderwake'
   | 'eastmoney-miaoxiang'
-  | 'xiaomi-mimo';
+  | 'xiaomi-mimo'
+  /* AI 漫剧 */
+  | 'hongguo'
+  | 'douyin-drama'
+  | 'kuaishou-drama'
+  | 'ai-drama-insight'
+  /* 大模型更新 */
+  | 'deepseek'
+  | 'moonshot-kimi'
+  | 'zhipu'
+  | 'minimax'
+  | 'tencent-hunyuan'
+  | 'baidu-ernie'
+  | 'worldlabs'
+  /* AI 编程 */
+  | 'cursor'
+  | 'trae'
+  | 'claude-code'
+  | 'github-copilot'
+  | 'vscode'
+  | 'replit';
 
 /** 信源类型 —— 决定卡片上「来源」标签的文案 */
-export type SourceType = 'official-blog' | 'changelog' | 'release-note' | 'official-post' | 'media';
+export type SourceType =
+  | 'official-blog'
+  | 'changelog'
+  | 'release-note'
+  | 'official-post'
+  | 'media'
+  /** 榜单 / 数据快照类（AI 漫剧的热度榜） */
+  | 'ranking';
+
+/** 结构化指标：榜单热度、播放增量这类「不是文本」的数值 */
+export interface Metric {
+  /** 指标名，如「红果热度」「播放增量」 */
+  label: string;
+  /** 指标值，如「6814W」 */
+  value: string;
+}
+
+/** 大模型更新主题下的模型类型分类 */
+export type ModelType = 'llm' | 'multimodal' | 'world';
 
 export interface Vendor {
   id: VendorId;
@@ -64,6 +103,10 @@ export interface NewsItem {
   publishedAt: string;
   /** 原文语言 */
   lang: 'zh' | 'en';
+  /** 结构化指标（榜单热度、播放增量…）。AI 漫剧类条目会带 */
+  metrics?: Metric[];
+  /** 分类标签：大模型更新主题用它标「模型类型」（llm / multimodal / world） */
+  tags?: string[];
 }
 
 /** 一次抓取产出的快照，对应 data/snapshots/ 下的一个 JSON 文件 */

@@ -23,6 +23,9 @@ import { parseFeed, stripHtml } from './rss';
 import { collectFromMedia, MEDIA_FEEDS, MEDIA_FEEDS_EN, type MediaRule } from './media';
 import { collectTagPage, ITHOME_TAGS, type TagPage } from './ithome-tag';
 import { collectMiaoxiang } from './caifuhao';
+import { collectAiDrama } from './dataeye';
+import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHunyuan, collectErnie, collectWorldLabs, collectOpenAiModels, collectAnthropicModels, collectGoogleModels, classifyModelType } from './models';
+import { collectCursor, collectTrae, collectClaudeCode, collectCopilot, collectVscode, collectReplit, collectCodex } from './coding';
 import type { CollectContext, RawItem, SourceDef } from './types';
 
 const SHORT = (s: string, n = 600) => (s.length > n ? `${s.slice(0, n)}…` : s);
@@ -119,6 +122,7 @@ const ITHOME_TAG_SOURCES: SourceDef[] = (Object.entries(ITHOME_TAGS) as [VendorI
 const MEDIA_RULES: MediaRule[] = [
   { vendorId: 'openai', locale: 'en', matchIn: 'title', keywords: ['ChatGPT'], exclude: /Codex/i },
   { vendorId: 'codex', locale: 'en', matchIn: 'title', keywords: ['Codex'] },
+  { vendorId: 'cursor', locale: 'en', matchIn: 'title', keywords: ['Cursor'] },
   { vendorId: 'anthropic', locale: 'en', matchIn: 'title', keywords: ['Claude'] },
   { vendorId: 'google', locale: 'en', matchIn: 'title', keywords: ['Gemini', 'DeepMind'] },
   { vendorId: 'tencent-workbuddy', locale: 'zh', matchIn: 'title', keywords: ['WorkBuddy'] },
@@ -171,26 +175,10 @@ export const SOURCES: SourceDef[] = [
     vendorId: 'codex',
     ...VENDOR_SOURCES.codex,
     sourceType: 'changelog',
-    async collect(ctx) {
-      const xml = await fetchText('https://openai.com/news/rss.xml');
-      const out: RawItem[] = [];
-      for (const e of parseFeed(xml)) {
-        if (!/\bcodex\b/i.test(e.title)) continue;
-        // 与 openai 源保持同一套过滤，避免把带 "Codex" 字样的客户案例捞进来
-        if (!e.categories.some((c) => c.toLowerCase() === OPENAI_PRODUCT_CATEGORY)) continue;
-        const iso = parseFeedDate(e.pubDate);
-        if (!inWindow(iso, ctx)) continue;
-        out.push({
-          vendorId: 'codex',
-          title: e.title,
-          url: e.link,
-          publishedAt: iso,
-          summary: SHORT(e.description, 400),
-          lang: 'en',
-        });
-      }
-      return out;
-    },
+    // Codex 是「超级智能体」和「AI 编程」共同关注的厂商，两边各出一份（id 带主题后缀）
+    topicId: ['super-agent', 'ai-coding'],
+    // 复用 OpenAI 官方 feed，按标题关键词识别 Codex 相关条目；实现见 coding.ts
+    collect: collectCodex,
   },
 
   {
@@ -282,6 +270,8 @@ export const SOURCES: SourceDef[] = [
     vendorId: 'bytedance-coze',
     ...VENDOR_SOURCES['bytedance-coze'],
     sourceType: 'changelog',
+    // 扣子既是智能体平台也在做 AI 编程（Coze 编程），两个主题都挂
+    topicId: ['super-agent', 'ai-coding'],
     // 结构：h2 = 「2026 年 07 月」（月份），h3 = 条目标题，p = 正文（正文里往往有更精确的日期）
     async collect() {
       const $ = await load(this.url);
@@ -395,6 +385,8 @@ export const SOURCES: SourceDef[] = [
     vendorId: 'alibaba-qwen',
     ...VENDOR_SOURCES['alibaba-qwen'],
     sourceType: 'release-note',
+    // 通义千问的「模型上架」本质就是大模型发版，两个主题共用一份
+    topicId: ['super-agent', 'llm-update'],
     // 标准表格：模型类型 | 时间 | 模型ID | 功能说明。同一模型在多个地域表格里重复，按 模型ID+日期 去重
     async collect() {
       const $ = await load(this.url);
@@ -427,14 +419,17 @@ export const SOURCES: SourceDef[] = [
           if (seen.has(key)) return;
           seen.add(key);
           const type = iType >= 0 ? (cells[iType] ?? '') : '';
+          const title = type ? `${modelId}（${type}）` : modelId;
+          const summary = iDesc >= 0 ? SHORT(stripHtml(cells[iDesc] ?? ''), 400) : '';
           out.push({
             vendorId: 'alibaba-qwen',
-            title: type ? `${modelId}（${type}）` : modelId,
+            title,
             // 同一页面上有多行，URL 必须带上模型标识，否则会因 id 相同被去重塌缩成一条
             url: `${this.url}#${modelId}`,
             publishedAt: partsToIso(d),
-            summary: iDesc >= 0 ? SHORT(stripHtml(cells[iDesc] ?? ''), 400) : '',
+            summary,
             lang: 'zh',
+            tags: classifyModelType(title, summary),
           });
         });
       });
@@ -447,6 +442,8 @@ export const SOURCES: SourceDef[] = [
     vendorId: 'qoderwake',
     ...VENDOR_SOURCES.qoderwake,
     sourceType: 'official-blog',
+    // Qoder 系列既被当作超级智能体，也是 AI 编程赛道的主力，两个主题都挂
+    topicId: ['super-agent', 'ai-coding'],
     /**
      * QoderWake 没有独立更新日志，只能借 Qoder 官方博客。
      * 坑：博客列表页不带日期；sitemap.xml 的 lastmod 是「全站构建时间」——
@@ -511,4 +508,151 @@ export const SOURCES: SourceDef[] = [
 
   /* ── 补充来源 B：科技媒体关键词聚合 ── */
   ...MEDIA_SOURCES,
+
+  /* ═══════════════ AI 漫剧 ═══════════════ */
+
+  {
+    /**
+     * AI 漫剧主题的主信源：DataEye 短剧观察（澎湃号）。
+     *
+     * 红果 / 抖音 / 快手的漫剧榜单都没有公开接口；红果的网页版还是第三方聚合站，
+     * 详情页里的点赞 / 收藏 / 热度全是 0。这里取行业数据机构 DataEye 的榜单与观察，
+     * 里面有真实的站内热度与播放增量，是目前唯一能稳定拿到的热度来源。
+     *
+     * 一个信源会产出多家厂商的条目（按正文提到的平台归类），所以这里的 vendorId
+     * 只是个代表值，真正归属看每条 RawItem 自己的 vendorId。
+     */
+    vendorId: 'ai-drama-insight',
+    status: 'active',
+    label: 'DataEye',
+    url: 'https://www.thepaper.cn/user_7241021',
+    sourceType: 'ranking',
+    topicId: 'ai-drama',
+    collect: collectAiDrama,
+  },
+
+  /* ═══════════════ 大模型更新 ═══════════════ */
+
+  {
+    vendorId: 'deepseek',
+    ...VENDOR_SOURCES.deepseek,
+    sourceType: 'changelog',
+    topicId: 'llm-update',
+    collect: collectDeepSeek,
+  },
+  {
+    vendorId: 'moonshot-kimi',
+    ...VENDOR_SOURCES['moonshot-kimi'],
+    sourceType: 'changelog',
+    topicId: 'llm-update',
+    collect: collectKimi,
+  },
+  {
+    vendorId: 'zhipu',
+    ...VENDOR_SOURCES.zhipu,
+    sourceType: 'release-note',
+    topicId: 'llm-update',
+    collect: collectZhipu,
+  },
+  {
+    vendorId: 'minimax',
+    ...VENDOR_SOURCES.minimax,
+    sourceType: 'official-blog',
+    topicId: 'llm-update',
+    collect: collectMiniMax,
+  },
+  {
+    vendorId: 'tencent-hunyuan',
+    ...VENDOR_SOURCES['tencent-hunyuan'],
+    sourceType: 'media',
+    topicId: 'llm-update',
+    collect: collectHunyuan,
+  },
+  {
+    vendorId: 'baidu-ernie',
+    ...VENDOR_SOURCES['baidu-ernie'],
+    sourceType: 'official-blog',
+    topicId: 'llm-update',
+    collect: collectErnie,
+  },
+  {
+    vendorId: 'worldlabs',
+    ...VENDOR_SOURCES.worldlabs,
+    sourceType: 'official-blog',
+    topicId: 'llm-update',
+    collect: collectWorldLabs,
+  },
+  {
+    /** 大模型更新视角下的 OpenAI：只看模型发版，与「超级智能体」的产品公告分开 */
+    vendorId: 'openai',
+    status: 'active',
+    label: '模型公告',
+    url: 'https://openai.com/news/rss.xml',
+    sourceType: 'release-note',
+    topicId: 'llm-update',
+    collect: collectOpenAiModels,
+  },
+  {
+    vendorId: 'anthropic',
+    status: 'active',
+    label: '模型公告',
+    url: 'https://www.anthropic.com/news',
+    sourceType: 'release-note',
+    topicId: 'llm-update',
+    collect: collectAnthropicModels,
+  },
+  {
+    vendorId: 'google',
+    status: 'active',
+    label: '模型公告',
+    url: 'https://blog.google/technology/ai/rss/',
+    sourceType: 'release-note',
+    topicId: 'llm-update',
+    collect: collectGoogleModels,
+  },
+
+  /* ═══════════════ AI 编程 ═══════════════ */
+
+  {
+    vendorId: 'cursor',
+    ...VENDOR_SOURCES.cursor,
+    sourceType: 'changelog',
+    topicId: 'ai-coding',
+    collect: collectCursor,
+  },
+  {
+    vendorId: 'trae',
+    ...VENDOR_SOURCES.trae,
+    sourceType: 'changelog',
+    topicId: 'ai-coding',
+    collect: collectTrae,
+  },
+  {
+    vendorId: 'claude-code',
+    ...VENDOR_SOURCES['claude-code'],
+    sourceType: 'changelog',
+    topicId: 'ai-coding',
+    collect: collectClaudeCode,
+  },
+  {
+    vendorId: 'github-copilot',
+    ...VENDOR_SOURCES['github-copilot'],
+    sourceType: 'changelog',
+    topicId: 'ai-coding',
+    collect: collectCopilot,
+  },
+  {
+    vendorId: 'vscode',
+    ...VENDOR_SOURCES.vscode,
+    sourceType: 'changelog',
+    topicId: 'ai-coding',
+    collect: collectVscode,
+  },
+  {
+    vendorId: 'replit',
+    ...VENDOR_SOURCES.replit,
+    sourceType: 'changelog',
+    topicId: 'ai-coding',
+    collect: collectReplit,
+  },
 ];

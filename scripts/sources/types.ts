@@ -1,5 +1,5 @@
 /** 厂商信息的原始抓取结果，尚未经过窗口过滤与摘要。 */
-import type { VendorId, SourceType } from '../../lib/types';
+import type { VendorId, SourceType, Metric, TopicId } from '../../lib/types';
 import type { VendorSource } from '../../lib/source-status';
 
 export interface RawItem {
@@ -18,6 +18,10 @@ export interface RawItem {
    * 聚合型信源（一次扫多个媒体）用它标注真正的出处，如「IT之家」。
    */
   sourceName?: string;
+  /** 结构化指标（榜单热度、播放增量…），AI 漫剧类条目用 */
+  metrics?: Metric[];
+  /** 分类标签，如大模型更新主题的「多模态 / 世界模型」 */
+  tags?: string[];
 }
 
 export interface CollectContext {
@@ -36,5 +40,13 @@ export type { SourceStatus } from '../../lib/source-status';
 export interface SourceDef extends VendorSource {
   vendorId: VendorId;
   sourceType: SourceType;
+  /**
+   * 这条信源属于哪个主题。
+   * 同一家厂商可以出现在多个主题下（Codex 既在「超级智能体」也在「AI 编程」），
+   * 所以归属由信源自己声明，而不是由厂商反推。
+   * 给数组时会为该信源产出的每条记录在每个主题下各生成一份（id 会加上主题后缀）。
+   * 缺省时回落到「超级智能体」。
+   */
+  topicId?: TopicId | TopicId[];
   collect?: (ctx: CollectContext) => Promise<RawItem[]>;
 }

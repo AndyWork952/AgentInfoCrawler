@@ -2,8 +2,12 @@
 
 每天定时搜罗过去 24 小时内国内外 AI 产品的更新，按「**主题 → 厂商**」两级 Tab 分层浏览，用于竞品调研。
 
-- **第一版主题**：超级智能体
-- **覆盖厂商**：ChatGPT（OpenAI）、Codex（OpenAI）、Claude（Anthropic）、Gemini（Google）、WorkBuddy（腾讯）、豆包（字节）、扣子 Coze（字节）、通义千问（阿里）、QoderWake（阿里）、妙想 Work（东方财富）、MiMo 桌面端（小米）
+- **四个主题**：
+  - **超级智能体** —— 各家 Agent 型产品（ChatGPT / Claude / Gemini / WorkBuddy / 豆包 / 扣子 Coze / 通义千问 / QoderWake / 妙想 Work / MiMo 桌面端…）的功能更新与生态动作
+  - **AI 漫剧** —— 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向（含红果 / 抖音 / 快手的站内热度）
+  - **大模型更新** —— 国内外基础大模型的发版与迭代，可按「大语言模型 / 多模态 / 世界模型」筛选
+  - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…）
+- **覆盖厂商**：共 28 家（详见「信源覆盖情况」）
 - **部署目标**：Vercel
 
 ## 当前进度
@@ -12,10 +16,11 @@
 | --- | --- | --- |
 | M1 | 项目骨架（Next.js + TypeScript） | ✅ |
 | M2 | 数据结构 + 两级 Tab 界面 | ✅ |
-| M3 | 抓取器：11 家信源适配、窗口过滤、去重、厂商归类 | ✅ |
+| M3 | 抓取器：信源适配、窗口过滤、去重、厂商归类 | ✅ |
 | M4 | 摘要层：可插拔 LLM provider（默认关闭） | ✅ |
 | M5 | 自动化：GitHub Actions 每日定时抓取并提交 JSON | ✅ |
 | M6 | 部署到 Vercel | ✅ |
+| M7 | 新增「AI 漫剧 / 大模型更新 / AI 编程」三个主题 + 模型类型筛选 + 榜单热度指标 | ✅ |
 
 ## 架构：谁负责什么
 
@@ -95,8 +100,11 @@ scripts/
   sources/registry.ts 全部信源注册表（一手官方 + 补充媒体）
   sources/rss.ts      RSS / Atom 解析
   sources/media.ts    科技媒体关键词聚合（国内 9 家 + 海外 4 家）
-  sources/ithome-tag.ts  IT之家产品标签页（豆包 / ChatGPT / Claude / Gemini / 千问 / Qoder / MiMo / WorkBuddy / Codex）
+  sources/ithome-tag.ts  IT之家产品标签页（豆包 / ChatGPT / Anthropic）
   sources/caifuhao.ts 东方财富财富号「妙想」官方号接口
+  sources/dataeye.ts  AI 漫剧：DataEye 短剧观察（澎湃号）榜单与行业观察
+  sources/models.ts   大模型更新：DeepSeek / Kimi / 智谱 / MiniMax / 混元 / 文心 / World Labs / 海外三家
+  sources/coding.ts   AI 编程：Cursor / Trae / Claude Code / Copilot / VS Code / Replit / Codex
 data/
   snapshots/
     YYYY-MM-DD.json   每日抓取快照（提交进仓库，即历史存档）
@@ -124,6 +132,45 @@ data/
 - **补充媒体**（IT之家产品标签页 + 科技媒体关键词检索）：二手、时效略滞后，但覆盖面广——
   厂商没写进更新日志的媒体报道、第三方生态动作都能捞到。
 
+### M7 新增的三个主题
+
+**AI 漫剧**（平台榜单 / 爆款剧集 / 行业动向）
+
+| 厂商 | 信源 | 抓取方式 |
+| --- | --- | --- |
+| 红果短剧 / 抖音短剧 / 快手短剧 / 行业情报 | DataEye 短剧观察（澎湃号） | 两跳：移动端作者页拿 `route` cookie → `POST` 列表接口（`contStartTime` 游标翻页）→ 进详情页解析 `__NEXT_DATA__` 正文；再用固定句式抽出「《剧名》… 热度达 N」的热度指标 |
+
+> 红果 / 抖音 / 快手的漫剧榜单都没有公开接口；红果网页版是第三方聚合站，详情页的点赞 / 收藏 / 热度全是 0。DataEye 是行业数据机构，其日榜与行业观察里带真实的站内热度与播放增量，是目前唯一能稳定拿到的热度来源。条目按正文提到的平台归到红果 / 抖音 / 快手，都不沾的归「行业情报」。
+
+**大模型更新**（可按 大语言模型 / 多模态 / 世界模型 筛选）
+
+| 厂商 | 一手信源 | 抓取方式 |
+| --- | --- | --- |
+| DeepSeek | `api-docs.deepseek.com/zh-cn/updates` | `h2` 记日期 + `h3` 条目标题切段 |
+| Kimi | `kimi.com/blog/` | 列表取链接 + 详情页取日期 |
+| 智谱 GLM | `docs.bigmodel.cn/cn/update/new-releases` | `div.update[id=日期]` + `update-description` 取标题 |
+| MiniMax | `minimax.cn/blog` | 卡片自带 `h3` 标题与日期（官网 `/news` 是客户端渲染，抓不到） |
+| 腾讯混元 | `ithome.com/tag/hunyuan/` | 官方产品动态文档已下线，改抓 IT之家标签页 |
+| 文心 ERNIE | `ernie.baidu.com/blog/index.xml` | Hugo 标准 RSS |
+| World Labs | `worldlabs.ai/blog` | 列表 + 详情页取日期（多数文章不公开日期，条目偏少） |
+| ChatGPT / Claude / Gemini | 同「超级智能体」的官方 feed | 换挂到「模型公告」下，只留模型发版 |
+
+> 每条会按标题 / 摘要关键词打一个「模型类型」标签（世界模型 > 多模态 > 大语言模型），页面据此做二级筛选。分类只做启发式，宁可少标不乱标。
+
+**AI 编程**
+
+| 厂商 | 一手信源 | 抓取方式 |
+| --- | --- | --- |
+| Cursor | `cursor.com/changelog` | 每条一个 `time[datetime]` + 标题链接 |
+| Trae | `docs.trae.cn/ide/changelog` | `h2` 标题含「日期 + 类型」切段（主站 trae.ai 在部分网络下超时，走国内域名） |
+| Claude Code | `raw.githubusercontent.com/.../CHANGELOG.md` | 解析 `## 版本` 段落（GitHub 不可达时静默跳过） |
+| GitHub Copilot | `github.blog/changelog/label/copilot/` | `article` 里 `time[datetime]` + 标题 |
+| VS Code | `code.visualstudio.com/updates` | 整页即当期，`h1` 版本号 + `p.release-metadata` 日期 |
+| Replit | `docs.replit.com/updates` | 按日期分块切段 |
+| Codex / 扣子 Coze / QoderWake | 复用「超级智能体」下同一信源 | 信源声明多个主题，同一条内容在两个主题各出一份 |
+
+> 主题归属由**信源自己声明**（`SourceDef.topicId`，可为数组），不由厂商反推——Codex 同时出现在「超级智能体」和「AI 编程」，两条记录的 `id` 带主题后缀，互不覆盖。
+
 一手信源如下（补充来源见下一节）：
 
 | 厂商 | 一手信源 | 抓取方式 |
@@ -144,9 +191,9 @@ data/
 
 | 类型 | 覆盖厂商 | 说明 |
 | --- | --- | --- |
-| IT之家产品标签页 | 豆包、ChatGPT、Codex、Claude、Gemini、WorkBuddy、通义千问、QoderWake、MiMo | `ithome.com/tag/<slug>/`，列表本身就是「该产品的新闻流」，每条都讲这个产品，自带精确到秒的北京时间。只有一页约 20 条，适合日更窗口 |
+| IT之家产品标签页 | 豆包、ChatGPT、Anthropic（混元在 `models.ts` 里单挂） | `ithome.com/tag/<slug>/`，列表本身就是「该产品的新闻流」，每条都讲这个产品，自带精确到秒的北京时间。只有一页约 20 条，适合日更窗口 |
 | 国内科技媒体聚合 | 豆包、WorkBuddy、扣子 Coze、通义千问、QoderWake、MiMo | 9 家媒体 RSS（爱范儿/IT之家/量子位/雷峰网/钛媒体/极客公园/InfoQ/新浪科技/少数派）按产品关键词过滤 |
-| 海外科技媒体聚合 | ChatGPT、Codex、Claude、Gemini | TechCrunch / The Verge / Ars Technica / Wired 的 AI 频道 RSS，补英文一手报道 |
+| 海外科技媒体聚合 | ChatGPT、Codex、Cursor、Claude、Gemini | TechCrunch / The Verge / Ars Technica / Wired 的 AI 频道 RSS，补英文一手报道 |
 
 扣子 Coze 和妙想 Work 的媒体报道太少（实测 7 天 0 条），所以它们的补充来源挂了也基本不出数据，属于「有备无患」。
 
@@ -186,6 +233,12 @@ data/
 - **日期字段一定要按北京时间手动解析**。CI 跑在 UTC 机器上，`Date.parse('2026-10-09 07:05:58')` 会按 UTC 解释，整体偏移 8 小时，窗口过滤就错了。凡是 `YYYY-MM-DD HH:mm:ss` 这种非标准格式，都走 `parseBeijingTime` 手动拼 `+08:00`。
 - **媒体源要滤掉「早报 / 早知道 / 盘点」这类栏目**。一条带过 N 条资讯，命中关键词也只是顺带提一句，收进来就是噪音。
 - **RSS 只能回溯到 feed 当前窗口内**（通常几天）。别指望用 `--hours=720` 把媒体源回填到一个月前——想补历史只能靠带归档列表的源（如 IT之家标签页、财富号接口）。
+- **IT之家 2026-10 做了一次标签重组**：`codex / claude / gemini / workbuddy / qwen / qoder / mimo / cursor / trae / vscode` 等一批产品标签已 404 下线，现在（复核于 2026-10）**能用的只剩 `doubao / chatgpt / anthropic / copilot / qwen / hunyuan / 智谱`**。**不要拿公司词兜底**——实测 `google` 标签全是 Passkey / Bing / Edge 这类公司新闻、`xiaomi` 全是家电开售，加进来只会污染看板；这些厂商的媒体广度改由 `media.ts` 的关键词聚合承担（Cursor 就是被下线后改走英文媒体聚合的例子）。
+- **澎湃号的列表接口要「cookie + 自定义头」两件套**：先访问移动端作者页拿 `route` cookie，再 `POST` 列表接口并带 `client-type: 1`；少任一个都会返回 `code:99998`「系统繁忙」（很容易误判成被反爬）。翻页不是 `pageNum` 而是 `contStartTime` 游标。好消息是详情页正文是 SSR 直出的 `__NEXT_DATA__`，不用上浏览器。
+- **「日期在正文里」是常态，详情页 meta 靠不住**。Kimi / Trae / World Labs 这类博客没有 `<meta property="article:published_time">`、也没有 `<time datetime>`，日期就印在正文头部——所以取日期要「meta → time → JSON-LD → 正文前 1200 字」四段兜底。反过来，World Labs 这类**完全不公开日期**的站点就别硬编日期。
+- **sitemap 的 `lastmod` 不能当发布时间**。除了 Qoder，World Labs 也踩同一个坑：整站 15 个博客 URL 共用同一个构建时间戳，拿来当发布时间会让「更新」凭空暴涨。详情页里找不到真日期时，宁可放弃这个源。
+- **同一个产品主站与国内域名可能一个通一个不通**。`trae.ai` 在部分网络下直接超时，`docs.trae.cn` 秒开且内容一致——抓不到官方站时，先试试它的国内镜像域名。
+- **一个信源可以同时服务多个主题**。主题归属由信源声明的 `topicId`（可为数组）决定，不由厂商反推：Codex 既是「超级智能体」又是「AI 编程」，同一份 feed 抓一次、两个主题各出一份记录（`id` 带主题后缀，互不覆盖）。这样避免为同一家厂商写两套抓取逻辑。
 
 ## 数据模型
 
@@ -207,9 +260,11 @@ data/
       "summaryZh": "中文摘要（未接入摘要模型时为空）",
       "url": "https://...",
       "sourceName": "官方博客",
-      "sourceType": "official-blog", // official-blog | changelog | release-note | media
+      "sourceType": "official-blog", // official-blog | changelog | release-note | official-post | media | ranking
       "publishedAt": "2026-10-09T00:10:00+08:00",
-      "lang": "en"
+      "lang": "en",
+      "metrics": [{ "label": "《剧名》", "value": "热度达 6814W" }], // 可选：AI 漫剧的榜单热度 / 播放增量
+      "tags": ["multimodal"]         // 可选：大模型更新的模型类型（llm | multimodal | world）
     }
   ]
 }

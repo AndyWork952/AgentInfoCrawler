@@ -41,26 +41,25 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     status: 'active',
     label: '更新日志',
     url: 'https://developers.openai.com/codex',
-    caveat:
-      '复用 OpenAI 官方 feed，按标题关键词识别 Codex 相关条目；另有 IT之家标签页与海外媒体作补充',
+    caveat: '复用 OpenAI 官方 feed，按标题关键词识别 Codex 相关条目；另有海外媒体作补充',
   },
   anthropic: {
     status: 'active',
     label: 'Newsroom',
     url: 'https://www.anthropic.com/news',
-    caveat: '官方不提供 RSS，抓取 Newsroom 列表页；另有 IT之家「Claude」标签页与海外媒体作补充',
+    caveat: '官方不提供 RSS，抓取 Newsroom 列表页；另有 IT之家「Anthropic」标签页与海外媒体作补充',
   },
   google: {
     status: 'active',
     label: '官方博客',
     url: 'https://blog.google/technology/ai/rss/',
-    caveat: '合并 Google AI 博客与 DeepMind 博客两个 feed；另有 IT之家「Gemini」标签页与海外媒体作补充',
+    caveat: '合并 Google AI 博客与 DeepMind 博客两个 feed；另有海外媒体作补充',
   },
   'tencent-workbuddy': {
     status: 'active',
     label: '更新日志',
     url: 'https://www.workbuddy.cn/docs/workbuddy/Changelog',
-    caveat: '官方更新日志偏版本节点；另有 IT之家「WorkBuddy」标签页与科技媒体作补充',
+    caveat: '官方更新日志偏版本节点；另有科技媒体关键词检索作补充',
   },
   'bytedance-doubao': {
     status: 'active',
@@ -79,14 +78,13 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     status: 'active',
     label: '模型上架',
     url: 'https://help.aliyun.com/zh/model-studio/newly-released-models',
-    caveat: '官方只登记模型上架；另有 IT之家「Qwen」标签页与科技媒体作补充',
+    caveat: '官方只登记模型上架；另有科技媒体关键词检索作补充',
   },
   qoderwake: {
     status: 'active',
     label: 'Qoder 官方博客',
     url: 'https://qoder.com/blog',
-    caveat:
-      'QoderWake 无独立更新日志，暂用 Qoder 官方博客代替（含 Qoder IDE 内容）；另有 IT之家「Qoder」标签页与科技媒体作补充',
+    caveat: 'QoderWake 无独立更新日志，暂用 Qoder 官方博客代替（含 Qoder IDE 内容）；另有科技媒体关键词检索作补充',
   },
   'eastmoney-miaoxiang': {
     status: 'active',
@@ -99,7 +97,122 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     status: 'active',
     label: '更新日志',
     url: 'https://mimo.mi.com/docs/zh-CN/updates/feature/desktop',
-    caveat: '官方更新日志频率较低；另有 IT之家「MiMo」标签页与科技媒体作补充',
+    caveat: '官方更新日志频率较低；另有科技媒体关键词检索作补充',
+  },
+
+  /* ─────────────── AI 漫剧 ─────────────── */
+
+  hongguo: {
+    status: 'active',
+    label: '漫剧榜',
+    url: 'https://www.hongguoapp.cn/',
+    caveat:
+      '红果网页版是第三方聚合站，拿不到站内热度；改取 DataEye 每日发布的「红果漫剧热播榜」（含剧名与站内热度）',
+  },
+  'douyin-drama': {
+    status: 'active',
+    label: '漫剧榜',
+    url: 'https://www.douyin.com/',
+    caveat:
+      '抖音端原生漫剧榜无公开接口；数据来自 DataEye 榜单文章中的「抖音漫剧热播榜 / 动态漫榜」（含播放增量）',
+  },
+  'kuaishou-drama': {
+    status: 'active',
+    label: '漫剧榜',
+    url: 'https://www.kuaishou.com/',
+    caveat: '快手同样没有公开的漫剧榜单接口；由 DataEye 行业文章中的快手相关条目补充',
+  },
+  'ai-drama-insight': {
+    status: 'active',
+    label: 'DataEye',
+    url: 'https://www.thepaper.cn/user_7241021',
+    caveat:
+      '综合赛道情报（备案过审、平台政策、出海、产能），来自 DataEye 在澎湃号的「短剧观察」，无法归入具体平台时落在这里',
+  },
+
+  /* ─────────────── 大模型更新 ─────────────── */
+
+  deepseek: {
+    status: 'active',
+    label: '更新日志',
+    url: 'https://api-docs.deepseek.com/zh-cn/updates',
+    caveat: '官方 API 更新日志，按「时间 + 版本标题」切段',
+  },
+  'moonshot-kimi': {
+    status: 'active',
+    label: '更新日志',
+    url: 'https://platform.moonshot.cn/docs/update',
+    caveat: '官方开放平台更新日志',
+  },
+  zhipu: {
+    status: 'active',
+    label: '发布记录',
+    url: 'https://docs.bigmodel.cn/cn/update/new-releases',
+    caveat: '官方文档站的「模型与产品发布记录」；旧入口 open.bigmodel.cn/dev/updates 已 301 失效',
+  },
+  minimax: {
+    status: 'active',
+    label: '官方博客',
+    url: 'https://www.minimax.cn/blog',
+    caveat: '官网新闻页 /news 为客户端渲染、抓不到列表，改抓官方博客（列表服务端直出、自带日期）',
+  },
+  'tencent-hunyuan': {
+    status: 'active',
+    label: 'IT之家',
+    url: 'https://www.ithome.com/tag/hunyuan/',
+    caveat: '腾讯云混元产品动态文档（product/1729）已下线、官网无可静态抓取的发布页，改抓 IT之家「混元」标签页',
+  },
+  'baidu-ernie': {
+    status: 'active',
+    label: '官方博客',
+    url: 'https://ernie.baidu.com/blog/',
+    caveat: '文心大模型官方博客（Hugo 站，取 /blog/index.xml 标准 RSS），更新频率较低',
+  },
+  worldlabs: {
+    status: 'active',
+    label: '官方博客',
+    url: 'https://www.worldlabs.ai/blog',
+    caveat:
+      '世界模型 / 空间智能方向；官方博客多数文章不公开发布日期，仅在能解析到日期时收录，条目会偏少（世界模型动态也可用「世界模型」类型筛选）',
+  },
+
+  /* ─────────────── AI 编程 ─────────────── */
+
+  cursor: {
+    status: 'active',
+    label: '更新日志',
+    url: 'https://cursor.com/changelog',
+    caveat: '官方 changelog，按版本号与日期切段；IT之家「Cursor」标签页已 404 下线，媒体侧改走英文科技媒体关键词聚合',
+  },
+  trae: {
+    status: 'active',
+    label: '更新日志',
+    url: 'https://docs.trae.cn/ide/changelog',
+    caveat: '主站 trae.ai 在部分网络下会超时不可达，改用国内域名 docs.trae.cn 的官方更新日志（按「日期 + 类型」切段）',
+  },
+  'claude-code': {
+    status: 'active',
+    label: '更新日志',
+    url: 'https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md',
+    caveat: '官方 CHANGELOG（GitHub 原始文件），按版本号切段',
+  },
+  'github-copilot': {
+    status: 'active',
+    label: '官方 Changelog',
+    url: 'https://github.blog/changelog/label/copilot/',
+    caveat: 'GitHub 官方 changelog 的 Copilot 标签页',
+  },
+  vscode: {
+    status: 'active',
+    label: '更新日志',
+    url: 'https://code.visualstudio.com/updates',
+    caveat: 'VS Code 官方月更日志，AI 相关能力多随版本发布',
+  },
+  replit: {
+    status: 'active',
+    label: '更新日志',
+    url: 'https://docs.replit.com/updates',
+    caveat: '官方产品更新日志',
   },
 };
 

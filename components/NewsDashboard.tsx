@@ -2,7 +2,15 @@
 
 import { useMemo, useState } from 'react';
 import BrandMark from '@/components/BrandMark';
-import { SOURCE_TYPE_LABEL, TOPICS, getVendor } from '@/lib/catalog';
+import {
+  MODEL_TYPE_HINT,
+  MODEL_TYPE_LABEL,
+  MODEL_TYPE_ORDER,
+  SOURCE_TYPE_LABEL,
+  TOPICS,
+  getVendor,
+  isModelType,
+} from '@/lib/catalog';
 import { VENDOR_SOURCES, sourceCoverage } from '@/lib/source-status';
 import {
   beijingDayKey,
@@ -12,9 +20,10 @@ import {
   formatMonthDay,
   windowLabel,
 } from '@/lib/format';
-import type { Feed, NewsItem, TopicId, VendorId } from '@/lib/types';
+import type { Feed, ModelType, NewsItem, TopicId, VendorId } from '@/lib/types';
 
 type VendorFilter = VendorId | 'all';
+type ModelTypeFilter = ModelType | 'all';
 
 const HOUR = 3600 * 1000;
 
@@ -89,6 +98,17 @@ function matchesSource(item: NewsItem, key: string): boolean {
   return true;
 }
 
+/** 条目身上的模型类型标签（大模型更新主题用），过滤掉未知值 */
+function modelTypesOf(item: NewsItem): ModelType[] {
+  return (item.tags ?? []).filter(isModelType);
+}
+
+/** 模型类型筛选：条目带该类型标签才算命中；无标签的条目只在「全部」下出现 */
+function matchesModelType(item: NewsItem, key: ModelTypeFilter): boolean {
+  if (key === 'all') return true;
+  return (item.tags ?? []).includes(key);
+}
+
 function NewsCard({ item, nowIso }: { item: NewsItem; nowIso: string }) {
   const vendor = getVendor(item.vendorId);
   const showOriginalTitle = item.titleZh !== item.title;
@@ -126,6 +146,11 @@ function NewsCard({ item, nowIso }: { item: NewsItem; nowIso: string }) {
         >
           {sourceLabel(item)}
         </span>
+        {modelTypesOf(item).map((t) => (
+          <span className="type-tag" key={t} data-type={t} title={MODEL_TYPE_HINT[t]}>
+            {MODEL_TYPE_LABEL[t]}
+          </span>
+        ))}
         <span className="card-time">{displayTime(item.publishedAt, nowIso)}</span>
       </div>
 
@@ -135,6 +160,17 @@ function NewsCard({ item, nowIso }: { item: NewsItem; nowIso: string }) {
       </h3>
 
       {body ? <p className="card-summary">{body}</p> : null}
+
+      {item.metrics && item.metrics.length > 0 ? (
+        <div className="card-metrics" aria-label="热度指标">
+          {item.metrics.map((m, i) => (
+            <span className="metric" key={`${m.label}-${i}`}>
+              <span className="metric-name">{m.label}</span>
+              <span className="metric-value">{m.value}</span>
+            </span>
+          ))}
+        </div>
+      ) : null}
 
       {showOriginalTitle ? <span className="card-original">原文：{item.title}</span> : null}
     </a>
@@ -146,6 +182,7 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
   const [vendorFilter, setVendorFilter] = useState<VendorFilter>('all');
   const [windowKey, setWindowKey] = useState<string>('24h');
   const [sourceFilter, setSourceFilter] = useState<string>('all');
+  const [modelTypeFilter, setModelTypeFilter] = useState<ModelTypeFilter>('all');
 
   const nowMs = Date.parse(feed.now);
   const activeWindow = WINDOWS.find((w) => w.key === windowKey) ?? WINDOWS[0];
@@ -221,9 +258,29 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
     return exists ? sourceFilter : 'all';
   }, [sourceFilter, vendorScoped]);
 
+  // 「模型类型」筛选只在「大模型更新」主题下出现（其余主题的信源不打这个标签）
+  const showModelFilter = topic.id === 'llm-update';
+  const modelTypeCounts = useMemo(() => {
+    const counts: Record<ModelType, number> = { llm: 0, multimodal: 0, world: 0 };
+    for (const item of vendorScoped) {
+      for (const t of modelTypesOf(item)) counts[t]++;
+    }
+    return counts;
+  }, [vendorScoped]);
+  // 与来源同理：换厂商/主题后原选中的类型若在当前范围里不存在，就自动回落
+  const effectiveModelType = useMemo<ModelTypeFilter>(() => {
+    if (!showModelFilter || modelTypeFilter === 'all') return 'all';
+    if (vendorScoped.length === 0) return 'all';
+    return vendorScoped.some((i) => matchesModelType(i, modelTypeFilter)) ? modelTypeFilter : 'all';
+  }, [showModelFilter, modelTypeFilter, vendorScoped]);
+  const modelTypeTotal = modelTypeCounts.llm + modelTypeCounts.multimodal + modelTypeCounts.world;
+
   const visible = useMemo(
-    () => vendorScoped.filter((i) => matchesSource(i, effectiveSource)),
-    [vendorScoped, effectiveSource],
+    () =>
+      vendorScoped.filter(
+        (i) => matchesSource(i, effectiveSource) && matchesModelType(i, effectiveModelType),
+      ),
+    [vendorScoped, effectiveSource, effectiveModelType],
   );
 
   const groups = useMemo(() => groupByDay(visible, feed.now), [visible, feed.now]);
@@ -240,6 +297,7 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
     if (effectiveSource.startsWith('name:')) return effectiveSource.slice(5);
     return null;
   }, [effectiveSource]);
+  const activeModelLabel = effectiveModelType === 'all' ? null : MODEL_TYPE_LABEL[effectiveModelType];
   // 当前范围没内容时，找出「最小的、有内容的」时间范围，给个一键放宽的入口
   const nextWindow = useMemo(() => {
     if (visible.length > 0) return null;
@@ -251,17 +309,19 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
           i.topicId === topic.id &&
           (vendorFilter === 'all' || i.vendorId === vendorFilter) &&
           matchesSource(i, effectiveSource) &&
+          matchesModelType(i, effectiveModelType) &&
           Date.parse(i.publishedAt) >= limit,
       );
       if (has) return w;
     }
     return null;
-  }, [visible.length, feed.items, topic.id, vendorFilter, effectiveSource, nowMs]);
+  }, [visible.length, feed.items, topic.id, vendorFilter, effectiveSource, effectiveModelType, nowMs]);
 
   function selectTopic(id: TopicId) {
     setTopicId(id);
     setVendorFilter('all');
     setSourceFilter('all');
+    setModelTypeFilter('all');
   }
 
   return (
@@ -374,6 +434,14 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
                   </button>
                 </span>
               ) : null}
+              {activeModelLabel ? (
+                <span className="stats-source">
+                  <span className="sep">·</span>类型：{activeModelLabel}
+                  <button className="stats-clear" onClick={() => setModelTypeFilter('all')}>
+                    清除
+                  </button>
+                </span>
+              ) : null}
               <span style={{ color: 'var(--text-3)' }}>
                 {' '}
                 · {windowLabel(activeWindow.hours)}（截至 {formatDateTime(feed.now)}）
@@ -419,6 +487,30 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
                   </span>
                 </label>
               ) : null}
+              {showModelFilter && modelTypeTotal > 0 ? (
+                <div className="model-filter">
+                  <span className="model-filter-label">模型类型</span>
+                  <div className="window-switch" role="group" aria-label="按模型类型筛选">
+                    <button
+                      aria-pressed={effectiveModelType === 'all'}
+                      onClick={() => setModelTypeFilter('all')}
+                    >
+                      全部<span className="mf-count">{modelTypeTotal}</span>
+                    </button>
+                    {MODEL_TYPE_ORDER.map((mt) => (
+                      <button
+                        key={mt}
+                        aria-pressed={effectiveModelType === mt}
+                        title={MODEL_TYPE_HINT[mt]}
+                        onClick={() => setModelTypeFilter(mt)}
+                      >
+                        {MODEL_TYPE_LABEL[mt]}
+                        <span className="mf-count">{modelTypeCounts[mt]}</span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
               <div className="window-switch" role="group" aria-label="时间范围">
                 {WINDOWS.map((w) => (
                   <button
@@ -457,17 +549,27 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
                 </>
               ) : (
                 <>
-                  <h3>{activeSourceLabel ? '这个来源下没有内容' : '这个范围内没有更新'}</h3>
+                  <h3>{activeSourceLabel || activeModelLabel ? '当前筛选下没有内容' : '这个范围内没有更新'}</h3>
                   <p>
                     {activeVendor ? `${activeVendor.name} ` : ''}
                     在{windowLabel(activeWindow.hours)}内
-                    {activeSourceLabel ? `没有来自「${activeSourceLabel}」的` : '没有新'}动态
-                    {nextWindow ? '，但更早的范围里有内容。' : '，换个时间范围或来源试试。'}
+                    {activeSourceLabel
+                      ? `没有来自「${activeSourceLabel}」的`
+                      : activeModelLabel
+                        ? `没有「${activeModelLabel}」类型的`
+                        : '没有新'}
+                    动态
+                    {nextWindow ? '，但更早的范围里有内容。' : '，换个时间范围或筛选条件试试。'}
                   </p>
                   <div className="empty-actions">
                     {activeSourceLabel ? (
                       <button className="empty-link" onClick={() => setSourceFilter('all')}>
                         看全部来源 →
+                      </button>
+                    ) : null}
+                    {activeModelLabel ? (
+                      <button className="empty-link" onClick={() => setModelTypeFilter('all')}>
+                        看全部类型 →
                       </button>
                     ) : null}
                     {nextWindow ? (
@@ -501,8 +603,8 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
 
       <footer className="footer">
         <span>
-          抓取窗口：北京时间每日 06:00 · 覆盖此前 24 小时 · 来源为官方博客 / 更新日志 / 模型公告，
-          并辅以 IT之家产品标签页与科技媒体检索
+          抓取窗口：北京时间每日 06:00 · 覆盖此前 24 小时 · 来源含官方博客 / 更新日志 / 模型公告
+          / 榜单数据，并辅以 IT之家产品标签页与科技媒体检索
         </span>
         <span>
           信源已接入 {coverage.active}/{coverage.total} 家 · AgentInfoCrawler · 共 {feed.snapshotCount} 个数据批次

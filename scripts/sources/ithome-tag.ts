@@ -28,20 +28,21 @@ const ithome = (slug: string): TagPage => ({
 /**
  * 各厂商在 IT之家对应的产品标签页。
  * slug 选取原则：用该站在用的「产品词」而不是「公司词」——
- * 例如豆包用 doubao、Claude 用 claude、Gemini 用 gemini；
- * 通义千问用 qwen（比 tongyi 更新更勤）；QoderWake 用 qoder。
- * 没有标签页或标签页内容过窄的厂商（扣子 Coze、妙想 Work）不在此列。
+ * 例如豆包用 doubao、Claude 用 anthropic。
+ *
+ * ⚠️ 2026-10 起 IT之家做了一次标签重组：codex / claude / gemini / workbuddy /
+ * qwen / qoder / mimo / cursor / trae / vscode 等一批产品标签已 404 下线。
+ * 不要往这里补「公司词」兜底——实测 `google` 标签全是 Passkey / Bing / Edge
+ * 这类公司新闻、`xiaomi` 全是家电开售，与 AI 产品更新无关，加进来只会污染看板。
+ * 这些厂商的媒体侧广度改由 media.ts 的关键词聚合承担。
+ *
+ * 实测仍可用的产品标签（2026-10 复核）：doubao / chatgpt / anthropic / copilot /
+ * qwen / hunyuan / 智谱。混元的标签在 models.ts 里单独挂（要补模型类型标签）。
  */
 export const ITHOME_TAGS: Partial<Record<VendorId, TagPage>> = {
   'bytedance-doubao': ithome('doubao'),
   openai: ithome('chatgpt'),
-  codex: ithome('codex'),
-  anthropic: ithome('claude'),
-  google: ithome('gemini'),
-  'tencent-workbuddy': ithome('workbuddy'),
-  'alibaba-qwen': ithome('qwen'),
-  qoderwake: ithome('qoder'),
-  'xiaomi-mimo': ithome('mimo'),
+  anthropic: ithome('anthropic'),
 };
 
 /** 兼容旧引用：豆包标签页常量 */

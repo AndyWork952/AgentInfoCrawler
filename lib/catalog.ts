@@ -1,4 +1,4 @@
-import type { Topic, Vendor, VendorId, TopicId, SourceType } from './types';
+import type { Topic, Vendor, VendorId, TopicId, SourceType, ModelType } from './types';
 
 /**
  * 厂商字典。新增厂商只改这里 + 在某个主题的 vendors 里引用即可，
@@ -93,6 +93,151 @@ export const VENDORS: Record<VendorId, Vendor> = {
     tint: 'rgba(255,105,0,0.10)',
     homepage: 'https://mimo.mi.com/docs/zh-CN/updates/feature/desktop',
   },
+
+  /* ─────────────── AI 漫剧 ─────────────── */
+
+  hongguo: {
+    id: 'hongguo',
+    name: '红果短剧',
+    company: '字节跳动',
+    color: '#E5484D',
+    tint: 'rgba(229,72,77,0.10)',
+    homepage: 'https://www.hongguoapp.cn/',
+  },
+  'douyin-drama': {
+    id: 'douyin-drama',
+    name: '抖音短剧',
+    company: '字节跳动',
+    color: '#2F2F33',
+    tint: 'rgba(47,47,51,0.09)',
+    homepage: 'https://www.douyin.com/',
+  },
+  'kuaishou-drama': {
+    id: 'kuaishou-drama',
+    name: '快手短剧',
+    company: '快手',
+    color: '#FF5000',
+    tint: 'rgba(255,80,0,0.10)',
+    homepage: 'https://www.kuaishou.com/',
+  },
+  'ai-drama-insight': {
+    id: 'ai-drama-insight',
+    name: '行业情报',
+    company: 'DataEye 等',
+    color: '#8A6D3B',
+    tint: 'rgba(138,109,59,0.12)',
+    homepage: 'https://www.dataeye.com/',
+  },
+
+  /* ─────────────── 大模型更新 ─────────────── */
+
+  deepseek: {
+    id: 'deepseek',
+    name: 'DeepSeek',
+    company: '深度求索',
+    color: '#4D6BFE',
+    tint: 'rgba(77,107,254,0.10)',
+    homepage: 'https://api-docs.deepseek.com/zh-cn/updates',
+  },
+  'moonshot-kimi': {
+    id: 'moonshot-kimi',
+    name: 'Kimi',
+    company: '月之暗面',
+    color: '#5B5BD6',
+    tint: 'rgba(91,91,214,0.10)',
+    homepage: 'https://platform.moonshot.cn/docs/update',
+  },
+  zhipu: {
+    id: 'zhipu',
+    name: '智谱 GLM',
+    company: '智谱 AI',
+    color: '#3859FF',
+    tint: 'rgba(56,89,255,0.10)',
+    homepage: 'https://open.bigmodel.cn/dev/updates',
+  },
+  minimax: {
+    id: 'minimax',
+    name: 'MiniMax',
+    company: 'MiniMax',
+    color: '#EC5B4C',
+    tint: 'rgba(236,91,76,0.10)',
+    homepage: 'https://www.minimaxi.com/news',
+  },
+  'tencent-hunyuan': {
+    id: 'tencent-hunyuan',
+    name: '腾讯混元',
+    company: '腾讯',
+    color: '#0E9F6E',
+    tint: 'rgba(14,159,110,0.10)',
+    homepage: 'https://hunyuan.tencent.com/',
+  },
+  'baidu-ernie': {
+    id: 'baidu-ernie',
+    name: '文心 ERNIE',
+    company: '百度',
+    color: '#2932E1',
+    tint: 'rgba(41,50,225,0.10)',
+    homepage: 'https://ernie.baidu.com/',
+  },
+  worldlabs: {
+    id: 'worldlabs',
+    name: 'World Labs',
+    company: 'World Labs',
+    color: '#7C3AED',
+    tint: 'rgba(124,58,237,0.10)',
+    homepage: 'https://www.worldlabs.ai/blog',
+  },
+
+  /* ─────────────── AI 编程 ─────────────── */
+
+  cursor: {
+    id: 'cursor',
+    name: 'Cursor',
+    company: 'Anysphere',
+    color: '#4B5563',
+    tint: 'rgba(75,85,99,0.10)',
+    homepage: 'https://cursor.com/changelog',
+  },
+  trae: {
+    id: 'trae',
+    name: 'Trae',
+    company: '字节跳动',
+    color: '#D4380D',
+    tint: 'rgba(212,56,13,0.10)',
+    homepage: 'https://www.trae.ai/',
+  },
+  'claude-code': {
+    id: 'claude-code',
+    name: 'Claude Code',
+    company: 'Anthropic',
+    color: '#D97757',
+    tint: 'rgba(217,119,87,0.12)',
+    homepage: 'https://docs.claude.com/en/docs/claude-code/overview',
+  },
+  'github-copilot': {
+    id: 'github-copilot',
+    name: 'GitHub Copilot',
+    company: 'GitHub',
+    color: '#57606A',
+    tint: 'rgba(87,96,106,0.10)',
+    homepage: 'https://github.blog/changelog/label/copilot/',
+  },
+  vscode: {
+    id: 'vscode',
+    name: 'VS Code',
+    company: 'Microsoft',
+    color: '#007ACC',
+    tint: 'rgba(0,122,204,0.10)',
+    homepage: 'https://code.visualstudio.com/updates',
+  },
+  replit: {
+    id: 'replit',
+    name: 'Replit',
+    company: 'Replit',
+    color: '#F26207',
+    tint: 'rgba(242,98,7,0.10)',
+    homepage: 'https://docs.replit.com/updates',
+  },
 };
 
 /**
@@ -121,23 +266,35 @@ export const TOPICS: Topic[] = [
   {
     id: 'ai-drama',
     name: 'AI 漫剧',
-    description: 'AI 短剧 / 漫剧赛道的内容生成工具与平台动态',
-    vendors: [],
-    available: false,
+    description: 'AI 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向',
+    vendors: ['hongguo', 'douyin-drama', 'kuaishou-drama', 'ai-drama-insight'],
+    available: true,
   },
   {
     id: 'llm-update',
     name: '大模型更新',
     description: '国内外基础大模型的版本发布与能力迭代',
-    vendors: [],
-    available: false,
+    vendors: [
+      'deepseek',
+      'alibaba-qwen',
+      'moonshot-kimi',
+      'zhipu',
+      'minimax',
+      'tencent-hunyuan',
+      'baidu-ernie',
+      'openai',
+      'anthropic',
+      'google',
+      'worldlabs',
+    ],
+    available: true,
   },
   {
     id: 'ai-coding',
     name: 'AI 编程',
     description: 'AI 编程助手与代码 Agent 的产品进展',
-    vendors: [],
-    available: false,
+    vendors: ['cursor', 'trae', 'codex', 'claude-code', 'bytedance-coze', 'qoderwake', 'github-copilot', 'vscode', 'replit'],
+    available: true,
   },
 ];
 
@@ -147,7 +304,31 @@ export const SOURCE_TYPE_LABEL: Record<SourceType, string> = {
   'release-note': '模型公告',
   'official-post': '官方发布',
   media: '媒体报道',
+  ranking: '榜单',
 };
+
+/**
+ * 「大模型更新」主题下的模型类型。抓取时按标题/摘要关键词打标（见 scripts/sources/models.ts），
+ * 前端据此做二级筛选。顺序即筛选按钮的展示顺序。
+ */
+export const MODEL_TYPE_ORDER: ModelType[] = ['llm', 'multimodal', 'world'];
+
+export const MODEL_TYPE_LABEL: Record<ModelType, string> = {
+  llm: '大语言模型',
+  multimodal: '多模态',
+  world: '世界模型',
+};
+
+/** 模型类型的简短说明，用作筛选按钮的悬浮提示 */
+export const MODEL_TYPE_HINT: Record<ModelType, string> = {
+  llm: '纯文本 / 代码的大语言模型',
+  multimodal: '图像、视频、语音等多模态能力',
+  world: '世界模型 / 空间智能方向',
+};
+
+export function isModelType(value: string): value is ModelType {
+  return (MODEL_TYPE_ORDER as string[]).includes(value);
+}
 
 export function getTopic(id: TopicId): Topic {
   const topic = TOPICS.find((t) => t.id === id);

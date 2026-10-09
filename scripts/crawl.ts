@@ -10,7 +10,7 @@
  */
 import { TOPICS, VENDORS } from '../lib/catalog';
 import { beijingDayKey } from '../lib/format';
-import type { NewsItem, VendorId } from '../lib/types';
+import type { NewsItem, VendorId, TopicId } from '../lib/types';
 import { windowStart, logTime } from './lib/dates';
 import { createSummarizer, resolveProvider, summarizeItems } from './lib/summarize';
 import { itemId, readSnapshot, removeDemoSnapshots, writeSnapshot } from './lib/snapshot';
@@ -53,12 +53,14 @@ function parseArgs(argv: string[]): Options {
 }
 
 /** 把抓到的原始条目归一化成 NewsItem */
-function toNewsItem(raw: RawItem, topicId: string): NewsItem | null {
+function toNewsItem(raw: RawItem, topicId: TopicId, multiTopic = false): NewsItem | null {
   if (!raw.publishedAt) return null;
   const publishedAt = raw.publishedAt;
-  return {
-    id: itemId(raw.vendorId, raw.url),
-    topicId: topicId as NewsItem['topicId'],
+  const baseId = itemId(raw.vendorId, raw.url);
+  const item: NewsItem = {
+    // 同一条内容出现在多个主题下时，id 要带主题后缀，否则会被去重塌缩成一条
+    id: multiTopic ? `${baseId}::${topicId}` : baseId,
+    topicId,
     vendorId: raw.vendorId,
     title: raw.title.trim(),
     titleZh: raw.title.trim(), // 未启用摘要时，中文标题 = 原文标题
@@ -70,12 +72,21 @@ function toNewsItem(raw: RawItem, topicId: string): NewsItem | null {
     publishedAt,
     lang: raw.lang,
   };
+  if (raw.metrics && raw.metrics.length > 0) item.metrics = raw.metrics;
+  if (raw.tags && raw.tags.length > 0) item.tags = raw.tags;
+  return item;
 }
 
-/** 厂商 → 主题，用于归类 */
-function topicOf(vendorId: VendorId): string {
-  const topic = TOPICS.find((t) => t.vendors.includes(vendorId));
-  return topic?.id ?? 'super-agent';
+/**
+ * 条目归到哪些主题：以信源自己的声明为准。
+ * 一家厂商可能横跨多个主题（Codex 既在「超级智能体」也在「AI 编程」），
+ * 所以不能从厂商反推。信源可以声明多个主题，这时同一条内容会在每个主题下各出一份
+ * （id 带主题后缀，避免互相覆盖）；只有信源没声明时才按「第一个引用该厂商的主题」兜底。
+ */
+function topicsOf(source: SourceDef): TopicId[] {
+  if (source.topicId) return Array.isArray(source.topicId) ? source.topicId : [source.topicId];
+  const topic = TOPICS.find((t) => t.vendors.includes(source.vendorId));
+  return [topic?.id ?? 'super-agent'];
 }
 
 async function main() {
@@ -116,17 +127,20 @@ async function main() {
   const duplicates = new Set<string>();
 
   for (const { source, raw } of results) {
+    const topics = topicsOf(source);
     for (const r of raw) {
       // 窗口过滤的兜底：各 collector 自己会尽量过滤，但不能指望它们都对
       if (!r.publishedAt || Date.parse(r.publishedAt) < sinceMs) continue;
-      const item = toNewsItem(r, topicOf(source.vendorId));
-      if (!item) continue;
       const key = `${source.vendorId}::${r.url}`;
       if (duplicates.has(key)) continue;
       duplicates.add(key);
-      item.sourceName = r.sourceName ?? source.label;
-      item.sourceType = source.sourceType;
-      if (!byId.has(item.id)) byId.set(item.id, item);
+      for (const topicId of topics) {
+        const item = toNewsItem(r, topicId, topics.length > 1);
+        if (!item) continue;
+        item.sourceName = r.sourceName ?? source.label;
+        item.sourceType = source.sourceType;
+        if (!byId.has(item.id)) byId.set(item.id, item);
+      }
     }
   }
 
