@@ -256,6 +256,21 @@ button {
   font-variant-numeric: tabular-nums;
 }
 
+/* 未接入信源：比「0 条」更明确，避免被误读成厂商没有更新 */
+.tab .count.is-muted {
+  font-size: 10.5px;
+  padding: 0 5px;
+  border-radius: 4px;
+  background: rgba(38, 33, 92, 0.06);
+  color: var(--text-3);
+  opacity: 1;
+}
+
+.tab.tab-vendor[aria-selected='true'] .count.is-muted {
+  background: rgba(255, 255, 255, 0.22);
+  color: rgba(255, 255, 255, 0.92);
+}
+
 .tab .vdot {
   width: 7px;
   height: 7px;
@@ -522,6 +537,26 @@ button {
   margin: 0;
   font-size: 13px;
   color: var(--text-2);
+}
+
+.empty-link {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  margin-top: 16px;
+  padding: 0 16px;
+  border-radius: 9px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-solid);
+  color: var(--accent-strong);
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.16s ease;
+}
+
+.empty-link:hover {
+  border-color: var(--accent);
+  box-shadow: 0 6px 16px -10px rgba(83, 74, 183, 0.9);
 }
 
 .placeholder {

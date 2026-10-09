@@ -1,0 +1,459 @@
+/**
+ * 信源注册表 —— 12 家厂商的抓取实现都在这。
+ *
+ * 元信息（状态 / 名称 / 地址）来自 lib/source-status.ts，页面也会读同一份配置；
+ * 这里只负责「怎么抓」。四类策略：
+ *   rss       直接读 RSS/Atom（最稳，优先）
+ *   headings  更新日志类页面，靠「标题里带日期」的 h2 切段
+ *   table     表格型的模型上架记录
+ *   cards     新闻列表卡片（链接 + 标题 + time）
+ *
+ * 新增厂商：lib/catalog.ts 加厂商 → lib/source-status.ts 加状态 → 这里加一条 SourceDef。
+ */
+import * as cheerio from 'cheerio';
+import type { CheerioAPI } from 'cheerio';
+import { VENDOR_SOURCES } from '../../lib/source-status';
+import { fetchText } from '../lib/http';
+import { parseDate, partsToIso, parseFeedDate, beijingIso } from '../lib/dates';
+import { parseFeed, stripHtml } from './rss';
+import type { CollectContext, RawItem, SourceDef } from './types';
+
+const SHORT = (s: string, n = 600) => (s.length > n ? `${s.slice(0, n)}…` : s);
+const clean = (s: string) => s.replace(/\s+/g, ' ').trim();
+
+const decodeEntities = (s: string) =>
+  s
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .trim();
+
+/** 抽取 <meta property="..." content="..."> 的值 */
+function metaContent(html: string, key: string): string {
+  const tag = html.match(new RegExp(`<meta[^>]*(?:property|name)=["']${key}["'][^>]*>`, 'i'))?.[0];
+  if (!tag) return '';
+  return decodeEntities(tag.match(/content=["']([^"']*)["']/i)?.[1] ?? '');
+}
+
+/** Qoder 博客最多进详情页的篇数（列表倒序，取最近的若干篇足够覆盖抓取窗口） */
+const MAX_BLOG_POSTS = 12;
+
+/**
+ * OpenAI 的 news feed 是「产品公告 + 客户案例 + 政策/研究/安全」混在一起的，
+ * 一个 7 天窗口里七成是「XX 公司用 ChatGPT 做了什么」这类客户故事，对竞品看板是噪音。
+ * 实测只有 category=Product 才是真正的产品更新，其余（含无分类的客户案例）一律丢掉。
+ */
+const OPENAI_PRODUCT_CATEGORY = 'product';
+
+/** 判断时间戳是否落在抓取窗口内 */
+function inWindow(iso: string | null, ctx: CollectContext): iso is string {
+  if (!iso) return false;
+  const ts = Date.parse(iso);
+  return !Number.isNaN(ts) && ts >= ctx.sinceMs;
+}
+
+async function load(url: string): Promise<CheerioAPI> {
+  return cheerio.load(await fetchText(url));
+}
+
+/** 取 hN 标题切段：标题 + 直到下一个同级或更高级标题之前的所有正文 */
+function headingSections(
+  $: CheerioAPI,
+  level: number,
+): { title: string; id: string; body: string }[] {
+  const out: { title: string; id: string; body: string }[] = [];
+  $(`h${level}`).each((_, el) => {
+    const $el = $(el);
+    const title = clean($el.text());
+    if (!title) return;
+    const id = ($el.attr('id') ?? '').trim();
+    const parts: string[] = [];
+    let $n = $el.next();
+    while ($n.length) {
+      const tag = ($n.prop('tagName') ?? '').toLowerCase();
+      if (/^h[1-5]$/.test(tag)) break;
+      const t = clean($n.text());
+      if (t) parts.push(t);
+      $n = $n.next();
+    }
+    out.push({ title, id, body: SHORT(parts.join(' ')) });
+  });
+  return out;
+}
+
+export const SOURCES: SourceDef[] = [
+  /* ─────────────── 海外 · RSS ─────────────── */
+
+  {
+    vendorId: 'openai',
+    ...VENDOR_SOURCES.openai,
+    sourceType: 'official-blog',
+    // 同一个 feed 里混着 ChatGPT 与 Codex，按标题关键词分流
+    async collect(ctx) {
+      const xml = await fetchText(this.url);
+      const out: RawItem[] = [];
+      for (const e of parseFeed(xml)) {
+        // 只留产品类公告，滤掉客户案例 / 政策 / 研究
+        if (!e.categories.some((c) => c.toLowerCase() === OPENAI_PRODUCT_CATEGORY)) continue;
+        const iso = parseFeedDate(e.pubDate);
+        if (!inWindow(iso, ctx)) continue;
+        out.push({
+          vendorId: /\bcodex\b/i.test(e.title) ? 'codex' : 'openai',
+          title: e.title,
+          url: e.link,
+          publishedAt: iso,
+          summary: SHORT(e.description, 400),
+          lang: 'en',
+        });
+      }
+      return out;
+    },
+  },
+
+  {
+    vendorId: 'codex',
+    ...VENDOR_SOURCES.codex,
+    sourceType: 'changelog',
+    async collect(ctx) {
+      const xml = await fetchText('https://openai.com/news/rss.xml');
+      const out: RawItem[] = [];
+      for (const e of parseFeed(xml)) {
+        if (!/\bcodex\b/i.test(e.title)) continue;
+        // 与 openai 源保持同一套过滤，避免把带 "Codex" 字样的客户案例捞进来
+        if (!e.categories.some((c) => c.toLowerCase() === OPENAI_PRODUCT_CATEGORY)) continue;
+        const iso = parseFeedDate(e.pubDate);
+        if (!inWindow(iso, ctx)) continue;
+        out.push({
+          vendorId: 'codex',
+          title: e.title,
+          url: e.link,
+          publishedAt: iso,
+          summary: SHORT(e.description, 400),
+          lang: 'en',
+        });
+      }
+      return out;
+    },
+  },
+
+  {
+    vendorId: 'google',
+    ...VENDOR_SOURCES.google,
+    sourceType: 'official-blog',
+    async collect(ctx) {
+      const feeds = [
+        'https://blog.google/technology/ai/rss/',
+        'https://deepmind.google/blog/rss.xml',
+      ];
+      const out: RawItem[] = [];
+      const seen = new Set<string>();
+      for (const feed of feeds) {
+        try {
+          for (const e of parseFeed(await fetchText(feed))) {
+            const iso = parseFeedDate(e.pubDate);
+            if (!inWindow(iso, ctx) || seen.has(e.link)) continue;
+            seen.add(e.link);
+            out.push({
+              vendorId: 'google',
+              title: e.title,
+              url: e.link,
+              publishedAt: iso,
+              summary: SHORT(e.description, 400),
+              lang: 'en',
+            });
+          }
+        } catch (err) {
+          console.warn(`  [google] 子源失败 ${feed}: ${(err as Error).message}`);
+        }
+      }
+      return out;
+    },
+  },
+
+  {
+    vendorId: 'anthropic',
+    ...VENDOR_SOURCES.anthropic,
+    sourceType: 'changelog',
+    /**
+     * 官方无 RSS，抓 newsroom 卡片列表。
+     * 注意：头条用 <h2>、侧栏条目用 <h4>；侧栏的 <time> 在 <a> 内部，
+     * 头条的 <time> 却在 <a> 的兄弟节点里——所以「含标题」+「找得到 time」两个条件缺一不可。
+     */
+    async collect() {
+      const $ = await load(this.url);
+      const out: RawItem[] = [];
+      const seen = new Set<string>();
+
+      $('a[href^="/"]').each((_, el) => {
+        const $a = $(el);
+        const $h = $a.find('h2, h3, h4').first();
+        if (!$h.length) return;
+        const href = ($a.attr('href') ?? '').trim();
+        const title = clean($h.text());
+        if (!title || !href || seen.has(href)) return;
+        if (!/^\/[a-z0-9/-]+$/i.test(href)) return;
+
+        let timeText = clean($a.find('time').first().text());
+        if (!timeText) {
+          let $p = $a.parent();
+          for (let i = 0; i < 3 && $p.length && !timeText; i++) {
+            timeText = clean($p.find('time').first().text());
+            $p = $p.parent();
+          }
+        }
+        const iso = timeText ? parseFeedDate(timeText) : null;
+        if (!iso) return; // 没有日期的多半是导航链接
+
+        seen.add(href);
+        out.push({
+          vendorId: 'anthropic',
+          title,
+          url: `https://www.anthropic.com${href}`,
+          publishedAt: iso,
+          summary: SHORT(clean($a.find('p').first().text()), 300),
+          lang: 'en',
+        });
+      });
+
+      return out;
+    },
+  },
+
+  /* ─────────────── 国内 · 网页定点 ─────────────── */
+
+  {
+    vendorId: 'bytedance-coze',
+    ...VENDOR_SOURCES['bytedance-coze'],
+    sourceType: 'changelog',
+    // 结构：h2 = 「2026 年 07 月」（月份），h3 = 条目标题，p = 正文（正文里往往有更精确的日期）
+    async collect() {
+      const $ = await load(this.url);
+      const $root = $('[data-topic-doc-content]').first();
+      if (!$root.length) return [];
+
+      const out: RawItem[] = [];
+      let currentMonth: { y: number; m: number } | null = null;
+      let current: { title: string; id: string; body: string[] } | null = null;
+
+      const flush = () => {
+        if (!current) return;
+        const body = SHORT(current.body.join(' '), 400);
+        // 优先用正文里更精确的日期，否则退回月份（落到当月 1 号）
+        let iso: string | null = null;
+        const fromBody = parseDate(body);
+        if (fromBody && fromBody.precision === 'day') iso = partsToIso(fromBody);
+        else if (currentMonth) iso = beijingIso(currentMonth.y, currentMonth.m, 1, 0, 0);
+        if (iso) {
+          out.push({
+            vendorId: 'bytedance-coze',
+            title: current.title,
+            url: current.id ? `${this.url}#${current.id}` : this.url,
+            publishedAt: iso,
+            summary: body,
+            lang: 'zh',
+          });
+        }
+        current = null;
+      };
+
+      $root.find('h2, h3').each((_, el) => {
+        const $el = $(el);
+        const text = clean($el.text());
+        const id = ($el.attr('id') ?? '').trim();
+        const tag = ($el.prop('tagName') ?? '').toLowerCase();
+
+        if (tag === 'h2') {
+          flush();
+          const d = parseDate(text);
+          currentMonth = d ? { y: d.y, m: d.m } : null;
+          return;
+        }
+        flush();
+        current = { title: text, id, body: [] };
+        // 收集紧随其后的正文，直到下一个标题为止
+        let $n = $el.next();
+        while ($n.length) {
+          const t = ($n.prop('tagName') ?? '').toLowerCase();
+          if (/^h[1-5]$/.test(t)) break;
+          const body = clean($n.text());
+          if (body) current.body.push(body);
+          $n = $n.next();
+        }
+      });
+      flush();
+
+      return out;
+    },
+  },
+
+  {
+    vendorId: 'tencent-workbuddy',
+    ...VENDOR_SOURCES['tencent-workbuddy'],
+    sourceType: 'changelog',
+    // 标题形如「5.7.6 版本发布 🚀（2026-10-04）」
+    async collect() {
+      const $ = await load(this.url);
+      const out: RawItem[] = [];
+      for (const s of headingSections($, 2)) {
+        const d = parseDate(s.title);
+        if (!d) continue;
+        out.push({
+          vendorId: 'tencent-workbuddy',
+          title: s.title.replace(/\s*\u200b\s*/g, ''),
+          url: s.id ? `${this.url}#${s.id}` : this.url,
+          publishedAt: partsToIso(d),
+          summary: s.body,
+          lang: 'zh',
+        });
+      }
+      return out;
+    },
+  },
+
+  {
+    vendorId: 'xiaomi-mimo',
+    ...VENDOR_SOURCES['xiaomi-mimo'],
+    sourceType: 'changelog',
+    // 标题形如「V0.1.0（2026-09-01）」
+    async collect() {
+      const $ = await load(this.url);
+      const out: RawItem[] = [];
+      for (const s of headingSections($, 2)) {
+        const d = parseDate(s.title);
+        if (!d) continue;
+        out.push({
+          vendorId: 'xiaomi-mimo',
+          title: s.title,
+          url: s.id ? `${this.url}#${s.id}` : this.url,
+          publishedAt: partsToIso(d),
+          summary: s.body,
+          lang: 'zh',
+        });
+      }
+      return out;
+    },
+  },
+
+  {
+    vendorId: 'alibaba-qwen',
+    ...VENDOR_SOURCES['alibaba-qwen'],
+    sourceType: 'release-note',
+    // 标准表格：模型类型 | 时间 | 模型ID | 功能说明。同一模型在多个地域表格里重复，按 模型ID+日期 去重
+    async collect() {
+      const $ = await load(this.url);
+      const out: RawItem[] = [];
+      const seen = new Set<string>();
+
+      $('table').each((_, table) => {
+        const $t = $(table);
+        const headers = $t
+          .find('thead th')
+          .map((__, th) => clean($(th).text()))
+          .get();
+        const iTime = headers.findIndex((h) => h.includes('时间'));
+        const iId = headers.findIndex((h) => h.includes('模型') && h.includes('ID'));
+        const iType = headers.findIndex((h) => h.includes('类型'));
+        const iDesc = headers.findIndex((h) => h.includes('说明'));
+        if (iTime < 0 || iId < 0) return;
+
+        $t.find('tbody tr').each((__, tr) => {
+          const cells = $(tr)
+            .find('td')
+            .map((___, td) => clean($(td).text()))
+            .get();
+          if (cells.length <= Math.max(iTime, iId)) return;
+          const d = parseDate(cells[iTime] ?? '');
+          if (!d) return;
+          const modelId = cells[iId];
+          if (!modelId) return;
+          const key = `${modelId}|${d.y}-${d.m}-${d.d}`;
+          if (seen.has(key)) return;
+          seen.add(key);
+          const type = iType >= 0 ? (cells[iType] ?? '') : '';
+          out.push({
+            vendorId: 'alibaba-qwen',
+            title: type ? `${modelId}（${type}）` : modelId,
+            // 同一页面上有多行，URL 必须带上模型标识，否则会因 id 相同被去重塌缩成一条
+            url: `${this.url}#${modelId}`,
+            publishedAt: partsToIso(d),
+            summary: iDesc >= 0 ? SHORT(stripHtml(cells[iDesc] ?? ''), 400) : '',
+            lang: 'zh',
+          });
+        });
+      });
+
+      return out;
+    },
+  },
+
+  {
+    vendorId: 'qoderwake',
+    ...VENDOR_SOURCES.qoderwake,
+    sourceType: 'official-blog',
+    /**
+     * QoderWake 没有独立更新日志，只能借 Qoder 官方博客。
+     * 坑：博客列表页不带日期；sitemap.xml 的 lastmod 是「全站构建时间」——
+     * 303 个 URL 共用同一个值，拿来当发布时间会让一天凭空冒出 65 条"更新"。
+     * 唯一可信的是详情页的 <meta property="article:published_time">。
+     * 列表按时间倒序，所以取前若干篇逐篇进详情页，连续几篇都在窗口外就停。
+     */
+    async collect(ctx) {
+      const $ = await load(this.url);
+      const hrefs: string[] = [];
+      $('a[href^="/blog/"]').each((_, el) => {
+        const href = ($(el).attr('href') ?? '').trim();
+        if (/^\/blog\/[a-z0-9-]+$/i.test(href) && !hrefs.includes(href)) hrefs.push(href);
+      });
+
+      const out: RawItem[] = [];
+      let stale = 0;
+
+      for (const href of hrefs.slice(0, MAX_BLOG_POSTS)) {
+        let html: string;
+        try {
+          html = await fetchText(`https://qoder.com${href}`);
+        } catch {
+          continue;
+        }
+        const published = metaContent(html, 'article:published_time');
+        const ts = Date.parse(published);
+        if (Number.isNaN(ts)) continue;
+        if (ts < ctx.sinceMs) {
+          if (++stale >= 3) break;
+          continue;
+        }
+        out.push({
+          vendorId: 'qoderwake',
+          title: metaContent(html, 'og:title') || href.replace('/blog/', ''),
+          url: `https://qoder.com${href}`,
+          publishedAt: new Date(ts).toISOString(),
+          summary: SHORT(metaContent(html, 'og:description'), 300),
+          lang: 'en',
+        });
+      }
+
+      return out;
+    },
+  },
+
+  /* ─────────────── 暂不可用，只登记状态 ─────────────── */
+
+  {
+    vendorId: 'perplexity',
+    ...VENDOR_SOURCES.perplexity,
+    sourceType: 'official-blog',
+  },
+  {
+    vendorId: 'bytedance-doubao',
+    ...VENDOR_SOURCES['bytedance-doubao'],
+    sourceType: 'release-note',
+  },
+  {
+    vendorId: 'eastmoney-miaoxiang',
+    ...VENDOR_SOURCES['eastmoney-miaoxiang'],
+    sourceType: 'official-blog',
+  },
+];

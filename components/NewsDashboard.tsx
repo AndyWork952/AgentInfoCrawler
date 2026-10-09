@@ -3,6 +3,7 @@
 import { useMemo, useState } from 'react';
 import BrandMark from '@/components/BrandMark';
 import { SOURCE_TYPE_LABEL, TOPICS, getVendor } from '@/lib/catalog';
+import { VENDOR_SOURCES, sourceCoverage } from '@/lib/source-status';
 import {
   beijingDayKey,
   beijingWeekday,
@@ -62,6 +63,8 @@ function groupByDay(items: NewsItem[], nowIso: string): DayGroup[] {
 function NewsCard({ item, nowIso }: { item: NewsItem; nowIso: string }) {
   const vendor = getVendor(item.vendorId);
   const showOriginalTitle = item.titleZh !== item.title;
+  // 接了摘要模型就展示中文摘要，否则退回信源原文摘要，保证卡片不只有一行标题
+  const body = item.summaryZh || item.summary || '';
 
   return (
     <a
@@ -91,7 +94,7 @@ function NewsCard({ item, nowIso }: { item: NewsItem; nowIso: string }) {
         <span className="arrow">↗</span>
       </h3>
 
-      {item.summaryZh ? <p className="card-summary">{item.summaryZh}</p> : null}
+      {body ? <p className="card-summary">{body}</p> : null}
 
       {showOriginalTitle ? <span className="card-original">原文：{item.title}</span> : null}
     </a>
@@ -143,6 +146,26 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
   const groups = useMemo(() => groupByDay(visible, feed.now), [visible, feed.now]);
   const coveredVendors = useMemo(() => new Set(visible.map((i) => i.vendorId)).size, [visible]);
   const activeVendor = vendorFilter === 'all' ? null : getVendor(vendorFilter);
+  const activeSource = vendorFilter === 'all' ? null : VENDOR_SOURCES[vendorFilter];
+  const coverage = useMemo(() => sourceCoverage(topic.vendors), [topic.vendors]);
+  // 空态分两种：信源没接上（要去补抓取），还是接了但窗口内确实没更新
+  const sourceMissing = Boolean(activeSource && activeSource.status !== 'active');
+  // 当前范围没内容时，找出「最小的、有内容的」时间范围，给个一键放宽的入口
+  const nextWindow = useMemo(() => {
+    if (visible.length > 0) return null;
+    for (const w of WINDOWS) {
+      if (w.hours === 'all') continue;
+      const limit = nowMs - w.hours * HOUR;
+      const has = feed.items.some(
+        (i) =>
+          i.topicId === topic.id &&
+          (vendorFilter === 'all' || i.vendorId === vendorFilter) &&
+          Date.parse(i.publishedAt) >= limit,
+      );
+      if (has) return w;
+    }
+    return null;
+  }, [visible.length, feed.items, topic.id, vendorFilter, nowMs]);
 
   function selectTopic(id: TopicId) {
     setTopicId(id);
@@ -224,7 +247,13 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
                   >
                     <span className="vdot" style={{ background: vendor.color }} />
                     {vendor.name}
-                    {count > 0 ? <span className="count">{count}</span> : null}
+                    {count > 0 ? (
+                      <span className="count">{count}</span>
+                    ) : VENDOR_SOURCES[id].status !== 'active' ? (
+                      <span className="count is-muted" title={VENDOR_SOURCES[id].note}>
+                        未接入
+                      </span>
+                    ) : null}
                   </button>
                 );
               })}
@@ -265,11 +294,40 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
           {visible.length === 0 ? (
             <section className="empty">
               <div className="empty-mark">∅</div>
-              <h3>这个范围内没有更新</h3>
-              <p>
-                {activeVendor ? `${activeVendor.name} ` : ''}
-                在{windowLabel(activeWindow.hours)}内没有新动态，换个时间范围试试。
-              </p>
+              {activeVendor && sourceMissing ? (
+                <>
+                  <h3>{activeVendor.name} 还没有接入信源</h3>
+                  <p>
+                    {activeSource?.note ?? '暂时找不到可稳定抓取的公开更新入口。'}
+                    <br />
+                    这不是「没有更新」，而是还抓不到——先按已有的厂商看，这一家后面再补。
+                  </p>
+                  {activeVendor.homepage ? (
+                    <a
+                      className="empty-link"
+                      href={activeVendor.homepage}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      先去官网看看 ↗
+                    </a>
+                  ) : null}
+                </>
+              ) : (
+                <>
+                  <h3>这个范围内没有更新</h3>
+                  <p>
+                    {activeVendor ? `${activeVendor.name} ` : ''}
+                    在{windowLabel(activeWindow.hours)}内没有新动态
+                    {nextWindow ? '，但更早的范围里有内容。' : '，换个时间范围试试。'}
+                  </p>
+                  {nextWindow ? (
+                    <button className="empty-link" onClick={() => setWindowKey(nextWindow.key)}>
+                      改看最近 {nextWindow.label} →
+                    </button>
+                  ) : null}
+                </>
+              )}
             </section>
           ) : (
             groups.map((group) => (
@@ -295,7 +353,9 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
         <span>
           抓取窗口：北京时间每日 06:00 · 覆盖此前 24 小时 · 信源为各厂商官方博客 / 更新日志 / 模型公告
         </span>
-        <span>AgentInfoCrawler · 共 {feed.snapshotCount} 个数据批次</span>
+        <span>
+          信源已接入 {coverage.active}/{coverage.total} 家 · AgentInfoCrawler · 共 {feed.snapshotCount} 个数据批次
+        </span>
       </footer>
     </div>
   );

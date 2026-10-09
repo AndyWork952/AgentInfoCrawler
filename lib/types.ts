@@ -12,7 +12,9 @@ export type VendorId =
   | 'bytedance-doubao'
   | 'bytedance-coze'
   | 'alibaba-qwen'
-  | 'qoderwake';
+  | 'qoderwake'
+  | 'eastmoney-miaoxiang'
+  | 'xiaomi-mimo';
 
 /** 信源类型 —— 决定卡片上「来源」标签的文案 */
 export type SourceType = 'official-blog' | 'changelog' | 'release-note' | 'media';
@@ -50,6 +52,8 @@ export interface NewsItem {
   title: string;
   /** 中文标题（未接入摘要模型时与 title 相同） */
   titleZh: string;
+  /** 原文摘要 / 正文片段，来自信源本身 */
+  summary?: string;
   /** 中文摘要，可能为空 */
   summaryZh: string;
   /** 原文链接 */

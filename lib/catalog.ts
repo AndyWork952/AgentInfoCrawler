@@ -85,6 +85,22 @@ export const VENDORS: Record<VendorId, Vendor> = {
     tint: 'rgba(99,153,34,0.12)',
     homepage: 'https://qoder.com/qoderwake',
   },
+  'eastmoney-miaoxiang': {
+    id: 'eastmoney-miaoxiang',
+    name: '妙想 Work',
+    company: '东方财富',
+    color: '#D92D20',
+    tint: 'rgba(217,45,32,0.10)',
+    homepage: 'https://ai.eastmoney.com/work',
+  },
+  'xiaomi-mimo': {
+    id: 'xiaomi-mimo',
+    name: 'MiMo 桌面端',
+    company: '小米',
+    color: '#FF6900',
+    tint: 'rgba(255,105,0,0.10)',
+    homepage: 'https://mimo.mi.com/docs/zh-CN/updates/feature/desktop',
+  },
 };
 
 /**
@@ -106,6 +122,8 @@ export const TOPICS: Topic[] = [
       'bytedance-coze',
       'alibaba-qwen',
       'qoderwake',
+      'eastmoney-miaoxiang',
+      'xiaomi-mimo',
     ],
     available: true,
   },

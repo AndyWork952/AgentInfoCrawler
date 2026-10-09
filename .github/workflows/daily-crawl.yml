@@ -1,0 +1,85 @@
+name: Daily Crawl
+
+# 每天抓一轮，把结果写成快照 JSON 提交回仓库；Vercel 检测到提交会自动重新部署。
+#
+# 为什么不用 Vercel Cron：
+#   1) Hobby 版精度是 ±59 分钟，说好 9 点可能 9:59 才跑完，踩线；
+#   2) 抓 12 个源 + 可选 AI 摘要，很容易撞上函数执行时限。
+# Actions 精确到分钟、单次最长 6 小时、日志完整、还免费。
+
+on:
+  schedule:
+    # 北京时间 06:00 = UTC 22:00。比目标 09:00 提前 3 小时，留足抓取与重新部署的时间。
+    - cron: '0 22 * * *'
+  # 手动触发：可用于首次回填历史数据，或抓挂了之后补跑
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: '抓取窗口（小时）。留空 = 24，首次回填建议 168 或 720'
+        required: false
+        default: ''
+
+# 提交快照需要写权限：仓库 Settings → Actions → General → Workflow permissions
+# 必须是 "Read and write"，否则最后一步 push 会 403。
+permissions:
+  contents: write
+
+# 避免两次运行叠在一起互相覆盖
+concurrency:
+  group: daily-crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 抓取
+        env:
+          # 摘要层：不配就自动降级为 none（只聚合不摘要），不会阻塞流程。
+          # 想开启，在仓库 Settings → Secrets and variables → Actions 里加
+          #   变量 LLM_PROVIDER = deepseek | qwen | openai
+          #   密钥 对应的 *_API_KEY
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.hours }}" ]; then
+            npm run crawl -- --hours=${{ github.event.inputs.hours }}
+          else
+            npm run crawl
+          fi
+
+      - name: 提交快照
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots
+          if git diff --cached --quiet; then
+            echo "没有新数据，跳过提交"
+          else
+            git commit -m "chore(data): $(date -u +%Y-%m-%d) 抓取快照"
+            git push
+          fi
+
+      - name: 汇总
+        if: always()
+        run: |
+          echo "### 抓取完成" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          for f in data/snapshots/*.json; do
+            n=$(node -e "console.log(require('./$f').items.length)")
+            echo "- \`$f\`：$n 条" >> $GITHUB_STEP_SUMMARY
+          done
