@@ -9,7 +9,8 @@
     "start": "next start",
     "crawl": "tsx scripts/crawl.ts",
     "crawl:dry": "tsx scripts/crawl.ts --dry-run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "e2e": "node scripts/e2e-ui.mjs"
   },
   "dependencies": {
     "next": "^16.4.0",

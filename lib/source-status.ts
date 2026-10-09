@@ -34,30 +34,33 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     status: 'active',
     label: '官方博客',
     url: 'https://openai.com/news/rss.xml',
-    caveat: 'feed 混有客户案例与政策文章，仅保留 category=Product 的产品公告',
+    caveat:
+      'feed 混有客户案例与政策文章，仅保留 category=Product 的产品公告；另有 IT之家「ChatGPT」标签页与海外媒体作补充',
   },
   codex: {
     status: 'active',
     label: '更新日志',
     url: 'https://developers.openai.com/codex',
-    caveat: '复用 OpenAI 官方 feed，按标题关键词识别 Codex 相关条目，仅保留产品类公告',
+    caveat:
+      '复用 OpenAI 官方 feed，按标题关键词识别 Codex 相关条目；另有 IT之家标签页与海外媒体作补充',
   },
   anthropic: {
     status: 'active',
     label: 'Newsroom',
     url: 'https://www.anthropic.com/news',
-    caveat: '官方不提供 RSS，抓取 Newsroom 列表页',
+    caveat: '官方不提供 RSS，抓取 Newsroom 列表页；另有 IT之家「Claude」标签页与海外媒体作补充',
   },
   google: {
     status: 'active',
     label: '官方博客',
     url: 'https://blog.google/technology/ai/rss/',
-    caveat: '合并 Google AI 博客与 DeepMind 博客两个 feed',
+    caveat: '合并 Google AI 博客与 DeepMind 博客两个 feed；另有 IT之家「Gemini」标签页与海外媒体作补充',
   },
   'tencent-workbuddy': {
     status: 'active',
     label: '更新日志',
     url: 'https://www.workbuddy.cn/docs/workbuddy/Changelog',
+    caveat: '官方更新日志偏版本节点；另有 IT之家「WorkBuddy」标签页与科技媒体作补充',
   },
   'bytedance-doubao': {
     status: 'active',
@@ -70,19 +73,20 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     status: 'active',
     label: '更新动态',
     url: 'https://docs.coze.cn/recent-updates',
-    caveat: '官方更新日志频率较低，最新条目可能已是数月前',
+    caveat: '官方更新日志频率很低，最新条目可能已是数月前；媒体对扣子的独立报道也少，暂无可用补充来源',
   },
   'alibaba-qwen': {
     status: 'active',
     label: '模型上架',
     url: 'https://help.aliyun.com/zh/model-studio/newly-released-models',
+    caveat: '官方只登记模型上架；另有 IT之家「Qwen」标签页与科技媒体作补充',
   },
   qoderwake: {
     status: 'active',
     label: 'Qoder 官方博客',
     url: 'https://qoder.com/blog',
     caveat:
-      'QoderWake 无独立更新日志，暂用 Qoder 官方博客代替；发布日期取自详情页 meta，含 Qoder IDE 内容',
+      'QoderWake 无独立更新日志，暂用 Qoder 官方博客代替（含 Qoder IDE 内容）；另有 IT之家「Qoder」标签页与科技媒体作补充',
   },
   'eastmoney-miaoxiang': {
     status: 'active',
@@ -95,7 +99,7 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     status: 'active',
     label: '更新日志',
     url: 'https://mimo.mi.com/docs/zh-CN/updates/feature/desktop',
-    caveat: '更新日志频率较低',
+    caveat: '官方更新日志频率较低；另有 IT之家「MiMo」标签页与科技媒体作补充',
   },
 };
 

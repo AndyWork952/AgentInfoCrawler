@@ -1,0 +1,188 @@
+/**
+ * e2e：「来源」下拉筛选 —— 真实 Chrome（headless + CDP）驱动，无第三方依赖。
+ *
+ * 用法：先 npm start 把生产包跑在 3000 端口，然后 npm run e2e。
+ * 会依次验证：默认全部来源 → 官方来源 → 媒体报道 → 指定媒体（IT之家）→
+ * 一键清除 → 切到无更新厂商后筛选自动回落。全绿打印「全部通过 ✅」。
+ */
+import { spawn } from 'node:child_process';
+import { existsSync, writeFileSync } from 'node:fs';
+
+const CHROME =
+  process.argv[2] ??
+  [
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    '/Applications/Chromium.app/Contents/MacOS/Chromium',
+    '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
+  ].find((p) => existsSync(p));
+if (!CHROME) {
+  console.error('没找到 Chrome / Edge，可把浏览器路径作为参数传入：node scripts/e2e-ui.mjs <chrome>');
+  process.exit(1);
+}
+const PAGE = 'http://127.0.0.1:3000/';
+const PORT = 9223;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+let ws;
+let msgId = 0;
+const pending = new Map();
+
+function send(method, params = {}) {
+  return new Promise((resolve, reject) => {
+    const id = ++msgId;
+    pending.set(id, { resolve, reject });
+    ws.send(JSON.stringify({ id, method, params }));
+  });
+}
+
+async function evalJs(expression) {
+  const res = await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true });
+  if (res.exceptionDetails) throw new Error('页面脚本异常: ' + JSON.stringify(res.exceptionDetails.exception?.description ?? res.exceptionDetails.text).slice(0, 400));
+  return res.result?.value;
+}
+
+async function main() {
+  // 1. 启动 Chrome
+  const chrome = spawn(CHROME, [
+    '--headless', '--disable-gpu', '--no-proxy-server', '--hide-scrollbars',
+    `--remote-debugging-port=${PORT}`, '--user-data-dir=/tmp/chrome-e2e-profile',
+    '--window-size=1440,1400', 'about:blank',
+  ], { stdio: 'ignore' });
+  process.on('exit', () => chrome.kill('SIGKILL'));
+
+  try {
+    // 2. 拿到页面 target 的 ws 地址
+    let target = null;
+    for (let i = 0; i < 40; i++) {
+      await sleep(500);
+      try {
+        const list = await (await fetch(`http://127.0.0.1:${PORT}/json/list`)).json();
+        target = list.find((t) => t.type === 'page');
+        if (target) break;
+      } catch { /* chrome 还没起 */ }
+    }
+    if (!target) throw new Error('Chrome 调试端口没就绪');
+
+    ws = new WebSocket(target.webSocketDebuggerUrl);
+    await new Promise((res, rej) => { ws.onopen = res; ws.onerror = rej; });
+    ws.onmessage = (ev) => {
+      const m = JSON.parse(ev.data);
+      if (m.id && pending.has(m.id)) {
+        const { resolve, reject } = pending.get(m.id);
+        pending.delete(m.id);
+        m.error ? reject(new Error(m.error.message)) : resolve(m.result);
+      }
+    };
+    await send('Page.enable');
+    await send('Runtime.enable');
+
+    // 3. 打开页面并等水合（select 节点出现 __reactFiber$ 属性）
+    await send('Page.navigate', { url: PAGE });
+    const hydrated = await evalJs(`(async () => {
+      for (let i = 0; i < 60; i++) {
+        const el = document.querySelector('.source-select select');
+        if (el && Object.keys(el).some(k => k.startsWith('__reactFiber$'))) return true;
+        await new Promise(r => setTimeout(r, 500));
+      }
+      return false;
+    })()`);
+    if (!hydrated) throw new Error('30 秒内没有完成 React 水合');
+    console.log('页面已水合 ✅');
+
+    const snapshot = () => evalJs(`(() => ({
+      cards: document.querySelectorAll('a.card').length,
+      selected: document.querySelector('.source-select select')?.selectedOptions?.[0]?.textContent?.trim() ?? '',
+      stats: document.querySelector('.toolbar-stats')?.textContent?.replace(/\\s+/g,' ').trim() ?? '',
+      channels: [...document.querySelectorAll('a.card .src-tag')].map(t => t.getAttribute('data-channel')),
+      names: [...document.querySelectorAll('a.card .src-tag')].map(t => t.textContent.trim()),
+      options: [...document.querySelectorAll('.source-select select option')].map(o => o.textContent.trim() + ' [' + o.value + ']'),
+    }))()`);
+
+    let s = await snapshot();
+    console.log(`\n下拉选项：`);
+    for (const o of s.options) console.log('   -', o);
+    console.log(`\n初始（全部来源）：${s.cards} 张卡片 选中=${s.selected}`);
+    const initial = s.cards;
+    const results = [['初始为全部来源', initial > 0 && s.selected.startsWith('全部来源')]];
+
+    const pick = (value) => `(() => {
+      const sel = document.querySelector('.source-select select');
+      const set = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value').set;
+      set.call(sel, ${JSON.stringify(value)});
+      sel.dispatchEvent(new Event('change', { bubbles: true }));
+      return 'ok';
+    })()`;
+    const settle = () => evalJs(`(async () => {
+      await new Promise(r => setTimeout(r, 400)); return true; })()`);
+
+    // ① 官方来源
+    await evalJs(pick('channel:official')); await settle();
+    s = await snapshot();
+    console.log(`\n① 官方来源：${s.cards} 张卡片  tags=${JSON.stringify(s.names)}`);
+    console.log(`   统计行：${s.stats}`);
+    results.push(['按渠道筛出官方', s.cards > 0 && s.channels.every((c) => c === 'official')]);
+
+    // ② 媒体报道
+    await evalJs(pick('channel:media')); await settle();
+    s = await snapshot();
+    console.log(`\n② 媒体报道：${s.cards} 张卡片（标记全为 media: ${s.channels.every((c) => c === 'media')}）`);
+    results.push(['按渠道筛出媒体', s.cards > 0 && s.channels.every((c) => c === 'media')]);
+
+    // ③ 具体来源：IT之家（如有）
+    const ithome = s.options.find((o) => o.includes('[') && o.endsWith('[name:IT之家]'));
+    if (ithome) {
+      await evalJs(pick('name:IT之家')); await settle();
+      s = await snapshot();
+      console.log(`\n③ 来源=IT之家：${s.cards} 张卡片 tags=${JSON.stringify(s.names)}`);
+      console.log(`   统计行：${s.stats}`);
+      results.push(['按具体来源筛选', s.cards > 0 && s.names.every((n) => n === 'IT之家')]);
+      writeFileSync('/tmp/board-filtered.png',
+        Buffer.from((await send('Page.captureScreenshot', { format: 'png' })).data, 'base64'));
+    } else {
+      console.log('\n③（当前范围没有 IT之家 条目，跳过）');
+    }
+
+    // ④ 一键清除
+    await evalJs(`(() => { document.querySelector('.stats-clear')?.click(); return 'ok'; })()`); await settle();
+    s = await snapshot();
+    console.log(`\n④ 清除后：${s.cards} 张卡片 选中=${s.selected}`);
+    results.push(['一键清除回全部', s.cards === initial && s.selected.startsWith('全部来源')]);
+
+    // ⑤ 切厂商后失效来源回落
+    await evalJs(pick('channel:media')); await settle();
+    const clicked = await evalJs(`(() => {
+      const tab = [...document.querySelectorAll('.tab.tab-vendor')].find(b => b.textContent.includes('MiMo'));
+      if (!tab) return false; tab.click(); return true; })()`);
+    await settle(); await sleep(500);
+    s = await snapshot();
+    console.log(`\n⑤ ${clicked ? '切到 MiMo' : '(没找到 MiMo Tab，跳过)'}：${s.cards} 张卡片 下拉=${s.selected}`);
+    if (clicked) {
+      // MiMo 在 24h 内没有内容 → 来源筛选应整体清掉：下拉隐藏、统计行不再残留「来源：」
+      const dropped = s.selected === '' || s.selected.startsWith('全部来源');
+      const chipGone = !s.stats.includes('来源：');
+      console.log(`\n⑤ 切到 MiMo 后：${s.cards} 张卡片 下拉=${s.selected || '(已隐藏)'} 统计行=${s.stats}`);
+      results.push(['切厂商后失效来源回落', dropped && chipGone]);
+    }
+
+    // 截一张最终整页图
+    writeFileSync('/tmp/board-final.png',
+      Buffer.from((await send('Page.captureScreenshot', { format: 'png' })).data, 'base64'));
+
+    console.log('\n' + '═'.repeat(44));
+    let fail = 0;
+    for (const [name, ok] of results) {
+      console.log(`  ${ok ? '✓' : '✗'} ${name}`);
+      if (!ok) fail++;
+    }
+    console.log('═'.repeat(44));
+    console.log(fail === 0 ? '全部通过 ✅' : `${fail} 项未通过 ❌`);
+    process.exitCode = fail === 0 ? 0 : 1;
+  } finally {
+    chrome.kill('SIGKILL');
+  }
+}
+
+main().catch((err) => {
+  console.error('e2e 失败：', err.message ?? err);
+  process.exitCode = 1;
+});

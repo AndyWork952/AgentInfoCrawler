@@ -22,7 +22,7 @@
 ```
 GitHub Actions（每天北京时间 06:00）
    └─ npm run crawl
-        ├─ 并发抓取 12 个信源（RSS / 网页定点）
+        ├─ 并发抓取全部信源（一手官方 + 补充媒体，媒体源进程内缓存只抓一次）
         ├─ 按窗口过滤 → 去重 → 归类到厂商
         ├─ （可选）调 LLM 生成中文标题与摘要
         └─ 写入 data/snapshots/YYYY-MM-DD.json  → 提交回仓库
@@ -43,6 +43,16 @@ npm install
 npm run dev                    # http://localhost:3000
 npm run build                  # 生产构建
 npm run typecheck              # 类型检查
+```
+
+### 前端交互回归
+
+改动筛选 / Tab / 卡片这类交互之后，跑一遍 e2e（会拉起真实 Chrome，逐项验证「来源」下拉、
+渠道筛选、一键清除、切厂商回落）：
+
+```bash
+npm start &                    # 先把生产包跑起来
+node scripts/e2e-ui.mjs        # 全绿会打印「全部通过 ✅」
 ```
 
 ### 抓取
@@ -77,12 +87,16 @@ lib/
   data.ts             读取并合并 data/snapshots 下的全部批次
 scripts/
   crawl.ts            抓取入口
+  e2e-ui.mjs          前端交互回归（真实 Chrome + CDP，跑「来源」下拉筛选全流程）
   lib/http.ts         带 UA / 超时 / 重试的 fetch
   lib/dates.ts        日期解析与北京时间换算
   lib/summarize.ts    可插拔 AI 摘要层
   lib/snapshot.ts     快照读写与 id 生成
-  sources/registry.ts 12 家厂商的抓取实现
+  sources/registry.ts 全部信源注册表（一手官方 + 补充媒体）
   sources/rss.ts      RSS / Atom 解析
+  sources/media.ts    科技媒体关键词聚合（国内 9 家 + 海外 4 家）
+  sources/ithome-tag.ts  IT之家产品标签页（豆包 / ChatGPT / Claude / Gemini / 千问 / Qoder / MiMo / WorkBuddy / Codex）
+  sources/caifuhao.ts 东方财富财富号「妙想」官方号接口
 data/
   snapshots/
     YYYY-MM-DD.json   每日抓取快照（提交进仓库，即历史存档）
@@ -104,10 +118,43 @@ data/
 | 豆包 | `ithome.com/tag/doubao/` + 科技媒体关键词检索 | 标签页列表（`data-ot` 精确时间）+ 多家媒体 RSS 关键词过滤 | ✅ |
 | 妙想 Work | 东方财富财富号「妙想」官方号 | 调用公开的作者文章接口 `gbapi/AuthorCFHList`，按标题过滤出产品类 | ✅ |
 
-11 家全部接入。不过「接入方式」差别很大，页面上会用卡片右上角的来源标签区分：
+11 家全部接入。每个厂商挂两类信源，页面上的「来源」下拉可以把它们分开看：
 
-- **官方口径**（官方博客 / 更新日志 / 模型公告 / 官方发布）：一手信息，时效最快。
-- **媒体报道**：官网抓不到时的替代来源，二手、时效略滞后——豆包就走这条路（原因见下）。
+- **一手官方**（官方博客 / 更新日志 / 模型公告 / 官方发布）：时效最快，但只反映厂商自己愿意说的。
+- **补充媒体**（IT之家产品标签页 + 科技媒体关键词检索）：二手、时效略滞后，但覆盖面广——
+  厂商没写进更新日志的媒体报道、第三方生态动作都能捞到。
+
+一手信源如下（补充来源见下一节）：
+
+| 厂商 | 一手信源 | 抓取方式 |
+| --- | --- | --- |
+| ChatGPT | `openai.com/news/rss.xml` | RSS，只留 `category=Product` |
+| Codex | 同 OpenAI feed | RSS，按标题关键词分流 |
+| Claude | `anthropic.com/news` | 卡片列表（无官方 RSS） |
+| Gemini | Google AI 博客 + DeepMind 博客 | 两个 RSS 合并 |
+| WorkBuddy | `workbuddy.cn/docs/workbuddy/Changelog` | 标题即日期，切段 |
+| 扣子 Coze | `docs.coze.cn/recent-updates` | 月份(h2) + 条目(h3) 切段 |
+| 通义千问 | `help.aliyun.com/.../newly-released-models` | 表格逐行 |
+| QoderWake | `qoder.com/blog` | 列表取链接 + 详情页 meta 取日期 |
+| MiMo 桌面端 | `mimo.mi.com/.../updates/feature/desktop` | 标题即日期，切段 |
+| 豆包 | `ithome.com/tag/doubao/` | 标签页列表（`data-ot` 精确时间） |
+| 妙想 Work | 东方财富财富号「妙想」官方号 | 公开作者文章接口 `gbapi/AuthorCFHList`，按标题过滤出产品类 |
+
+### 补充来源（每家都挂）
+
+| 类型 | 覆盖厂商 | 说明 |
+| --- | --- | --- |
+| IT之家产品标签页 | 豆包、ChatGPT、Codex、Claude、Gemini、WorkBuddy、通义千问、QoderWake、MiMo | `ithome.com/tag/<slug>/`，列表本身就是「该产品的新闻流」，每条都讲这个产品，自带精确到秒的北京时间。只有一页约 20 条，适合日更窗口 |
+| 国内科技媒体聚合 | 豆包、WorkBuddy、扣子 Coze、通义千问、QoderWake、MiMo | 9 家媒体 RSS（爱范儿/IT之家/量子位/雷峰网/钛媒体/极客公园/InfoQ/新浪科技/少数派）按产品关键词过滤 |
+| 海外科技媒体聚合 | ChatGPT、Codex、Claude、Gemini | TechCrunch / The Verge / Ars Technica / Wired 的 AI 频道 RSS，补英文一手报道 |
+
+扣子 Coze 和妙想 Work 的媒体报道太少（实测 7 天 0 条），所以它们的补充来源挂了也基本不出数据，属于「有备无患」。
+
+媒体聚合的精度靠三条约束撑着，改规则时别丢：
+
+1. **关键词只用产品名，不用公司名**——「OpenAI」会捞到一堆公司新闻，「ChatGPT」不会；
+2. **只认标题命中**（`matchIn: 'title'`），摘要里顺带提一句的稿件不收；
+3. **过滤栏目稿与拼盘稿**——「早报 / 盘点」类，以及标题里用分号串起 N 件事的（判据：分隔符 ≥ 2 个）。
 
 ### 官网抓不到时怎么办
 
@@ -133,6 +180,9 @@ data/
 - **微信公众号没有可自动化的「账号文章列表」入口**。`mp.weixin.qq.com/mp/profile_ext` 不带微信客户端 cookie 只会返回「请在微信客户端打开」；搜狗微信搜索（`weixin.sogou.com`）带不带 cookie 都直接 302 反爬。第三方公众号 RSS 服务也基本不收录长尾账号。想覆盖公众号内容，只能找「同一内容在别处的镜像」——妙想就是这么解决的（公众号文章同步发在东方财富财富号上）。
 - **SPA 站点先别急着写渲染方案，先找「同内容的静态出口」**。火山引擎文档站是 garfish 微前端、`ai.eastmoney.com` 是 Vite SPA，正文都在 JS 里；但两者背后的内容平台（东方财富财富号、IT之家标签页）都有可直接抓的 HTML 或 JSON 接口，成本低得多。
 - **「作者文章列表」这类接口常常藏在页面引的 JS 里**。妙想的接口 `/gbapi/AuthorCFHList?uid=...` 就是从文章页引的 `js/article.js` 里翻出来的，直接猜路径猜不到。
+- **IT之家标签页只有一页（约 20 条）**，`/tag/doubao/2/` 这类翻页地址是 404。所以标签页适合日更窗口，长回填（30 天）时覆盖不了，得靠一手信源兜底。
+- **媒体关键词聚合极易被公司名污染**。第一版用「OpenAI / Anthropic / 谷歌」当关键词，7 天捞回来 13 条里一半是软银投资、高管离职、估值争论这类公司新闻；换成产品名 + 只认标题 + 拼盘稿过滤之后，噪音基本归零，代价是召回下降（24h 内常常只有 0~3 条），这是可接受的取舍——广度主要由 IT之家标签页提供。
+- **jsdom 跑不了 Next 16 的生产包**：Turbopack 运行时在异步脚本里读 `document.currentScript`，jsdom 返回 null 直接抛 `Invariant` 崩掉水合；手动补一个假 script 又会因为缺 `src` 在 `registerChunk` 里炸。所以前端 e2e 用真实 Chrome + CDP（Node 22 自带 WebSocket，零依赖，见 `scripts/e2e-ui.mjs`）。
 - **日期字段一定要按北京时间手动解析**。CI 跑在 UTC 机器上，`Date.parse('2026-10-09 07:05:58')` 会按 UTC 解释，整体偏移 8 小时，窗口过滤就错了。凡是 `YYYY-MM-DD HH:mm:ss` 这种非标准格式，都走 `parseBeijingTime` 手动拼 `+08:00`。
 - **媒体源要滤掉「早报 / 早知道 / 盘点」这类栏目**。一条带过 N 条资讯，命中关键词也只是顺带提一句，收进来就是噪音。
 - **RSS 只能回溯到 feed 当前窗口内**（通常几天）。别指望用 `--hours=720` 把媒体源回填到一个月前——想补历史只能靠带归档列表的源（如 IT之家标签页、财富号接口）。

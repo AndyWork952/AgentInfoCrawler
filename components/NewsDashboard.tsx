@@ -60,11 +60,41 @@ function groupByDay(items: NewsItem[], nowIso: string): DayGroup[] {
     });
 }
 
+type SourceChannel = 'official' | 'media';
+
+interface SourceOption {
+  /** 筛选键：name:<来源名> */
+  key: string;
+  label: string;
+  channel: SourceChannel;
+  count: number;
+}
+
+/** 条目的来源名称：官方信源用它自己的 label（官方博客 / 更新日志…），媒体信源用媒体名（IT之家 / TechCrunch…） */
+function sourceLabel(item: NewsItem): string {
+  return item.sourceName || SOURCE_TYPE_LABEL[item.sourceType];
+}
+
+/** 一手官方 or 二手媒体 —— 决定来源标签的样式与下拉分组 */
+function sourceChannel(item: NewsItem): SourceChannel {
+  return item.sourceType === 'media' ? 'media' : 'official';
+}
+
+/** 来源筛选键：all / channel:official / channel:media / name:<来源名> */
+function matchesSource(item: NewsItem, key: string): boolean {
+  if (key === 'all') return true;
+  if (key === 'channel:official') return sourceChannel(item) === 'official';
+  if (key === 'channel:media') return sourceChannel(item) === 'media';
+  if (key.startsWith('name:')) return sourceLabel(item) === key.slice(5);
+  return true;
+}
+
 function NewsCard({ item, nowIso }: { item: NewsItem; nowIso: string }) {
   const vendor = getVendor(item.vendorId);
   const showOriginalTitle = item.titleZh !== item.title;
   // 接了摘要模型就展示中文摘要，否则退回信源原文摘要，保证卡片不只有一行标题
   const body = item.summaryZh || item.summary || '';
+  const channel = sourceChannel(item);
 
   return (
     <a
@@ -85,7 +115,17 @@ function NewsCard({ item, nowIso }: { item: NewsItem; nowIso: string }) {
           {vendor.name}
         </span>
         <span className="card-company">{vendor.company}</span>
-        <span className="src-tag">{SOURCE_TYPE_LABEL[item.sourceType]}</span>
+        <span
+          className="src-tag"
+          data-channel={channel}
+          title={
+            channel === 'official'
+              ? `官方来源（一手）· ${item.sourceName}`
+              : `媒体报道（二手）· ${item.sourceName}`
+          }
+        >
+          {sourceLabel(item)}
+        </span>
         <span className="card-time">{displayTime(item.publishedAt, nowIso)}</span>
       </div>
 
@@ -105,6 +145,7 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
   const [topicId, setTopicId] = useState<TopicId>('super-agent');
   const [vendorFilter, setVendorFilter] = useState<VendorFilter>('all');
   const [windowKey, setWindowKey] = useState<string>('24h');
+  const [sourceFilter, setSourceFilter] = useState<string>('all');
 
   const nowMs = Date.parse(feed.now);
   const activeWindow = WINDOWS.find((w) => w.key === windowKey) ?? WINDOWS[0];
@@ -138,9 +179,51 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
     return counts;
   }, [scoped]);
 
-  const visible = useMemo(
+  // 先按厂商收窄（不受来源筛选影响，否则筛完之后下拉里的选项会越来越少）
+  const vendorScoped = useMemo(
     () => (vendorFilter === 'all' ? scoped : scoped.filter((i) => i.vendorId === vendorFilter)),
     [scoped, vendorFilter],
+  );
+
+  // 从当前范围里归纳出可选的来源：两个粗粒度渠道 + 每个具体来源各一条
+  const sourceOptions = useMemo(() => {
+    const byName = new Map<string, SourceOption>();
+    let official = 0;
+    let media = 0;
+    for (const item of vendorScoped) {
+      const channel = sourceChannel(item);
+      if (channel === 'official') official++;
+      else media++;
+      const key = `name:${sourceLabel(item)}`;
+      const cur = byName.get(key);
+      if (cur) cur.count++;
+      else byName.set(key, { key, label: sourceLabel(item), channel, count: 1 });
+    }
+    const names = [...byName.values()].sort(
+      (a, b) => b.count - a.count || a.label.localeCompare(b.label, 'zh'),
+    );
+    return {
+      total: vendorScoped.length,
+      official,
+      media,
+      officialNames: names.filter((o) => o.channel === 'official'),
+      mediaNames: names.filter((o) => o.channel === 'media'),
+    };
+  }, [vendorScoped]);
+
+  // 换了厂商/主题之后原先选中的来源可能已经不成立，这时自动回落到「全部来源」：
+  //   · 新范围里一条数据都没有 → 来源筛选已无意义，直接清掉
+  //   · 有数据但没有任何一条来自该来源 → 保留筛选，让空态明确告诉用户「这个来源下没有内容」
+  const effectiveSource = useMemo(() => {
+    if (sourceFilter === 'all') return 'all';
+    if (vendorScoped.length === 0) return 'all';
+    const exists = vendorScoped.some((i) => matchesSource(i, sourceFilter));
+    return exists ? sourceFilter : 'all';
+  }, [sourceFilter, vendorScoped]);
+
+  const visible = useMemo(
+    () => vendorScoped.filter((i) => matchesSource(i, effectiveSource)),
+    [vendorScoped, effectiveSource],
   );
 
   const groups = useMemo(() => groupByDay(visible, feed.now), [visible, feed.now]);
@@ -150,6 +233,13 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
   const coverage = useMemo(() => sourceCoverage(topic.vendors), [topic.vendors]);
   // 空态分两种：信源没接上（要去补抓取），还是接了但窗口内确实没更新
   const sourceMissing = Boolean(activeSource && activeSource.status !== 'active');
+  // 当前选中的来源筛选项的可读名称（用于文案），未筛选时为 null
+  const activeSourceLabel = useMemo(() => {
+    if (effectiveSource === 'channel:official') return '官方来源';
+    if (effectiveSource === 'channel:media') return '媒体报道';
+    if (effectiveSource.startsWith('name:')) return effectiveSource.slice(5);
+    return null;
+  }, [effectiveSource]);
   // 当前范围没内容时，找出「最小的、有内容的」时间范围，给个一键放宽的入口
   const nextWindow = useMemo(() => {
     if (visible.length > 0) return null;
@@ -160,16 +250,18 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
         (i) =>
           i.topicId === topic.id &&
           (vendorFilter === 'all' || i.vendorId === vendorFilter) &&
+          matchesSource(i, effectiveSource) &&
           Date.parse(i.publishedAt) >= limit,
       );
       if (has) return w;
     }
     return null;
-  }, [visible.length, feed.items, topic.id, vendorFilter, nowMs]);
+  }, [visible.length, feed.items, topic.id, vendorFilter, effectiveSource, nowMs]);
 
   function selectTopic(id: TopicId) {
     setTopicId(id);
     setVendorFilter('all');
+    setSourceFilter('all');
   }
 
   return (
@@ -243,6 +335,7 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
                     aria-selected={selected}
                     className="tab tab-vendor"
                     onClick={() => setVendorFilter(id)}
+                    title={VENDOR_SOURCES[id].caveat ?? `${vendor.name} · ${vendor.company}`}
                     style={{ '--vendor-color': vendor.color } as React.CSSProperties}
                   >
                     <span className="vdot" style={{ background: vendor.color }} />
@@ -273,21 +366,70 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
           <div className="toolbar">
             <div className="toolbar-stats">
               <strong>{visible.length}</strong> 条更新 · 覆盖 <strong>{coveredVendors}</strong> 家厂商
+              {activeSourceLabel ? (
+                <span className="stats-source">
+                  <span className="sep">·</span>来源：{activeSourceLabel}
+                  <button className="stats-clear" onClick={() => setSourceFilter('all')}>
+                    清除
+                  </button>
+                </span>
+              ) : null}
               <span style={{ color: 'var(--text-3)' }}>
                 {' '}
                 · {windowLabel(activeWindow.hours)}（截至 {formatDateTime(feed.now)}）
               </span>
             </div>
-            <div className="window-switch" role="group" aria-label="时间范围">
-              {WINDOWS.map((w) => (
-                <button
-                  key={w.key}
-                  aria-pressed={w.key === activeWindow.key}
-                  onClick={() => setWindowKey(w.key)}
-                >
-                  {w.label}
-                </button>
-              ))}
+            <div className="toolbar-controls">
+              {sourceOptions.total > 0 ? (
+                <label className="source-select">
+                  <span className="source-select-label">来源</span>
+                  <span className="source-select-field">
+                    <select
+                      value={effectiveSource}
+                      onChange={(e) => setSourceFilter(e.target.value)}
+                      aria-label="按来源筛选"
+                    >
+                      <option value="all">全部来源（{sourceOptions.total}）</option>
+                      <optgroup label="按渠道">
+                        <option value="channel:official">官方来源 · 一手（{sourceOptions.official}）</option>
+                        <option value="channel:media">媒体报道 · 二手（{sourceOptions.media}）</option>
+                      </optgroup>
+                      {sourceOptions.officialNames.length > 0 ? (
+                        <optgroup label="官方信源">
+                          {sourceOptions.officialNames.map((o) => (
+                            <option key={o.key} value={o.key}>
+                              {o.label}（{o.count}）
+                            </option>
+                          ))}
+                        </optgroup>
+                      ) : null}
+                      {sourceOptions.mediaNames.length > 0 ? (
+                        <optgroup label="媒体信源">
+                          {sourceOptions.mediaNames.map((o) => (
+                            <option key={o.key} value={o.key}>
+                              {o.label}（{o.count}）
+                            </option>
+                          ))}
+                        </optgroup>
+                      ) : null}
+                    </select>
+                    <span className="source-select-caret" aria-hidden="true">
+                      ▾
+                    </span>
+                  </span>
+                </label>
+              ) : null}
+              <div className="window-switch" role="group" aria-label="时间范围">
+                {WINDOWS.map((w) => (
+                  <button
+                    key={w.key}
+                    aria-pressed={w.key === activeWindow.key}
+                    onClick={() => setWindowKey(w.key)}
+                  >
+                    {w.label}
+                  </button>
+                ))}
+              </div>
             </div>
           </div>
 
@@ -315,17 +457,25 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
                 </>
               ) : (
                 <>
-                  <h3>这个范围内没有更新</h3>
+                  <h3>{activeSourceLabel ? '这个来源下没有内容' : '这个范围内没有更新'}</h3>
                   <p>
                     {activeVendor ? `${activeVendor.name} ` : ''}
-                    在{windowLabel(activeWindow.hours)}内没有新动态
-                    {nextWindow ? '，但更早的范围里有内容。' : '，换个时间范围试试。'}
+                    在{windowLabel(activeWindow.hours)}内
+                    {activeSourceLabel ? `没有来自「${activeSourceLabel}」的` : '没有新'}动态
+                    {nextWindow ? '，但更早的范围里有内容。' : '，换个时间范围或来源试试。'}
                   </p>
-                  {nextWindow ? (
-                    <button className="empty-link" onClick={() => setWindowKey(nextWindow.key)}>
-                      改看最近 {nextWindow.label} →
-                    </button>
-                  ) : null}
+                  <div className="empty-actions">
+                    {activeSourceLabel ? (
+                      <button className="empty-link" onClick={() => setSourceFilter('all')}>
+                        看全部来源 →
+                      </button>
+                    ) : null}
+                    {nextWindow ? (
+                      <button className="empty-link" onClick={() => setWindowKey(nextWindow.key)}>
+                        改看最近 {nextWindow.label} →
+                      </button>
+                    ) : null}
+                  </div>
                 </>
               )}
             </section>
@@ -351,7 +501,8 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
 
       <footer className="footer">
         <span>
-          抓取窗口：北京时间每日 06:00 · 覆盖此前 24 小时 · 信源为各厂商官方博客 / 更新日志 / 模型公告
+          抓取窗口：北京时间每日 06:00 · 覆盖此前 24 小时 · 来源为官方博客 / 更新日志 / 模型公告，
+          并辅以 IT之家产品标签页与科技媒体检索
         </span>
         <span>
           信源已接入 {coverage.active}/{coverage.total} 家 · AgentInfoCrawler · 共 {feed.snapshotCount} 个数据批次

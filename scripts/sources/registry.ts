@@ -7,18 +7,21 @@
  *   headings  更新日志类页面，靠「标题里带日期」的 h2 切段
  *   table     表格型的模型上架记录
  *   cards     新闻列表卡片（链接 + 标题 + time）
- *   聚合      官网抓不到时的兜底（媒体关键词检索 / 第三方公开接口），见 media.ts、caifuhao.ts
+ *   插件      各家自己的抓取实现（qoder 详情页 meta、财富号作者接口，见 caifuhao.ts）
+ *   补充来源  IT之家产品标签页 + 科技媒体关键词聚合（本文件下方 ITHOME_TAG_SOURCES / MEDIA_SOURCES）
  *
+ * 每个厂商可以有 1 条「一手官方」信源 + N 条「补充媒体」信源，页面上按来源筛选。
  * 新增厂商：lib/catalog.ts 加厂商 → lib/source-status.ts 加状态 → 这里加一条 SourceDef。
  */
 import * as cheerio from 'cheerio';
 import type { CheerioAPI } from 'cheerio';
 import { VENDOR_SOURCES } from '../../lib/source-status';
+import type { VendorId } from '../../lib/types';
 import { fetchText } from '../lib/http';
 import { parseDate, partsToIso, parseFeedDate, beijingIso } from '../lib/dates';
 import { parseFeed, stripHtml } from './rss';
-import { collectFromMedia, MEDIA_FEEDS } from './media';
-import { collectTagPage, ITHOME_DOUBAO } from './ithome-tag';
+import { collectFromMedia, MEDIA_FEEDS, MEDIA_FEEDS_EN, type MediaRule } from './media';
+import { collectTagPage, ITHOME_TAGS, type TagPage } from './ithome-tag';
 import { collectMiaoxiang } from './caifuhao';
 import type { CollectContext, RawItem, SourceDef } from './types';
 
@@ -87,6 +90,53 @@ function headingSections(
   });
   return out;
 }
+
+/* ═══════════════ 补充来源（一手官方之外的第二条路） ═══════════════
+ *
+ * 官方博客 / 更新日志是「一手但稀疏」：厂商不怎么更新，或者只更新重要节点。
+ * 为了看得更广，给每家再挂两类媒体来源。它们的条目 sourceType 统一记成 media，
+ * 页面上的「来源」下拉可以把它们和官方来源分开看。
+ */
+
+/** 补充来源 A：IT之家产品标签页。列表本身就是「该产品的新闻流」，精确、回溯深 */
+const ITHOME_TAG_SOURCES: SourceDef[] = (Object.entries(ITHOME_TAGS) as [VendorId, TagPage][]).map(
+  ([vendorId, page]) => ({
+    vendorId,
+    status: 'active',
+    label: page.label,
+    url: page.url,
+    sourceType: 'media',
+    collect: (ctx) => collectTagPage(page, vendorId, ctx),
+  }),
+);
+
+/**
+ * 补充来源 B：科技媒体关键词聚合。
+ * 关键词只用产品名（不用公司名），且只认标题命中——详见 media.ts 的精度说明。
+ * 海外厂商走英文媒体源（TechCrunch / The Verge / Ars Technica / Wired）拿一手报道；
+ * 国内厂商走国内科技媒体源。
+ */
+const MEDIA_RULES: MediaRule[] = [
+  { vendorId: 'openai', locale: 'en', matchIn: 'title', keywords: ['ChatGPT'], exclude: /Codex/i },
+  { vendorId: 'codex', locale: 'en', matchIn: 'title', keywords: ['Codex'] },
+  { vendorId: 'anthropic', locale: 'en', matchIn: 'title', keywords: ['Claude'] },
+  { vendorId: 'google', locale: 'en', matchIn: 'title', keywords: ['Gemini', 'DeepMind'] },
+  { vendorId: 'tencent-workbuddy', locale: 'zh', matchIn: 'title', keywords: ['WorkBuddy'] },
+  { vendorId: 'bytedance-doubao', locale: 'zh', matchIn: 'title', keywords: ['豆包', 'Doubao'], exclude: /扣子|Coze|豆包爱学/ },
+  { vendorId: 'bytedance-coze', locale: 'zh', matchIn: 'title', keywords: ['扣子', 'Coze'], exclude: /豆包/ },
+  { vendorId: 'alibaba-qwen', locale: 'zh', matchIn: 'title', keywords: ['通义', '千问', 'Qwen'] },
+  { vendorId: 'qoderwake', locale: 'zh', matchIn: 'title', keywords: ['Qoder'] },
+  { vendorId: 'xiaomi-mimo', locale: 'zh', matchIn: 'title', keywords: ['MiMo'] },
+];
+
+const MEDIA_SOURCES: SourceDef[] = MEDIA_RULES.map((rule) => ({
+  vendorId: rule.vendorId,
+  status: 'active',
+  label: rule.locale === 'en' ? '海外媒体' : '科技媒体',
+  url: (rule.locale === 'en' ? MEDIA_FEEDS_EN : MEDIA_FEEDS)[0].url,
+  sourceType: 'media',
+  collect: (ctx) => collectFromMedia(rule, ctx),
+}));
 
 export const SOURCES: SourceDef[] = [
   /* ─────────────── 海外 · RSS ─────────────── */
@@ -443,42 +493,7 @@ export const SOURCES: SourceDef[] = [
     },
   },
 
-  /* ─────────────── 国内 · 官网抓不到，改走其他来源 ─────────────── */
-
-  {
-    /**
-     * 豆包没有可抓的官方更新入口：火山引擎「豆包」公告页、doubao.com/work
-     * 都是纯前端渲染，公众号也没有公开的历史文章列表接口。
-     * IT之家给豆包开了个标签页，等价于一条现成的「豆包新闻流」——
-     * 列表本身就都是讲豆包的，自带精确到秒的发布时间，实测每 1~3 天一条。
-     */
-    vendorId: 'bytedance-doubao',
-    ...VENDOR_SOURCES['bytedance-doubao'],
-    sourceType: 'media',
-    collect: (ctx) => collectTagPage(ITHOME_DOUBAO, 'bytedance-doubao', ctx),
-  },
-
-  {
-    /**
-     * 豆包的补充来源：其他媒体首发的消息，IT之家标签页不一定第一时间收录。
-     * 关键词命中标题或摘要才算，并过滤掉「早报 / 盘点」这类一条带过 N 条的栏目。
-     */
-    vendorId: 'bytedance-doubao',
-    status: 'active',
-    label: '科技媒体',
-    url: MEDIA_FEEDS[0].url,
-    sourceType: 'media',
-    collect: (ctx) =>
-      collectFromMedia(
-        {
-          vendorId: 'bytedance-doubao',
-          keywords: ['豆包', 'Doubao'],
-          // 扣子 Coze 在本看板里是独立厂商，别混进来
-          exclude: /扣子|Coze|豆包爱学/,
-        },
-        ctx,
-      ),
-  },
+  /* ─────────────── 国内 · 官方入口不好抓，改走其他来源 ─────────────── */
 
   {
     /**
@@ -490,4 +505,10 @@ export const SOURCES: SourceDef[] = [
     sourceType: 'official-post',
     collect: collectMiaoxiang,
   },
+
+  /* ── 补充来源 A：IT之家产品标签页 ── */
+  ...ITHOME_TAG_SOURCES,
+
+  /* ── 补充来源 B：科技媒体关键词聚合 ── */
+  ...MEDIA_SOURCES,
 ];
