@@ -13,6 +13,11 @@ export interface RawItem {
   /** 原文摘要/正文片段，可选 */
   summary?: string;
   lang: 'zh' | 'en';
+  /**
+   * 单条覆盖「来源」标签。默认由抓取入口填成信源的 label；
+   * 聚合型信源（一次扫多个媒体）用它标注真正的出处，如「IT之家」。
+   */
+  sourceName?: string;
 }
 
 export interface CollectContext {

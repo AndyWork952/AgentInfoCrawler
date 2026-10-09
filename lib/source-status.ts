@@ -54,22 +54,17 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     url: 'https://blog.google/technology/ai/rss/',
     caveat: '合并 Google AI 博客与 DeepMind 博客两个 feed',
   },
-  perplexity: {
-    status: 'blocked',
-    label: '—',
-    url: 'https://www.perplexity.ai/hub',
-    note: '无官方 RSS，站点对非浏览器请求返回 403，需要专用抓取方案',
-  },
   'tencent-workbuddy': {
     status: 'active',
     label: '更新日志',
     url: 'https://www.workbuddy.cn/docs/workbuddy/Changelog',
   },
   'bytedance-doubao': {
-    status: 'missing',
-    label: '—',
-    url: 'https://docs.volcengine.com/docs/82379/1159177',
-    note: '火山引擎更新公告页为客户端渲染，静态抓取取不到正文',
+    status: 'active',
+    label: 'IT之家',
+    url: 'https://www.ithome.com/tag/doubao/',
+    caveat:
+      '火山引擎公告页与豆包官网均为客户端渲染、公众号无公开列表接口，改抓 IT之家「豆包」标签页，并辅以其他科技媒体的关键词检索',
   },
   'bytedance-coze': {
     status: 'active',
@@ -90,10 +85,11 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
       'QoderWake 无独立更新日志，暂用 Qoder 官方博客代替；发布日期取自详情页 meta，含 Qoder IDE 内容',
   },
   'eastmoney-miaoxiang': {
-    status: 'missing',
-    label: '—',
-    url: 'https://ai.eastmoney.com/work',
-    note: '官网是纯前端 SPA，没有公开的更新日志页面',
+    status: 'active',
+    label: '妙想官方号',
+    url: 'https://caifuhao.eastmoney.com/news/20261009070558608515880',
+    caveat:
+      '官网 ai.eastmoney.com 是纯前端 SPA、公众号无公开列表接口；改抓东方财富「妙想」官方号的公开文章接口，只保留产品与生态类更新（滤掉每日行情点评）',
   },
   'xiaomi-mimo': {
     status: 'active',

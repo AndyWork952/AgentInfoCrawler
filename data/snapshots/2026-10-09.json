@@ -1,8 +1,50 @@
 {
   "date": "2026-10-09",
-  "generatedAt": "2026-10-09T06:12:54.600Z",
+  "generatedAt": "2026-10-09T06:41:24.547Z",
   "source": "live",
   "items": [
+    {
+      "id": "bytedance-doubao-25935d9e8f03",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包新增“生活缴费”功能，消息称正逐步建设包括出行服务等生活场景下的办事能力",
+      "titleZh": "豆包新增“生活缴费”功能，消息称正逐步建设包括出行服务等生活场景下的办事能力",
+      "summary": "豆包新增“生活缴费”功能，用户可以在豆包 App 内通过语音或打字的方式发起水、电、燃气等生活缴费指令，完成缴费业务操作。（读佳）",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/010/784.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-09T09:07:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "eastmoney-miaoxiang-906a77f0e804",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "妙想Work携投研专家团全新升级，让AI真正进入研报生产现场！",
+      "titleZh": "妙想Work携投研专家团全新升级，让AI真正进入研报生产现场！",
+      "summary": "深夜十一点，你盯着那份5分钟生成的研报，迟迟不敢署名——图表精美，逻辑自洽，但每个数字从哪来、什么口径，模型一言不发。于是行业陷入悖论：AI把写作压缩到5分钟，你却要花5小时去验证。生成越快，校验越重——这不是提效，是转移负担。 今天，这个悖论被击碎。妙想Work给出硬核答案：一句话交代复杂投研任务，7大类Skill工具箱与6大专家团协同执行；报告中的数据与资料引用100%可溯源，关键指标可下穿C...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20261009070558608515880",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-10-09T07:05:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-82eed436b5cf",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包工作新增画布功能，并接入豆包2.1 Lite模型",
+      "titleZh": "豆包工作新增画布功能，并接入豆包2.1 Lite模型",
+      "summary": "近期，豆包工作持续更新，推出创作画布功能，并在模型上新增了轻量级的豆包2.1 Lite模型。 据介绍，画布功能主要针对复杂创作任务，速度更快，交互体验更好。该功能将素材、设计方案与创作成果集中到同一页面，用户可在一张无限画布上快速实现各个步骤，随时查看、对比和整理。图片生成后，用户仍可继续修改文字、配色和布局，从整体风格到局部细节逐步调整。该功能同时接入全新图片模型Seedream 5.0 Flash。在复杂创作流程中，相关Agent可从理解需求、规划方案开始，直至生成图片、视频和成套设计。 用户打开豆包工作或是豆包网页版和电脑端工作任务模式，点击“技能”并选择“创建画布”，或是打开“创意设计”技能，输入提示词后，生成内容会自动汇入同一画布。此前，豆包面向对创意设计有高频需求的人群，还推出了创作额度包，使用额度更高。 模型方面，豆包2.1 Lite本次接入豆包工作，主要面向日常问答、文档撰…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/J8Nj09CidhwiTl90.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-10-09T03:20:00.000Z",
+      "lang": "zh"
+    },
     {
       "id": "alibaba-qwen-4d5adaa1b523",
       "topicId": "super-agent",
@@ -29,6 +71,20 @@
       "sourceName": "模型上架",
       "sourceType": "release-note",
       "publishedAt": "2026-10-08T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-ccecafb2f21a",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包登陆华为鸿蒙电脑端，首版本搭载 2.1 Turbo / Pro 模型",
+      "titleZh": "豆包登陆华为鸿蒙电脑端，首版本搭载 2.1 Turbo / Pro 模型",
+      "summary": "豆包 App 已正式登陆华为鸿蒙电脑端。首版本搭载豆包 2.1 Turbo 和豆包 2.1 Pro 模型，支持对话 / 工作随心切换，并上线了深入研究、PPT 生成、帮我写作、图像生成、云盘等核心能力，覆盖工作、学术研究、资料管理、自动化任务、创意设计等场景。#豆包 #华为鸿蒙#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/010/280.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-07T20:15:00+08:00",
       "lang": "zh"
     },
     {
@@ -228,6 +284,20 @@
       "lang": "en"
     },
     {
+      "id": "bytedance-doubao-d77b54ea4feb",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "消息称豆包 AI 个人助手产品叫作“小豆”，计划推出独立 App",
+      "titleZh": "消息称豆包 AI 个人助手产品叫作“小豆”，计划推出独立 App",
+      "summary": "小豆目前还在内部测试阶段，最终对外版本有可能发生调整，一切以官方发布为准。（读佳）",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/008/773.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-30T15:52:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "google-0a622a33b8e3",
       "topicId": "super-agent",
       "vendorId": "google",
@@ -242,6 +312,20 @@
       "lang": "en"
     },
     {
+      "id": "bytedance-doubao-4badfb3e5f74",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包宣布支持出行服务：覆盖订机票、火车票以及打车导航",
+      "titleZh": "豆包宣布支持出行服务：覆盖订机票、火车票以及打车导航",
+      "summary": "豆包新增机票、火车票预订及打车导航等服务，动动嘴就能搞定全程出行。#豆包出行服务# 已合作航班管家、高铁管家、曹操出行、百度地图等头部服务商。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/008/646.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-30T11:15:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "tencent-workbuddy-9a83dac00c98",
       "topicId": "super-agent",
       "vendorId": "tencent-workbuddy",
@@ -253,6 +337,20 @@
       "sourceName": "更新日志",
       "sourceType": "changelog",
       "publishedAt": "2026-09-30T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-b72b7370f345",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包将推个人助理产品：4 月已内测，曾用代号“Spell”",
+      "titleZh": "豆包将推个人助理产品：4 月已内测，曾用代号“Spell”",
+      "summary": "豆包在个人助理方向正在推进相关产品规划。一位知情人士表示，延续去年豆包手机助手在 personal agent 方向的策略，今年 4 月，豆包内部就已开始内测个人助理方向的探索产品。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/008/233.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-29T12:38:00+08:00",
       "lang": "zh"
     },
     {
@@ -340,6 +438,20 @@
       "lang": "en"
     },
     {
+      "id": "eastmoney-miaoxiang-b9a43272c542",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "东方财富妙想MCP × Kimi：专业金融数据遇见顶尖AI能力",
+      "titleZh": "东方财富妙想MCP × Kimi：专业金融数据遇见顶尖AI能力",
+      "summary": "让专业、机构级的金融数据与投研能力融入每一个终端，成为触手可及的生产力工具，始终是东方财富妙想的演进方向。 继入驻国内各大主流AI应用生态后，妙想MCP进一步拓展了开放矩阵——上线Kimi全套产品。无论你习惯使用网页版kimi.com、桌面端KimiWork，还是KimiCode，只需在对话中一键唤醒“妙想”插件，即可接入东方财富的海量行情、财务数据与投研知识库。 为什么要将专业的金融数据搬进AI...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20260924185212092328190",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-09-24T18:52:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "google-e7107d9a76d9",
       "topicId": "super-agent",
       "vendorId": "google",
@@ -352,6 +464,20 @@
       "sourceType": "official-blog",
       "publishedAt": "2026-09-24T16:20:39.000Z",
       "lang": "en"
+    },
+    {
+      "id": "bytedance-doubao-8ab95b7af95a",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包公关负责人刘星回应“裁员、对话团队砍掉一半”传闻：不实，系分工组织调整",
+      "titleZh": "豆包公关负责人刘星回应“裁员、对话团队砍掉一半”传闻：不实，系分工组织调整",
+      "summary": "刘星表示，豆包通用 Session 团队的部分职能拆到了豆包的交易和豆包工作团队，所以人员也随着过去了。很多也是在做之前的工作。比如交易，也是优化交易对话体验。这个团队不到 50 人，分工调整涉及 11 人。其中 3 人离职。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/006/610.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-24T11:21:00+08:00",
+      "lang": "zh"
     },
     {
       "id": "qoderwake-49bc777b7bf8",
@@ -438,6 +564,20 @@
       "lang": "en"
     },
     {
+      "id": "bytedance-doubao-acc5fa4e7f40",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "全新深蓝 S07 AI 激光版搭载豆包大模型：支持自然语言输入、车外语音操控",
+      "titleZh": "全新深蓝 S07 AI 激光版搭载豆包大模型：支持自然语言输入、车外语音操控",
+      "summary": "深蓝汽车董事长邓承浩表示，智能汽车的竞争已经不是单打独斗，生态协同才能走远。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/006/240.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-23T14:30:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "openai-1dd9ce125c6e",
       "topicId": "super-agent",
       "vendorId": "openai",
@@ -452,6 +592,20 @@
       "lang": "en"
     },
     {
+      "id": "bytedance-doubao-aa204f8a67a4",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "拿下 2 亿日活跃用户后，消息称字节跳动豆包收缩对话团队",
+      "titleZh": "拿下 2 亿日活跃用户后，消息称字节跳动豆包收缩对话团队",
+      "summary": "《晚点 LatePost》消息称，豆包通用 Session 团队正在减员，规模预计减半。该团队此前约有 50 人，一度是豆包内规模最大的团队，主要负责对话（Chat）产品能力，包括策略、评测等工作。调整后，部分人员将转岗至豆包商业化、飞书等团队，其余人员将被裁撤。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/005/981.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-22T22:48:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "openai-b6b1e4118cdb",
       "topicId": "super-agent",
       "vendorId": "openai",
@@ -464,6 +618,20 @@
       "sourceType": "official-blog",
       "publishedAt": "2026-09-22T21:00:00.000Z",
       "lang": "en"
+    },
+    {
+      "id": "eastmoney-miaoxiang-5f0a05a172fc",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "东方财富妙想 MCP 携手百度搭子、千问办公，专业金融能力开放再扩容",
+      "titleZh": "东方财富妙想 MCP 携手百度搭子、千问办公，专业金融能力开放再扩容",
+      "summary": "妙想MCP作为东方财富开放专业金融能力的核心载体，凭借深厚的数据沉淀与专业的投研体系，已在多个主流AI平台上线并广受用户认可。 如今，妙想MCP生态版图进一步扩展，已正式上线百度搭子与千问办公。通过标准接口，用户无需跳转，在熟悉的AI助手中即可便捷调用专业级的金融数据与分析工具，高效完成深度投研任务。 标准化金融Tools赋能AI投研妙想MCP面向百度搭子与千问办公开放多类标准化金融能力，覆盖行情...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20260922190508413812750",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-09-22T19:05:00+08:00",
+      "lang": "zh"
     },
     {
       "id": "openai-3d48e529ad7a",
@@ -844,6 +1012,20 @@
       "lang": "zh"
     },
     {
+      "id": "eastmoney-miaoxiang-91599bd994c8",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "从“读研报”到“追指标”：妙想研报指标监控正式上线！",
+      "titleZh": "从“读研报”到“追指标”：妙想研报指标监控正式上线！",
+      "summary": "一篇研报呈现的只是一个截面，投资者真正需要的是一条连续的变化线索。同一指标散落在不同机构、不同时期的报告中。它何时转向、是否延续、机构判断是否一致，往往需要人工逐篇检索和比对。 现在，妙想AI研究员“行业/个股跟踪”正式上线研报指标监控看板。看板从海量国内外研报中识别并归并同类指标，串联变化方向、观察时间与原文依据，形成连续的研报信号时间线。让研报从一次性阅读材料，变成可持续跟踪、比较和回溯的研究...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20260910170919736328980",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-09-10T17:09:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "google-1852061b5cf6",
       "topicId": "super-agent",
       "vendorId": "google",
@@ -940,6 +1122,20 @@
       "sourceType": "official-blog",
       "publishedAt": "2026-09-10T00:00:00.000Z",
       "lang": "en"
+    },
+    {
+      "id": "eastmoney-miaoxiang-9e6a7fd65b5e",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "东方财富妙想 MCP 携手豆包：打造专业级 AI 金融投研搭子",
+      "titleZh": "东方财富妙想 MCP 携手豆包：打造专业级 AI 金融投研搭子",
+      "summary": "作为东方财富面向AI生态开放专业金融能力的重要载体，妙想此前已在多个主流AI平台上线Skill与MCP服务，并凭借稳定的数据能力、专业的金融工具体系和自然语言交互体验获得广泛认可。如今，妙想MCP进一步拓展生态边界，正式与豆包强强联合。双方将基于开放标准的MCP接口，实现优势能力的深度融合。 核心接入能力：12大标准化金融Tools妙想MCP为豆包注入了四大金融能力体系、12个标准化场景Tool，...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20260909181338733421050",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-09-09T18:13:00+08:00",
+      "lang": "zh"
     },
     {
       "id": "google-b0dd0e34ba0b",

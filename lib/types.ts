@@ -7,7 +7,6 @@ export type VendorId =
   | 'codex'
   | 'anthropic'
   | 'google'
-  | 'perplexity'
   | 'tencent-workbuddy'
   | 'bytedance-doubao'
   | 'bytedance-coze'
@@ -17,7 +16,7 @@ export type VendorId =
   | 'xiaomi-mimo';
 
 /** 信源类型 —— 决定卡片上「来源」标签的文案 */
-export type SourceType = 'official-blog' | 'changelog' | 'release-note' | 'media';
+export type SourceType = 'official-blog' | 'changelog' | 'release-note' | 'official-post' | 'media';
 
 export interface Vendor {
   id: VendorId;

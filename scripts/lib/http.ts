@@ -42,3 +42,16 @@ export async function fetchText(url: string, opts: FetchOptions = {}): Promise<s
   const msg = lastErr instanceof Error ? lastErr.message : String(lastErr);
   throw new Error(`抓取失败 ${url} — ${msg}`);
 }
+
+/** 取 JSON 接口：带 JSON 的 Accept 头，其余与 fetchText 一致 */
+export async function fetchJson<T>(url: string, opts: FetchOptions = {}): Promise<T> {
+  const text = await fetchText(url, {
+    ...opts,
+    headers: { accept: 'application/json, text/plain, */*', ...opts.headers },
+  });
+  try {
+    return JSON.parse(text) as T;
+  } catch {
+    throw new Error(`返回内容不是合法 JSON：${url}`);
+  }
+}

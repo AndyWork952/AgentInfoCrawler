@@ -1,12 +1,13 @@
 /**
- * 信源注册表 —— 12 家厂商的抓取实现都在这。
+ * 信源注册表 —— 11 家厂商的抓取实现都在这。
  *
  * 元信息（状态 / 名称 / 地址）来自 lib/source-status.ts，页面也会读同一份配置；
- * 这里只负责「怎么抓」。四类策略：
+ * 这里只负责「怎么抓」。策略：
  *   rss       直接读 RSS/Atom（最稳，优先）
  *   headings  更新日志类页面，靠「标题里带日期」的 h2 切段
  *   table     表格型的模型上架记录
  *   cards     新闻列表卡片（链接 + 标题 + time）
+ *   聚合      官网抓不到时的兜底（媒体关键词检索 / 第三方公开接口），见 media.ts、caifuhao.ts
  *
  * 新增厂商：lib/catalog.ts 加厂商 → lib/source-status.ts 加状态 → 这里加一条 SourceDef。
  */
@@ -16,6 +17,9 @@ import { VENDOR_SOURCES } from '../../lib/source-status';
 import { fetchText } from '../lib/http';
 import { parseDate, partsToIso, parseFeedDate, beijingIso } from '../lib/dates';
 import { parseFeed, stripHtml } from './rss';
+import { collectFromMedia, MEDIA_FEEDS } from './media';
+import { collectTagPage, ITHOME_DOUBAO } from './ithome-tag';
+import { collectMiaoxiang } from './caifuhao';
 import type { CollectContext, RawItem, SourceDef } from './types';
 
 const SHORT = (s: string, n = 600) => (s.length > n ? `${s.slice(0, n)}…` : s);
@@ -439,21 +443,51 @@ export const SOURCES: SourceDef[] = [
     },
   },
 
-  /* ─────────────── 暂不可用，只登记状态 ─────────────── */
+  /* ─────────────── 国内 · 官网抓不到，改走其他来源 ─────────────── */
 
   {
-    vendorId: 'perplexity',
-    ...VENDOR_SOURCES.perplexity,
-    sourceType: 'official-blog',
-  },
-  {
+    /**
+     * 豆包没有可抓的官方更新入口：火山引擎「豆包」公告页、doubao.com/work
+     * 都是纯前端渲染，公众号也没有公开的历史文章列表接口。
+     * IT之家给豆包开了个标签页，等价于一条现成的「豆包新闻流」——
+     * 列表本身就都是讲豆包的，自带精确到秒的发布时间，实测每 1~3 天一条。
+     */
     vendorId: 'bytedance-doubao',
     ...VENDOR_SOURCES['bytedance-doubao'],
-    sourceType: 'release-note',
+    sourceType: 'media',
+    collect: (ctx) => collectTagPage(ITHOME_DOUBAO, 'bytedance-doubao', ctx),
   },
+
   {
+    /**
+     * 豆包的补充来源：其他媒体首发的消息，IT之家标签页不一定第一时间收录。
+     * 关键词命中标题或摘要才算，并过滤掉「早报 / 盘点」这类一条带过 N 条的栏目。
+     */
+    vendorId: 'bytedance-doubao',
+    status: 'active',
+    label: '科技媒体',
+    url: MEDIA_FEEDS[0].url,
+    sourceType: 'media',
+    collect: (ctx) =>
+      collectFromMedia(
+        {
+          vendorId: 'bytedance-doubao',
+          keywords: ['豆包', 'Doubao'],
+          // 扣子 Coze 在本看板里是独立厂商，别混进来
+          exclude: /扣子|Coze|豆包爱学/,
+        },
+        ctx,
+      ),
+  },
+
+  {
+    /**
+     * 妙想官网是纯前端 SPA、公众号拿不到文章列表，但东方财富财富号上的官方号
+     * 有公开的作者文章接口，内容与公众号同步。见 caifuhao.ts 的注释。
+     */
     vendorId: 'eastmoney-miaoxiang',
     ...VENDOR_SOURCES['eastmoney-miaoxiang'],
-    sourceType: 'official-blog',
+    sourceType: 'official-post',
+    collect: collectMiaoxiang,
   },
 ];

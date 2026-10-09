@@ -124,7 +124,7 @@ async function main() {
       const key = `${source.vendorId}::${r.url}`;
       if (duplicates.has(key)) continue;
       duplicates.add(key);
-      item.sourceName = source.label;
+      item.sourceName = r.sourceName ?? source.label;
       item.sourceType = source.sourceType;
       if (!byId.has(item.id)) byId.set(item.id, item);
     }

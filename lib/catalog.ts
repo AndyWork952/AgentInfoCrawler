@@ -37,14 +37,6 @@ export const VENDORS: Record<VendorId, Vendor> = {
     tint: 'rgba(55,138,221,0.10)',
     homepage: 'https://deepmind.google/blog',
   },
-  perplexity: {
-    id: 'perplexity',
-    name: 'Perplexity',
-    company: 'Perplexity AI',
-    color: '#7F77DD',
-    tint: 'rgba(127,119,221,0.12)',
-    homepage: 'https://www.perplexity.ai/hub',
-  },
   'tencent-workbuddy': {
     id: 'tencent-workbuddy',
     name: 'WorkBuddy',
@@ -116,7 +108,6 @@ export const TOPICS: Topic[] = [
       'codex',
       'anthropic',
       'google',
-      'perplexity',
       'tencent-workbuddy',
       'bytedance-doubao',
       'bytedance-coze',
@@ -154,6 +145,7 @@ export const SOURCE_TYPE_LABEL: Record<SourceType, string> = {
   'official-blog': '官方博客',
   changelog: '更新日志',
   'release-note': '模型公告',
+  'official-post': '官方发布',
   media: '媒体报道',
 };
 
