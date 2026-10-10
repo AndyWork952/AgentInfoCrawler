@@ -16,6 +16,8 @@ export type VendorId =
   | 'qoderwake'
   | 'eastmoney-miaoxiang'
   | 'xiaomi-mimo'
+  /** 发现型：Product Hunt 上当前在榜的 AI 新产品（榜单快照，非某家厂商） */
+  | 'product-hunt'
   /* AI 漫剧 */
   | 'hongguo'
   | 'douyin-drama'
@@ -36,7 +38,9 @@ export type VendorId =
   | 'claude-code'
   | 'github-copilot'
   | 'vscode'
-  | 'replit';
+  | 'replit'
+  /** 发现型：GitHub Trending 上当下涨得最快的 AI 开源项目（榜单快照） */
+  | 'github-trending';
 
 /** 信源类型 —— 决定卡片上「来源」标签的文案 */
 export type SourceType =

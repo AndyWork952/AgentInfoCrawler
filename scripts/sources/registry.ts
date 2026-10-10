@@ -1,5 +1,5 @@
 /**
- * 信源注册表 —— 11 家厂商的抓取实现都在这。
+ * 信源注册表 —— 全部厂商 / 信源的抓取实现都在这。
  *
  * 元信息（状态 / 名称 / 地址）来自 lib/source-status.ts，页面也会读同一份配置；
  * 这里只负责「怎么抓」。策略：
@@ -27,6 +27,7 @@ import { collectAiDrama } from './dataeye';
 import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHunyuan, collectErnie, collectWorldLabs, collectOpenAiModels, collectAnthropicModels, collectGoogleModels, classifyModelType } from './models';
 import { collectCursor, collectTrae, collectClaudeCode, collectCopilot, collectVscode, collectReplit, collectCodex } from './coding';
 import { collectMetaMuse, collectMetaMuseSpark, collectMetaMuseSparkMedia } from './meta';
+import { collectProductHunt, collectGithubTrending } from './discovery';
 import type { CollectContext, RawItem, SourceDef } from './types';
 
 const SHORT = (s: string, n = 600) => (s.length > n ? `${s.slice(0, n)}…` : s);
@@ -140,12 +141,30 @@ const MEDIA_RULES: MediaRule[] = [
   { vendorId: 'alibaba-qwen', locale: 'zh', matchIn: 'title', keywords: ['通义', '千问', 'Qwen'] },
   { vendorId: 'qoderwake', locale: 'zh', matchIn: 'title', keywords: ['Qoder'] },
   { vendorId: 'xiaomi-mimo', locale: 'zh', matchIn: 'title', keywords: ['MiMo'] },
+
+  /* 36氪热榜是中文媒体里 AI 报道密度最高的源之一，但内容以海外大模型厂商为主
+   * （Claude / Gemini / Codex / Muse）；海外厂商默认只扫英文源，会整片漏掉。
+   * 这里给它们各补一条「只扫 36氪」的规则。feedCache 保证 36氪一轮只请求一次，
+   * 所以这几条规则的边际成本几乎为零，只是多算几次关键词匹配。 */
+  { vendorId: 'openai', locale: 'zh', only: ['36氪'], label: '36氪', matchIn: 'title', keywords: ['ChatGPT'], exclude: /Codex/i },
+  { vendorId: 'codex', locale: 'zh', only: ['36氪'], label: '36氪', matchIn: 'title', keywords: ['Codex'] },
+  { vendorId: 'anthropic', locale: 'zh', only: ['36氪'], label: '36氪', matchIn: 'title', keywords: ['Claude'] },
+  { vendorId: 'google', locale: 'zh', only: ['36氪'], label: '36氪', matchIn: 'title', keywords: ['Gemini', 'DeepMind'] },
+  {
+    vendorId: 'meta-muse',
+    locale: 'zh',
+    only: ['36氪'],
+    label: '36氪',
+    matchIn: 'title',
+    keywords: ['Muse'],
+    exclude: /音乐|博物馆|缪斯|muse\s*score/i,
+  },
 ];
 
 const MEDIA_SOURCES: SourceDef[] = MEDIA_RULES.map((rule) => ({
   vendorId: rule.vendorId,
   status: 'active',
-  label: rule.locale === 'en' ? '海外媒体' : '科技媒体',
+  label: rule.label ?? (rule.locale === 'en' ? '海外媒体' : '科技媒体'),
   url: (rule.locale === 'en' ? MEDIA_FEEDS_EN : MEDIA_FEEDS)[0].url,
   sourceType: 'media',
   collect: (ctx) => collectFromMedia(rule, ctx),
@@ -695,5 +714,29 @@ export const SOURCES: SourceDef[] = [
     sourceType: 'changelog',
     topicId: 'ai-coding',
     collect: collectReplit,
+  },
+
+  /* ═══════════════ 发现型信源（榜单快照，非厂商更新） ═══════════════
+   *
+   * 官方博客 / 更新日志都是「盯着一家厂商看」，看不到「新玩家」。
+   * 这两个来源补的是另一路信号：当下冒出来的新东西。实现见 discovery.ts。
+   * sourceType 记成 ranking（榜单），页面上和 AI 漫剧的热度榜是同一类。
+   */
+
+  {
+    /** Product Hunt 当前在榜的 AI 新产品——答案是「谁又做 Agent / AI 工具了」 */
+    vendorId: 'product-hunt',
+    ...VENDOR_SOURCES['product-hunt'],
+    sourceType: 'ranking',
+    topicId: 'super-agent',
+    collect: collectProductHunt,
+  },
+  {
+    /** GitHub 每日 Trending 里涨得最快的 AI 开源项目——答案是「技术风向吹向哪」 */
+    vendorId: 'github-trending',
+    ...VENDOR_SOURCES['github-trending'],
+    sourceType: 'ranking',
+    topicId: 'ai-coding',
+    collect: collectGithubTrending,
   },
 ];

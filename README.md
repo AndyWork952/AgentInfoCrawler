@@ -3,11 +3,11 @@
 每天定时搜罗过去 24 小时内国内外 AI 产品的更新，按「**主题 → 厂商**」两级 Tab 分层浏览，用于竞品调研。
 
 - **四个主题**：
-  - **超级智能体** —— 各家 Agent 型产品（ChatGPT / Claude / Gemini / Meta Muse / WorkBuddy / 豆包 / 扣子 Coze / 通义千问 / QoderWake / 妙想 Work / MiMo 桌面端…）的功能更新与生态动作
+  - **超级智能体** —— 各家 Agent 型产品（ChatGPT / Claude / Gemini / Meta Muse / WorkBuddy / 豆包 / 扣子 Coze / 通义千问 / QoderWake / 妙想 Work / MiMo 桌面端…）的功能更新与生态动作，外加「新品雷达」（Product Hunt 上当前在榜的 AI 新产品）
   - **AI 漫剧** —— 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向（含红果 / 抖音 / 快手的站内热度）
   - **大模型更新** —— 国内外基础大模型的发版与迭代（含 Meta Muse Spark / World Labs 等），可按「大语言模型 / 多模态 / 世界模型」筛选
-  - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…）
-- **覆盖厂商**：共 30 家（详见「信源覆盖情况」）
+  - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…），外加「开源风向」（GitHub Trending 上涨得最快的 AI 开源项目）
+- **覆盖厂商**：共 32 家（详见「信源覆盖情况」）
 - **部署目标**：Vercel
 
 ## 当前进度
@@ -22,6 +22,8 @@
 | M6 | 部署到 Vercel | ✅ |
 | M7 | 新增「AI 漫剧 / 大模型更新 / AI 编程」三个主题 + 模型类型筛选 + 榜单热度指标 | ✅ |
 | M8 | 新增 Meta Muse（超级智能体）与 Meta Muse Spark（大模型更新）两个厂商 | ✅ |
+| M9 | 补充媒体源（开源中国 / Readhub / TechRadar）+ 两个「发现型」信源（新品雷达 / 开源风向） | ✅ |
+| M10 | 接入 36氪热榜（官方网关 POST 接口）；为海外厂商补「只扫 36氪」规则；修复并发下媒体源被重复请求 | ✅ |
 
 ## 架构：谁负责什么
 
@@ -131,7 +133,7 @@ data/
 | 豆包 | `ithome.com/tag/doubao/` + 科技媒体关键词检索 | 标签页列表（`data-ot` 精确时间）+ 多家媒体 RSS 关键词过滤 | ✅ |
 | 妙想 Work | 东方财富财富号「妙想」官方号 | 调用公开的作者文章接口 `gbapi/AuthorCFHList`，按标题过滤出产品类 | ✅ |
 
-12 家全部接入。每个厂商挂两类信源，页面上的「来源」下拉可以把它们分开看：
+超级智能体下 13 个条目全部接入（末位「新品雷达」是发现型条目，只挂一类榜单源）。普通厂商挂两类信源，页面上的「来源」下拉可以把它们分开看：
 
 - **一手官方**（官方博客 / 更新日志 / 模型公告 / 官方发布）：时效最快，但只反映厂商自己愿意说的。
 - **补充媒体**（IT之家产品标签页 + 科技媒体关键词检索）：二手、时效略滞后，但覆盖面广——
@@ -199,8 +201,13 @@ data/
 | 类型 | 覆盖厂商 | 说明 |
 | --- | --- | --- |
 | IT之家产品标签页 | 豆包、ChatGPT、Anthropic、Meta Muse | `ithome.com/tag/<slug>/`，列表本身就是「该产品的新闻流」，每条都讲这个产品，自带精确到秒的北京时间。只有一页约 20 条，适合日更窗口 |
-| 国内科技媒体聚合 | 豆包、WorkBuddy、扣子 Coze、通义千问、QoderWake、MiMo、腾讯混元、Muse Spark | 9 家媒体 RSS（爱范儿/IT之家/量子位/雷峰网/钛媒体/极客公园/InfoQ/新浪科技/少数派）按产品关键词过滤 |
-| 海外科技媒体聚合 | ChatGPT、Codex、Cursor、Claude、Gemini、Meta Muse | TechCrunch / The Verge / Ars Technica / Wired 的 AI 频道 RSS，补英文一手报道 |
+| 国内科技媒体聚合 | 豆包、WorkBuddy、扣子 Coze、通义千问、QoderWake、MiMo、腾讯混元、Muse Spark | 12 家媒体源（爱范儿/IT之家/量子位/雷峰网/钛媒体/极客公园/InfoQ/新浪科技/少数派/开源中国/Readhub/36氪）按产品关键词过滤 |
+| 海外科技媒体聚合 | ChatGPT、Codex、Cursor、Claude、Gemini、Meta Muse | TechCrunch / The Verge / Ars Technica / Wired 的 AI 频道 RSS + TechRadar 综合源，补英文一手报道 |
+| 36氪热榜（兜海外厂商） | ChatGPT、Codex、Claude、Gemini、Meta Muse | 中文媒体里海外厂商的 AI 报道密度最高，但海外厂商默认只扫英文源、会整片漏掉——用 `only: ['36氪']` 单独给它们接上 |
+
+> Readhub 没有 RSS，走公开 JSON 接口 `api.readhub.cn/news`（见 `media.ts` 的 `kind: 'readhub'`）；它本身是科技资讯聚合器，返回的是综合资讯流、不是独立 AI 频道，仍靠关键词过滤。
+> 36氪的官方 RSS 已全线撤下（`/feed`、`/rss` 等所有路径都返回同一个首页空壳），改走官方网关的 POST 接口 `gateway.36kr.com/api/mis/nav/home/nav/rank/hot` 取「24 小时热榜」（实测无需签名，见 `media.ts` 的 `kind: '36kr'`）。它同样是全站热点、非 AI 垂直，靠关键词过滤。
+> 同一轮抓取里同一个媒体源只会请求一次：缓存的是**进行中的 Promise**——信源在 `crawl.ts` 里是 `Promise.all` 并发跑的，若只缓存结果，8 家厂商会同时各发一次请求，一个挂掉的源就被超时重试 8 遍。失败也一并缓存。
 
 扣子 Coze 和妙想 Work 的媒体报道太少（实测 7 天 0 条），所以它们的补充来源挂了也基本不出数据，属于「有备无患」。
 
@@ -209,6 +216,22 @@ data/
 1. **关键词只用产品名，不用公司名**——「OpenAI」会捞到一堆公司新闻，「ChatGPT」不会；
 2. **只认标题命中**（`matchIn: 'title'`），摘要里顺带提一句的稿件不收；
 3. **过滤栏目稿与拼盘稿**——「早报 / 盘点」类，以及标题里用分号串起 N 件事的（判据：分隔符 ≥ 2 个）。
+
+### 发现型信源（新品雷达 / 开源风向）
+
+前面所有信源都是「盯着一家厂商的官方入口」，看得深，但看不到**新玩家**。这两个来源补的是另一路信号——当下冒出来了什么新东西。实现见 `scripts/sources/discovery.ts`。
+
+| 主题 | 条目名 | 来源 | 说明 |
+| --- | --- | --- | --- |
+| 超级智能体 | 新品雷达 | Product Hunt `producthunt.com/feed` | 取 Atom feed 里当前在榜的 AI 新产品，按「产品名 + 标语」过滤，只留近 30 天发布的新品 |
+| AI 编程 | 开源风向 | `github.com/trending?since=daily` | 抓每日 Trending 榜，按 AI 关键词过滤出涨得最快的开源项目，带「今日 Star」与语言标签 |
+
+设计要点：
+
+- **两者都当「榜单快照」处理**：Product Hunt 的 Atom `<updated>` 是整表的 feed 构建时间（50 条全一样，不能当发布时间），GitHub Trending 干脆没有日期。所以条目的 `publishedAt` 记成**本次抓取的时刻**，语义是「雷达首次收录这条的时间」，页面时间范围里按这个算。这样默认的 24 小时视图里能看到「今天新上榜的东西」，也不用编造发布时间。`sourceType` 记 `ranking`，和 AI 漫剧的热度榜同类。
+- **为什么不给它们开新 Tab**：沿用 AI 漫剧里「行业情报」的做法——把信源本身当成一个 Tab，免得硬塞进某家厂商、又解释不清归属。
+- **GitHub Trending 有降级路径**：`github.com` 主站在部分网络下不稳（本机实测时通时断），抓不到时自动回退到官方 Search API（`api.github.com`，本机稳定可达），取「近一个月创建、star 最多」的仓库再按 AI 关键词过滤，指标从「今日 Star」换成总「Star」。
+- **AI 过滤**用的是稍宽的关键词表（`discovery.ts` 的 `AI_RE`）：`ai / ml / mcp / rag` 带词边界避免误伤，`agent / llm / gpt / claude…` 不限边界以兜住 `litellm`、`agent-skills` 这类拼进名字的写法。
 
 ### 官网抓不到时怎么办
 

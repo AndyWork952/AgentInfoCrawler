@@ -106,6 +106,15 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     url: 'https://mimo.mi.com/docs/zh-CN/updates/feature/desktop',
     caveat: '官方更新日志频率较低；另有科技媒体关键词检索作补充',
   },
+  'product-hunt': {
+    status: 'active',
+    // 卡片上会同时显示厂商名（新品雷达）与公司名（Product Hunt），
+    // 信源标签再用「Product Hunt」就三里重复，这里用「日榜」指代来源
+    label: '日榜',
+    url: 'https://www.producthunt.com/feed',
+    caveat:
+      '发现型信源：取 Product Hunt 当前在榜的 AI 新产品（按产品名与标语过滤），用来发现「新玩家」，不追踪某家厂商的更新；榜单无逐条发布时间，条目时间显示为雷达首次收录时刻',
+  },
 
   /* ─────────────── AI 漫剧 ─────────────── */
 
@@ -228,6 +237,13 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     label: '更新日志',
     url: 'https://docs.replit.com/updates',
     caveat: '官方产品更新日志',
+  },
+  'github-trending': {
+    status: 'active',
+    label: 'GitHub Trending',
+    url: 'https://github.com/trending',
+    caveat:
+      '发现型信源：抓 GitHub 每日 Trending 榜，按 AI 关键词过滤出「当下涨得最快的 AI 开源项目」，带「今日 Star」与语言标签；榜单没有发布时间，条目时间显示为雷达首次收录时刻',
   },
 };
 

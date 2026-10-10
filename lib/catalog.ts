@@ -102,6 +102,20 @@ export const VENDORS: Record<VendorId, Vendor> = {
     homepage: 'https://mimo.mi.com/docs/zh-CN/updates/feature/desktop',
   },
 
+  /**
+   * 发现型条目：不是一家厂商，而是「当前在榜的 AI 新产品」这一路信号。
+   * 沿用 AI 漫剧里「行业情报」的做法——把信源本身当成一个 Tab，
+   * 免得硬塞进某家厂商、又解释不清归属。
+   */
+  'product-hunt': {
+    id: 'product-hunt',
+    name: '新品雷达',
+    company: 'Product Hunt',
+    color: '#DA552F',
+    tint: 'rgba(218,85,47,0.10)',
+    homepage: 'https://www.producthunt.com/',
+  },
+
   /* ─────────────── AI 漫剧 ─────────────── */
 
   hongguo: {
@@ -254,6 +268,15 @@ export const VENDORS: Record<VendorId, Vendor> = {
     tint: 'rgba(242,98,7,0.10)',
     homepage: 'https://docs.replit.com/updates',
   },
+  /** 发现型条目：当下涨得最快的 AI 开源项目（榜单快照，非某家厂商） */
+  'github-trending': {
+    id: 'github-trending',
+    name: '开源风向',
+    company: 'GitHub',
+    color: '#2DA44E',
+    tint: 'rgba(45,164,78,0.10)',
+    homepage: 'https://github.com/trending',
+  },
 };
 
 /**
@@ -277,6 +300,8 @@ export const TOPICS: Topic[] = [
       'qoderwake',
       'eastmoney-miaoxiang',
       'xiaomi-mimo',
+      // 发现型：Product Hunt 当前在榜的 AI 新产品
+      'product-hunt',
     ],
     available: true,
   },
@@ -311,7 +336,7 @@ export const TOPICS: Topic[] = [
     id: 'ai-coding',
     name: 'AI 编程',
     description: 'AI 编程助手与代码 Agent 的产品进展',
-    vendors: ['cursor', 'trae', 'codex', 'claude-code', 'bytedance-coze', 'qoderwake', 'github-copilot', 'vscode', 'replit'],
+    vendors: ['cursor', 'trae', 'codex', 'claude-code', 'bytedance-coze', 'qoderwake', 'github-copilot', 'vscode', 'replit', 'github-trending'],
     available: true,
   },
 ];

@@ -1,6 +1,6 @@
 {
   "date": "2026-10-10",
-  "generatedAt": "2026-10-10T06:30:23.670Z",
+  "generatedAt": "2026-10-10T07:39:33.830Z",
   "source": "live",
   "items": [
     {
@@ -29,6 +29,864 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-10-10T08:32:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "product-hunt-77c5aaf7ce7d",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Claude Dashboards & Motion",
+      "titleZh": "Claude Dashboards & Motion",
+      "summary": "Ask Claude for live dashboards and animated explainers",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/claude-dashboards-motion",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-ed04d455a804",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "AgentDock",
+      "titleZh": "AgentDock",
+      "summary": "Answer Claude Code & Codex from one Inbox, in any terminal",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/agentdock",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-659408cc563c",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Hypervibe",
+      "titleZh": "Hypervibe",
+      "summary": "Run your AI coding agents on one infinite board",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/hypervibe-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-aa626f5ddf95",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "PocketWebTools for Mac",
+      "titleZh": "PocketWebTools for Mac",
+      "summary": "Local AI chat, transcription and video tools in one Mac app",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/pocketwebtools",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-ffb089786b0d",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Microsoft-Decision-1",
+      "titleZh": "Microsoft-Decision-1",
+      "summary": "Microsoft’s decision model for agents and workflows",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/microsoft-decision-1",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-bd96ffba99b3",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Lune",
+      "titleZh": "Lune",
+      "summary": "The search engine built for scientific AI agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/lune-research",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-0ddd62b3c5e7",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "GitGlow",
+      "titleZh": "GitGlow",
+      "summary": "Review your code and your agents' changes before you ship",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/gitglow-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-105b7b81ef23",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Onepin",
+      "titleZh": "Onepin",
+      "summary": "AI voiceover with every name, price and date said right",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/onepin",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-33e0fafe9883",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Museum of Models",
+      "titleZh": "Museum of Models",
+      "summary": "Every answer 371 AI models gave to the same questions",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/museum-of-models",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-479b2dc8afce",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Maildun for Mac",
+      "titleZh": "Maildun for Mac",
+      "summary": "Design on-brand emails by hand, with AI, or over MCP",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/maildun-for-mac",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-448bf4b07d60",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Opposable",
+      "titleZh": "Opposable",
+      "summary": "Computer use for phones to give your AI thumbs",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/opposable",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-b499246ac9b8",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Ambiguous Workspace",
+      "titleZh": "Ambiguous Workspace",
+      "summary": "18 productivity apps built for AI agents and humans",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/ambiguous-workspace",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-16bb061e360b",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "OpenCharm",
+      "titleZh": "OpenCharm",
+      "summary": "Open-source body for the AI agent you already run",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/opencharm",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-c490f6c72320",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Trophy MCP Servers",
+      "titleZh": "Trophy MCP Servers",
+      "summary": "Interact with Trophy from your favourite AI tools",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/trophy-1-0",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-278f930d194c",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Cakie",
+      "titleZh": "Cakie",
+      "summary": "Turn screen recordings into prompts for AI agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/cakie-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en"
+    },
+    {
+      "id": "github-trending-927053312755",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "morluto/rea",
+      "titleZh": "morluto/rea",
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "summaryZh": "",
+      "url": "https://github.com/morluto/rea",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "14.9k"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-76608378b664",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "mattpocock/skills",
+      "titleZh": "mattpocock/skills",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "summaryZh": "",
+      "url": "https://github.com/mattpocock/skills",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "1.7k"
+        }
+      ],
+      "tags": [
+        "Shell"
+      ]
+    },
+    {
+      "id": "github-trending-14f321c49518",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "cathrynlavery/diagram-design",
+      "titleZh": "cathrynlavery/diagram-design",
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, and Pi. 44 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "summaryZh": "",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "1.7k"
+        }
+      ],
+      "tags": [
+        "HTML"
+      ]
+    },
+    {
+      "id": "github-trending-f7cfdfd7bcc3",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "alibaba/open-code-review",
+      "titleZh": "alibaba/open-code-review",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "summaryZh": "",
+      "url": "https://github.com/alibaba/open-code-review",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "326"
+        }
+      ],
+      "tags": [
+        "Go"
+      ]
+    },
+    {
+      "id": "github-trending-618e8fb74c6c",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "anthropics/knowledge-work-plugins",
+      "titleZh": "anthropics/knowledge-work-plugins",
+      "summary": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "summaryZh": "",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "709"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-e2820020cd6d",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "BerriAI/litellm",
+      "titleZh": "BerriAI/litellm",
+      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "summaryZh": "",
+      "url": "https://github.com/BerriAI/litellm",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "95"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-2e74d0228d63",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "addyosmani/agent-skills",
+      "titleZh": "addyosmani/agent-skills",
+      "summary": "Production-grade engineering skills for AI coding agents.",
+      "summaryZh": "",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "436"
+        }
+      ],
+      "tags": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "github-trending-fe4700f2d2f1",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "Robbyant/lingbot-map",
+      "titleZh": "Robbyant/lingbot-map",
+      "summary": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
+      "summaryZh": "",
+      "url": "https://github.com/Robbyant/lingbot-map",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "110"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-825307b57194",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "twostraws/SwiftUI-Agent-Skill",
+      "titleZh": "twostraws/SwiftUI-Agent-Skill",
+      "summary": "SwiftUI agent skill for Claude Code, Codex, and other AI tools.",
+      "summaryZh": "",
+      "url": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:39:33.830Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "id": "github-trending-1aaf19b7744c",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "browser-use/jev-ultrafast",
+      "titleZh": "browser-use/jev-ultrafast",
+      "summary": "Fastest and cheapest web agent",
+      "summaryZh": "",
+      "url": "https://github.com/browser-use/jev-ultrafast",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "22.5k"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-bca476fd3463",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "Niko1221/Strata",
+      "titleZh": "Niko1221/Strata",
+      "summary": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
+      "summaryZh": "",
+      "url": "https://github.com/Niko1221/Strata",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "19.9k"
+        }
+      ],
+      "tags": [
+        "C++"
+      ]
+    },
+    {
+      "id": "github-trending-f02fc4590b9c",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "openai/math",
+      "titleZh": "openai/math",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://github.com/openai/math",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "13.3k"
+        }
+      ],
+      "tags": [
+        "Lean"
+      ]
+    },
+    {
+      "id": "github-trending-7f309519de9e",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "jaredpalmer/kev",
+      "titleZh": "jaredpalmer/kev",
+      "summary": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own",
+      "summaryZh": "",
+      "url": "https://github.com/jaredpalmer/kev",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "8.9k"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-0365ec89c7e5",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "yetone/magpie",
+      "titleZh": "yetone/magpie",
+      "summary": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
+      "summaryZh": "",
+      "url": "https://github.com/yetone/magpie",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "7.9k"
+        }
+      ],
+      "tags": [
+        "Go"
+      ]
+    },
+    {
+      "id": "github-trending-11c0e859fa41",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "zai-org/ZCode",
+      "titleZh": "zai-org/ZCode",
+      "summary": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
+      "summaryZh": "",
+      "url": "https://github.com/zai-org/ZCode",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "7.6k"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-5d1053d9f00a",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "tamaratran/fast-jev-compaction",
+      "titleZh": "tamaratran/fast-jev-compaction",
+      "summary": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.",
+      "summaryZh": "",
+      "url": "https://github.com/tamaratran/fast-jev-compaction",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "7.6k"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-f2155f2e5494",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "titleZh": "Ebony-Vinyl/dsh-our-free-model",
+      "summary": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "summaryZh": "",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "6.1k"
+        }
+      ],
+      "tags": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "github-trending-b05ceac2f48e",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "rehan-remade/universal-modder",
+      "titleZh": "rehan-remade/universal-modder",
+      "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
+      "summaryZh": "",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "6.1k"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-f7d98143955b",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "CopilotKit/OpenDots",
+      "titleZh": "CopilotKit/OpenDots",
+      "summary": "Your always-on AI coworkers that move between text, calls, and Slack.",
+      "summaryZh": "",
+      "url": "https://github.com/CopilotKit/OpenDots",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "4.7k"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-e45fed453524",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "Louis-CFM/coucou",
+      "titleZh": "Louis-CFM/coucou",
+      "summary": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen.",
+      "summaryZh": "",
+      "url": "https://github.com/Louis-CFM/coucou",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "4.6k"
+        }
+      ],
+      "tags": [
+        "Swift"
+      ]
+    },
+    {
+      "id": "github-trending-f3142337b483",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "CopilotKit/openmuse",
+      "titleZh": "CopilotKit/openmuse",
+      "summary": "A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.",
+      "summaryZh": "",
+      "url": "https://github.com/CopilotKit/openmuse",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:38:03.822Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "Star",
+          "value": "4.5k"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "product-hunt-aa2546f544e0",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Microsoft Surface Laptop Ultra",
+      "titleZh": "Microsoft Surface Laptop Ultra",
+      "summary": "Run 120B AI models locally on Microsoft's new Surface",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/microsoft-surface-laptop-ultra",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:14:46.760Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-7d6d976ae3f6",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "AgentSDR",
+      "titleZh": "AgentSDR",
+      "summary": "Open-source AI SDR",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/agentsdr",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:14:46.760Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-1464a8b2a89d",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Sorted",
+      "titleZh": "Sorted",
+      "summary": "Your private AI file organizer for Mac",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/sorted-6",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:07:10.441Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-ee3d7a8d05de",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Odyssey 3",
+      "titleZh": "Odyssey 3",
+      "summary": "A world model that simulates physics in real time",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/odyssey-3",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:07:10.441Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-0d6a7d115acb",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Pine Computer",
+      "titleZh": "Pine Computer",
+      "summary": "A cloud computer built for AI to get jobs done",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/pine-computer",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:07:10.441Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-51955a69b5a3",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Gemini Agent for Google Cloud",
+      "titleZh": "Gemini Agent for Google Cloud",
+      "summary": "The work agent that runs on both Gemini and Claude",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/google",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:07:10.441Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-582857f0f019",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "OpenPilot",
+      "titleZh": "OpenPilot",
+      "summary": "Open-source desktop AI agent for any model you choose",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/openpilot",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:07:10.441Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-61f5e9e3327d",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Playground by Google Labs",
+      "titleZh": "Playground by Google Labs",
+      "summary": "Create, play, and share your own games with Google AI",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/google-labs",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:07:10.441Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-f216602d2357",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "OpenVids",
+      "titleZh": "OpenVids",
+      "summary": "Open-source video editor you run by chatting with AI agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/openvids",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:07:10.441Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-2d31a1f3b49a",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Melete",
+      "titleZh": "Melete",
+      "summary": "An Always On Personal Agent With a Team Workspace",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/melete",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:07:10.441Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-103c697c8e20",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Refs",
+      "titleZh": "Refs",
+      "summary": "Give Claude better references for your videos",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/refs",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-10T07:07:10.441Z",
+      "lang": "en"
+    },
+    {
+      "id": "alibaba-qwen-1b60e69a4a25",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "微软发布基于 Qwen 后训练的决策模型 “Microsoft-Decision-1”",
+      "titleZh": "微软发布基于 Qwen 后训练的决策模型 “Microsoft-Decision-1”",
+      "summary": "就在 TypeSafe AI 凭决策模型 JEV 拿到 75 亿美元估值的同一天前后，微软也下场了：发布 Microsoft-Decision-1，一款专门的『决策评分』模型，在 Microsoft Foundry 里可用，OpenRouter 即将上线。它的定位和 JEV 高度重合——不给文本，给结构化输出：给定一组答案选项时，模型输出每个选项的校准概率，可直接被软件消费...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/502942/microsoft-decision-1-model-foundry",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T06:51:45.000Z",
       "lang": "zh"
     },
     {
@@ -94,6 +952,20 @@
       ]
     },
     {
+      "id": "google-9683cff3e34e",
+      "topicId": "super-agent",
+      "vendorId": "google",
+      "title": "刚刚，谷歌下一代杀器Gemini 4 Carbon曝光，RSI大招逼近Opus 5.5",
+      "titleZh": "刚刚，谷歌下一代杀器Gemini 4 Carbon曝光，RSI大招逼近Opus 5.5",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4019517022424963",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T04:18:36.952Z",
+      "lang": "zh"
+    },
+    {
       "id": "alibaba-qwen-42b1c6b0f671",
       "topicId": "super-agent",
       "vendorId": "alibaba-qwen",
@@ -122,6 +994,48 @@
       "lang": "zh"
     },
     {
+      "id": "meta-muse-9486596f6064",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Muse新对手，上线六周，估值20亿",
+      "titleZh": "Muse新对手，上线六周，估值20亿",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4019276439359360",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T00:47:47.997Z",
+      "lang": "zh"
+    },
+    {
+      "id": "codex-dc0d2a21c41a",
+      "topicId": "super-agent",
+      "vendorId": "codex",
+      "title": "突发：OpenAI dots全面登陆手机，开口指挥Codex干活了",
+      "titleZh": "突发：OpenAI dots全面登陆手机，开口指挥Codex干活了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4019234701480070",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-09T23:21:43.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-ef73f673c1d6",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Claude「补天」，拼出了人类从没拍到的三分之一天空",
+      "titleZh": "Claude「补天」，拼出了人类从没拍到的三分之一天空",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4019212249567110",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-09T23:16:06.721Z",
+      "lang": "zh"
+    },
+    {
       "id": "alibaba-qwen-28cf819ff81b",
       "topicId": "super-agent",
       "vendorId": "alibaba-qwen",
@@ -134,6 +1048,20 @@
       "sourceType": "media",
       "publishedAt": "2026-10-09T23:12:53.000Z",
       "lang": "zh"
+    },
+    {
+      "id": "anthropic-5fa06dac6514",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Anthropic bans ‘needless abusive or cruel behavior’ towards Claude",
+      "titleZh": "Anthropic bans ‘needless abusive or cruel behavior’ towards Claude",
+      "summary": "Anthropic says Claude users must not be \"abusive or cruel\" towards its Claude AI models.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-bans-needless-abusive-or-cruel-behavior-towards-claude-and-its-sparked-a-huge-debate-about-anthropomorphizing-ai",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-09T17:22:57.000Z",
+      "lang": "en"
     },
     {
       "id": "anthropic-b71c3c3d27e6",
@@ -175,6 +1103,90 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-10-09T14:08:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-4678770b7944",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "对标Photoshop，开发者用Claude Opus 5.5连造7款开源软件，只因受够了Adobe订阅制，甚至放话：软件已终结",
+      "titleZh": "对标Photoshop，开发者用Claude Opus 5.5连造7款开源软件，只因受够了Adobe订阅制，甚至放话：软件已终结",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4018489962565769",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-09T13:17:16.334Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-3b9bb9ae33df",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "太震撼了，Claude画出首张紫外全天图，1.19亿颗星逐颗叠上",
+      "titleZh": "太震撼了，Claude画出首张紫外全天图，1.19亿颗星逐颗叠上",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4018549788168066",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-09T11:44:49.578Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-0d20e2b8c18a",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Claude Haiku 5.5 杀入低价战场，国产模型性价比还稳吗？",
+      "titleZh": "Claude Haiku 5.5 杀入低价战场，国产模型性价比还稳吗？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4018365926281350",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-09T11:39:51.173Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-949431e62827",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "硅谷大模型不装了：Claude卷价格，GPT学豆包",
+      "titleZh": "硅谷大模型不装了：Claude卷价格，GPT学豆包",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4018465237995655",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-09T10:58:53.756Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-949431e62827",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "硅谷大模型不装了：Claude卷价格，GPT学豆包",
+      "titleZh": "硅谷大模型不装了：Claude卷价格，GPT学豆包",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4018465237995655",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-09T10:58:53.756Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-cd58fc3e3b8c",
+      "topicId": "super-agent",
+      "vendorId": "openai",
+      "title": "ChatGPT 量产了真实，也复兴了「伪纪录片」",
+      "titleZh": "ChatGPT 量产了真实，也复兴了「伪纪录片」",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4018163388764296",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-09T10:08:49.110Z",
       "lang": "zh"
     },
     {

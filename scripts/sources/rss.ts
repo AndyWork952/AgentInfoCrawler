@@ -64,8 +64,17 @@ export function stripHtml(html: string): string {
     .trim();
 }
 
+export interface ParseFeedOptions {
+  /**
+   * Atom 条目同时有 <updated> 与 <published> 时，默认取 updated（多数站两者接近）。
+   * 但像 Product Hunt 这类，<updated> 会随产品页改动被反复刷新——
+   * 拿它当发布时间会让旧产品反复「重回窗口」，这时要改用 <published>。
+   */
+  preferPublished?: boolean;
+}
+
 /** 解析 RSS 2.0 或 Atom，返回条目数组；无法识别时返回空数组 */
-export function parseFeed(xml: string): FeedEntry[] {
+export function parseFeed(xml: string, opts: ParseFeedOptions = {}): FeedEntry[] {
   let doc: Record<string, unknown>;
   try {
     doc = parser.parse(xml) as Record<string, unknown>;
@@ -83,7 +92,9 @@ export function parseFeed(xml: string): FeedEntry[] {
       return {
         title: pickText(e.title),
         link: (alt?.['@_href'] as string) ?? pickText(e.link),
-        pubDate: pickText(e.updated) || pickText(e.published),
+        pubDate: opts.preferPublished
+          ? pickText(e.published) || pickText(e.updated)
+          : pickText(e.updated) || pickText(e.published),
         description: stripHtml(pickText(e.summary) || pickText(e.content)),
         categories: pickCategories(e.category),
       };

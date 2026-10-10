@@ -3,7 +3,8 @@
  *
  * 用法：先 npm start 把生产包跑在 3000 端口，然后 npm run e2e。
  * 会依次验证：来源筛选（全部 → 官方 → 媒体 → 具体来源 → 清除 → 切空内容厂商后回落）、
- * 大模型更新的模型类型筛选、AI 漫剧的热度指标、Meta Muse / Muse Spark 的接入。
+ * 大模型更新的模型类型筛选、AI 漫剧的热度指标、Meta Muse / Muse Spark 的接入、
+ * 以及「新品雷达 / 开源风向」两个发现型条目的接入。
  * 断言只依赖交互逻辑、不依赖当天抓到多少条——所以先把时间范围放宽到「全部时间」。
  * 全绿打印「全部通过 ✅」。
  */
@@ -242,6 +243,32 @@ async function main() {
     const sparkTab = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('Muse Spark'))`);
     console.log(`\n⑨ Meta 厂商 Tab：超级智能体 Muse=${museTab} · 大模型更新 Muse Spark=${sparkTab}`);
     results.push(['Meta Muse / Muse Spark 已接入对应主题', museTab === true && sparkTab === true]);
+
+    // ⑩ 新增两个「发现型」条目已接入对应主题（二级 Tab 出现）；有数据时校验指标
+    await clickTopic('超级智能体');
+    await pickWindow('全部');
+    await settle(); await sleep(400);
+    const phTab = await evalJs(
+      `[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('新品雷达'))`,
+    );
+    await clickTopic('AI 编程');
+    await pickWindow('全部');
+    await settle(); await sleep(400);
+    const ghTab = await evalJs(
+      `[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('开源风向'))`,
+    );
+    console.log(`\n⑩ 发现型条目 Tab：超级智能体 新品雷达=${phTab} · AI 编程 开源风向=${ghTab}`);
+    results.push(['新品雷达 / 开源风向 已接入对应主题', phTab === true && ghTab === true]);
+
+    // 切到「开源风向」：有数据时确认每张卡都带指标（数据为空时跳过，不依赖当天抓取结果）
+    await evalJs(`(() => { const b=[...document.querySelectorAll('.tab.tab-vendor')].find(x=>x.textContent.includes('开源风向')); b && b.click(); return 'ok'; })()`);
+    await settle(); await sleep(500);
+    const ghView = await evalJs(`(() => ({
+      cards: document.querySelectorAll('a.card').length,
+      withMetrics: [...document.querySelectorAll('a.card')].filter(c => c.querySelector('.card-metrics .metric')).length,
+    }))()`);
+    console.log(`   开源风向：${ghView.cards} 张卡片 · 带指标 ${ghView.withMetrics}`);
+    results.push(['开源风向卡片带 Star 指标', ghView.cards === 0 || ghView.withMetrics === ghView.cards]);
 
     // 截一张最终整页图
     writeFileSync('/tmp/board-final.png',

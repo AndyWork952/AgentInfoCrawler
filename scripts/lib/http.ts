@@ -11,7 +11,17 @@ export interface FetchOptions {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-export async function fetchText(url: string, opts: FetchOptions = {}): Promise<string> {
+/** 请求方法维度的扩展（默认 GET），GET 之外的调用方传这里 */
+interface RequestExtras {
+  method?: string;
+  body?: string;
+}
+
+/**
+ * 所有文本请求的公共实现：UA、超时、重试都收敛在这里。
+ * fetchText（GET）与 postJson（POST）都走它，避免两套重试逻辑各写一遍。
+ */
+async function requestText(url: string, opts: FetchOptions, extra: RequestExtras = {}): Promise<string> {
   const { timeoutMs = 25_000, retries = 2, headers = {} } = opts;
   let lastErr: unknown;
 
@@ -22,6 +32,8 @@ export async function fetchText(url: string, opts: FetchOptions = {}): Promise<s
       const res = await fetch(url, {
         signal: controller.signal,
         redirect: 'follow',
+        method: extra.method ?? 'GET',
+        body: extra.body,
         headers: {
           'user-agent': DEFAULT_UA,
           accept: 'text/html,application/xhtml+xml,application/xml,application/rss+xml;q=0.9,*/*;q=0.8',
@@ -41,6 +53,10 @@ export async function fetchText(url: string, opts: FetchOptions = {}): Promise<s
 
   const msg = lastErr instanceof Error ? lastErr.message : String(lastErr);
   throw new Error(`抓取失败 ${url} — ${msg}`);
+}
+
+export function fetchText(url: string, opts: FetchOptions = {}): Promise<string> {
+  return requestText(url, opts);
 }
 
 /**
@@ -70,4 +86,40 @@ export async function fetchJson<T>(url: string, opts: FetchOptions = {}): Promis
 
   const msg = lastErr instanceof Error ? lastErr.message : String(lastErr);
   throw new Error(`取 JSON 失败（已重试 ${retries} 次）：${url} — ${msg}`);
+}
+
+/**
+ * POST 一个 JSON 请求体并解析 JSON 响应。
+ *
+ * 有些站点没有 GET 接口，只开放 POST 网关（如 36氪的 gateway.36kr.com）。
+ * 重试策略与 fetchJson 完全一致：状态码错误、以及「200 但返回的不是 JSON」都会重试。
+ */
+export async function postJson<T>(url: string, body: unknown, opts: FetchOptions = {}): Promise<T> {
+  const retries = opts.retries ?? 2;
+  let lastErr: unknown;
+
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      const text = await requestText(
+        url,
+        {
+          ...opts,
+          retries: 0,
+          headers: {
+            accept: 'application/json, text/plain, */*',
+            'content-type': 'application/json',
+            ...opts.headers,
+          },
+        },
+        { method: 'POST', body: JSON.stringify(body) },
+      );
+      return JSON.parse(text) as T;
+    } catch (err) {
+      lastErr = err;
+      if (attempt < retries) await sleep(700 * (attempt + 1));
+    }
+  }
+
+  const msg = lastErr instanceof Error ? lastErr.message : String(lastErr);
+  throw new Error(`POST JSON 失败（已重试 ${retries} 次）：${url} — ${msg}`);
 }
