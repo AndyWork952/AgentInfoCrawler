@@ -55,6 +55,13 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     url: 'https://blog.google/technology/ai/rss/',
     caveat: '合并 Google AI 博客与 DeepMind 博客两个 feed；另有海外媒体作补充',
   },
+  'meta-muse': {
+    status: 'active',
+    label: 'Meta Newsroom',
+    url: 'https://about.fb.com/news/category/product-news/feed/',
+    caveat:
+      'Muse 是 Meta 的个人 AI 智能体 App；官方 AI 博客在 ai.meta.com，该域名在部分网络下不可达，改用 Meta Newsroom 的官方 RSS 按标题识别 Muse 公告；另有 IT之家「Muse」标签页作补充',
+  },
   'tencent-workbuddy': {
     status: 'active',
     label: '更新日志',
@@ -168,6 +175,13 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     label: '官方博客',
     url: 'https://ernie.baidu.com/blog/',
     caveat: '文心大模型官方博客（Hugo 站，取 /blog/index.xml 标准 RSS），更新频率较低',
+  },
+  'meta-muse-spark': {
+    status: 'active',
+    label: 'Meta Newsroom',
+    url: 'https://about.fb.com/news/category/product-news/feed/',
+    caveat:
+      'Muse Spark 是 Meta 超级智能实验室的旗舰模型（Muse App 的底层模型）；官方发布同步在 Meta Newsroom，按「Muse Spark」关键词识别，模型类型固定归「多模态」；另有科技媒体关键词检索作补充',
   },
   worldlabs: {
     status: 'active',

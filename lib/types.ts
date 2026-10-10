@@ -8,6 +8,7 @@ export type VendorId =
   | 'codex'
   | 'anthropic'
   | 'google'
+  | 'meta-muse'
   | 'tencent-workbuddy'
   | 'bytedance-doubao'
   | 'bytedance-coze'
@@ -27,6 +28,7 @@ export type VendorId =
   | 'minimax'
   | 'tencent-hunyuan'
   | 'baidu-ernie'
+  | 'meta-muse-spark'
   | 'worldlabs'
   /* AI 编程 */
   | 'cursor'

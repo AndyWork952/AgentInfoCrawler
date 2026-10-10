@@ -26,6 +26,7 @@ import { collectMiaoxiang } from './caifuhao';
 import { collectAiDrama } from './dataeye';
 import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHunyuan, collectErnie, collectWorldLabs, collectOpenAiModels, collectAnthropicModels, collectGoogleModels, classifyModelType } from './models';
 import { collectCursor, collectTrae, collectClaudeCode, collectCopilot, collectVscode, collectReplit, collectCodex } from './coding';
+import { collectMetaMuse, collectMetaMuseSpark, collectMetaMuseSparkMedia } from './meta';
 import type { CollectContext, RawItem, SourceDef } from './types';
 
 const SHORT = (s: string, n = 600) => (s.length > n ? `${s.slice(0, n)}…` : s);
@@ -124,6 +125,14 @@ const MEDIA_RULES: MediaRule[] = [
   { vendorId: 'codex', locale: 'en', matchIn: 'title', keywords: ['Codex'] },
   { vendorId: 'cursor', locale: 'en', matchIn: 'title', keywords: ['Cursor'] },
   { vendorId: 'anthropic', locale: 'en', matchIn: 'title', keywords: ['Claude'] },
+  // Meta Muse 是海外产品，媒体侧走英文源；`Muse` 本身是常用词，排掉音乐 / 博物馆语境
+  {
+    vendorId: 'meta-muse',
+    locale: 'en',
+    matchIn: 'title',
+    keywords: ['Muse'],
+    exclude: /museum|muse\s*score|\bmuse\b\s*(?:band|album|tour|concert|festival)/i,
+  },
   { vendorId: 'google', locale: 'en', matchIn: 'title', keywords: ['Gemini', 'DeepMind'] },
   { vendorId: 'tencent-workbuddy', locale: 'zh', matchIn: 'title', keywords: ['WorkBuddy'] },
   { vendorId: 'bytedance-doubao', locale: 'zh', matchIn: 'title', keywords: ['豆包', 'Doubao'], exclude: /扣子|Coze|豆包爱学/ },
@@ -262,6 +271,19 @@ export const SOURCES: SourceDef[] = [
 
       return out;
     },
+  },
+
+  {
+    /**
+     * Meta 的 Muse（个人 AI 智能体 App）。
+     * 官方 AI 博客 ai.meta.com 在部分网络下不可达，改读 Meta Newsroom 的官方 RSS，
+     * 按标题/摘要里的 `Muse` 识别；媒体侧另有 IT之家「Muse」标签页与英文媒体关键词聚合。
+     */
+    vendorId: 'meta-muse',
+    ...VENDOR_SOURCES['meta-muse'],
+    sourceType: 'official-post',
+    topicId: 'super-agent',
+    collect: collectMetaMuse,
   },
 
   /* ─────────────── 国内 · 网页定点 ─────────────── */
@@ -609,6 +631,25 @@ export const SOURCES: SourceDef[] = [
     sourceType: 'release-note',
     topicId: 'llm-update',
     collect: collectGoogleModels,
+  },
+
+  {
+    /** 大模型更新视角下的 Meta：只看 Muse Spark 这个模型本身的发布 */
+    vendorId: 'meta-muse-spark',
+    ...VENDOR_SOURCES['meta-muse-spark'],
+    sourceType: 'release-note',
+    topicId: 'llm-update',
+    collect: collectMetaMuseSpark,
+  },
+  {
+    /** Muse Spark 的媒体补充：中英科技媒体关键词「Muse Spark」，带模型类型标签 */
+    vendorId: 'meta-muse-spark',
+    status: 'active',
+    label: '科技媒体',
+    url: MEDIA_FEEDS[0].url,
+    sourceType: 'media',
+    topicId: 'llm-update',
+    collect: collectMetaMuseSparkMedia,
   },
 
   /* ═══════════════ AI 编程 ═══════════════ */

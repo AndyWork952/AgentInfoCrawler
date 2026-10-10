@@ -3,11 +3,11 @@
 每天定时搜罗过去 24 小时内国内外 AI 产品的更新，按「**主题 → 厂商**」两级 Tab 分层浏览，用于竞品调研。
 
 - **四个主题**：
-  - **超级智能体** —— 各家 Agent 型产品（ChatGPT / Claude / Gemini / WorkBuddy / 豆包 / 扣子 Coze / 通义千问 / QoderWake / 妙想 Work / MiMo 桌面端…）的功能更新与生态动作
+  - **超级智能体** —— 各家 Agent 型产品（ChatGPT / Claude / Gemini / Meta Muse / WorkBuddy / 豆包 / 扣子 Coze / 通义千问 / QoderWake / 妙想 Work / MiMo 桌面端…）的功能更新与生态动作
   - **AI 漫剧** —— 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向（含红果 / 抖音 / 快手的站内热度）
-  - **大模型更新** —— 国内外基础大模型的发版与迭代，可按「大语言模型 / 多模态 / 世界模型」筛选
+  - **大模型更新** —— 国内外基础大模型的发版与迭代（含 Meta Muse Spark / World Labs 等），可按「大语言模型 / 多模态 / 世界模型」筛选
   - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…）
-- **覆盖厂商**：共 28 家（详见「信源覆盖情况」）
+- **覆盖厂商**：共 30 家（详见「信源覆盖情况」）
 - **部署目标**：Vercel
 
 ## 当前进度
@@ -21,6 +21,7 @@
 | M5 | 自动化：GitHub Actions 每日定时抓取并提交 JSON | ✅ |
 | M6 | 部署到 Vercel | ✅ |
 | M7 | 新增「AI 漫剧 / 大模型更新 / AI 编程」三个主题 + 模型类型筛选 + 榜单热度指标 | ✅ |
+| M8 | 新增 Meta Muse（超级智能体）与 Meta Muse Spark（大模型更新）两个厂商 | ✅ |
 
 ## 架构：谁负责什么
 
@@ -102,10 +103,11 @@ scripts/
   sources/registry.ts 全部信源注册表（一手官方 + 补充媒体）
   sources/rss.ts      RSS / Atom 解析
   sources/media.ts    科技媒体关键词聚合（国内 9 家 + 海外 4 家）
-  sources/ithome-tag.ts  IT之家产品标签页（豆包 / ChatGPT / Anthropic）
+  sources/ithome-tag.ts  IT之家产品标签页（豆包 / ChatGPT / Anthropic / Meta Muse）
   sources/caifuhao.ts 东方财富财富号「妙想」官方号接口
   sources/dataeye.ts  AI 漫剧：DataEye 短剧观察（澎湃号）榜单与行业观察
   sources/models.ts   大模型更新：DeepSeek / Kimi / 智谱 / MiniMax / 混元 / 文心 / World Labs / 海外三家
+  sources/meta.ts     Meta Muse / Muse Spark（Newsroom RSS + 站点地图回填）
   sources/coding.ts   AI 编程：Cursor / Trae / Claude Code / Copilot / VS Code / Replit / Codex
 data/
   snapshots/
@@ -120,6 +122,7 @@ data/
 | Codex | 同 OpenAI feed | RSS，按标题关键词分流 | ✅ |
 | Claude | `anthropic.com/news` | 卡片列表（无官方 RSS） | ✅ |
 | Gemini | Google AI 博客 + DeepMind 博客 | 两个 RSS 合并 | ✅ |
+| Meta Muse | `about.fb.com/news/*/feed/` + `ithome.com/tag/muse/` | Meta Newsroom 官方 RSS 按 `Muse` 关键词识别；媒体侧另有 IT之家「Muse」标签页与英文媒体关键词聚合 | ✅ |
 | WorkBuddy | `workbuddy.cn/docs/workbuddy/Changelog` | 标题即日期，切段 | ✅ |
 | 扣子 Coze | `docs.coze.cn/recent-updates` | 月份(h2) + 条目(h3) 切段 | ✅ |
 | 通义千问 | `help.aliyun.com/.../newly-released-models` | 表格逐行 | ✅ |
@@ -128,7 +131,7 @@ data/
 | 豆包 | `ithome.com/tag/doubao/` + 科技媒体关键词检索 | 标签页列表（`data-ot` 精确时间）+ 多家媒体 RSS 关键词过滤 | ✅ |
 | 妙想 Work | 东方财富财富号「妙想」官方号 | 调用公开的作者文章接口 `gbapi/AuthorCFHList`，按标题过滤出产品类 | ✅ |
 
-11 家全部接入。每个厂商挂两类信源，页面上的「来源」下拉可以把它们分开看：
+12 家全部接入。每个厂商挂两类信源，页面上的「来源」下拉可以把它们分开看：
 
 - **一手官方**（官方博客 / 更新日志 / 模型公告 / 官方发布）：时效最快，但只反映厂商自己愿意说的。
 - **补充媒体**（IT之家产品标签页 + 科技媒体关键词检索）：二手、时效略滞后，但覆盖面广——
@@ -155,6 +158,7 @@ data/
 | 腾讯混元 | 科技媒体关键词聚合 | 官方产品动态文档与 IT之家「混元」标签页均已失效，改按产品名「混元 / Hunyuan」检索科技媒体 |
 | 文心 ERNIE | `ernie.baidu.com/blog/index.xml` | Hugo 标准 RSS |
 | World Labs | `worldlabs.ai/blog` | 列表 + 详情页取日期（多数文章不公开日期，条目偏少） |
+| Muse Spark | `about.fb.com/news/*/feed/` + `about.fb.com/sitemap.xml` | Newsroom 官方 RSS 按「Muse Spark」识别；RSS 只留最近 10 条，故另用站点地图按 URL slug 回填历史文章，发布时间取详情页 `article:published_time` |
 | ChatGPT / Claude / Gemini | 同「超级智能体」的官方 feed | 换挂到「模型公告」下，只留模型发版 |
 
 > 每条会按标题 / 摘要关键词打一个「模型类型」标签（世界模型 > 多模态 > 大语言模型），页面据此做二级筛选。分类只做启发式，宁可少标不乱标。
@@ -181,6 +185,7 @@ data/
 | Codex | 同 OpenAI feed | RSS，按标题关键词分流 |
 | Claude | `anthropic.com/news` | 卡片列表（无官方 RSS） |
 | Gemini | Google AI 博客 + DeepMind 博客 | 两个 RSS 合并 |
+| Meta Muse | Meta Newsroom 分类 feed | RSS，按标题/摘要里的 `Muse` 识别 |
 | WorkBuddy | `workbuddy.cn/docs/workbuddy/Changelog` | 标题即日期，切段 |
 | 扣子 Coze | `docs.coze.cn/recent-updates` | 月份(h2) + 条目(h3) 切段 |
 | 通义千问 | `help.aliyun.com/.../newly-released-models` | 表格逐行 |
@@ -193,9 +198,9 @@ data/
 
 | 类型 | 覆盖厂商 | 说明 |
 | --- | --- | --- |
-| IT之家产品标签页 | 豆包、ChatGPT、Anthropic | `ithome.com/tag/<slug>/`，列表本身就是「该产品的新闻流」，每条都讲这个产品，自带精确到秒的北京时间。只有一页约 20 条，适合日更窗口 |
-| 国内科技媒体聚合 | 豆包、WorkBuddy、扣子 Coze、通义千问、QoderWake、MiMo、腾讯混元 | 9 家媒体 RSS（爱范儿/IT之家/量子位/雷峰网/钛媒体/极客公园/InfoQ/新浪科技/少数派）按产品关键词过滤 |
-| 海外科技媒体聚合 | ChatGPT、Codex、Cursor、Claude、Gemini | TechCrunch / The Verge / Ars Technica / Wired 的 AI 频道 RSS，补英文一手报道 |
+| IT之家产品标签页 | 豆包、ChatGPT、Anthropic、Meta Muse | `ithome.com/tag/<slug>/`，列表本身就是「该产品的新闻流」，每条都讲这个产品，自带精确到秒的北京时间。只有一页约 20 条，适合日更窗口 |
+| 国内科技媒体聚合 | 豆包、WorkBuddy、扣子 Coze、通义千问、QoderWake、MiMo、腾讯混元、Muse Spark | 9 家媒体 RSS（爱范儿/IT之家/量子位/雷峰网/钛媒体/极客公园/InfoQ/新浪科技/少数派）按产品关键词过滤 |
+| 海外科技媒体聚合 | ChatGPT、Codex、Cursor、Claude、Gemini、Meta Muse | TechCrunch / The Verge / Ars Technica / Wired 的 AI 频道 RSS，补英文一手报道 |
 
 扣子 Coze 和妙想 Work 的媒体报道太少（实测 7 天 0 条），所以它们的补充来源挂了也基本不出数据，属于「有备无患」。
 
@@ -235,10 +240,11 @@ data/
 - **日期字段一定要按北京时间手动解析**。CI 跑在 UTC 机器上，`Date.parse('2026-10-09 07:05:58')` 会按 UTC 解释，整体偏移 8 小时，窗口过滤就错了。凡是 `YYYY-MM-DD HH:mm:ss` 这种非标准格式，都走 `parseBeijingTime` 手动拼 `+08:00`。
 - **媒体源要滤掉「早报 / 早知道 / 盘点」这类栏目**。一条带过 N 条资讯，命中关键词也只是顺带提一句，收进来就是噪音。
 - **RSS 只能回溯到 feed 当前窗口内**（通常几天）。别指望用 `--hours=720` 把媒体源回填到一个月前——想补历史只能靠带归档列表的源（如 IT之家标签页、财富号接口）。
-- **IT之家 2026-10 做了一次标签重组，且 slug 会被换名**。逐 slug 复核（2026-10）后：① 产品词标签 `doubao / chatgpt / anthropic / claude / copilot / tongyi / glm / zhipu / wenxin` 可用；② 但通义是 **`tongyi` 不是 `qwen`**、文心是 **`wenxin` 不是 `ernie`**（旧 slug 已 404）；③ `cursor / qwen / hunyuan / 混元 / deepseek / kimi / minimax / ernie / trae / vscode / replit / worldlabs / mimo / workbuddy / codex / coze` 全部 404 下线。**不要拿公司词兜底**——实测 `google` 标签全是 Passkey / Bing / Edge 这类公司新闻、`xiaomi` 全是家电开售、`openai` / `tencent` 也偏公司新闻，加进来只会污染情报站。被下线的厂商改由 `media.ts` 的关键词聚合承担（Cursor 与腾讯混元都是被下线后改走媒体聚合的例子）。
+- **IT之家 2026-10 做了一次标签重组，且 slug 会被换名**。逐 slug 复核（2026-10）后：① 产品词标签 `doubao / chatgpt / anthropic / claude / copilot / tongyi / glm / zhipu / wenxin / muse` 可用；② 但通义是 **`tongyi` 不是 `qwen`**、文心是 **`wenxin` 不是 `ernie`**（旧 slug 已 404）；③ `cursor / qwen / hunyuan / 混元 / deepseek / kimi / minimax / ernie / trae / vscode / replit / worldlabs / mimo / workbuddy / codex / coze` 全部 404 下线。**不要拿公司词兜底**——实测 `google` 标签全是 Passkey / Bing / Edge 这类公司新闻、`xiaomi` 全是家电开售、`openai` / `tencent` 也偏公司新闻，加进来只会污染情报站。被下线的厂商改由 `media.ts` 的关键词聚合承担（Cursor 与腾讯混元都是被下线后改走媒体聚合的例子）。
 - **澎湃号的列表接口要「cookie + 自定义头」两件套**：先访问移动端作者页拿 `route` cookie，再 `POST` 列表接口并带 `client-type: 1`；少任一个都会返回 `code:99998`「系统繁忙」（很容易误判成被反爬）。翻页不是 `pageNum` 而是 `contStartTime` 游标。好消息是详情页正文是 SSR 直出的 `__NEXT_DATA__`，不用上浏览器。
 - **「日期在正文里」是常态，详情页 meta 靠不住**。Kimi / Trae / World Labs 这类博客没有 `<meta property="article:published_time">`、也没有 `<time datetime>`，日期就印在正文头部——所以取日期要「meta → time → JSON-LD → 正文前 1200 字」四段兜底。反过来，World Labs 这类**完全不公开日期**的站点就别硬编日期。
 - **sitemap 的 `lastmod` 不能当发布时间**。除了 Qoder，World Labs 也踩同一个坑：整站 15 个博客 URL 共用同一个构建时间戳，拿来当发布时间会让「更新」凭空暴涨。详情页里找不到真日期时，宁可放弃这个源。
+- **官方 RSS 只保留最近若干条，低频厂商会「查无此人」**。Meta Newsroom 的 feed 只有最近 10 条，Muse Spark 这种半年发一版的模型很快就被挤出去（4 月首发、7 月那篇都不在里面）。补救办法是把**站点地图当文章索引**：按 URL slug 找出全部相关文章，再逐篇进详情页取真实发布时间。这时用得上 sitemap，但**只取它的 URL、不取 `lastmod`**（见上一条）。
 - **同一个产品主站与国内域名可能一个通一个不通**。`trae.ai` 在部分网络下直接超时，`docs.trae.cn` 秒开且内容一致——抓不到官方站时，先试试它的国内镜像域名。
 - **一个信源可以同时服务多个主题**。主题归属由信源声明的 `topicId`（可为数组）决定，不由厂商反推：Codex 既是「超级智能体」又是「AI 编程」，同一份 feed 抓一次、两个主题各出一份记录（`id` 带主题后缀，互不覆盖）。这样避免为同一家厂商写两套抓取逻辑。
 

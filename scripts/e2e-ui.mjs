@@ -1,9 +1,11 @@
 /**
- * e2e：「来源」下拉筛选 —— 真实 Chrome（headless + CDP）驱动，无第三方依赖。
+ * e2e 回归 —— 真实 Chrome（headless + CDP）驱动，无第三方依赖。
  *
  * 用法：先 npm start 把生产包跑在 3000 端口，然后 npm run e2e。
- * 会依次验证：默认全部来源 → 官方来源 → 媒体报道 → 指定媒体（IT之家）→
- * 一键清除 → 切到无更新厂商后筛选自动回落。全绿打印「全部通过 ✅」。
+ * 会依次验证：来源筛选（全部 → 官方 → 媒体 → 具体来源 → 清除 → 切空内容厂商后回落）、
+ * 大模型更新的模型类型筛选、AI 漫剧的热度指标、Meta Muse / Muse Spark 的接入。
+ * 断言只依赖交互逻辑、不依赖当天抓到多少条——所以先把时间范围放宽到「全部时间」。
+ * 全绿打印「全部通过 ✅」。
  */
 import { spawn } from 'node:child_process';
 import { existsSync, writeFileSync } from 'node:fs';
@@ -98,13 +100,6 @@ async function main() {
       options: [...document.querySelectorAll('.source-select select option')].map(o => o.textContent.trim() + ' [' + o.value + ']'),
     }))()`);
 
-    let s = await snapshot();
-    console.log(`\n下拉选项：`);
-    for (const o of s.options) console.log('   -', o);
-    console.log(`\n初始（全部来源）：${s.cards} 张卡片 选中=${s.selected}`);
-    const initial = s.cards;
-    const results = [['初始为全部来源', initial > 0 && s.selected.startsWith('全部来源')]];
-
     const pick = (value) => `(() => {
       const sel = document.querySelector('.source-select select');
       const set = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value').set;
@@ -114,6 +109,26 @@ async function main() {
     })()`;
     const settle = () => evalJs(`(async () => {
       await new Promise(r => setTimeout(r, 400)); return true; })()`);
+    const clickTopic = (name) => evalJs(`(() => {
+      const tab = [...document.querySelectorAll('.tab')].find(b => b.textContent.includes(${JSON.stringify(name)}));
+      if (!tab) return false; tab.click(); return true; })()`);
+    const pickWindow = (label) => evalJs(`(() => {
+      const group = document.querySelector('.window-switch[aria-label="时间范围"]');
+      const b = [...group.querySelectorAll('button')].find(x => x.textContent.trim() === ${JSON.stringify(label)});
+      if (!b) return false; b.click(); return true; })()`);
+
+    // 默认的「过去 24 小时」在新闻稀疏的日子可能一条官方来源都没有，那些「按来源筛选」的
+    // 断言就会失去验证对象。统一先放宽到「全部时间」，让本脚本只验证交互逻辑、
+    // 不受当天数据量影响（后面几个步骤也是同样的处理）。
+    await pickWindow('全部');
+    await settle(); await sleep(600);
+
+    let s = await snapshot();
+    console.log(`\n下拉选项：`);
+    for (const o of s.options) console.log('   -', o);
+    console.log(`\n初始（全部来源 · 全部时间）：${s.cards} 张卡片 选中=${s.selected}`);
+    const initial = s.cards;
+    const results = [['初始为全部来源', initial > 0 && s.selected.startsWith('全部来源')]];
 
     // ① 官方来源
     await evalJs(pick('channel:official')); await settle();
@@ -148,31 +163,25 @@ async function main() {
     console.log(`\n④ 清除后：${s.cards} 张卡片 选中=${s.selected}`);
     results.push(['一键清除回全部', s.cards === initial && s.selected.startsWith('全部来源')]);
 
-    // ⑤ 切厂商后失效来源回落
+    // ⑤ 切到「当前范围里没有内容的厂商」后，来源筛选应整体回落
+    // 厂商 Tab 上没渲染出计数 = 该厂商在当前窗口 0 条，所以动态挑第一个这样的 Tab，
+    // 不写死厂商名（写死会随当天数据变化而失效）。
     await evalJs(pick('channel:media')); await settle();
-    const clicked = await evalJs(`(() => {
-      const tab = [...document.querySelectorAll('.tab.tab-vendor')].find(b => b.textContent.includes('MiMo'));
-      if (!tab) return false; tab.click(); return true; })()`);
+    const pickedVendor = await evalJs(`(() => {
+      const tab = [...document.querySelectorAll('.tab.tab-vendor')].find(b => !b.querySelector('.count'));
+      if (!tab) return null; const name = tab.textContent.trim(); tab.click(); return name; })()`);
     await settle(); await sleep(500);
     s = await snapshot();
-    console.log(`\n⑤ ${clicked ? '切到 MiMo' : '(没找到 MiMo Tab，跳过)'}：${s.cards} 张卡片 下拉=${s.selected}`);
-    if (clicked) {
-      // MiMo 在 24h 内没有内容 → 来源筛选应整体清掉：下拉隐藏、统计行不再残留「来源：」
+    if (pickedVendor) {
       const dropped = s.selected === '' || s.selected.startsWith('全部来源');
       const chipGone = !s.stats.includes('来源：');
-      console.log(`\n⑤ 切到 MiMo 后：${s.cards} 张卡片 下拉=${s.selected || '(已隐藏)'} 统计行=${s.stats}`);
+      console.log(`\n⑤ 切到空内容厂商「${pickedVendor}」后：${s.cards} 张卡片 下拉=${s.selected || '(已隐藏)'} 统计行=${s.stats}`);
       results.push(['切厂商后失效来源回落', dropped && chipGone]);
+    } else {
+      console.log('\n⑤（当前范围没有 0 条的厂商，跳过）');
     }
 
     // ⑥ 大模型更新：模型类型筛选（仅该主题出现）
-    const clickTopic = (name) => evalJs(`(() => {
-      const tab = [...document.querySelectorAll('.tab')].find(b => b.textContent.includes(${JSON.stringify(name)}));
-      if (!tab) return false; tab.click(); return true; })()`);
-    // 新主题在默认 24h 窗口常常没内容，先把时间范围放宽到「全部」（用户视角的真实操作）
-    const pickWindow = (label) => evalJs(`(() => {
-      const group = document.querySelector('.window-switch[aria-label="时间范围"]');
-      const b = [...group.querySelectorAll('button')].find(x => x.textContent.trim() === ${JSON.stringify(label)});
-      if (!b) return false; b.click(); return true; })()`);
     await clickTopic('大模型更新');
     await pickWindow('全部');
     await settle(); await sleep(600);
@@ -222,6 +231,17 @@ async function main() {
     }))()`);
     console.log(`\n⑧ 切回超级智能体：${back.cards} 张卡片 模型类型筛选=${back.hasModelFilter}`);
     results.push(['模型类型筛选仅大模型更新主题出现', !back.hasModelFilter]);
+
+    // ⑨ 新增的 Meta 两个厂商已接入对应主题（二级 Tab 出现）
+    await clickTopic('超级智能体');
+    await settle(); await sleep(400);
+    const museTab = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('Muse'))`);
+    await clickTopic('大模型更新');
+    await pickWindow('全部');
+    await settle(); await sleep(400);
+    const sparkTab = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('Muse Spark'))`);
+    console.log(`\n⑨ Meta 厂商 Tab：超级智能体 Muse=${museTab} · 大模型更新 Muse Spark=${sparkTab}`);
+    results.push(['Meta Muse / Muse Spark 已接入对应主题', museTab === true && sparkTab === true]);
 
     // 截一张最终整页图
     writeFileSync('/tmp/board-final.png',

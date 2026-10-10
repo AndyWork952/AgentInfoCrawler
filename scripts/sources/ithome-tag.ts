@@ -33,7 +33,7 @@ const ithome = (slug: string): TagPage => ({
  * ⚠️ 2026-10 起 IT之家做了一次标签重组，产品标签的可用性变化很大。
  * 2026-10 逐 slug 复核（curL 实测最终状态码）——
  *   仍返回 200：doubao / chatgpt / anthropic / claude / copilot / tongyi /
- *               glm / zhipu / wenxin / gemini / openai
+ *               glm / zhipu / wenxin / gemini / openai / muse
  *   已 404：cursor / qwen / hunyuan（连 /tags/混元/ 都没有）/ 混元 / deepseek /
  *           kimi / minimax / ernie / trae / vscode / replit / worldlabs /
  *           mimo / workbuddy / codex / coze / 智谱
@@ -48,6 +48,8 @@ export const ITHOME_TAGS: Partial<Record<VendorId, TagPage>> = {
   'bytedance-doubao': ithome('doubao'),
   openai: ithome('chatgpt'),
   anthropic: ithome('anthropic'),
+  // Meta 的 Muse 已经有独立标签页（实测 17 条，全在讲 Muse），是它最靠谱的媒体来源
+  'meta-muse': ithome('muse'),
 };
 
 /** 兼容旧引用：豆包标签页常量 */
