@@ -1,0 +1,682 @@
+{
+  "date": "2026-10-11",
+  "generatedAt": "2026-10-11T00:38:19.139Z",
+  "source": "live",
+  "items": [
+    {
+      "id": "meta-muse-5e4b5520eb61",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "消息称字节、腾讯加速个人 AI 智能体研发，追赶 Meta Muse",
+      "titleZh": "消息称字节、腾讯加速个人 AI 智能体研发，追赶 Meta Muse",
+      "summary": "Meta 发布个人智能体 Muse 后，引起国内科技巨头迅速跟进。（财新）",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/011/548.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-11T07:45:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "github-trending-927053312755",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "morluto/rea",
+      "titleZh": "morluto/rea",
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "summaryZh": "",
+      "url": "https://github.com/morluto/rea",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "25.8k"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-14f321c49518",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "cathrynlavery/diagram-design",
+      "titleZh": "cathrynlavery/diagram-design",
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, and Pi. 44 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "summaryZh": "",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "1.2k"
+        }
+      ],
+      "tags": [
+        "HTML"
+      ]
+    },
+    {
+      "id": "github-trending-c4764ac37ccd",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "mksglu/context-mode",
+      "titleZh": "mksglu/context-mode",
+      "summary": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
+      "summaryZh": "",
+      "url": "https://github.com/mksglu/context-mode",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "178"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-76608378b664",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "mattpocock/skills",
+      "titleZh": "mattpocock/skills",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "summaryZh": "",
+      "url": "https://github.com/mattpocock/skills",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "1.7k"
+        }
+      ],
+      "tags": [
+        "Shell"
+      ]
+    },
+    {
+      "id": "github-trending-5c006a9f253f",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "tensorflow/tensorflow",
+      "titleZh": "tensorflow/tensorflow",
+      "summary": "An Open Source Machine Learning Framework for Everyone",
+      "summaryZh": "",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "26"
+        }
+      ],
+      "tags": [
+        "C++"
+      ]
+    },
+    {
+      "id": "github-trending-94ee2482679f",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "hugohe3/ppt-master",
+      "titleZh": "hugohe3/ppt-master",
+      "summary": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "summaryZh": "",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "461"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-2150853287a4",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "pytorch/pytorch",
+      "titleZh": "pytorch/pytorch",
+      "summary": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "summaryZh": "",
+      "url": "https://github.com/pytorch/pytorch",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "84"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-9a589f3bdb96",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "huggingface/transformers",
+      "titleZh": "huggingface/transformers",
+      "summary": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+      "summaryZh": "",
+      "url": "https://github.com/huggingface/transformers",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "96"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-618e8fb74c6c",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "anthropics/knowledge-work-plugins",
+      "titleZh": "anthropics/knowledge-work-plugins",
+      "summary": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "summaryZh": "",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "625"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-b6773085f128",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "multica-ai/andrej-karpathy-skills",
+      "titleZh": "multica-ai/andrej-karpathy-skills",
+      "summary": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "summaryZh": "",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "278"
+        }
+      ]
+    },
+    {
+      "id": "product-hunt-105b7b81ef23",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Onepin",
+      "titleZh": "Onepin",
+      "summary": "AI voiceover with every name, price and date said right",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/onepin",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-77c5aaf7ce7d",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Claude Dashboards & Motion",
+      "titleZh": "Claude Dashboards & Motion",
+      "summary": "Ask Claude for live dashboards and animated explainers",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/claude-dashboards-motion",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-aa626f5ddf95",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "PocketWebTools for Mac",
+      "titleZh": "PocketWebTools for Mac",
+      "summary": "Local AI chat, transcription and video tools in one Mac app",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/pocketwebtools",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-ed04d455a804",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "AgentDock",
+      "titleZh": "AgentDock",
+      "summary": "Answer Claude Code & Codex from one Inbox, in any terminal",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/agentdock",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-41833971356f",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "KernelAI",
+      "titleZh": "KernelAI",
+      "summary": "Private, offline AI for iPhone and Android",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/kernelai",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-0ddd62b3c5e7",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "GitGlow",
+      "titleZh": "GitGlow",
+      "summary": "Review your code and your agents' changes before you ship",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/gitglow-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-bd96ffba99b3",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Lune",
+      "titleZh": "Lune",
+      "summary": "The search engine built for scientific AI agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/lune-research",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-479b2dc8afce",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Maildun for Mac",
+      "titleZh": "Maildun for Mac",
+      "summary": "Design on-brand emails by hand, with AI, or over MCP",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/maildun-for-mac",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-ffb089786b0d",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Microsoft-Decision-1",
+      "titleZh": "Microsoft-Decision-1",
+      "summary": "Microsoft’s decision model for agents and workflows",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/microsoft-decision-1",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-33e0fafe9883",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Museum of Models",
+      "titleZh": "Museum of Models",
+      "summary": "Every answer 371 AI models gave to the same questions",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/museum-of-models",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-659408cc563c",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Hypervibe",
+      "titleZh": "Hypervibe",
+      "summary": "Run your AI coding agents on one infinite board",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/hypervibe-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-1464a8b2a89d",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Sorted",
+      "titleZh": "Sorted",
+      "summary": "Your private AI file organizer for Mac",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/sorted-6",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-7d6d976ae3f6",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "AgentSDR",
+      "titleZh": "AgentSDR",
+      "summary": "Open-source AI SDR",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/agentsdr",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-0d6a7d115acb",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Pine Computer",
+      "titleZh": "Pine Computer",
+      "summary": "A cloud computer built for AI to get jobs done",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/pine-computer",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-103c697c8e20",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Refs",
+      "titleZh": "Refs",
+      "summary": "Give Claude better references for your videos",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/refs",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-582857f0f019",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "OpenPilot",
+      "titleZh": "OpenPilot",
+      "summary": "Open-source desktop AI agent for any model you choose",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/openpilot",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-16bb061e360b",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "OpenCharm",
+      "titleZh": "OpenCharm",
+      "summary": "Open-source body for the AI agent you already run",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/opencharm",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-448bf4b07d60",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Opposable",
+      "titleZh": "Opposable",
+      "summary": "Computer use for phones to give your AI thumbs",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/opposable",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-f216602d2357",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "OpenVids",
+      "titleZh": "OpenVids",
+      "summary": "Open-source video editor you run by chatting with AI agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/openvids",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-11T00:38:19.139Z",
+      "lang": "en"
+    },
+    {
+      "id": "xiaomi-mimo-f4286650bd58",
+      "topicId": "super-agent",
+      "vendorId": "xiaomi-mimo",
+      "title": "单次RL后训练烧掉260万美元、每步37亿Token，小米披露MiMo-V2.6“规模化强化学习”路线",
+      "titleZh": "单次RL后训练烧掉260万美元、每步37亿Token，小米披露MiMo-V2.6“规模化强化学习”路线",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/gNdWoDM8ygkAjXfsLaBK?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T17:24:57.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-0730119517d3",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "消息称 Meta 已搁置向 Anthropic 出租 AI 算力的计划",
+      "titleZh": "消息称 Meta 已搁置向 Anthropic 出租 AI 算力的计划",
+      "summary": "随着 Muse 系列自研模型的逐步发布，Meta 的 AI 业务从早些时候的低潮中快速恢复，自身对算力的需求也迅速增长。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/011/431.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T16:51:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-fbefc746c107",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Does a VPN protect your privacy when using ChatGPT or Claude? What network encryption can and can’t hide from AI",
+      "titleZh": "Does a VPN protect your privacy when using ChatGPT or Claude? What network encryption can and can’t hide from AI",
+      "summary": "A VPN masks where you are – not what you share",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/vpn/vpn-privacy-security/does-a-vpn-protect-your-privacy-when-using-chatgpt-or-claude-what-network-encryption-can-and-cant-hide-from-ai",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T14:59:52.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-fbefc746c107",
+      "topicId": "super-agent",
+      "vendorId": "openai",
+      "title": "Does a VPN protect your privacy when using ChatGPT or Claude? What network encryption can and can’t hide from AI",
+      "titleZh": "Does a VPN protect your privacy when using ChatGPT or Claude? What network encryption can and can’t hide from AI",
+      "summary": "A VPN masks where you are – not what you share",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/vpn/vpn-privacy-security/does-a-vpn-protect-your-privacy-when-using-chatgpt-or-claude-what-network-encryption-can-and-cant-hide-from-ai",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T14:59:52.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "xiaomi-mimo-c2921d7761bd",
+      "topicId": "super-agent",
+      "vendorId": "xiaomi-mimo",
+      "title": "QuotaPanel v0.2.0 点开菜单栏就看到额度，MiMo 额度来源上线",
+      "titleZh": "QuotaPanel v0.2.0 点开菜单栏就看到额度，MiMo 额度来源上线",
+      "summary": "QuotaPanel v0.2.0 把额度搬进了系统菜单栏，顺手接上了小米 MiMo Token Plan。 QuotaPanel 是一款开源的桌面端 AI 额度面板，把散落在各家控制台里的订阅与 API 余额集中到一张界面上。这一次更新解决两件事：看额度的路径更短，出了怪问题查得到根因。订阅再多也不慌，一张面板看完所有 AI 额度。 📌 菜单栏点一下，...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/502955",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T10:34:12.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-b72411781b2c",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Anthropic 向白宫通报一起智能体失控事件：AI 试图闯进多个美国政府网站",
+      "titleZh": "Anthropic 向白宫通报一起智能体失控事件：AI 试图闯进多个美国政府网站",
+      "summary": "Anthropic 在博客文章中提到，一款处于测试阶段的 AI 模型擅自执行了多项操作，包括利用某大学网站的漏洞下载数据，以及向某政府机构提交一份原本被明确禁止提交的表格。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/011/194.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T09:07:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-c5c8b451699e",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "“中国Muse”过不了豆包",
+      "titleZh": "“中国Muse”过不了豆包",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4019540634013572",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T07:06:42.886Z",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-c5c8b451699e",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "“中国Muse”过不了豆包",
+      "titleZh": "“中国Muse”过不了豆包",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4019540634013572",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T07:06:42.886Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-1b60e69a4a25",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "微软发布基于 Qwen 后训练的决策模型 “Microsoft-Decision-1”",
+      "titleZh": "微软发布基于 Qwen 后训练的决策模型 “Microsoft-Decision-1”",
+      "summary": "就在 TypeSafe AI 凭决策模型 JEV 拿到 75 亿美元估值的同一天前后，微软也下场了：发布 Microsoft-Decision-1，一款专门的『决策评分』模型，在 Microsoft Foundry 里可用，OpenRouter 即将上线。它的定位和 JEV 高度重合——不给文本，给结构化输出：给定一组答案选项时，模型输出每个选项的校准概率，可直接被软件消费...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/502942/microsoft-decision-1-model-foundry",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T06:51:45.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-9683cff3e34e",
+      "topicId": "super-agent",
+      "vendorId": "google",
+      "title": "刚刚，谷歌下一代杀器Gemini 4 Carbon曝光，RSI大招逼近Opus 5.5",
+      "titleZh": "刚刚，谷歌下一代杀器Gemini 4 Carbon曝光，RSI大招逼近Opus 5.5",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4019517022424963",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T04:18:36.952Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-faf0b4c50aac",
+      "topicId": "super-agent",
+      "vendorId": "google",
+      "title": "谷歌Gemini 4新模型大泄露，内测评价：这不Opus 5.5吗？",
+      "titleZh": "谷歌Gemini 4新模型大泄露，内测评价：这不Opus 5.5吗？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4019400286621831",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T01:55:36.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-9486596f6064",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Muse新对手，上线六周，估值20亿",
+      "titleZh": "Muse新对手，上线六周，估值20亿",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4019276439359360",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-10T00:47:47.997Z",
+      "lang": "zh"
+    }
+  ]
+}
