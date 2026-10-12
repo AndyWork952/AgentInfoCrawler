@@ -1,8 +1,533 @@
 {
   "date": "2026-10-12",
-  "generatedAt": "2026-10-12T00:55:07.171Z",
+  "generatedAt": "2026-10-12T11:31:40.029Z",
   "source": "live",
   "items": [
+    {
+      "id": "github-trending-927053312755",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "morluto/rea",
+      "titleZh": "morluto/rea",
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "summaryZh": "",
+      "url": "https://github.com/morluto/rea",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "45.5k"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-14f321c49518",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "cathrynlavery/diagram-design",
+      "titleZh": "cathrynlavery/diagram-design",
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, and Pi. 44 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "summaryZh": "",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "2.1k"
+        }
+      ],
+      "tags": [
+        "HTML"
+      ]
+    },
+    {
+      "id": "github-trending-26149269af1e",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "lyogavin/airllm",
+      "titleZh": "lyogavin/airllm",
+      "summary": "AirLLM 70B inference with single 4GB GPU",
+      "summaryZh": "",
+      "url": "https://github.com/lyogavin/airllm",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "886"
+        }
+      ],
+      "tags": [
+        "Jupyter Notebook"
+      ]
+    },
+    {
+      "id": "product-hunt-46e1bdcf7f50",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "OpenScreen 2",
+      "titleZh": "OpenScreen 2",
+      "summary": "Record your demo and let your AI agent do the edits",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/openscreen-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-4ed5f6e9a3b3",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Halo",
+      "titleZh": "Halo",
+      "summary": "Notifications, dictation and AI agents in your Mac's notch",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/halo-11",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-3afb2152658a",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Edgee Mod for Claude Code",
+      "titleZh": "Edgee Mod for Claude Code",
+      "summary": "Use any model inside Claude Code, keep your Claude plan",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/edgee",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-d6bf3fefe1e9",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Farol",
+      "titleZh": "Farol",
+      "summary": "The macOS terminal that shows which coding agent needs you",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/farol-3",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-1cabb77bec5f",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "FloorGen",
+      "titleZh": "FloorGen",
+      "summary": "Draw the house, or just ask. Free floor plans with AI",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/floorgen",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-f6161c15dfce",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Agibot",
+      "titleZh": "Agibot",
+      "summary": "The always-on personal AI agent for your Mac. $0 forever",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/agibot",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-e83e3babc95c",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "HireKey",
+      "titleZh": "HireKey",
+      "summary": "Your recruiter-informed AI copilot for tech job search",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/hirekey",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-80081f6cf6c8",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Pickle Sensei",
+      "titleZh": "Pickle Sensei",
+      "summary": "AI pickleball coach for solo practice, one swing at a time",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/pickle-sensei-dink-coach",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-c4c47c8dd9cf",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Ghost Core",
+      "titleZh": "Ghost Core",
+      "summary": "A personal AI computer that runs entirely on-device",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/ghost-core",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "github-trending-c4764ac37ccd",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "mksglu/context-mode",
+      "titleZh": "mksglu/context-mode",
+      "summary": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
+      "summaryZh": "",
+      "url": "https://github.com/mksglu/context-mode",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "485"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-18cd9a16bb86",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "open-webui/open-webui",
+      "titleZh": "open-webui/open-webui",
+      "summary": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "summaryZh": "",
+      "url": "https://github.com/open-webui/open-webui",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "142"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-aeb3c7b38ab1",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "microsoft/BitNet",
+      "titleZh": "microsoft/BitNet",
+      "summary": "Official inference framework for 1-bit LLMs",
+      "summaryZh": "",
+      "url": "https://github.com/microsoft/BitNet",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "195"
+        }
+      ],
+      "tags": [
+        "C++"
+      ]
+    },
+    {
+      "id": "github-trending-d1aa340a6435",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "Alishahryar1/free-claude-code",
+      "titleZh": "Alishahryar1/free-claude-code",
+      "summary": "Use Claude Code, Codex, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "summaryZh": "",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "506"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "product-hunt-9f3daf5dc14a",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Cube Forms",
+      "titleZh": "Cube Forms",
+      "summary": "Forms that can be filled by agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/cube-forms",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-4b46c27e8b6f",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Dropstone CLI",
+      "titleZh": "Dropstone CLI",
+      "summary": "The self-learning coding agent for your terminal",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/dropstone-cli",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-06f694edd4e6",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Manifold MCP",
+      "titleZh": "Manifold MCP",
+      "summary": "SEO, AI answers, social, ads and leads data for your agent",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/manifold-mcp",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-bdc72622b02d",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Hexis Cloud",
+      "titleZh": "Hexis Cloud",
+      "summary": "One company brain for all your AI agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/bevel-software",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-25f0fc5da417",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Strawberry",
+      "titleZh": "Strawberry",
+      "summary": "The AI browser where teams and agents work together",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/strawberry",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-ea9ca10013ec",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "ExcaliClaw",
+      "titleZh": "ExcaliClaw",
+      "summary": "Hand-drawn diagrams your AI agent can draw with you",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/excaliclaw",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-49e50f12f8f8",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "guilds.run",
+      "titleZh": "guilds.run",
+      "summary": "Design multi-agent systems that you can trust",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/guilds-run",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-2d7bf6799602",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Invited - AI Reminder Scanner",
+      "titleZh": "Invited - AI Reminder Scanner",
+      "summary": "AI reminder scanner for bills, invites & documents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/invited-ai-reminder-scanner",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-030eab2eac67",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Google EmbeddingGemma 2",
+      "titleZh": "Google EmbeddingGemma 2",
+      "summary": "An open, lightweight multimodal embedding model",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/embeddinggemma-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-cff2ed83f6b1",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "SquadRoom",
+      "titleZh": "SquadRoom",
+      "summary": "AI employees that work 24/7",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/squadroom",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-376c32d19ba3",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Kudos 3.0",
+      "titleZh": "Kudos 3.0",
+      "summary": "The AI that finds money you're missing and gets it back",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/kudos-smart-wallet",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-8220296fb472",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Milepost",
+      "titleZh": "Milepost",
+      "summary": "An iOS driving journal for your car, with an MCP server",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/milepost-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-78d43692ec9a",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Bearconnect 2.0",
+      "titleZh": "Bearconnect 2.0",
+      "summary": "AI-Powered LinkedIn Platform for Content and Outreach",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/early-access-bearconnect-io",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-467f80c02619",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "ngram 2.0",
+      "titleZh": "ngram 2.0",
+      "summary": "Create explainers, screencasts, and AI avatar videos",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/ngram",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-e593e216697b",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "SalesRep.com",
+      "titleZh": "SalesRep.com",
+      "summary": "Your AI sales rep: live prices, quotes & follow-ups 24/7",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/salesrep-com",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T11:30:24.445Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-7a0367fe6085",
+      "topicId": "super-agent",
+      "vendorId": "openai",
+      "title": "I tried ChatGPT’s new virtual fitting room — it got the clothes right, but changed my body",
+      "titleZh": "I tried ChatGPT’s new virtual fitting room — it got the clothes right, but changed my body",
+      "summary": "I put ChatGPT’s virtual try-on to the test with jackets, dresses and even a 1920s ballgown. The clothes looked realistic, but there's a catch.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-tried-chatgpts-new-virtual-fitting-room-it-got-the-clothes-right-but-changing-my-body-defeats-the-point",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T11:03:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-646cd90cd5c7",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "IDC：Muse 爆火背后，国内个人助理 Agent 差距主要在生态壁垒",
+      "titleZh": "IDC：Muse 爆火背后，国内个人助理 Agent 差距主要在生态壁垒",
+      "summary": "IDC 发布评估报告，从记忆、任务执行、生态连接维度分析 Meta Muse 爆火原因，指出国内个人助理 Agent 的差距主要在生态壁垒，并给出发展建议。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/011/802.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T10:46:00+08:00",
+      "lang": "zh"
+    },
     {
       "id": "openai-bd339d88da39",
       "topicId": "super-agent",
@@ -32,50 +557,86 @@
       "lang": "zh"
     },
     {
-      "id": "github-trending-927053312755",
-      "topicId": "ai-coding",
-      "vendorId": "github-trending",
-      "title": "morluto/rea",
-      "titleZh": "morluto/rea",
-      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "id": "tencent-workbuddy-7bc966a8c18e",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "阶跃 Step 5 Preview 接入腾讯 WorkBuddy，独家限免 2 周！",
+      "titleZh": "阶跃 Step 5 Preview 接入腾讯 WorkBuddy，独家限免 2 周！",
+      "summary": "10 月 12 日消息，腾讯旗下全场景 AI 办公工作台 WorkBuddy 已接入阶跃最新旗舰模型 Step 5 Preview。即日起，该模型在 WorkBuddy 独家限时免费开放两周。凭借推理与 Agent 能力，Step 5 Preview 将助力 WorkBuddy 用户处理深度研究、信息检索、数据分析、文档与 PPT 生成等办公任务，并支持多步骤复杂任务的持续执行。 Step 5 Preview 是阶跃发布的新一代旗舰基座模型，面向 AI 编程、软件工程、专业知识工作及金融等场景进行了优化，并在旗舰级综合智能、效率与成本间实现了最佳平衡。模型采用稀疏 MoE 架构，总参数量达 6000 亿，每个 Token 激活约 270 亿参数。 第三方评测与平台使用数据进一步展现了其竞争力。全球权威大模型评测榜单 Artificial Analysis 显示，其综合智能指数为 44 分，…",
       "summaryZh": "",
-      "url": "https://github.com/morluto/rea",
-      "sourceName": "GitHub Trending",
+      "url": "https://www.leiphone.com/category/industrynews/J5Gvtdeng3EAvjmF.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T06:16:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-756ae3cd63b9",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "微软用阿里Qwen打造决策模型，或将推广至所有领域",
+      "titleZh": "微软用阿里Qwen打造决策模型，或将推广至所有领域",
+      "summary": "10月12日，微软基于阿里Qwen，推出全新决策模型Microsoft-Decision-1。微软官方透露称，该模型基于Qwen3.5-9B后训练而成，在结构化决策任务中，该模型在时延和准确性等方面均超过了LLM及Jev 1.13.0等热门决策模型。微软Xbox研究团队已用它处理超过1万条玩家反馈，微软CEO纳德拉也在社交媒体上透露称，基于新模型的优异表现，微软正在所有领域测试应用新模型，包括事件响应、质量控制、科学发现等。 据了解，9月Jev模型爆火带起了一股决策模型浪潮。这种模型不生成自然语言，而是输出预测值、概率和置信度，比大语言模型LLM尺寸小得多，响应速度也更快，恰好能满足AI任务中的频繁作判断的大量需求。有数据统计显示，在HuggingFace 129 个开源决策模型项目中，基于阿里Qwen开发的就有84个，占比超65%，包括微软、Perplexity、Cloudflare、H…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/LApMolUCs9YwwXHn.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T05:36:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-f8c49e72f3e2",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "9月真人短剧百强榜发布：头部作品量减少致热力值总额下降",
+      "titleZh": "9月真人短剧百强榜发布：头部作品量减少致热力值总额下降",
+      "summary": "今天，DataEye研究院正式发布2026年9月热力榜百强榜、抖音端原生百强榜与红果百强榜！ 9月热力榜百强榜 9月热力榜百强榜中，热力值总额达2.15亿，较上期有所下降，主要因为头部作品数量减少。与8月相比，9月未出现热力值破千万的作品，头部作品的热度略有下降。由快创发行、绘声绘影制作的《意外中奖，傻弟竟成姐姐靠山》登顶，热力值达799.6万；七猫《步步登阶》位列第二，热力值达684.5万；海鱼星空《傅总别装了，你老婆要掀桌》排名第三，热力值达680.3万。 从发行平台方来看，番茄、快创、掌玩、河马和七猫表现活跃，五家平台霸榜9月热力榜百强榜。9月热力榜百强榜中，番茄占77席，斩获1.47亿热力值；快创占18席，斩获5394.6万…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34234356",
+      "sourceName": "DataEye",
       "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en",
+      "publishedAt": "2026-10-12T04:11:48.957Z",
+      "lang": "zh",
       "metrics": [
         {
-          "label": "今日 Star",
-          "value": "25.6k"
+          "label": "《意外中奖，傻弟竟成姐姐靠山》",
+          "value": "热力值 799.6万"
+        },
+        {
+          "label": "《步步登阶》",
+          "value": "热力值 684.5万"
+        },
+        {
+          "label": "《傅总别装了，你老婆要掀桌》",
+          "value": "热力值 680.3万"
+        },
+        {
+          "label": "《莞东风云，从野草到商业女》",
+          "value": "日均热度 5978.6万"
+        },
+        {
+          "label": "《东北话事人》",
+          "value": "日均热度 5968.8万"
+        },
+        {
+          "label": "《好雨知时节》",
+          "value": "日均热度 5920.9万"
         }
-      ],
-      "tags": [
-        "TypeScript"
       ]
     },
     {
-      "id": "github-trending-14f321c49518",
-      "topicId": "ai-coding",
-      "vendorId": "github-trending",
-      "title": "cathrynlavery/diagram-design",
-      "titleZh": "cathrynlavery/diagram-design",
-      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, and Pi. 44 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "id": "anthropic-ed50630de262",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "刚刚，神秘Claude Next偷跑上线，4行提示手搓3D电影级大片",
+      "titleZh": "刚刚，神秘Claude Next偷跑上线，4行提示手搓3D电影级大片",
+      "summary": "",
       "summaryZh": "",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "sourceName": "GitHub Trending",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en",
-      "metrics": [
-        {
-          "label": "今日 Star",
-          "value": "1.1k"
-        }
-      ],
-      "tags": [
-        "HTML"
-      ]
+      "url": "https://36kr.com/p/4022339459993481",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T03:47:59.509Z",
+      "lang": "zh"
     },
     {
       "id": "github-trending-2150853287a4",
@@ -99,155 +660,6 @@
       "tags": [
         "Python"
       ]
-    },
-    {
-      "id": "github-trending-26149269af1e",
-      "topicId": "ai-coding",
-      "vendorId": "github-trending",
-      "title": "lyogavin/airllm",
-      "titleZh": "lyogavin/airllm",
-      "summary": "AirLLM 70B inference with single 4GB GPU",
-      "summaryZh": "",
-      "url": "https://github.com/lyogavin/airllm",
-      "sourceName": "GitHub Trending",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en",
-      "metrics": [
-        {
-          "label": "今日 Star",
-          "value": "548"
-        }
-      ],
-      "tags": [
-        "Jupyter Notebook"
-      ]
-    },
-    {
-      "id": "product-hunt-46e1bdcf7f50",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "OpenScreen 2",
-      "titleZh": "OpenScreen 2",
-      "summary": "Record your demo and let your AI agent do the edits",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/openscreen-2",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-4ed5f6e9a3b3",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Halo",
-      "titleZh": "Halo",
-      "summary": "Notifications, dictation and AI agents in your Mac's notch",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/halo-11",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-3afb2152658a",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Edgee Mod for Claude Code",
-      "titleZh": "Edgee Mod for Claude Code",
-      "summary": "Use any model inside Claude Code, keep your Claude plan",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/edgee",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-d6bf3fefe1e9",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Farol",
-      "titleZh": "Farol",
-      "summary": "The macOS terminal that shows which coding agent needs you",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/farol-3",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-1cabb77bec5f",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "FloorGen",
-      "titleZh": "FloorGen",
-      "summary": "Draw the house, or just ask. Free floor plans with AI",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/floorgen",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-f6161c15dfce",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Agibot",
-      "titleZh": "Agibot",
-      "summary": "The always-on personal AI agent for your Mac. $0 forever",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/agibot",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-e83e3babc95c",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "HireKey",
-      "titleZh": "HireKey",
-      "summary": "Your recruiter-informed AI copilot for tech job search",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/hirekey",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-80081f6cf6c8",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Pickle Sensei",
-      "titleZh": "Pickle Sensei",
-      "summary": "AI pickleball coach for solo practice, one swing at a time",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/pickle-sensei-dink-coach",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-c4c47c8dd9cf",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Ghost Core",
-      "titleZh": "Ghost Core",
-      "summary": "A personal AI computer that runs entirely on-device",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/ghost-core",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-12T00:55:07.171Z",
-      "lang": "en"
     },
     {
       "id": "product-hunt-33e0fafe9883",
@@ -415,6 +827,300 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-10-11T03:59:33.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-3b97db4e2442",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "1.2.5（2026-10-09）",
+      "titleZh": "1.2.5（2026-10-09）",
+      "summary": "产品功能更新 技能发布到公开市场时可选择「分类」，便于在市场中按分类检索与自动化上架。 体验优化 大体量历史任务导入的内存占用明显下降，一次性迁入海量历史会话更顺畅。 定时任务在系统唤醒恢复、账号切换以及需要二次确认等场景下的触发更稳定。 企业连接器状态同步更及时，异常后能更快恢复。 问题修复 修复 Windows 客户端在中文安装路径下启动失败的问题。 修复跨会话复用内容时敏感信息替换规则偶发不生效的问题。 修复图片生成在少数参数组合下报错的问题。 修复语音任务截图在部分场景下缺失的问题。",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-10-09",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-10-09T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-bcfac7a367e0",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "1.2.1（2026-09-23）",
+      "titleZh": "1.2.1（2026-09-23）",
+      "summary": "产品功能更新 会话产物预览新增鼠标悬停行两段式全选：首次选中当前行，再次全选整段文本。 全局搜索纳入定时任务及其历次执行记录，并统一按时间倒序展示。 体验优化 上下文压缩后及时刷新最新用量，右下角圆圈和悬浮卡片不再停留在旧状态。 优化启动与首页欢迎动画的播放与收尾，播放完成后及时停止，减少持续资源占用。 提交反馈时自动附带追踪标识，问题定位更快。 问题修复 修复切换语言后界面未强制刷新的问题。 修复连接器市场超过 100 项时列表未完整加载的问题。 修复 IM 频道群聊会话内 Agent 指令消息未回传到桌面端的问题。 修复沙箱内无法启动 Chrome 的问题，同时优化重试指引与授权文案。 加强鸿蒙 PC 系统接口与 Windows VM 服务的权限边界。",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-09-23",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-09-23T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-ad4509d70e86",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "阿里千问办公首款桌面机器人 QwenNote Eva 发布：集办公助理、情绪陪伴、桌面充电于一体，售价 899 元",
+      "titleZh": "阿里千问办公首款桌面机器人 QwenNote Eva 发布：集办公助理、情绪陪伴、桌面充电于一体，售价 899 元",
+      "summary": "QwenNote Eva 以千问办公为内核、钉钉生态为底座，支持一句话指令主动交付，整合 AI 听记、会议日程、情绪陪伴与 65W 快充，宣称“1 台 Eva=1 个团队”。#阿里云栖大会# #桌面机器人#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/005/803.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-22T16:29:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-44bcfa9f95ad",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "阿里千问办公发布企业上下文、数字员工及 Agent 硬件 QwenNote A2",
+      "titleZh": "阿里千问办公发布企业上下文、数字员工及 Agent 硬件 QwenNote A2",
+      "summary": "千问办公在云栖大会发布企业上下文、数字员工、协作空间、应用、安全中心等能力升级，并推出首款 AI Agent 硬件 QwenNote A2，支持语音转写与任务调用。#阿里云栖大会# #千问办公# #企业级Agent#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/005/744.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-22T15:46:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-195900a6ff4c",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "1.2.0（2026-09-21）",
+      "titleZh": "1.2.0（2026-09-21）",
+      "summary": "产品功能更新 新增「安全中心」入口：在设置中可查看数据加密、关键操作记录、敏感信息识别、文件删除保护、批量删除确认等安全能力状态，并可回看历次审批与文件防护记录。 输入框新增「自动审批模式」：在关键操作前自动识别风险并给出安全提示，累计防护记录可在安全中心查看。 项目管理升级：支持自定义项目图标；一个项目可关联多个工作目录；项目分区支持按创建时间、修改时间等排序；操作菜单同步精简。 定时任务集中管理：任务卡片可直接打开最近一次执行结果；历次执行记录支持重命名、归档、置顶与批量操作。 新增「淘天」官方连接器，可在对话中直接调用淘天相关能力。 IM 频道机器人首次配置成功后，会自动向用户发送一条欢迎消息，说明后续使用方式。 设置中新增账号注销入口，可在客户端内直接完成注销申请。 体验优化 数据导入更清晰：来源识别、摘要展示、能力名称与折叠交互全面优化；从 WorkBuddy 等来源迁入的归档任…",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-09-21",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-09-21T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-d2e05037a4e1",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "阿里：千问办公协助国家天文台科研团队，耗时仅 3 天打造科研级望远镜仿真系统、成本不足千元",
+      "titleZh": "阿里：千问办公协助国家天文台科研团队，耗时仅 3 天打造科研级望远镜仿真系统、成本不足千元",
+      "summary": "而在过去，同类系统需委托软件供应商开发，周期约三个月，成本高达数万元，千问办公将这一搭建门槛降低了两个数量级。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/004/090.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-18T14:52:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-9fa2340c180b",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "1.1.0（2026-09-18）",
+      "titleZh": "1.1.0（2026-09-18）",
+      "summary": "产品功能更新 侧边栏支持任务、定时任务组、项目的统一拖拽、折叠与排序，会话组织更灵活。 个人技能支持发布到公开市场，可管理审核状态、更新版本、撤回或下架。 扫码创建钉钉机器人时自动匹配当前钉钉组织，无需手动切换。 新增 WorkBuddy / WorkBuddy AI 本地数据迁移来源，可将历史数据导入千问办公。 体验优化 问题反馈提交在弱网、离线中断和账号切换等场景下更可靠，诊断材料上传与状态提示更准确。 权限确认期间隐藏输入框的排队列表，避免误触发多余输入。 钉钉扫码免登后展示当前姓名与所属组织。 集团版不再默认预置 find-skills 技能，用户可按需自行安装同名技能。 问题修复 修复历史图片重发时内容为空的问题，并对不支持的 TIFF 图片进行拦截。 修复企业内网及代理环境下钉钉 IM 频道连接不稳定的问题。 修复外部链接导入连接器时可能携带本机高权限配置的安全隐患。 修复企业…",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-09-18",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-09-18T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-0443f49aab3d",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "1.0.6（2026-09-16）",
+      "titleZh": "1.0.6（2026-09-16）",
+      "summary": "产品功能更新 新增项目空态引导与任务批量归类：项目为空时提供快速创建入口；任务列表支持批量选择、批量移动到项目和批量移出项目，操作完成后可一键撤销恢复。 客户端问题反馈支持多图预览：上传的多张截图可以在反馈弹窗内切换查看，并支持点击放大与缩放。 对话回复末尾的推荐追问支持点击直接发送，同时保留已有的输入草稿。 体验优化 完善浏览器扩展的自动更新、商店版识别与失败恢复。 优化人工确认卡片布局，并统一各类弹窗底部的操作按钮样式。 问题修复 修复任务批量移动到项目时目标项目选错、撤销弹窗被搜索框遮挡、IM 频道与定时任务被误处理、无项目状态下\"移到\"按钮误置灰等问题。 修复企业微信连接器手动配置报错、独立认证被覆盖，以及首次连接后持续显示\"连接中\"的问题。 修复钉钉扫码审批场景中偶发误报失败的问题。 补充企业微信、飞书连接器遭遇云壳拦截时的错误提示，并移除网络环境下的误阻断。 修复历史定时计划因…",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-09-16",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-09-16T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-3ca1892eb5a5",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "阿里千问办公上架麒麟软件商店，已原生适配全部主流操作系统",
+      "titleZh": "阿里千问办公上架麒麟软件商店，已原生适配全部主流操作系统",
+      "summary": "阿里千问办公已上架麒麟软件商店，支持全主流操作系统，适配银河麒麟办公全场景，目前用户数已突破 3000 万，企业用户占比过半。#千问办公# #麒麟软件#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/001/562.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-12T13:47:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-2175a058462f",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "1.0.5（2026-09-11）",
+      "titleZh": "1.0.5（2026-09-11）",
+      "summary": "产品功能更新 个人资料新增兑换码入口：支持账号绑定校验、兑换提交与结果反馈，让积分与权益兑换流程完整闭环。 企业微信机器人支持配置私有化网关地址，扫码模式与连接诊断同步完善。 数据迁移支持按技能、记忆、任务粒度拆分选择，可按需搬运不再一刀切全量导入。 体验优化 定时计划高峰时段自动排队与倒计时展示，付费计划优先执行；对话中创建定时计划时补齐高峰提示。 对话反馈组件的视觉与窄屏响应式布局优化。 问题修复 修复消息频道中流式回复偶发重复展示，以及企业微信欢迎消息重复推送的问题。 修复消息在复制、编辑、草稿恢复和重新发送时丢失结构化内容与附件的问题。 修复图片缩略图、附件读取失败和多附件横向布局在部分场景下的显示问题。 修复部分连接器授权后被误判为未连接、反复弹出授权页的问题。 修复钉钉连接器在企业网络中无法继承系统代理的问题。 修复 Windows 端休眠唤醒后偶发遗留退出确认框的问题。 修复…",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-09-11",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-09-11T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-a940785248dd",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "阿里回应“钉钉创始人无招（陈航）回归千问办公”：消息不实",
+      "titleZh": "阿里回应“钉钉创始人无招（陈航）回归千问办公”：消息不实",
+      "summary": "阿里方面回应称该消息不实，无招并未回归千问办公事业部。（36 氪）",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/000/396.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-09T18:59:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-b10e380191c3",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "阿里千问办公推出业内首个“多人工作台”，适用活动组织、家校协同和企业协作",
+      "titleZh": "阿里千问办公推出业内首个“多人工作台”，适用活动组织、家校协同和企业协作",
+      "summary": "阿里云千问办公推出业内首个“多人工作台”，支持百人同时在线协作，适用于活动组织、家校协同和企业协作等场景，降低 SaaS 采购和定制开发成本。#千问办公# #多人工作台#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/0/999/254.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-09-07T14:46:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-b5964f9fc341",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "1.0.4（2026-09-07）",
+      "titleZh": "1.0.4（2026-09-07）",
+      "summary": "产品功能更新 新对话默认使用最近打开的项目：点开新对话可直接沿用上一次的工作目录与上下文，不再需要重新挑选项目；从当前任务新建的任务同样会继承所属项目。 产物文件支持\"另存为\"：Agent 生成的文件可直接保存到指定目录，保存完成后一键在文件管理器中定位到新文件。 设计、写作、PPT 三种模式移除 \"Beta\" 标记，作为常态能力对全部用户开放。 首页新增多人工作台等推荐气泡，点击气泡下的案例，一键体验千问办公更多玩法。 体验优化 助手回复的中间过程折叠更合理，能更快聚焦在最终结果上；任务监控面板与本地项目目录展示对齐，创建定时计划时不再自动展开监控面板。 消息频道在断网、休眠、网络切换后的自动恢复能力覆盖到所有渠道，减少手动重连；消息投递失败时会自动尝试更稳定的网络链路。 新建项目直接选择系统目录时自动补齐项目名；新任务输入框状态、消息排版节奏、企业版积分展示统一打磨。 定时计划卡片交互…",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-09-07",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-09-07T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-66005dac0ccc",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "1.0.3（2026-09-04）",
+      "titleZh": "1.0.3（2026-09-04）",
+      "summary": "产品功能更新 支持完整复制用户消息并恢复到输入框重新编辑，附件、引用和长文本一并保留，方便直接复用已有输入。 主输入框支持有序、无序及多级 Markdown 列表，并完善缩进、换行与复制粘贴。 输入框和聊天消息支持网页链接识别与站点图标展示，点击即可打开。 输入框文件卡片支持一键定位文件，目录卡片支持直接打开目录。 图片附件采用缩略图展示，支持点击预览，覆盖纯图片与混合附件场景。 网络错误卡片新增\"网络诊断\"与\"问题反馈\"入口，遇到网络异常可就地排查与上报。 体验优化 聊天与侧边栏交互整体打磨：优化消息间距、工具详情、折叠动效、代码块复制、本地文件操作，并完善侧边栏的批量归档二次确认。 内容区宽度与扩展市场响应式布局优化，适配更大与更窄窗口下的长标题展示，macOS 端提供字体平滑设置。 联网搜索更主动：对时效性和不确定信息更倾向发起联网检索，同时保留稳定事实、内部信息和\"不联网\"要求的处…",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-09-04",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-09-04T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-6f4deb3a3eab",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "1.0.2（2026-08-31）",
+      "titleZh": "1.0.2（2026-08-31）",
+      "summary": "产品功能更新 新增任务 Fork 能力，可从现有任务分叉出新任务并延续必要上下文 定时任务系统化升级：支持按项目组织与归档执行记录，调度与执行记录展示更完整 新增项目分组升级引导与任务归属选择，历史任务整理与新任务创建更清晰 企业可通过组织策略统一管控网页发布能力 导出会话完成后可直接定位文件所在目录 优化生图链路，支持按场景选择模型，提示词与生成、编辑流程更顺畅 体验优化 模型列表推荐档位调整至标准档，模型信息不一致时自动刷新，模型识别更准确 任务监控面板自动开合策略优化，对话过程中的布局更稳定 首页欢迎语颜文字更丰富 英文环境下推荐内容与语言正确匹配 官方 DWS 升级至 1.0.60，钉钉办公连接器能力与稳定性提升 Windows 安全工作环境启动不再弹出多余的依赖安装窗口 问题修复 修复定时任务每小时分钟选择器无法滚动、执行历史选中样式与异常执行状态展示错误 修复项目任务工作目录分…",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-08-31",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-08-31T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-8647b9da1be0",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "1.0.1（2026-08-28）",
+      "titleZh": "1.0.1（2026-08-28）",
+      "summary": "产品功能更新 新增本地项目能力，可按项目组织任务与产物，兼容既有工作台历史项目 支持企业发布专属技能、连接器与专家套件，可在组织内下发并配置公开市场可见性 接入淘宝闪购 MCP，可在对话中直接完成闪购相关工具调用 优化对话结构化输出格式，长文回复段落更清晰 优化 Agent 宽表格与对话底部布局，长内容操作更顺手 优化侧边栏响应式布局与拖拽交互 优化智能体执行过程与工具调用的过程展示 优化长消息展示与基础交互细节 连接器分类由服务端下发，市场分类展示更一致 客户端消息新增角标能力，重要通知一眼可见 体验优化 数据迁移（悟空）在中断与异常场景下更可靠 应用退出流程增加超时保护，避免偶发关不掉 优化模型选择菜单动态高度，模型列表 0 折扣不再展示 优化 Windows 全局字体与字重，设置项悬停响应更快 统一客户端更新日志链接，安装升级不再复用旧快捷方式图标 问题修复 修复网络异常时的重试与友…",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-08-28",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-08-28T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-87e215d007bf",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "阿里千问办公上线 Qwen3.8-Flash 及标准模式：单任务生成速度提升约 100%，Token 消耗平均减少 75%",
+      "titleZh": "阿里千问办公上线 Qwen3.8-Flash 及标准模式：单任务生成速度提升约 100%，Token 消耗平均减少 75%",
+      "summary": "新推出的 Qwen3.8-Flash 模型在标准模式下，任务生成速度提升 100%，Token 消耗平均减少 75%。阿里声称 Agent 即将告别“Token 焦虑”，迎来“量大管饱”时代。 #AI大模型#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/0/994/967.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-08-27T13:23:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-794896797763",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "阿里千问办公 QwenWork 国际版开启公测，接入 Slack、Notion 等平台",
+      "titleZh": "阿里千问办公 QwenWork 国际版开启公测，接入 Slack、Notion 等平台",
+      "summary": "阿里千问办公官方宣布，今天千问办公国际版（QwenWork）开启公测。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/0/994/570.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-08-26T15:41:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-2048ff27bfcd",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "1.0.0（2026-08-24）",
+      "titleZh": "1.0.0（2026-08-24）",
+      "summary": "千问办公正式上线——面向所有人的 AI 桌面助手。描述你的目标，千问办公会协助规划、执行，并交付文档、表格、PPT、网页等成果。核心能力 自然语言驱动的 AI 任务，支持多轮沟通与多模型选择 本地文件与文件夹处理，支持读取、分析、编辑和整理 提供设计、写作与 PPT 专业工作台，支持边对话、边创作、边预览调整 常见办公内容生成与处理，支持 Word 文档、Excel 表格、PPT 与 PDF 等 网页制作与部署，从页面生成、预览到上线一站完成，直接交付可访问的网页 支持网页浏览与桌面操作，帮助完成跨应用、跨网页的工作流程 支持技能、专家套件与连接器，可按需扩展专业能力、连接外部服务 支持 IM 频道，可在常用聊天工具中发起任务并接收结果 连接并授权钉钉后，可查询日程、文档和联系人，并处理审批等办公事项 支持定时任务，在电脑保持唤醒时按计划执行，并保留执行记录 支持语音输入与快捷唤起，随时把…",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-08-24",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-08-24T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-6c194e8f797e",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "阿里千问办公接入企业微信，此前已接入钉钉、飞书等国产办公平台",
+      "titleZh": "阿里千问办公接入企业微信，此前已接入钉钉、飞书等国产办公平台",
+      "summary": "阿里千问办公今日正式接入企业微信，至此已完成对钉钉、飞书及企业微信三大主流协同办公平台的全面支持。用户可通过网页版授权后，直接调用智能表格、文档、日程等功能，实现办公自动化。 #阿里千问#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/0/991/128.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-08-18T15:56:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-303e285d0b57",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "千问办公首发上线 GLM-5.3 和 DeepSeek V4 Pro 模型，可直接选用",
+      "titleZh": "千问办公首发上线 GLM-5.3 和 DeepSeek V4 Pro 模型，可直接选用",
+      "summary": "千问办公首发上线 GLM-5.3 和 DeepSeek V4 Pro 两款前沿模型。即日起，用户可在产品首页的「前沿模型」档位直接选用。 #AI模型#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/0/990/264.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-08-16T12:03:00+08:00",
       "lang": "zh"
     }
   ]

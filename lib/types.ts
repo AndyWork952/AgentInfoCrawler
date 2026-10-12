@@ -16,6 +16,7 @@ export type VendorId =
   | 'qoderwake'
   | 'eastmoney-miaoxiang'
   | 'xiaomi-mimo'
+  | 'qwen-office'
   /** 发现型：Product Hunt 上当前在榜的 AI 新产品（榜单快照，非某家厂商） */
   | 'product-hunt'
   /* AI 漫剧 */

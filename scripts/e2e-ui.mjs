@@ -4,7 +4,7 @@
  * 用法：先 npm start 把生产包跑在 3000 端口，然后 npm run e2e。
  * 会依次验证：来源筛选（全部 → 官方 → 媒体 → 具体来源 → 清除 → 切空内容厂商后回落）、
  * 大模型更新的模型类型筛选、AI 漫剧的热度指标、Meta Muse / Muse Spark 的接入、
- * 以及「新品雷达 / 开源风向」两个发现型条目的接入。
+ * 「新品雷达 / 开源风向」两个发现型条目的接入，以及千问办公的接入。
  * 断言只依赖交互逻辑、不依赖当天抓到多少条——所以先把时间范围放宽到「全部时间」。
  * 全绿打印「全部通过 ✅」。
  */
@@ -269,6 +269,18 @@ async function main() {
     }))()`);
     console.log(`   开源风向：${ghView.cards} 张卡片 · 带指标 ${ghView.withMetrics}`);
     results.push(['开源风向卡片带 Star 指标', ghView.cards === 0 || ghView.withMetrics === ghView.cards]);
+
+    // ⑪ 千问办公已接入「超级智能体」（Tab 存在性；内容随当天数据波动，不作强断言）
+    await clickTopic('超级智能体');
+    await pickWindow('全部');
+    await settle(); await sleep(400);
+    const qoClicked = await evalJs(
+      `(() => { const b=[...document.querySelectorAll('.tab.tab-vendor')].find(x=>x.textContent.includes('千问办公')); if(!b) return false; b.click(); return true; })()`,
+    );
+    await settle(); await sleep(600);
+    const qoView = await evalJs(`({ cards: document.querySelectorAll('a.card').length })`);
+    console.log(`\n⑪ 千问办公：Tab 命中=${qoClicked} · 「全部」下 ${qoView.cards} 张卡片`);
+    results.push(['千问办公已接入超级智能体', qoClicked === true]);
 
     // 截一张最终整页图
     writeFileSync('/tmp/board-final.png',

@@ -101,6 +101,14 @@ export const VENDORS: Record<VendorId, Vendor> = {
     tint: 'rgba(255,105,0,0.10)',
     homepage: 'https://mimo.mi.com/docs/zh-CN/updates/feature/desktop',
   },
+  'qwen-office': {
+    id: 'qwen-office',
+    name: '千问办公',
+    company: '阿里巴巴',
+    color: '#7F77DD',
+    tint: 'rgba(127,119,221,0.10)',
+    homepage: 'https://qwenwork.cn/',
+  },
 
   /**
    * 发现型条目：不是一家厂商，而是「当前在榜的 AI 新产品」这一路信号。
@@ -300,6 +308,7 @@ export const TOPICS: Topic[] = [
       'qoderwake',
       'eastmoney-miaoxiang',
       'xiaomi-mimo',
+      'qwen-office',
       // 发现型：Product Hunt 当前在榜的 AI 新产品
       'product-hunt',
     ],

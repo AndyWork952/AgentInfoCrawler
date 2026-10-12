@@ -138,9 +138,17 @@ const MEDIA_RULES: MediaRule[] = [
   { vendorId: 'tencent-workbuddy', locale: 'zh', matchIn: 'title', keywords: ['WorkBuddy'] },
   { vendorId: 'bytedance-doubao', locale: 'zh', matchIn: 'title', keywords: ['豆包', 'Doubao'], exclude: /扣子|Coze|豆包爱学/ },
   { vendorId: 'bytedance-coze', locale: 'zh', matchIn: 'title', keywords: ['扣子', 'Coze'], exclude: /豆包/ },
-  { vendorId: 'alibaba-qwen', locale: 'zh', matchIn: 'title', keywords: ['通义', '千问', 'Qwen'] },
+  // 「千问办公」是独立于「通义千问」的办公产品，单独建 Tab —— 通义这边排掉它，免得一条稿子归两家
+  {
+    vendorId: 'alibaba-qwen',
+    locale: 'zh',
+    matchIn: 'title',
+    keywords: ['通义', '千问', 'Qwen'],
+    exclude: /千问办公|QwenWork/i,
+  },
   { vendorId: 'qoderwake', locale: 'zh', matchIn: 'title', keywords: ['Qoder'] },
   { vendorId: 'xiaomi-mimo', locale: 'zh', matchIn: 'title', keywords: ['MiMo'] },
+  { vendorId: 'qwen-office', locale: 'zh', matchIn: 'title', keywords: ['千问办公', 'QwenWork'] },
 
   /* 36氪热榜是中文媒体里 AI 报道密度最高的源之一，但内容以海外大模型厂商为主
    * （Claude / Gemini / Codex / Muse）；海外厂商默认只扫英文源，会整片漏掉。
@@ -418,6 +426,55 @@ export const SOURCES: SourceDef[] = [
           lang: 'zh',
         });
       }
+      return out;
+    },
+  },
+
+  {
+    /**
+     * 千问办公（阿里；2026-07 由 QoderWork + 悟空 + MuleRun 三合一而来）。
+     * 官方更新日志是 Next.js SSR 直出，纯 fetch 就能解析：
+     *   每期一个 <div class="update-container" id="YYYY-MM-DD">，内部按
+     *   [data-component-part] 依次给出 update-label（2026年10月09日）、
+     *   update-description（千问办公 1.2.5）、update-content（变更明细，含"产品功能更新/体验优化/问题修复"小节）。
+     * 注意：页面只精确到「日」，没有时间，所以发布时间按当日北京时间 00:00 记。
+     */
+    vendorId: 'qwen-office',
+    ...VENDOR_SOURCES['qwen-office'],
+    sourceType: 'changelog',
+    topicId: 'super-agent',
+    async collect(ctx) {
+      const $ = await load(this.url);
+      const out: RawItem[] = [];
+
+      $('.update-container[id]').each((_, el) => {
+        const $el = $(el);
+        const day = ($el.attr('id') ?? '').trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
+        if (!day) return;
+        const [y, m, d] = [day[1], day[2], day[3]];
+        const iso = beijingIso(+y, +m, +d, 0, 0);
+        const ts = Date.parse(iso);
+        if (Number.isNaN(ts) || ts < ctx.sinceMs) return;
+
+        // 版本号自带产品名前缀（「千问办公 1.2.5」），卡片上厂商名已经是「千问办公」，去掉避免重复
+        const version = clean($el.find('[data-component-part="update-description"]').first().text()).replace(
+          /^千问办公\s*/,
+          '',
+        );
+        const body = clean($el.find('[data-component-part="update-content"]').first().text());
+        if (!version && !body) return;
+
+        out.push({
+          vendorId: 'qwen-office',
+          title: version ? `${version}（${y}-${m}-${d}）` : `${y}-${m}-${d} 更新`,
+          // 一页多期，URL 必须带锚点，否则会因 id 相同被去重塌缩成一条
+          url: `${this.url}#${y}-${m}-${d}`,
+          publishedAt: iso,
+          summary: SHORT(body, 400),
+          lang: 'zh',
+        });
+      });
+
       return out;
     },
   },

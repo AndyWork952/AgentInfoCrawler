@@ -50,6 +50,8 @@ export const ITHOME_TAGS: Partial<Record<VendorId, TagPage>> = {
   anthropic: ithome('anthropic'),
   // Meta 的 Muse 已经有独立标签页（实测 17 条，全在讲 Muse），是它最靠谱的媒体来源
   'meta-muse': ithome('muse'),
+  // 千问办公有独立标签页（实测 13 条，全部在讲千问办公），是它最靠谱的媒体来源
+  'qwen-office': ithome('qianwenbangong'),
 };
 
 /** 兼容旧引用：豆包标签页常量 */

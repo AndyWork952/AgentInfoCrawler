@@ -3,11 +3,11 @@
 每天定时搜罗过去 24 小时内国内外 AI 产品的更新，按「**主题 → 厂商**」两级 Tab 分层浏览，用于竞品调研。
 
 - **四个主题**：
-  - **超级智能体** —— 各家 Agent 型产品（ChatGPT / Claude / Gemini / Meta Muse / WorkBuddy / 豆包 / 扣子 Coze / 通义千问 / QoderWake / 妙想 Work / MiMo 桌面端…）的功能更新与生态动作，外加「新品雷达」（Product Hunt 上当前在榜的 AI 新产品）
+  - **超级智能体** —— 各家 Agent 型产品（ChatGPT / Claude / Gemini / Meta Muse / WorkBuddy / 豆包 / 扣子 Coze / 通义千问 / QoderWake / 妙想 Work / MiMo 桌面端 / 千问办公…）的功能更新与生态动作，外加「新品雷达」（Product Hunt 上当前在榜的 AI 新产品）
   - **AI 漫剧** —— 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向（含红果 / 抖音 / 快手的站内热度）
   - **大模型更新** —— 国内外基础大模型的发版与迭代（含 Meta Muse Spark / World Labs 等），可按「大语言模型 / 多模态 / 世界模型」筛选
   - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…），外加「开源风向」（GitHub Trending 上涨得最快的 AI 开源项目）
-- **覆盖厂商**：共 32 家（详见「信源覆盖情况」）
+- **覆盖厂商**：共 33 家（详见「信源覆盖情况」）
 - **部署目标**：Vercel
 
 ## 当前进度
@@ -24,6 +24,7 @@
 | M8 | 新增 Meta Muse（超级智能体）与 Meta Muse Spark（大模型更新）两个厂商 | ✅ |
 | M9 | 补充媒体源（开源中国 / Readhub / TechRadar）+ 两个「发现型」信源（新品雷达 / 开源风向） | ✅ |
 | M10 | 接入 36氪热榜（官方网关 POST 接口）；为海外厂商补「只扫 36氪」规则；修复并发下媒体源被重复请求 | ✅ |
+| M11 | 新增千问办公（超级智能体）：官方更新日志 + IT之家标签页 + 媒体关键词；通义千问排除千问办公避免重复归类 | ✅ |
 
 ## 架构：谁负责什么
 
@@ -104,8 +105,8 @@ scripts/
   lib/snapshot.ts     快照读写与 id 生成
   sources/registry.ts 全部信源注册表（一手官方 + 补充媒体）
   sources/rss.ts      RSS / Atom 解析
-  sources/media.ts    科技媒体关键词聚合（国内 9 家 + 海外 4 家）
-  sources/ithome-tag.ts  IT之家产品标签页（豆包 / ChatGPT / Anthropic / Meta Muse）
+  sources/media.ts    科技媒体关键词聚合（国内 12 家 + 海外 4 家）
+  sources/ithome-tag.ts  IT之家产品标签页（豆包 / ChatGPT / Anthropic / Meta Muse / 千问办公）
   sources/caifuhao.ts 东方财富财富号「妙想」官方号接口
   sources/dataeye.ts  AI 漫剧：DataEye 短剧观察（澎湃号）榜单与行业观察
   sources/models.ts   大模型更新：DeepSeek / Kimi / 智谱 / MiniMax / 混元 / 文心 / World Labs / 海外三家
@@ -132,8 +133,9 @@ data/
 | MiMo 桌面端 | `mimo.mi.com/.../updates/feature/desktop` | 标题即日期，切段 | ✅ |
 | 豆包 | `ithome.com/tag/doubao/` + 科技媒体关键词检索 | 标签页列表（`data-ot` 精确时间）+ 多家媒体 RSS 关键词过滤 | ✅ |
 | 妙想 Work | 东方财富财富号「妙想」官方号 | 调用公开的作者文章接口 `gbapi/AuthorCFHList`，按标题过滤出产品类 | ✅ |
+| 千问办公 | `docs.qwenwork.cn/release-notes/desktop` + `ithome.com/tag/qianwenbangong/` | 更新日志 `.update-container[id]` 逐期解析（`id` 取日期，`update-description` 取版本号，`update-content` 取变更明细）+ 标签页列表；媒体侧另有关键词检索 | ✅ |
 
-超级智能体下 13 个条目全部接入（末位「新品雷达」是发现型条目，只挂一类榜单源）。普通厂商挂两类信源，页面上的「来源」下拉可以把它们分开看：
+超级智能体下 14 个条目全部接入（末位「新品雷达」是发现型条目，只挂一类榜单源）。普通厂商挂两类信源，页面上的「来源」下拉可以把它们分开看：
 
 - **一手官方**（官方博客 / 更新日志 / 模型公告 / 官方发布）：时效最快，但只反映厂商自己愿意说的。
 - **补充媒体**（IT之家产品标签页 + 科技媒体关键词检索）：二手、时效略滞后，但覆盖面广——

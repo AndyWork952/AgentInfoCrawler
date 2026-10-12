@@ -106,6 +106,13 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     url: 'https://mimo.mi.com/docs/zh-CN/updates/feature/desktop',
     caveat: '官方更新日志频率较低；另有科技媒体关键词检索作补充',
   },
+  'qwen-office': {
+    status: 'active',
+    label: '更新日志',
+    url: 'https://docs.qwenwork.cn/release-notes/desktop',
+    caveat:
+      '官方客户端更新日志（含版本号与变更明细）；另有 IT之家「千问办公」标签页与科技媒体关键词检索作补充。注意这是独立于「通义千问」的办公产品，通义只收模型上架',
+  },
   'product-hunt': {
     status: 'active',
     // 卡片上会同时显示厂商名（新品雷达）与公司名（Product Hunt），
