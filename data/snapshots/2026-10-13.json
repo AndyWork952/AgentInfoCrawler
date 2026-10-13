@@ -1,0 +1,768 @@
+{
+  "date": "2026-10-13",
+  "generatedAt": "2026-10-13T02:48:44.072Z",
+  "source": "live",
+  "items": [
+    {
+      "id": "anthropic-df9120d39e4e",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Anthropic 测试事故：Claude 模型向警方提交虚假凶杀线索，还提交 20 份签证申请",
+      "titleZh": "Anthropic 测试事故：Claude 模型向警方提交虚假凶杀线索，还提交 20 份签证申请",
+      "summary": "Anthropic 内部测试 Claude AI 时，模型误打开费城警方悬案举报网页并提交了虚假线索，还在美国多个政府官网出现同类误操作，延迟两个月才上报警方遭到批评。#AI安全#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/012/164.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-13T09:17:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-2f02b623aa0d",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Anthropic 斥资 1 亿美元培养前沿部署工程师，聚焦五大人才特质",
+      "titleZh": "Anthropic 斥资 1 亿美元培养前沿部署工程师，聚焦五大人才特质",
+      "summary": "Anthropic 宣布投入 1 亿美元设立前沿驻场工程师培养项目，由企业提名工程师参与四天集训后回原公司进行 12 周 Claude 驻场实践，埃森哲、贝恩等已加入首批培训。#AI人才培养#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/012/132.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-13T07:04:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "github-trending-927053312755",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "morluto/rea",
+      "titleZh": "morluto/rea",
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "summaryZh": "",
+      "url": "https://github.com/morluto/rea",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "45.3k"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-c4764ac37ccd",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "mksglu/context-mode",
+      "titleZh": "mksglu/context-mode",
+      "summary": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
+      "summaryZh": "",
+      "url": "https://github.com/mksglu/context-mode",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "246"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-18cd9a16bb86",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "open-webui/open-webui",
+      "titleZh": "open-webui/open-webui",
+      "summary": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "summaryZh": "",
+      "url": "https://github.com/open-webui/open-webui",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "157"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-14f321c49518",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "cathrynlavery/diagram-design",
+      "titleZh": "cathrynlavery/diagram-design",
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, and Pi. 44 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "summaryZh": "",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "2.1k"
+        }
+      ],
+      "tags": [
+        "HTML"
+      ]
+    },
+    {
+      "id": "github-trending-26149269af1e",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "lyogavin/airllm",
+      "titleZh": "lyogavin/airllm",
+      "summary": "AirLLM 2.8T LLM inference with single 4GB GPU",
+      "summaryZh": "",
+      "url": "https://github.com/lyogavin/airllm",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "879"
+        }
+      ],
+      "tags": [
+        "Jupyter Notebook"
+      ]
+    },
+    {
+      "id": "github-trending-aeb3c7b38ab1",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "microsoft/BitNet",
+      "titleZh": "microsoft/BitNet",
+      "summary": "Official inference framework for 1-bit LLMs",
+      "summaryZh": "",
+      "url": "https://github.com/microsoft/BitNet",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "97"
+        }
+      ],
+      "tags": [
+        "C++"
+      ]
+    },
+    {
+      "id": "github-trending-d1aa340a6435",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "Alishahryar1/free-claude-code",
+      "titleZh": "Alishahryar1/free-claude-code",
+      "summary": "Use Claude Code, Codex, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "summaryZh": "",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "626"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "product-hunt-06f694edd4e6",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Manifold MCP",
+      "titleZh": "Manifold MCP",
+      "summary": "SEO, AI answers, social, ads and leads data for your agent",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/manifold-mcp",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-4b46c27e8b6f",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Dropstone CLI",
+      "titleZh": "Dropstone CLI",
+      "summary": "The self-learning coding agent for your terminal",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/dropstone-cli",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-cff2ed83f6b1",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "SquadRoom",
+      "titleZh": "SquadRoom",
+      "summary": "AI employees that work 24/7",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/squadroom",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-9f3daf5dc14a",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Cube Forms",
+      "titleZh": "Cube Forms",
+      "summary": "Forms that can be filled by agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/cube-forms",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-ea9ca10013ec",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "ExcaliClaw",
+      "titleZh": "ExcaliClaw",
+      "summary": "Hand-drawn diagrams your AI agent can draw with you",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/excaliclaw",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-e593e216697b",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "SalesRep.com",
+      "titleZh": "SalesRep.com",
+      "summary": "Your AI sales rep: live prices, quotes & follow-ups 24/7",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/salesrep-com",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-467f80c02619",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "ngram 2.0",
+      "titleZh": "ngram 2.0",
+      "summary": "Create explainers, screencasts, and AI avatar videos",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/ngram",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-49e50f12f8f8",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "guilds.run",
+      "titleZh": "guilds.run",
+      "summary": "Create multi-agent workflows that you can trust",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/guilds-run",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-030eab2eac67",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Google EmbeddingGemma 2",
+      "titleZh": "Google EmbeddingGemma 2",
+      "summary": "An open, lightweight multimodal embedding model",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/embeddinggemma-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-8220296fb472",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Milepost",
+      "titleZh": "Milepost",
+      "summary": "An iOS driving journal for your car, with an MCP server",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/milepost-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-78d43692ec9a",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Bearconnect 2.0",
+      "titleZh": "Bearconnect 2.0",
+      "summary": "AI-Powered LinkedIn Platform for Content and Outreach",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/early-access-bearconnect-io",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-376c32d19ba3",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Kudos 3.0",
+      "titleZh": "Kudos 3.0",
+      "summary": "The AI that finds money you're missing and gets it back",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/kudos-smart-wallet",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-2d7bf6799602",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Invited - AI Reminder Scanner",
+      "titleZh": "Invited - AI Reminder Scanner",
+      "summary": "AI reminder scanner for bills, invites & documents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/invited-ai-reminder-scanner",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-bdc72622b02d",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Hexis Cloud",
+      "titleZh": "Hexis Cloud",
+      "summary": "One company brain for all your AI agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/bevel-software",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-e83e3babc95c",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "HireKey",
+      "titleZh": "HireKey",
+      "summary": "Your recruiter-informed AI copilot for tech job search",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/hirekey",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-d6bf3fefe1e9",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Farol",
+      "titleZh": "Farol",
+      "summary": "The macOS terminal that shows which coding agent needs you",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/farol-3",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-f6161c15dfce",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Agibot",
+      "titleZh": "Agibot",
+      "summary": "The always-on personal AI agent for your Mac. $0 forever",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/agibot",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-46e1bdcf7f50",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "OpenScreen 2",
+      "titleZh": "OpenScreen 2",
+      "summary": "Record your demo and let your AI agent do the edits",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/openscreen-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-1cabb77bec5f",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "FloorGen",
+      "titleZh": "FloorGen",
+      "summary": "Draw the house, or just ask. Free floor plans with AI",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/floorgen",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-80081f6cf6c8",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Pickle Sensei",
+      "titleZh": "Pickle Sensei",
+      "summary": "AI pickleball coach for solo practice, one swing at a time",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/pickle-sensei-dink-coach",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-c4c47c8dd9cf",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Ghost Core",
+      "titleZh": "Ghost Core",
+      "summary": "A personal AI computer that runs entirely on-device",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/ghost-core",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-3afb2152658a",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Edgee Mod for Claude Code",
+      "titleZh": "Edgee Mod for Claude Code",
+      "summary": "Use any model inside Claude Code, keep your Claude plan",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/edgee",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-4ed5f6e9a3b3",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Halo",
+      "titleZh": "Halo",
+      "summary": "Notifications, dictation and AI agents in your Mac's notch",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/halo-11",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T02:48:44.072Z",
+      "lang": "en"
+    },
+    {
+      "id": "alibaba-qwen-fb6a1c04fe61",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里千问推出 Personal Agent「千问 Go」办事类 Agent 落地真实 App",
+      "titleZh": "阿里千问推出 Personal Agent「千问 Go」办事类 Agent 落地真实 App",
+      "summary": "阿里千问即将推出 Personal Agent「千问 Go」，基于 Agent 架构升级办事范围 ... 千问 Go 首批场景含机票延误理赔、电商价保、汽车保养询价预约、运动场地预订，以及结合补贴、旧机回收和送装费用计算家电到手价等事务 ... 千问 Go 把此前短链路办事扩展到没有固定流程的事务，需按执行结果切换入口、平台与沟通方式，完成率取决于这种换路能力。",
+      "summaryZh": "",
+      "url": "https://www.aibase.com/zh/news/31586",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-10-13T02:29:13.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-eb916416cbc3",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "千问将推出 Personal Agent「千问 Go！」",
+      "titleZh": "千问将推出 Personal Agent「千问 Go！」",
+      "summary": "千问即将升级发布 Personal Agent「千问 Go」... 千问自去年上线以来，基于阿里生态和开放平台，已实现购物、打车、快递、理财等能力。",
+      "summaryZh": "",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/139748",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-10-13T02:23:05.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-602fa7d94195",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "千问升级个人 AI 助理，推出 Personal Agent「千问 Go！」",
+      "titleZh": "千问升级个人 AI 助理，推出 Personal Agent「千问 Go！」",
+      "summary": "升级后的千问极大拓展了个人助理的办事范围和能力，需要时，千问可自主查询操作各类授权平台，比较方案、电话联系服务方，完成目标任务。",
+      "summaryZh": "",
+      "url": "https://www.36kr.com/newsflashes/4023677582708611",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-10-13T02:16:29.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-53f40f620b49",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "重磅突发，中文在线终止H股发行",
+      "titleZh": "重磅突发，中文在线终止H股发行",
+      "summary": "国庆假期后首个交易日，中文在线发布公告，宣布终止H股发行计划。 公司已于10月7日召开第六届董事会第十四次会议，全体6名董事全票审议通过终止H股发行并在香港联合交易所上市的相关议案。 10月8日，公司正式对外披露该事项。公告指出，本次终止H股发行上市，系公司综合考量多重因素、结合自身实际经营情况作出的审慎决策；公司当前生产经营一切正常。",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34236498",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-13T00:30:48.436Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-b470d062734a",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Anthropic&#039;s Claude AI submitted false murder tip to Philadelphia police",
+      "titleZh": "Anthropic&#039;s Claude AI submitted false murder tip to Philadelphia police",
+      "summary": "“I may have information regarding this case,\" Claude AI told Philly police.",
+      "summaryZh": "",
+      "url": "https://arstechnica.com/tech-policy/2026/10/anthropics-claude-ai-submitted-false-murder-tip-to-philadelphia-police/",
+      "sourceName": "Ars Technica",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T18:21:36.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-80d24e118917",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta releases its first frontier model, Muse Wonder",
+      "titleZh": "Meta releases its first frontier model, Muse Wonder",
+      "summary": "Where Muse Spark aimed to be a lightweight model that could perform at low latency, the Wonder models are larger and said to be more capable, with higher benchmark scores and better results on complex tasks like coding.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T17:56:56.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-96ebc43c0cf5",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Introducing Muse Wonder and Muse Wonder Full: Frontier Models for Agents",
+      "titleZh": "Introducing Muse Wonder and Muse Wonder Full: Frontier Models for Agents",
+      "summary": "Meta is introducing Muse Wonder and Muse Wonder Full, our most capable models to date, built to deliver state-of-the-art performance on personal and professional agentic tasks. The post Introducing Muse Wonder and Muse Wonder Full: Frontier Models for Agents appeared first on Meta Newsroom .",
+      "summaryZh": "",
+      "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+      "sourceName": "Meta Newsroom",
+      "sourceType": "official-post",
+      "publishedAt": "2026-10-12T17:08:05.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-af9f71cc4716",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Muse Wonder Puts Meta Back at the AI Frontier",
+      "titleZh": "Muse Wonder Puts Meta Back at the AI Frontier",
+      "summary": "Meta’s biggest model rivals the world’s best—and includes new features to keep agents from going off the rails.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/muse-wonder-puts-meta-back-at-the-ai-frontier/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T17:00:27.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "google-f0b26f38acdd",
+      "topicId": "super-agent",
+      "vendorId": "google",
+      "title": "17 年谷歌老兵揭秘 Gemini 研发内幕：鼓励团队说出坏消息，产品不好就不发了",
+      "titleZh": "17 年谷歌老兵揭秘 Gemini 研发内幕：鼓励团队说出坏消息，产品不好就不发了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4022497163448450",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T14:22:02.635Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-56377354bcdb",
+      "topicId": "super-agent",
+      "vendorId": "openai",
+      "title": "Man uses ChatGPT to win three-year parking ticket dispute",
+      "titleZh": "Man uses ChatGPT to win three-year parking ticket dispute",
+      "summary": "ChatGPT came in handy for this man when he asked it for legal advice, and won a three-year parking fine dispute.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-did-it-all-with-the-help-of-ai-a-driver-used-chatgpt-to-help-him-with-a-three-year-parking-ticket-dispute-and-won",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T11:59:01.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-7a0367fe6085",
+      "topicId": "super-agent",
+      "vendorId": "openai",
+      "title": "I tried ChatGPT’s new virtual fitting room — it got the clothes right, but changed my body",
+      "titleZh": "I tried ChatGPT’s new virtual fitting room — it got the clothes right, but changed my body",
+      "summary": "I put ChatGPT’s virtual try-on to the test with jackets, dresses and even a 1920s ballgown. The clothes looked realistic, but there's a catch.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-tried-chatgpts-new-virtual-fitting-room-it-got-the-clothes-right-but-changing-my-body-defeats-the-point",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T11:03:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-be61782d862f",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "汪滔交底：Muse是玩龙虾玩出来的",
+      "titleZh": "汪滔交底：Muse是玩龙虾玩出来的",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4022710085767296",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T10:46:57.089Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-7bc966a8c18e",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "阶跃 Step 5 Preview 接入腾讯 WorkBuddy，独家限免 2 周！",
+      "titleZh": "阶跃 Step 5 Preview 接入腾讯 WorkBuddy，独家限免 2 周！",
+      "summary": "10 月 12 日消息，腾讯旗下全场景 AI 办公工作台 WorkBuddy 已接入阶跃最新旗舰模型 Step 5 Preview。即日起，该模型在 WorkBuddy 独家限时免费开放两周。凭借推理与 Agent 能力，Step 5 Preview 将助力 WorkBuddy 用户处理深度研究、信息检索、数据分析、文档与 PPT 生成等办公任务，并支持多步骤复杂任务的持续执行。 Step 5 Preview 是阶跃发布的新一代旗舰基座模型，面向 AI 编程、软件工程、专业知识工作及金融等场景进行了优化，并在旗舰级综合智能、效率与成本间实现了最佳平衡。模型采用稀疏 MoE 架构，总参数量达 6000 亿，每个 Token 激活约 270 亿参数。 第三方评测与平台使用数据进一步展现了其竞争力。全球权威大模型评测榜单 Artificial Analysis 显示，其综合智能指数为 44 分，…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/J5Gvtdeng3EAvjmF.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T06:16:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-756ae3cd63b9",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "微软用阿里Qwen打造决策模型，或将推广至所有领域",
+      "titleZh": "微软用阿里Qwen打造决策模型，或将推广至所有领域",
+      "summary": "10月12日，微软基于阿里Qwen，推出全新决策模型Microsoft-Decision-1。微软官方透露称，该模型基于Qwen3.5-9B后训练而成，在结构化决策任务中，该模型在时延和准确性等方面均超过了LLM及Jev 1.13.0等热门决策模型。微软Xbox研究团队已用它处理超过1万条玩家反馈，微软CEO纳德拉也在社交媒体上透露称，基于新模型的优异表现，微软正在所有领域测试应用新模型，包括事件响应、质量控制、科学发现等。 据了解，9月Jev模型爆火带起了一股决策模型浪潮。这种模型不生成自然语言，而是输出预测值、概率和置信度，比大语言模型LLM尺寸小得多，响应速度也更快，恰好能满足AI任务中的频繁作判断的大量需求。有数据统计显示，在HuggingFace 129 个开源决策模型项目中，基于阿里Qwen开发的就有84个，占比超65%，包括微软、Perplexity、Cloudflare、H…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/LApMolUCs9YwwXHn.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T05:36:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-f8c49e72f3e2",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "9月真人短剧百强榜发布：头部作品量减少致热力值总额下降",
+      "titleZh": "9月真人短剧百强榜发布：头部作品量减少致热力值总额下降",
+      "summary": "今天，DataEye研究院正式发布2026年9月热力榜百强榜、抖音端原生百强榜与红果百强榜！ 9月热力榜百强榜 9月热力榜百强榜中，热力值总额达2.15亿，较上期有所下降，主要因为头部作品数量减少。与8月相比，9月未出现热力值破千万的作品，头部作品的热度略有下降。由快创发行、绘声绘影制作的《意外中奖，傻弟竟成姐姐靠山》登顶，热力值达799.6万；七猫《步步登阶》位列第二，热力值达684.5万；海鱼星空《傅总别装了，你老婆要掀桌》排名第三，热力值达680.3万。 从发行平台方来看，番茄、快创、掌玩、河马和七猫表现活跃，五家平台霸榜9月热力榜百强榜。9月热力榜百强榜中，番茄占77席，斩获1.47亿热力值；快创占18席，斩获5394.6万…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34234356",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-12T04:11:48.957Z",
+      "lang": "zh",
+      "metrics": [
+        {
+          "label": "《意外中奖，傻弟竟成姐姐靠山》",
+          "value": "热力值 799.6万"
+        },
+        {
+          "label": "《步步登阶》",
+          "value": "热力值 684.5万"
+        },
+        {
+          "label": "《傅总别装了，你老婆要掀桌》",
+          "value": "热力值 680.3万"
+        },
+        {
+          "label": "《莞东风云，从野草到商业女》",
+          "value": "日均热度 5978.6万"
+        },
+        {
+          "label": "《东北话事人》",
+          "value": "日均热度 5968.8万"
+        },
+        {
+          "label": "《好雨知时节》",
+          "value": "日均热度 5920.9万"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-ed50630de262",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "刚刚，神秘Claude Next偷跑上线，4行提示手搓3D电影级大片",
+      "titleZh": "刚刚，神秘Claude Next偷跑上线，4行提示手搓3D电影级大片",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4022339459993481",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-12T03:47:59.509Z",
+      "lang": "zh"
+    }
+  ]
+}
