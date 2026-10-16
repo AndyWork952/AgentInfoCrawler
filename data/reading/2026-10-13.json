@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-13",
+  "generatedAt": "2026-10-13T13:27:12.891Z",
+  "source": "live",
+  "entries": [
+    {
+      "id": "waytoagi:2026-10-11",
+      "date": "2026-10-11",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261011",
+      "posts": [
+        "10.5—10.11｜本周顶级 AI 论文",
+        "「万字总结」- 我偷来了一份成为 Agent 工程师的学习线路",
+        "入职大厂两个月，我的 AI 开发心得",
+        "卡兹克的飞书工作台是怎么搭的？我从 0 到 1 手把手带你搭一遍",
+        "如何构建 AI Agent：从一个提示词到生产级部署",
+        "Karpathy 的本地 LLM 加速技巧，终于有了正解"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-10-10",
+      "date": "2026-10-10",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261010",
+      "posts": [
+        "近期海外爆火的 Personal Agent 的完整复盘",
+        "ChatGPT dots，到底能替你操多少心？",
+        "教师办公Agent入门指南",
+        "23 岁 DeepSeek 工程师，为什么想念“慢慢写代码”的日子？",
+        "万字长文｜Cloudflare 从入门到精通，一个域名搞定建站、邮箱、存储和 AI 后端",
+        "刚刚，Anthropic发布「动效视频」指南：扔文档自动找亮点，纯代码直接渲染MP4"
+      ],
+      "source": "WaytoAGI"
+    }
+  ]
+}

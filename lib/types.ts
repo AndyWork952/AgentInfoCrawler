@@ -127,6 +127,37 @@ export interface Snapshot {
   items: NewsItem[];
 }
 
+/**
+ * 「AI 圈在读」条目 —— 某一天的编辑精选文章清单（一天一条）。
+ *
+ * 它既不是厂商也不是产品，所以**不能**塞进 NewsItem（那会污染「主题 → 厂商」模型）。
+ * 独立成一条数据线：写入 data/reading/ 快照，页面由 /reading 独立呈现，
+ * 不参与任何主题、厂商 Tab 与「来源」筛选。
+ */
+export interface ReadingEntry {
+  /** 全局唯一：waytoagi:YYYY-MM-DD，用于跨批次去重 */
+  id: string;
+  /** 这一天，北京时间 YYYY-MM-DD */
+  date: string;
+  /** 该日精选的原文页 */
+  url: string;
+  /** 当天精选的文章标题清单 */
+  posts: string[];
+  /** 精选来源，目前恒为 WaytoAGI */
+  source: string;
+}
+
+/** 一次「AI 圈在读」抓取的产出，对应 data/reading/ 下的一个 JSON 文件 */
+export interface ReadingSnapshot {
+  /** 数据覆盖日期（北京时间）YYYY-MM-DD */
+  date: string;
+  /** 本批次生成时间，ISO 8601 */
+  generatedAt: string;
+  /** demo = 内置示例数据，live = 真实抓取 */
+  source: 'demo' | 'live';
+  entries: ReadingEntry[];
+}
+
 /** 页面聚合后的数据包 */
 export interface Feed {
   items: NewsItem[];
@@ -138,4 +169,18 @@ export interface Feed {
   snapshotCount: number;
   /** 当前展示的是否为示例数据 */
   isDemo: boolean;
+}
+
+/** 「AI 圈在读」页面聚合后的数据包 */
+export interface ReadingFeed {
+  /** 跨批次去重后、按日期倒序的全部精选 */
+  entries: ReadingEntry[];
+  /** 「现在」的基准时间（最近一次快照生成时间） */
+  now: string;
+  /** 最近一次数据刷新时间 */
+  latestGeneratedAt: string | null;
+  /** 当前展示的是否含示例数据 */
+  isDemo: boolean;
+  /** 涵盖了多少个批次的快照 */
+  snapshotCount: number;
 }

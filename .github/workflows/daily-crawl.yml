@@ -66,7 +66,8 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/snapshots
+          # data/ 下同时有厂商快照（snapshots/）与「AI 圈在读」快照（reading/），一起提交
+          git add data
           if git diff --cached --quiet; then
             echo "没有新数据，跳过提交"
           else
@@ -80,6 +81,18 @@ jobs:
           echo "### 抓取完成" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           for f in data/snapshots/*.json; do
+            [ -e "$f" ] || continue
             n=$(node -e "console.log(require('./$f').items.length)")
             echo "- \`$f\`：$n 条" >> $GITHUB_STEP_SUMMARY
           done
+          # 「AI 圈在读」是独立数据线：它抓失败时会被静默降级（不影响厂商快照、不让 CI 报红），
+          # 所以这里按「今天」显式报一次状态，否则失败只留在日志里没人看。
+          today=$(TZ=Asia/Shanghai date +%F)
+          rf="data/reading/$today.json"
+          if [ -e "$rf" ]; then
+            n=$(node -e "console.log(require('./$rf').entries.length)")
+            echo "- \`$rf\`：$n 期「AI 圈在读」" >> $GITHUB_STEP_SUMMARY
+          else
+            # 变量一律用 ${} 包起来：紧跟全角括号时，$today）会被 shell 吞掉括号首字节，日期就没了
+            echo "- ⚠ 「AI 圈在读」今日未生成（${today}），大概率是抓取失败——不影响厂商快照" >> $GITHUB_STEP_SUMMARY
+          fi

@@ -815,6 +815,132 @@ button {
   color: var(--text-3);
 }
 
+/* ---------- 顶栏入口（WaytoAGI 精选） ---------- */
+
+.meta-pill.is-link {
+  color: var(--accent-strong);
+  border-color: var(--accent-soft-2);
+  background: var(--accent-soft);
+  font-weight: 500;
+  transition: all 0.16s ease;
+}
+
+.meta-pill.is-link:hover {
+  color: var(--accent-deep);
+  border-color: var(--accent);
+  background: var(--accent-soft-2);
+}
+
+.meta-pill.is-link .dot {
+  background: var(--accent);
+}
+
+/* ---------- WaytoAGI 精选（独立页 /reading） ---------- */
+
+.reading-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reading-card {
+  position: relative;
+  display: block;
+  padding: 16px 20px 16px 22px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  backdrop-filter: blur(12px) saturate(150%);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease,
+    background 0.16s ease;
+}
+
+.reading-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 15px;
+  bottom: 15px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: #7f77dd;
+}
+
+.reading-card:hover {
+  transform: translateY(-1px);
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.reading-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.reading-rel {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 8px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--accent-deep);
+  background: var(--accent-soft);
+}
+
+.reading-day {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-1);
+  font-variant-numeric: tabular-nums;
+}
+
+.reading-count {
+  font-size: 12px;
+  color: var(--text-3);
+}
+
+.reading-open {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--accent-strong);
+  white-space: nowrap;
+}
+
+.reading-posts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.reading-post {
+  position: relative;
+  padding-left: 14px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--text-2);
+}
+
+.reading-post::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 9px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(38, 33, 92, 0.22);
+}
+
 @media (max-width: 640px) {
   .shell {
     padding: 24px 16px 56px;
@@ -827,6 +953,11 @@ button {
 
   .brand-title {
     font-size: 18px;
+  }
+
+  .reading-open {
+    margin-left: 0;
+    width: 100%;
   }
 
   .card {

@@ -8,6 +8,7 @@
   - **大模型更新** —— 国内外基础大模型的发版与迭代（含 Meta Muse Spark / World Labs 等），可按「大语言模型 / 多模态 / 世界模型」筛选
   - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…），外加「开源风向」（GitHub Trending 上涨得最快的 AI 开源项目）
 - **覆盖厂商**：共 33 家（详见「信源覆盖情况」）
+- **独立页**：`/reading`「**WaytoAGI 精选**」——收录 WaytoAGI（通往 AGI 之路）每日「知识库精选」的文章清单，一天一期；它既不是厂商也不是产品，所以单独成页，不参与厂商 Tab 与「来源」筛选
 - **部署目标**：Vercel
 
 ## 当前进度
@@ -25,6 +26,7 @@
 | M9 | 补充媒体源（开源中国 / Readhub / TechRadar）+ 两个「发现型」信源（新品雷达 / 开源风向） | ✅ |
 | M10 | 接入 36氪热榜（官方网关 POST 接口）；为海外厂商补「只扫 36氪」规则；修复并发下媒体源被重复请求 | ✅ |
 | M11 | 新增千问办公（超级智能体）：官方更新日志 + IT之家标签页 + 媒体关键词；通义千问排除千问办公避免重复归类 | ✅ |
+| M12 | 新增独立页「WaytoAGI 精选」(`/reading`)：WaytoAGI 每日精选，一天一期 + 文章清单；独立数据线 `data/reading/`，不接入厂商 Tab | ✅ |
 
 ## 架构：谁负责什么
 
@@ -85,24 +87,28 @@ npm run crawl -- --no-summarize      # 显式关闭 AI 摘要
 app/
   layout.tsx          根布局
   page.tsx            首页（构建期读取数据，静态输出）
+  reading/page.tsx    「WaytoAGI 精选」独立页（构建期读取数据，静态输出）
   globals.css         设计系统：浅色 + 紫色 + 轻玻璃拟态
   icon.svg            站点图标（Next 文件约定，自动注入 <link rel="icon">）
 components/
   NewsDashboard.tsx   两级 Tab + 时间范围筛选 + 资讯卡片流（客户端交互）
+  ReadingView.tsx     「WaytoAGI 精选」独立页视图（一天一期 + 文章清单）
   BrandMark.tsx       左上角品牌标记
 lib/
-  types.ts            数据模型：NewsItem / Snapshot / Topic / Vendor
+  types.ts            数据模型：NewsItem / Snapshot / Topic / Vendor / ReadingEntry
   catalog.ts          主题与厂商字典（新增厂商只改这里）
   source-status.ts    各厂商信源接入状态（前端与抓取脚本共用）
   format.ts           北京时间格式化与相对时间
   data.ts             读取并合并 data/snapshots 下的全部批次
+  reading.ts          读取并合并 data/reading 下的全部批次（独立于厂商快照）
 scripts/
-  crawl.ts            抓取入口
+  crawl.ts            抓取入口（厂商快照 + 「AI 圈在读」快照）
   e2e-ui.mjs          前端交互回归（真实 Chrome + CDP，跑「来源」下拉筛选全流程）
   lib/http.ts         带 UA / 超时 / 重试的 fetch
   lib/dates.ts        日期解析与北京时间换算
   lib/summarize.ts    可插拔 AI 摘要层
-  lib/snapshot.ts     快照读写与 id 生成
+  lib/snapshot.ts     厂商快照读写与 id 生成
+  lib/reading-store.ts 「AI 圈在读」快照读写（data/reading/）
   sources/registry.ts 全部信源注册表（一手官方 + 补充媒体）
   sources/rss.ts      RSS / Atom 解析
   sources/media.ts    科技媒体关键词聚合（国内 12 家 + 海外 4 家）
@@ -112,9 +118,12 @@ scripts/
   sources/models.ts   大模型更新：DeepSeek / Kimi / 智谱 / MiniMax / 混元 / 文心 / World Labs / 海外三家
   sources/meta.ts     Meta Muse / Muse Spark（Newsroom RSS + 站点地图回填）
   sources/coding.ts   AI 编程：Cursor / Trae / Claude Code / Copilot / VS Code / Replit / Codex
+  sources/reading.ts  「AI 圈在读」：WaytoAGI 每日「知识库精选」（独立数据线）
 data/
   snapshots/
     YYYY-MM-DD.json   每日抓取快照（提交进仓库，即历史存档）
+  reading/
+    YYYY-MM-DD.json   「AI 圈在读」快照（独立于厂商快照，同样提交进仓库）
 ```
 
 ## 信源覆盖情况
@@ -140,6 +149,23 @@ data/
 - **一手官方**（官方博客 / 更新日志 / 模型公告 / 官方发布）：时效最快，但只反映厂商自己愿意说的。
 - **补充媒体**（IT之家产品标签页 + 科技媒体关键词检索）：二手、时效略滞后，但覆盖面广——
   厂商没写进更新日志的媒体报道、第三方生态动作都能捞到。
+
+### 独立页：WaytoAGI 精选（`/reading`）
+
+WaytoAGI（通往 AGI 之路）是中文 AI 圈的知识库与共学社区，它的「知识库精选」每天把当天值得读的文章（论文、教程、复盘、产品动态）打包成一份清单。**它不是厂商、也不是产品**，硬塞进「主题 → 厂商」会破坏 Tab 模型，所以单开一个独立页。
+
+| 项目 | 说明 |
+| --- | --- |
+| 信源 | **只认主列表** `waytoagi.com/zh/blog`（服务端直出，一页约 32 期，够覆盖一个月）。站点自己的索引列什么我们就收什么，它不列的期（含打不开的）也不收 |
+| 抓取方式 | 解析每张卡片的日期（`/blog/news-YYYYMMDD`）+ 卡面里的文章标题清单（`《…》`）；链接直接用卡片自身的 `href`，不自行拼装 |
+| 数据 | 独立快照 `data/reading/YYYY-MM-DD.json`，与厂商快照 `data/snapshots/` 互不干扰 |
+| 条目粒度 | 一天一期（条内是当天的一批标题），不拆成多条卡片 |
+| 窗口策略 | 固定回看 30 天（精选按天打包、发布时刻不定），靠 id 跨批次去重；宽窗口既便于一次补齐历史，也让 CI 断几周不至于永久漏期 |
+| 与其他模块的边界 | 不进任何主题 / 厂商 Tab，不参与「来源」下拉，首页只放一个顶栏入口 |
+
+> 之所以记成「一天一期」而不是「一条资讯」：它的每条内容是**当天的精选书单**，本身是二次加工（聚合别人的文章），与一手厂商更新不是一回事，混在一起会把两种语义搅乱。
+
+> **为什么不去并采首页**：首页的「知识库精选」模块曾挂着一张 2026-10-12 的卡（标题、5 篇清单、配图俱全，`href` 指向 `/zh/blog/news-20261012`），但那期详情页实测 **HTTP 404**——同期的 10-09 / 10 / 11 / 13 / 14 全部 200 且有正文；而且**主列表本身就跳过了 10-12**（…10-14 → 10-13 → 10-11 → 10-10…）。可见那是源站一张没走完发布流程的坏卡，主列表才是它自己的权威索引。早期版本曾把首页当作「补漏源」，结果只补进来这一张点了打不开的卡，现已回退为**单信源**；也刻意不加逐条可达性探测——省掉每天几十次多余请求，也不必去猜源站的发布状态。
 
 ### M7 新增的三个主题
 

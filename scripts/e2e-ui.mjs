@@ -4,7 +4,8 @@
  * 用法：先 npm start 把生产包跑在 3000 端口，然后 npm run e2e。
  * 会依次验证：来源筛选（全部 → 官方 → 媒体 → 具体来源 → 清除 → 切空内容厂商后回落）、
  * 大模型更新的模型类型筛选、AI 漫剧的热度指标、Meta Muse / Muse Spark 的接入、
- * 「新品雷达 / 开源风向」两个发现型条目的接入，以及千问办公的接入。
+ * 「新品雷达 / 开源风向」两个发现型条目的接入、千问办公的接入，
+ * 以及独立页「WaytoAGI 精选」(/reading) 的渲染、时间范围切换与「不含厂商 Tab」的隔离性。
  * 断言只依赖交互逻辑、不依赖当天抓到多少条——所以先把时间范围放宽到「全部时间」。
  * 全绿打印「全部通过 ✅」。
  */
@@ -281,6 +282,45 @@ async function main() {
     const qoView = await evalJs(`({ cards: document.querySelectorAll('a.card').length })`);
     console.log(`\n⑪ 千问办公：Tab 命中=${qoClicked} · 「全部」下 ${qoView.cards} 张卡片`);
     results.push(['千问办公已接入超级智能体', qoClicked === true]);
+
+    // ⑫ WaytoAGI 精选（独立页 /reading）：与厂商序列分开的「AI 圈在读」模块
+    await send('Page.navigate', { url: 'http://127.0.0.1:3000/reading' });
+    const readingHydrated = await evalJs(`(async () => {
+      for (let i = 0; i < 60; i++) {
+        if (document.querySelector('.window-switch[aria-label="时间范围"]')) return true;
+        await new Promise(r => setTimeout(r, 500));
+      }
+      return false;
+    })()`);
+    await settle(); await sleep(400);
+    const rd = await evalJs(`(() => ({
+      title: document.querySelector('.brand-title')?.textContent?.trim() ?? '',
+      entries: document.querySelectorAll('a.reading-card').length,
+      posts: document.querySelectorAll('a.reading-card .reading-post').length,
+      hasBack: !!document.querySelector('a[href="/"]'),
+      vendorTabs: document.querySelectorAll('.tab').length,
+    }))()`);
+    console.log(`\n⑫ WaytoAGI 独立页：水合=${readingHydrated} 标题=${rd.title} · ${rd.entries} 期 / ${rd.posts} 篇 · 返回入口=${rd.hasBack} · 厂商 Tab=${rd.vendorTabs}`);
+    results.push([
+      'WaytoAGI 独立页渲染正常',
+      readingHydrated === true && rd.title.includes('WaytoAGI') && rd.entries > 0 && rd.posts >= rd.entries,
+    ]);
+    results.push(['独立页不含厂商 Tab（与厂商序列分离）', rd.vendorTabs === 0]);
+    // 时间范围切换可用：切到「全部」应不少于默认的 14 天视图（同时守住「回看窗口够宽、历史不是空的」）
+    const rdAll = await evalJs(`(async () => {
+      const btn = [...document.querySelectorAll('.window-switch[aria-label="时间范围"] button')]
+        .find(b => b.textContent.trim() === '全部');
+      if (!btn) return { clicked: false, entries: 0 };
+      btn.click();
+      await new Promise(r => setTimeout(r, 400));
+      return { clicked: true, entries: document.querySelectorAll('a.reading-card').length };
+    })()`);
+    console.log(`⑫b 「全部」范围：切换=${rdAll.clicked} · ${rdAll.entries} 期（默认 14 天为 ${rd.entries} 期）`);
+    results.push(['独立页时间范围切换可用（全部 ≥ 默认）', rdAll.clicked === true && rdAll.entries >= rd.entries]);
+    writeFileSync('/tmp/reading-page.png',
+      Buffer.from((await send('Page.captureScreenshot', { format: 'png' })).data, 'base64'));
+    await send('Page.navigate', { url: PAGE });
+    await sleep(1200);
 
     // 截一张最终整页图
     writeFileSync('/tmp/board-final.png',

@@ -10,11 +10,13 @@
  */
 import { TOPICS, VENDORS } from '../lib/catalog';
 import { beijingDayKey } from '../lib/format';
-import type { NewsItem, VendorId, TopicId } from '../lib/types';
+import type { NewsItem, VendorId, TopicId, ReadingEntry } from '../lib/types';
 import { windowStart, logTime } from './lib/dates';
 import { createSummarizer, resolveProvider, summarizeItems } from './lib/summarize';
 import { itemId, readSnapshot, removeDemoSnapshots, writeSnapshot } from './lib/snapshot';
+import { readReading, writeReading } from './lib/reading-store';
 import { SOURCES } from './sources/registry';
+import { collectWaytoagi } from './sources/reading';
 import type { RawItem, SourceDef } from './sources/types';
 
 interface Options {
@@ -223,6 +225,35 @@ async function main() {
   console.log(`  批次条目 ${items.length} 条（本轮新增 ${added} 条）`);
   if (removedDemo.length > 0) {
     console.log(`  已移除示例数据批次：${removedDemo.join(', ')}`);
+  }
+
+  // ── AI 圈在读（WaytoAGI 每日精选）：独立数据线，写进 data/reading/ ──
+  // 它不是厂商、不属于任何主题，所以不参与上面的归类/去重，也不因它失败而中断主流程。
+  // --only 是「只抓指定厂商」的调试开关，这时跳过，免得顺手写脏了阅读快照。
+  if (!opts.only) {
+    try {
+      const entries = await collectWaytoagi(nowMs);
+      const existingReading = readReading(runDay);
+      const mergedReading = new Map<string, ReadingEntry>();
+      for (const e of existingReading?.entries ?? []) mergedReading.set(e.id, e);
+      let readingAdded = 0;
+      for (const e of entries) {
+        if (!mergedReading.has(e.id)) readingAdded++;
+        mergedReading.set(e.id, e);
+      }
+      const readingItems = [...mergedReading.values()].sort((a, b) => b.date.localeCompare(a.date));
+      const readingFile = writeReading({
+        date: runDay,
+        generatedAt: new Date(nowMs).toISOString(),
+        source: 'live',
+        entries: readingItems,
+      });
+      console.log(
+        `\n✓ AI 圈在读（WaytoAGI）→ ${readingFile}\n  累计 ${readingItems.length} 期（本轮新增 ${readingAdded} 期）`,
+      );
+    } catch (err) {
+      console.warn(`\n⚠ AI 圈在读抓取失败（不影响厂商快照）：${(err as Error).message}`);
+    }
   }
 
   // 全部信源都失败时以非零码退出，让 CI 报警

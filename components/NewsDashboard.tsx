@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import BrandMark from '@/components/BrandMark';
 import {
@@ -336,6 +337,10 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
         </div>
 
         <div className="topbar-meta">
+          <Link className="meta-pill is-link" href="/reading">
+            <span className="dot" />
+            WaytoAGI 精选 ↗
+          </Link>
           <span className="meta-pill">
             <span className="dot" />
             数据更新于 {feed.latestGeneratedAt ? formatDateTime(feed.latestGeneratedAt) : '暂无'}
