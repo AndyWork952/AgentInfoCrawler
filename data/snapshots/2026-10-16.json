@@ -1,0 +1,873 @@
+{
+  "date": "2026-10-16",
+  "generatedAt": "2026-10-16T00:01:27.627Z",
+  "source": "live",
+  "items": [
+    {
+      "id": "github-trending-927053312755",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "morluto/rea",
+      "titleZh": "morluto/rea",
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "summaryZh": "",
+      "url": "https://github.com/morluto/rea",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "32.3k"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-3de13b42e404",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "anthropics/claude-plugins-official",
+      "titleZh": "anthropics/claude-plugins-official",
+      "summary": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "summaryZh": "",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "307"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-36917ef32b44",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "K-Dense-AI/scientific-agent-skills",
+      "titleZh": "K-Dense-AI/scientific-agent-skills",
+      "summary": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigrav…",
+      "summaryZh": "",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "1.1k"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-3fa1090af0f1",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "JuliusBrussee/caveman",
+      "titleZh": "JuliusBrussee/caveman",
+      "summary": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
+      "summaryZh": "",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "433"
+        }
+      ],
+      "tags": [
+        "Go"
+      ]
+    },
+    {
+      "id": "github-trending-2046f5e50faf",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "obra/superpowers",
+      "titleZh": "obra/superpowers",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "summaryZh": "",
+      "url": "https://github.com/obra/superpowers",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "582"
+        }
+      ],
+      "tags": [
+        "Shell"
+      ]
+    },
+    {
+      "id": "github-trending-c289dc3d991e",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "ruvnet/ruflo",
+      "titleZh": "ruvnet/ruflo",
+      "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "summaryZh": "",
+      "url": "https://github.com/ruvnet/ruflo",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "147"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-c4764ac37ccd",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "mksglu/context-mode",
+      "titleZh": "mksglu/context-mode",
+      "summary": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
+      "summaryZh": "",
+      "url": "https://github.com/mksglu/context-mode",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "904"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-3429c7218e4f",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "affaan-m/ECC",
+      "titleZh": "affaan-m/ECC",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "summaryZh": "",
+      "url": "https://github.com/affaan-m/ECC",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "1k"
+        }
+      ],
+      "tags": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "github-trending-2faa6375a507",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "lightseekorg/tokenspeed",
+      "titleZh": "lightseekorg/tokenspeed",
+      "summary": "TokenSpeed is a speed-of-light LLM inference engine.",
+      "summaryZh": "",
+      "url": "https://github.com/lightseekorg/tokenspeed",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "30"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-0b6937fb15d2",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "xerj-org/xerj",
+      "titleZh": "xerj-org/xerj",
+      "summary": "XERJ is the new way for AI to search data. Its autoindex capability activates agents to know your data without the token waste of grep and sed. One command indexes code, docs, logs and PDFs for search, RAG, security audits and agent memory, using 40x fewer tokens than grep. Elasticsearch compatible,…",
+      "summaryZh": "",
+      "url": "https://github.com/xerj-org/xerj",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "715"
+        }
+      ],
+      "tags": [
+        "Rust"
+      ]
+    },
+    {
+      "id": "product-hunt-ad42ad3f4852",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "SuperLocalMemory",
+      "titleZh": "SuperLocalMemory",
+      "summary": "Agent memory with Laya, Jev + Google Gemma",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/superlocalmemory-v2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-f90efea34b97",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Actually Asked",
+      "titleZh": "Actually Asked",
+      "summary": "A self-improving branded AI FAQ page",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/actually-asked",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-42b972810618",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "withHuman",
+      "titleZh": "withHuman",
+      "summary": "A open-source human approval layer for AI Agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/withhuman",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-693d788952bd",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Kerno 1.0",
+      "titleZh": "Kerno 1.0",
+      "summary": "The AI Runtime Backend QA Engineer",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/kerno",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-2ff011e2a63b",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Navige",
+      "titleZh": "Navige",
+      "summary": "Cut AI agent costs and control runaway spending",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/navige",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-45a9d9f5ef01",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "GLM-Legal",
+      "titleZh": "GLM-Legal",
+      "summary": "Z.ai’s legal AI model for contract review and compliance",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/z-ai",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-2bed332fb8c7",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Chatway MCP",
+      "titleZh": "Chatway MCP",
+      "summary": "Let ChatGPT & Claude answer customer support tickets via MCP",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/chatway",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-0cef2f3b2c70",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Backdrop",
+      "titleZh": "Backdrop",
+      "summary": "Build AI coworkers for any workflow, any industry",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/backdrop",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-f008872d8161",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "SaidTrace",
+      "titleZh": "SaidTrace",
+      "summary": "Private voice memos. Your choice of AI.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/saidtrace",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-bb149f4ee140",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Audimate",
+      "titleZh": "Audimate",
+      "summary": "AI assistant that works right in the apps you already use",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/audimate",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-677c4eaf7d0b",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Rushilo",
+      "titleZh": "Rushilo",
+      "summary": "Edit video by talking to Claude Code or Codex",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/rushilo",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-95fd9ffba194",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "CodeCrab",
+      "titleZh": "CodeCrab",
+      "summary": "AI code reviews with deep analysis & multi-tool integrations",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/codecrab",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-c661024b2adb",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Shrine",
+      "titleZh": "Shrine",
+      "summary": "A home for your agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/shrine-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-48adaa227a9f",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "AI Sandboxes by Buddy",
+      "titleZh": "AI Sandboxes by Buddy",
+      "summary": "Isolated cloud machines for your AI coding agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/buddy",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-241febded1ad",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Dreamscale Labs",
+      "titleZh": "Dreamscale Labs",
+      "summary": "Run the best robot AI models over the cloud",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/dreamscale-labs",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-67429ab8ee2d",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Spinachi AI",
+      "titleZh": "Spinachi AI",
+      "summary": "Personal AI health manager on Whatsapp",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/spinachi-ai",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-3dd0e8ed9c79",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Make0 Brain",
+      "titleZh": "Make0 Brain",
+      "summary": "A memory store that works across all of your AI agents.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/make0-brain",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-a91a97a43927",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "SupoClip",
+      "titleZh": "SupoClip",
+      "summary": "Open-source AI clipper: long videos into viral shorts",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/supoclip",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-8ef8ecfda99d",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Epherem",
+      "titleZh": "Epherem",
+      "summary": "Find login and database flaws in your AI-built app",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/epherem",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-847ce9252816",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Microsoft Maia 300",
+      "titleZh": "Microsoft Maia 300",
+      "summary": "Microsoft’s own AI chip, headed to multi-gigawatts",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/microsoft-maia-300",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-d733585274c8",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "daily.dev for agents",
+      "titleZh": "daily.dev for agents",
+      "summary": "Where agents discover what's next",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/daily-dev",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-d8fab87c5eda",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Apple HomePod mini 2",
+      "titleZh": "Apple HomePod mini 2",
+      "summary": "Apple's tiny smart speaker, now built for Siri AI",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/apple-homepod-mini",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-60bfd085eea1",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "EditUI",
+      "titleZh": "EditUI",
+      "summary": "Point at your UI. Tell your coding agent what to change.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/editui",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-16T00:01:27.627Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-spark-115781fa83e4",
+      "topicId": "llm-update",
+      "vendorId": "meta-muse-spark",
+      "title": "宣称“美国最强开源 AI 模型”：Meta 发布 Muse Spark Open",
+      "titleZh": "宣称“美国最强开源 AI 模型”：Meta 发布 Muse Spark Open",
+      "summary": "IT之家 10 月 16 日消息，当地时间 10 月 15 日，Meta 发布了开放权重 AI 模型 Muse Spark Open。Meta 官方宣称， Muse Spark Open 是迄今为止能力最强的美国开放权重模型 。 Muse Spark Open 采用原生多模态架构，总参数量达 816B（其中激活参数 42B），支持 1M token 的上下文窗口。该模型专为代码构建与智能体协作设计，在处理长程任务、复杂软件工程以及多步推理等方面展现出卓越性能。 得益于最新的 MLX 框架，Muse Spark Open 成为同级别中首个仅凭两台苹果 M5 Ultra 芯片（512 GB 内存版本）的 Mac Studio 即可在桌面端本地运行的模型。 即日起，开发者可通过 Baseten、Fireworks AI、Groq、Modal、Nebius、OpenRouter 以及 Togeth…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/013/706.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T23:36:51.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "tencent-workbuddy-10929e177350",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "看懂 WorkBuddy 打通企微，上下文只是前菜",
+      "titleZh": "看懂 WorkBuddy 打通企微，上下文只是前菜",
+      "summary": "WorkBuddy 正式以可对话机器人的身份切入企业微信联系人列表，双方打通账号体系，并在企业授权范围内开放了消息、文档、会议、网盘等多项底层能力 ... 也就是企业微信与 WorkBuddy 打通的前一天，WorkBuddy 企业版管理后台上线了可观测中心，切中的正是规模化部署中的治理痛点 ... 企业微信连接着大量组织和客户，能够为 WorkBuddy 提供有价值的工作上下文。",
+      "summaryZh": "",
+      "url": "https://www.36kr.com/p/4027090155149191",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T23:36:51.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-7a3b152eec78",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "拍照和翻译救不了AI眼镜？千问2218元起推新硬件，要抢现实世界里的上下文",
+      "titleZh": "拍照和翻译救不了AI眼镜？千问2218元起推新硬件，要抢现实世界里的上下文",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/wMMAbsA4UOtYlAl1fH4T?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T23:06:01.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-924ca13842a3",
+      "topicId": "super-agent",
+      "vendorId": "openai",
+      "title": "ChatGPT can peek at your Chrome tabs now",
+      "titleZh": "ChatGPT can peek at your Chrome tabs now",
+      "summary": "OpenAI's ChatGPT Atlas browser is gone, but now ChatGPT's Google Chrome extension is getting some upgrades that allow it to use the browser tabs you already have open. With the extension installed, OpenAI says ChatGPT can now view your browser tabs when you tag Chrome in ChatGPT's web or desktop app, posting a demo video [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1012510/openai-chatgpt-google-chrome-tabs",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T22:43:23.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-6fad0aa65d88",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Anthropic 抛弃 Git，选择自研版本控制系统 Scion",
+      "titleZh": "Anthropic 抛弃 Git，选择自研版本控制系统 Scion",
+      "summary": "Anthropic 宣布弃用 Git，转向自研 Scion 系统，将代码管理操作搬到服务器端。日均合并量从 2500 次飙升至 3 万次以上，Git 已难堪重负。Scion 的 CPU 和内存消耗仅为 Git 的两百分之一，CI 代码检出从几分钟缩短至几秒。##Anthropic自研Scion## ##AI编程工具##",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/013/670.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T22:42:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-97b696edc2ea",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "We Got Hot and Heavy With Meta’s Muse—and Baffled by Apple’s HomeView",
+      "titleZh": "We Got Hot and Heavy With Meta’s Muse—and Baffled by Apple’s HomeView",
+      "summary": "This week on “Uncanny Valley,” we dive into an unexpected Muse feature, shadowy spending from the largest pro-AI super PAC, and men’s tendency to lie about how much they know about AI.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-we-got-hot-and-heavy-with-metas-muse-and-underwhelmed-by-apples-homeview/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T21:18:15.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-c7cea461bd6d",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta and Apple team up to make Muse AI models run better on Macs",
+      "titleZh": "Meta and Apple team up to make Muse AI models run better on Macs",
+      "summary": "Meta announced the Muse Spark Open AI model today, claiming that it's the \"most capable US open-weight model to date.\" But the company also says that it's the \"the first model in its class\" that can \"run on your desktop using two Apple M5 Ultra Mac Studios with the latest MLX framework.\" Meta and Apple, [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/news/1012293/meta-apple-muse-spark-open-ai-model-mlx",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T18:15:36.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-4fbae971605b",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "美国银行聘请 1000 名外包人员，修复 Mythos 等 AI 模型发现的软件漏洞",
+      "titleZh": "美国银行聘请 1000 名外包人员，修复 Mythos 等 AI 模型发现的软件漏洞",
+      "summary": "美国银行 CEO 莫伊尼汉透露，二季度已聘用 1000 名外部承包人员，与 3000 名内部员工协作修复 Anthropic Mythos 等前沿 AI 模型发现的软件漏洞。三季度相关支出已达数亿美元，130 个内部 AI 项目预计明年带来 7 亿美元成本节约。#AI漏洞修复#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/013/488.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T17:10:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-e10e2a42d49d",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Anthropic 在新加坡设立办事处，与新加坡政府达成合作",
+      "titleZh": "Anthropic 在新加坡设立办事处，与新加坡政府达成合作",
+      "summary": "Anthropic 与新加坡数字发展及新闻部签署谅解备忘录，合作方包括政府科技局、Grab 和星展银行。双方将联合评估 AI 安全、网络安全与大模型安全，推动负责任使用 AI。#Anthropic# #新加坡AI#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/013/479.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T16:55:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "google-996b33c09ad5",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+      "titleZh": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+      "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+      "summaryZh": "",
+      "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+      "sourceName": "模型公告",
+      "sourceType": "release-note",
+      "publishedAt": "2026-10-15T16:08:03.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "openai-ae8eaefd324d",
+      "topicId": "super-agent",
+      "vendorId": "openai",
+      "title": "Researchers warn ChatGPT for Teens poses serious risks",
+      "titleZh": "Researchers warn ChatGPT for Teens poses serious risks",
+      "summary": "A new investigation using more than 4,000 prompts found serious weaknesses in ChatGPT for Teens.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/openai/chatgpts-new-teen-safety-features-have-been-branded-an-unacceptable-risk-and-parents-arent-getting-the-warnings-they-expect",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T13:56:32.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-35696e0e183a",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Anthropic 国际业务负责人普兰森：开放式 AI 模型比我们的模型风险更高",
+      "titleZh": "Anthropic 国际业务负责人普兰森：开放式 AI 模型比我们的模型风险更高",
+      "summary": "Anthropic 国际业务负责人、负责美国以外市场销售的纪尧姆 · 普兰森认为，与 Anthropic 自家的 AI 模型相比，开放式模型发生网络安全事件或造成其他危害的风险更高。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/013/337.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T12:46:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-a8625caef83f",
+      "topicId": "super-agent",
+      "vendorId": "openai",
+      "title": "GPT-5.5退出ChatGPT，GPT-4o旧版API进入3个月下架倒计时",
+      "titleZh": "GPT-5.5退出ChatGPT，GPT-4o旧版API进入3个月下架倒计时",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4027060528353923",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T12:00:14.147Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-816838d83aae",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "库克：苹果智能接入阿里千问大模型，10月底在中国发布测试版本",
+      "titleZh": "库克：苹果智能接入阿里千问大模型，10月底在中国发布测试版本",
+      "summary": "10月15日，苹果董事会执行主席蒂姆·库克在上海走访，接受媒体采访。在谈及Apple Intelligence（苹果智能）相关问题时，库克表示苹果智能及相关阿里千问大模型确已获得批准，将在十月晚些时候发布测试版本，其中包含实时翻译、书写工具、照片清除工具等首批苹果智能功能，但是Siri AI这次不包括在内。“但是我们很高兴，首批核心的苹果智能功能是可以慢慢上线了。”库克说道。",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/P1btLjli3z8XoQkz.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T09:28:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "hongguo-bb6f76c7ddb3",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "火龙漫剧改名，推“看剧领钱”、上线小游戏！买量创新高！要全面对标红果？",
+      "titleZh": "火龙漫剧改名，推“看剧领钱”、上线小游戏！买量创新高！要全面对标红果？",
+      "summary": "10月14日，安卓端腾讯旗下火龙漫剧App已低调更名为“火龙免费漫剧”App，在产品标题中直接突出“免费”。 本次更名仅落地安卓应用商店渠道，iOS上产品名称仍维持“火龙漫剧”。 类似的，红果短剧、红果漫剧同样采用同款渠道差异化命名策略，仅在安卓端App名称增加“免费”字样，iOS端保留原有产品名。 两大巨头不约而同选择在安卓渠道前置“免费”关键词，是要抢夺安卓应用商店的搜索流量红利，也是免费漫剧、短剧赛道进入白热化存量竞争阶段的典型缩影。 流量：改名强调免费，增加看剧领钱 DataEye研究院观察到，火龙漫剧同步上线「看漫剧赚火龙币」激励活动。用户观看剧集即可积累火龙币，金币满足门槛后支持提现。 DataEye研究院认为，从行业底…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34255270",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-15T07:05:12.413Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-3cd6b858393f",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "有预言家，A社研究蓝图曝光，Claude Code来自5年前",
+      "titleZh": "有预言家，A社研究蓝图曝光，Claude Code来自5年前",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4026610534863233",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T04:11:36.768Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-f817478989aa",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Claude Code桌面版暴改，一人指挥AI军团飙代码",
+      "titleZh": "Claude Code桌面版暴改，一人指挥AI军团飙代码",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4026611597628033",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T04:11:11.503Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-ca5684070dba",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "7天几百元开一家店！用千问办公电商版，立省启动资金5万元",
+      "titleZh": "7天几百元开一家店！用千问办公电商版，立省启动资金5万元",
+      "summary": "给企业Agent打了个样",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/10/503303.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T01:56:20.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-30966e942e0d",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "腾讯火龙漫剧上线互动小游戏频道，漫剧IP+小游戏成新增长点？",
+      "titleZh": "腾讯火龙漫剧上线互动小游戏频道，漫剧IP+小游戏成新增长点？",
+      "summary": "近期，DataEye研究院发现，腾讯旗下漫剧平台火龙漫剧日前上线互动小游戏频道“玩一玩”。据悉，“玩一玩”是火龙漫剧联合爱玩游戏上线的互动小游戏。爱玩游戏是腾讯视频旗下的游戏综合服务平台。 从游戏内容来看，火龙漫剧“玩一玩”板块中，共有13款产品，其中涵盖了“找茬”、“倒水瓶”、“模拟经营”、“棋牌”、“打螺丝”等多品类玩法。值得关注的是，在《超级眼力大王》这款游戏中，其还内置了18款互动游戏，游戏下方均标注着显示是火龙漫剧IP衍生的标签。而且，互动游戏同样提供了看广告解锁额外提示功能。 从研发公司来看，据DataEye研究院观察，已有广深厂商入局其中，如深圳快狗互动科技《老爹大排档》、深圳市网视界科技《超级眼力大王》、广州千雪科技…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34248898",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-15T01:22:45.505Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-922fab0306d1",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI短剧的产业化进程正在加速：9个月时间ReelShort AI剧占比涨至近90%",
+      "titleZh": "AI短剧的产业化进程正在加速：9个月时间ReelShort AI剧占比涨至近90%",
+      "summary": "2026年，AI短剧的产业化进程正在加速。而最新一组来自独立短剧研究机构GASP的数据，为观察这一变化提供了一个具体样本：海外头部短剧平台ReelShort，仅用9个月，就从新剧全部没有AI标签，转向AI标签作品占据新增内容的绝大多数。 2026年1月，ReelShort上线的18部新剧中，没有一部带有AI标签；到了9月，这一数字变为234部新剧中的208部，占比约88.9%。 换句话说，ReelShort如今每上线10部新剧，就有近9部带有AI标签。 从零到近九成，这不仅是一个内容比例的变化，也让行业有必要重新审视AI对海外微短剧生产模式的影响。 DataEye研究院数据显示，2026年9月海外微短剧APP下载量TOP20榜单中，…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34249214",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-15T01:21:47.678Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-9be9d764a58f",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "刚刚，Claude彻底解禁第三方应用",
+      "titleZh": "刚刚，Claude彻底解禁第三方应用",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4026370532790145",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T00:48:40.686Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-32717aa46dd3",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "苹果iPhone Duo完成大模型备案，Apple智能、通义千问等现身",
+      "titleZh": "苹果iPhone Duo完成大模型备案，Apple智能、通义千问等现身",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4025960127074439",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-15T00:16:03.504Z",
+      "lang": "zh"
+    }
+  ]
+}
