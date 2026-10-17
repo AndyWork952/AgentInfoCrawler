@@ -1,0 +1,638 @@
+{
+  "date": "2026-10-18",
+  "generatedAt": "2026-10-17T23:42:51.596Z",
+  "source": "live",
+  "items": [
+    {
+      "id": "github-trending-3de13b42e404",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "anthropics/claude-plugins-official",
+      "titleZh": "anthropics/claude-plugins-official",
+      "summary": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "summaryZh": "",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "1.4k"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-9b75bda91938",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "MadsLorentzen/ai-job-search",
+      "titleZh": "MadsLorentzen/ai-job-search",
+      "summary": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
+      "summaryZh": "",
+      "url": "https://github.com/MadsLorentzen/ai-job-search",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "1.4k"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-3429c7218e4f",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "affaan-m/ECC",
+      "titleZh": "affaan-m/ECC",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "summaryZh": "",
+      "url": "https://github.com/affaan-m/ECC",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "1.1k"
+        }
+      ],
+      "tags": [
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "github-trending-6096cc3a83ec",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "HKUDS/CLI-Anything",
+      "titleZh": "HKUDS/CLI-Anything",
+      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "summaryZh": "",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "580"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-36917ef32b44",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "K-Dense-AI/scientific-agent-skills",
+      "titleZh": "K-Dense-AI/scientific-agent-skills",
+      "summary": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigrav…",
+      "summaryZh": "",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "879"
+        }
+      ],
+      "tags": [
+        "Python"
+      ]
+    },
+    {
+      "id": "github-trending-9b780e5528de",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "akitaonrails/ai-memory",
+      "titleZh": "akitaonrails/ai-memory",
+      "summary": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+      "summaryZh": "",
+      "url": "https://github.com/akitaonrails/ai-memory",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "208"
+        }
+      ],
+      "tags": [
+        "Rust"
+      ]
+    },
+    {
+      "id": "github-trending-4747a804fd45",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "stablyai/orca",
+      "titleZh": "stablyai/orca",
+      "summary": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.",
+      "summaryZh": "",
+      "url": "https://github.com/stablyai/orca",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "829"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-9c241fb43bc9",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "anthropics/claude-code",
+      "titleZh": "anthropics/claude-code",
+      "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "summaryZh": "",
+      "url": "https://github.com/anthropics/claude-code",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "168"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-adbef724cb27",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "anomalyco/opencode",
+      "titleZh": "anomalyco/opencode",
+      "summary": "The open source coding agent.",
+      "summaryZh": "",
+      "url": "https://github.com/anomalyco/opencode",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "576"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-c289dc3d991e",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "ruvnet/ruflo",
+      "titleZh": "ruvnet/ruflo",
+      "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "summaryZh": "",
+      "url": "https://github.com/ruvnet/ruflo",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "406"
+        }
+      ],
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-trending-0b6937fb15d2",
+      "topicId": "ai-coding",
+      "vendorId": "github-trending",
+      "title": "xerj-org/xerj",
+      "titleZh": "xerj-org/xerj",
+      "summary": "XERJ is the new way for AI to search data. Its autoindex capability activates agents to know your data without the token waste of grep and sed. One command indexes code, docs, logs and PDFs for search, RAG, security audits and agent memory, using 40x fewer tokens than grep. Elasticsearch compatible,…",
+      "summaryZh": "",
+      "url": "https://github.com/xerj-org/xerj",
+      "sourceName": "GitHub Trending",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "今日 Star",
+          "value": "1.1k"
+        }
+      ],
+      "tags": [
+        "Rust"
+      ]
+    },
+    {
+      "id": "product-hunt-8af07af80b54",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "CrewTower Mod for Claude Code",
+      "titleZh": "CrewTower Mod for Claude Code",
+      "summary": "Talk to Claude Code right from your MacBook notch",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/crew-tower",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-ed861b6f87dc",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Craft Agents",
+      "titleZh": "Craft Agents",
+      "summary": "The world's most powerful agents, with the UX they deserve",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/craft-agents",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-f48481c3f7d1",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "NitroStack",
+      "titleZh": "NitroStack",
+      "summary": "Build, test, and deploy MCP servers in one place",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/nitrostack",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-adfe612fc7c1",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Notion: Context for your agents",
+      "titleZh": "Notion: Context for your agents",
+      "summary": "Switch AI agents without re-explaining your work",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/notion",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-17e30d637783",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Ultracite v8",
+      "titleZh": "Ultracite v8",
+      "summary": "The linter and formatter for agentic development",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/ultracite",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-52bdbca9ee42",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Step 5 Preview",
+      "titleZh": "Step 5 Preview",
+      "summary": "600B open weights, trained for long-running agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/step-3-5-flash",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-2b9bd497f239",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Grablo Spot",
+      "titleZh": "Grablo Spot",
+      "summary": "Free AI NVR that finds any person or vehicle in seconds",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/grablo-spot",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-575e9499815c",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Atelier",
+      "titleZh": "Atelier",
+      "summary": "The studio your AI coding agents work in",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/atelier-9",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-185ebe043a2f",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Scalebrowser",
+      "titleZh": "Scalebrowser",
+      "summary": "Human browser capabilities. Now for AI agents.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/scalebrowser",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-048077dee378",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "GBrain Tools",
+      "titleZh": "GBrain Tools",
+      "summary": "A password manager for AI",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/gbrain",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-8717300487c7",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Tetriz Harness",
+      "titleZh": "Tetriz Harness",
+      "summary": "Turn what your team learns into everyone’s agent setup",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/tetriz-harness",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-4b4f0d081c28",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Fish Audio Drama 3",
+      "titleZh": "Fish Audio Drama 3",
+      "summary": "AI voice acting you can direct, not just generate",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/fish-speech",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-c3121311bd95",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Nemotron 3.5 Super VL",
+      "titleZh": "Nemotron 3.5 Super VL",
+      "summary": "NVIDIA’s open multimodal model for specialized agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-7b6134d373b4",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Harness by Autonomous",
+      "titleZh": "Harness by Autonomous",
+      "summary": "Every coding agent, every machine, one command center.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/harness-by-autonomous",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-6782388a1f22",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Neophyte",
+      "titleZh": "Neophyte",
+      "summary": "Watch an AI agent sign up and onboard to any product",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/neophyte",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-4b7a47ae03c0",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Dottr",
+      "titleZh": "Dottr",
+      "summary": "Agent that drafts contracts, flags risks + gets them signed",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/dottr",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-f79d527d9cd2",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Agent Vault",
+      "titleZh": "Agent Vault",
+      "summary": "Superpowers for your Agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/agent-vault-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-2b22d0b0b178",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Palomino",
+      "titleZh": "Palomino",
+      "summary": "Ultrafast workspace for agents to run in parallel",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/palomino",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-b05395502569",
+      "topicId": "super-agent",
+      "vendorId": "product-hunt",
+      "title": "Toad",
+      "titleZh": "Toad",
+      "summary": "Point your agent at any machine you own.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/toad-4",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T23:42:51.596Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-8bdc09913282",
+      "topicId": "super-agent",
+      "vendorId": "openai",
+      "title": "Oppo has a plan to crack the European smartphone market — and chatbots like ChatGPT could hold the key",
+      "titleZh": "Oppo has a plan to crack the European smartphone market — and chatbots like ChatGPT could hold the key",
+      "summary": "We spoke to Oppo's European CEO about the company's growth ambitions in the face of negative industry headwinds.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/phones/oppo-phones/the-premium-market-is-dominated-by-two-brands-i-believe-consumers-would-be-interested-in-a-third-oppos-european-ceo-explains-his-strategy-for-breaking-the-apple-and-samsung-duopoly-and-how-chatbots-like-chatgpt-could-hold-the-key",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-17T17:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-6069323c1dbc",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Anthropic 宣布 10 月 29 日从模型选项中移除 Claude Haiku 4.5",
+      "titleZh": "Anthropic 宣布 10 月 29 日从模型选项中移除 Claude Haiku 4.5",
+      "summary": "移除后将自动切换为 Haiku 5.5，原有对话内容不会删除，企业套餐及 API 服务不受影响。新款 Haiku 5.5 性能更强成本更低。#Anthropic# #Claude#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/014/312.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-17T15:28:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-1ea63794e0cb",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "开发者将破解后的索尼 PS5 当作本地 AI 服务器：利用 GPU 加速运行 27B 参数 Qwen3.8-27B 模型，速度达 20.9 token/s",
+      "titleZh": "开发者将破解后的索尼 PS5 当作本地 AI 服务器：利用 GPU 加速运行 27B 参数 Qwen3.8-27B 模型，速度达 20.9 token/s",
+      "summary": "IT之家 10 月 17 日消息，据外媒 Wccftech 报道，开发者 abhi245y 基于资深 AI 工程师 Mert Cobanov 的 PS5LM（ llama.cpp 移植项目），开发了原生 GPU 应用 PS5LM Plus，让经过破解的 PS5 主机能够在本地运行 Qwen3.8-27B 等大型语言模型。 IT之家获悉，PS5LM 的早期版本主要依靠 CPU 运行模型，执行 27B 参数模型时，平均每分钟只能生成约 1 个 token。为提升性能，开发者 abhi245y 移植了 Mesa 开源项目中的 AMD RADV 驱动，并通过 Vulkan 计算接口让 llama.cpp 能够作为原生应用在 PS5 上运行。这项改动将可用内存从约 6GB 提升至 11.4GB，使主机能够运行经过高度量化的 Qwen3.8-27B 模型。 得益于 PS5 较高的内存带宽（448GB/…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/014/372.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-17T10:45:59.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-e8fad5cf8136",
+      "topicId": "super-agent",
+      "vendorId": "openai",
+      "title": "OpenAI 升级适用于谷歌 Chrome 浏览器的 ChatGPT 扩展：能直接读取你的标签页",
+      "titleZh": "OpenAI 升级适用于谷歌 Chrome 浏览器的 ChatGPT 扩展：能直接读取你的标签页",
+      "summary": "在 ChatGPT 聊天模式下，用户可以让 AI 助手查看 Chrome 中打开的网页，并根据其中的内容回答问题。例如，在三个标签页中分别打开不同的沙发商品页面后，用户可以直接让 ChatGPT 比较尺寸、价格、送货时间和退货政策。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/014/213.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-17T08:25:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-88a73e838562",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "Anthropic 内部调查：大多数员工相信到 2030 年 AI 能完成至少八成工作",
+      "titleZh": "Anthropic 内部调查：大多数员工相信到 2030 年 AI 能完成至少八成工作",
+      "summary": "Anthropic 最新研究对比了美国成年人和 1334 名公司员工的调查结果。大多数 Anthropic 员工预计，到 2030 年，自己至少 80% 的工作可以交给 AI 完成，而美国劳动者中只有约 5% 的人持相同看法。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/014/205.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-17T07:45:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "codex-f27f30a70e5c",
+      "topicId": "super-agent",
+      "vendorId": "codex",
+      "title": "Tibo的Codex翻盘记：接手不到一年就吞掉了ChatGPT",
+      "titleZh": "Tibo的Codex翻盘记：接手不到一年就吞掉了ChatGPT",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4029486628327811",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-17T07:07:32.610Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-e7aa0e608984",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "刚刚，Claude半小时解开二十多年密码学谜题",
+      "titleZh": "刚刚，Claude半小时解开二十多年密码学谜题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4029189714170496",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-17T01:06:42.109Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-13b43c4c9753",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI短剧出海，量产能力与本地化才是长期底牌",
+      "titleZh": "AI短剧出海，量产能力与本地化才是长期底牌",
+      "summary": "2026年下半年，短剧行业最大的风口无疑是AI剧漫剧出海。海外微短剧规模预计60亿美金，AI加持后增速持续走高。 短剧出海，到底怎么稳定赚钱、规模化赚钱？为深度挖掘出海企业真实痛点与合作需求，DataEye研究院邀请麦芽展开深度对话。 一、内容、本地化、闭环 DataEye研究院：如果用三个关键词概括短剧出海赛道，你会选择哪三个？为什么？ 麦芽：我们会选择“内容、本地化、闭环”。 内容，决定观众为什么愿意看下去。AI正在扩大短剧的内容供给，但人物关系是否可信、情绪能否打动人、故事能否支撑持续观看，仍然决定作品的竞争力。麦芽将内容制作经验融入跳跃视界的创作Agent、导演级Skill和资产体系，希望帮助创作者把好故事更高效地做出来。 …",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34249380",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-17T00:52:02.022Z",
+      "lang": "zh"
+    }
+  ]
+}
