@@ -1,0 +1,247 @@
+{
+  "date": "2026-10-19",
+  "generatedAt": "2026-10-18T23:52:06.391Z",
+  "source": "live",
+  "entries": [
+    {
+      "id": "waytoagi:2026-10-15",
+      "date": "2026-10-15",
+      "url": "https://www.waytoagi.com/blog/news-20261015",
+      "posts": [
+        "给大一新生的三万字World Models 和 World-Action Models 入学指南",
+        "我用 GitHub 第一的 REA 拆了飞书，6 分钟实现了飞书多开",
+        "把逆向工程交给 Agent：一文拆解爆火的 REA 技术原理",
+        "Opus 5.5 做视频全教程：一段话到成片，16 种风格 Skill 免费开源",
+        "实测 Opus 做宣传片的能力，顺手做了个 skill",
+        "用好开发板内存，先分清这三种存储",
+        "每次都要重说一遍？Meta给AI装上了长期记忆"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-10-14",
+      "date": "2026-10-14",
+      "url": "https://www.waytoagi.com/blog/news-20261014",
+      "posts": [
+        "AI接管业务实录（落地篇）：从一场拜访日程开始，跑通真正的业务闭环",
+        "开源「红绿灯」提示语，解决Agent刹不住车浪费token额度的老毛病",
+        "GEO 开源 Skill：ChatGPT 的 Fan-out Queries 报告",
+        "实测Gemini 4 Argon写作能力，百万上下文竟恐怖如斯",
+        "吴桐×蟹老板：AI双人成行｜WaytoAGI 校园先疯",
+        "MiniMax Design - 手册与指南"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-10-13",
+      "date": "2026-10-13",
+      "url": "https://www.waytoagi.com/blog/news-20261013",
+      "posts": [
+        "通读完13万星的REA源码，它的防幻觉设计值得每个做AI的人抄一遍",
+        "老马开大四合一！每月30美元，全包了！",
+        "给Codex装上这3个Skill，让它从理工男变成专属视觉设计师",
+        "Codex 软件开发完整工作流，1:1 复刻任何软件（REA+PentAGI+ReverseSkill）",
+        "Codex 生成 “Claude感”动画skill（已开源）"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-10-11",
+      "date": "2026-10-11",
+      "url": "https://www.waytoagi.com/blog/news-20261011",
+      "posts": [
+        "10.5—10.11｜本周顶级 AI 论文",
+        "「万字总结」- 我偷来了一份成为 Agent 工程师的学习线路",
+        "入职大厂两个月，我的 AI 开发心得",
+        "卡兹克的飞书工作台是怎么搭的？我从 0 到 1 手把手带你搭一遍",
+        "如何构建 AI Agent：从一个提示词到生产级部署",
+        "Karpathy 的本地 LLM 加速技巧，终于有了正解"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-10-10",
+      "date": "2026-10-10",
+      "url": "https://www.waytoagi.com/blog/news-20261010",
+      "posts": [
+        "近期海外爆火的 Personal Agent 的完整复盘",
+        "ChatGPT dots，到底能替你操多少心？",
+        "教师办公Agent入门指南",
+        "23 岁 DeepSeek 工程师，为什么想念“慢慢写代码”的日子？",
+        "万字长文｜Cloudflare 从入门到精通，一个域名搞定建站、邮箱、存储和 AI 后端",
+        "刚刚，Anthropic发布「动效视频」指南：扔文档自动找亮点，纯代码直接渲染MP4"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-10-09",
+      "date": "2026-10-09",
+      "url": "https://www.waytoagi.com/blog/news-20261009",
+      "posts": [
+        "游戏、软件、硬件，一切终将开源？",
+        "原来简历还能这么惊艳！用豆包工作把文字经历变成3D交互网页",
+        "AI接管业务实录（万字地基篇）：没有这份数字底座，再强的模型也只是玩具",
+        "万字报告，个人 Agent 竞品分析，谁最适合当你的助理？",
+        "AI Agent的 5 个层次：从单一提示词到生产级智能体"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-10-08",
+      "date": "2026-10-08",
+      "url": "https://www.waytoagi.com/blog/news-20261008",
+      "posts": [
+        "REA：逆向工程一切",
+        "ChatGPT 上线【交互 UI】，让每个回答都能交互",
+        "Grok Bot 玩法 01：生成 AI 早报视频的提示词",
+        "假期照片先别删：123 条 AI 提示词，修好废片，把美照玩出花-下篇",
+        "做了个地图动效 Skill，旅行路线秒变酷炫视频",
+        "LLM 推理的并行化策略",
+        "这几天，我都是拿手机让dot帮我干活"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-10-07",
+      "date": "2026-10-07",
+      "url": "https://www.waytoagi.com/blog/news-20261007",
+      "posts": [
+        "AI音乐周刊 W.A 048",
+        "Comfy Agent：为创意而生的 Agent",
+        "FLUX 3 Image发布，4K直出",
+        "Mistral 发布 Mistral Large 4 公开预览版",
+        "Google发布开源多模态向量模型",
+        "Nano Banana 2.1 公开资料全景整理",
+        "Opus 5.5 正在吃掉科普视频！免费开源15种风格提示词",
+        "用 Muse Gadgets 把个人 Agent 接进你自己的 AI 硬件里"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-09-30",
+      "date": "2026-09-30",
+      "url": "https://www.waytoagi.com/blog/news-20260930",
+      "posts": [
+        "OpenAI 重磅发布 dots，我在 GitHub 找到了一个开源版",
+        "大雨：云栖大会不是答案，它是一张 AI 产业正在下注什么的地图",
+        "还得是谷歌，Gemini 4 发布，猛的离谱",
+        "周赛捷报｜「爆款开场」双周合并战报：从赛程过半到最后一搏",
+        "OpenAI DevDay 全要点汇总，持续更新中",
+        "Claude Opus 5.5 是怎么做出视频的",
+        "零基础入门Opus5.5做视频，万字拆解AI是如何用代码做视频的",
+        "9月开源模型汇总，都是你没听过的模型"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-09-29",
+      "date": "2026-09-29",
+      "url": "https://www.waytoagi.com/blog/news-20260929",
+      "posts": [
+        "OpenAI 公开 GPT-6 Astra 的提示词写法",
+        "实测Claude Sonnet 5.5，AI代码动画这块断档，但3D拉了",
+        "Flash 阵营再添强手！OpenCode 夸赞的神秘兔子，实力如何？",
+        "云舒：Opus 5.5 能做出什么：我收藏的 50 个案例",
+        "Opus 5.5 动效视频指南：如何从 0 开始手搓视频？",
+        "DeepSeek Harness 桌面端发布",
+        "从基础检索到生产级 AI 系统的 10 个 RAG 项目",
+        "《100 个问题"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-09-28",
+      "date": "2026-09-28",
+      "url": "https://www.waytoagi.com/blog/news-20260928",
+      "posts": [
+        "知乎AI蓝宝书",
+        "AI音乐周刊 W.A 047",
+        "Kling 4.0 全面升级！全能班底，你和可灵。",
+        "新 Manus，新伙伴，新旅程",
+        "高分《行镖",
+        "Google 产品负责人：优秀产品背后的可复制模式丨Lenny's Podcast",
+        "Codex + Hypit复刻爆款视频【附新手教程】"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-09-27",
+      "date": "2026-09-27",
+      "url": "https://www.waytoagi.com/blog/news-20260927",
+      "posts": [
+        "9.21—9.27｜本周顶级 AI 论文",
+        "「闪电.skill」发布！用Anthropic的方法论把你的产品提速3倍！",
+        "DeepSeek 还没官宣的桌面版，我抢先装上跑了一遍，结果有点炸",
+        "开源了39种风格视频库后，我学会了如何用Opus5.5稳定出片",
+        "使用 Pi 和 Jev 构建自定义 Harness"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-09-26",
+      "date": "2026-09-26",
+      "url": "https://www.waytoagi.com/blog/news-20260926",
+      "posts": [
+        "Opus5.5 正在吃掉视频！分镜、动画、音效、配乐，它全做了",
+        "第五次GEO公开课：GEO到底该投多少钱？1.3万字讲透效果归因与ROI"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-09-25",
+      "date": "2026-09-25",
+      "url": "https://www.waytoagi.com/blog/news-20260925",
+      "posts": [
+        "Opus 5.5实测！10 个案例拆解，全网模型审美天花板真的来了"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-09-22",
+      "date": "2026-09-22",
+      "url": "https://www.waytoagi.com/blog/news-20260922",
+      "posts": [
+        "AI视频做成了Skill和提示语模版，全都开源！",
+        "Claude、GPT、Luna 齐更新",
+        "微信记录接入 Codex/Obsidian",
+        "JEV 模型深度解读",
+        "Jev：走向全自动化"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-09-21",
+      "date": "2026-09-21",
+      "url": "https://www.waytoagi.com/blog/news-20260921",
+      "posts": [
+        "AI音乐周刊 W.A 046",
+        "简单讲讲 Agent 的工作原理",
+        "聊聊最近爆火的Jev 模型，到底是个啥？",
+        "Jev 案例精选：实用自动化与有趣实验｜图文视频合集",
+        "零基础入门 AI，看完这篇就够了",
+        "Jev 初学者指南",
+        "新发布的 Jev 到底该怎么用?丨Greg Isenberg",
+        "GPT-6 Astra 最被低估的用法，居然在这里？"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-09-20",
+      "date": "2026-09-20",
+      "url": "https://www.waytoagi.com/blog/news-20260920",
+      "posts": [
+        "2026年最新提示词工程保姆级教程（文案篇）【AI初学者必看，建议收藏】"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-09-19",
+      "date": "2026-09-19",
+      "url": "https://www.waytoagi.com/blog/news-20260919",
+      "posts": [
+        "详解 Jev 模型"
+      ],
+      "source": "WaytoAGI"
+    }
+  ]
+}
