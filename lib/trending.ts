@@ -42,7 +42,12 @@ export function loadTrending(): TrendingFeed {
   // 同一天可能有多个批次（同一天跑了两轮），后写入的覆盖前面的
   const byDate = new Map<string, TrendingIssue>();
   for (const s of snapshots) {
-    byDate.set(s.date, { date: s.date, daily: s.daily ?? [], weekly: s.weekly ?? [] });
+    byDate.set(s.date, {
+      date: s.date,
+      daily: s.daily ?? [],
+      weekly: s.weekly ?? [],
+      rising: s.rising ?? [],
+    });
   }
   const issues = [...byDate.values()].sort((a, b) => b.date.localeCompare(a.date));
 

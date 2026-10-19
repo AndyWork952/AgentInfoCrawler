@@ -109,11 +109,18 @@ export const VENDORS: Record<VendorId, Vendor> = {
     tint: 'rgba(127,119,221,0.10)',
     homepage: 'https://qwenwork.cn/',
   },
+  'baidu-kuku': {
+    id: 'baidu-kuku',
+    name: '库库AI',
+    company: '百度',
+    color: '#1E6FE8',
+    tint: 'rgba(30,111,232,0.10)',
+    homepage: 'https://kukuai.cn/',
+  },
 
   /**
-   * 发现型条目：不是一家厂商，而是「当前在榜的 AI 新产品」这一路信号。
-   * 沿用 AI 漫剧里「行业情报」的做法——把信源本身当成一个 Tab，
-   * 免得硬塞进某家厂商、又解释不清归属。
+   * 发现型条目：不是一家厂商，而是「当天冒出来的 AI 新产品」这一路信号。
+   * 挂在独立主题「新品雷达」下，不往厂商堆里塞——它回答的是另一个问题。
    */
   'product-hunt': {
     id: 'product-hunt',
@@ -121,7 +128,7 @@ export const VENDORS: Record<VendorId, Vendor> = {
     company: 'Product Hunt',
     color: '#DA552F',
     tint: 'rgba(218,85,47,0.10)',
-    homepage: 'https://www.producthunt.com/',
+    homepage: 'https://www.producthunt.com/leaderboard/daily',
   },
 
   /* ─────────────── AI 漫剧 ─────────────── */
@@ -316,16 +323,20 @@ export const TOPICS: Topic[] = [
       'eastmoney-miaoxiang',
       'xiaomi-mimo',
       'qwen-office',
-      // 发现型：Product Hunt 当前在榜的 AI 新产品
-      'product-hunt',
+      'baidu-kuku',
     ],
     available: true,
   },
   {
-    id: 'ai-drama',
-    name: 'AI 漫剧',
-    description: 'AI 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向',
-    vendors: ['hongguo', 'douyin-drama', 'kuaishou-drama', 'ai-drama-insight'],
+    /**
+     * 单独成一个主题，而不是塞进「超级智能体」当第 14 个厂商。
+     * 它讲的是「市面上又冒出了哪些新玩家」，和「我盯着的那几家今天做了什么」
+     * 是两个问题；混在一起时，一天 20 多条新品会把真实厂商的动态整个压住。
+     */
+    id: 'new-products',
+    name: '新品雷达',
+    description: 'Product Hunt 当日榜：AI 新产品按社区投票排名，用来发现还没进视野的新玩家',
+    vendors: ['product-hunt'],
     available: true,
   },
   {
@@ -353,6 +364,17 @@ export const TOPICS: Topic[] = [
     name: 'AI 编程',
     description: 'AI 编程助手与代码 Agent 的产品进展',
     vendors: ['cursor', 'trae', 'codex', 'claude-code', 'bytedance-coze', 'qoderwake', 'github-copilot', 'vscode', 'replit'],
+    available: true,
+  },
+  {
+    /**
+     * 放在主题行最后：漫剧是「内容赛道」的情报，与前面四个「工具 / 模型」主题不是同一类视角，
+     * 排在末尾不打断 AI 工具侧的浏览路径。
+     */
+    id: 'ai-drama',
+    name: 'AI 漫剧',
+    description: 'AI 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向',
+    vendors: ['hongguo', 'douyin-drama', 'kuaishou-drama', 'ai-drama-insight'],
     available: true,
   },
 ];

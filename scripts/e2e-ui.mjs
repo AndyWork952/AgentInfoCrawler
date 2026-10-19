@@ -245,13 +245,17 @@ async function main() {
     console.log(`\n⑨ Meta 厂商 Tab：超级智能体 Muse=${museTab} · 大模型更新 Muse Spark=${sparkTab}`);
     results.push(['Meta Muse / Muse Spark 已接入对应主题', museTab === true && sparkTab === true]);
 
-    // ⑩ 发现型条目：超级智能体下仍有「新品雷达」；
-    //    GitHub 热榜已迁成独立页，AI 编程下不应再有旧「开源风向」入口（防止旧路复活）
+    // ⑩ 新品雷达已从「超级智能体」移出、成为独立主题（它回答的是「市面上又冒出了谁」，
+    //    和「我盯的这几家做了什么」是两个问题）；GitHub 热榜已迁成独立页，
+    //    AI 编程下不应再有旧「开源风向」入口（防止旧路复活）
     await clickTopic('超级智能体');
     await pickWindow('全部');
     await settle(); await sleep(400);
-    const phTab = await evalJs(
-      `[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('新品雷达'))`,
+    const phVendorGone = await evalJs(
+      `![...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('新品雷达'))`,
+    );
+    const phTopicExists = await evalJs(
+      `[...document.querySelectorAll('.tab-list[aria-label="主题"] .tab')].some(b => b.textContent.includes('新品雷达'))`,
     );
     await clickTopic('AI 编程');
     await pickWindow('全部');
@@ -259,9 +263,38 @@ async function main() {
     const ghTabGone = await evalJs(
       `![...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('开源风向'))`,
     );
-    console.log(`\n⑩ 发现型条目：超级智能体 新品雷达=${phTab} · AI 编程 已无开源风向=${ghTabGone}`);
-    results.push(['新品雷达已接入超级智能体', phTab === true]);
+    console.log(`\n⑩ 主题归属：超级智能体已无新品雷达=${phVendorGone} · 主题层有新品雷达=${phTopicExists} · AI 编程 已无开源风向=${ghTabGone}`);
+    results.push(['新品雷达已移出超级智能体', phVendorGone === true]);
+    results.push(['新品雷达成为独立主题', phTopicExists === true]);
     results.push(['AI 编程下已无「开源风向」旧入口', ghTabGone === true]);
+
+    // ⑩c 主题行顺序：AI 漫剧是「内容赛道」，排在所有工具 / 模型主题之后，
+    //     免得它插在中间打断「超级智能体 → 大模型 → 编程」的浏览路径
+    const topicOrder = await evalJs(
+      `[...document.querySelectorAll('.tab-list[aria-label="主题"] .tab')].map(b => (b.childNodes[0]?.textContent ?? '').trim())`,
+    );
+    console.log(`⑩c 主题行顺序：${topicOrder.join(' → ')}`);
+    results.push(['AI 漫剧排在主题行最后', topicOrder[topicOrder.length - 1] === 'AI 漫剧']);
+
+    // ⑩b 新品雷达主题：卡片必须带「日榜名次 + 票数」两个指标，否则等于退回了没有热度信息的 feed
+    await clickTopic('新品雷达');
+    await pickWindow('全部');
+    await settle(); await sleep(500);
+    const phCards = await evalJs(`(() => {
+      const cards = [...document.querySelectorAll('.card')];
+      const names = cards.map(c => c.querySelector('.metric-name')?.textContent?.trim() ?? '');
+      return {
+        cards: cards.length,
+        withRank: cards.filter(c => [...c.querySelectorAll('.metric-name')].some(m => m.textContent.trim() === '日榜')).length,
+        withScore: cards.filter(c => [...c.querySelectorAll('.metric-name')].some(m => m.textContent.trim() === '票数')).length,
+        sample: cards.slice(0, 3).map(c => [...c.querySelectorAll('.metric')].map(m => m.textContent.trim()).join(' ')),
+      };
+    })()`);
+    console.log(`⑩b 新品雷达：${phCards.cards} 张卡片 · 带名次 ${phCards.withRank} · 带票数 ${phCards.withScore} · 样例「${phCards.sample.join(' / ')}」`);
+    results.push([
+      '新品雷达卡片带日榜名次与票数',
+      phCards.cards > 0 && phCards.withRank === phCards.cards && phCards.withScore === phCards.cards,
+    ]);
 
     // ⑪ 千问办公已接入「超级智能体」（Tab 存在性；内容随当天数据波动，不作强断言）
     await clickTopic('超级智能体');
@@ -274,6 +307,33 @@ async function main() {
     const qoView = await evalJs(`({ cards: document.querySelectorAll('a.card').length })`);
     console.log(`\n⑪ 千问办公：Tab 命中=${qoClicked} · 「全部」下 ${qoView.cards} 张卡片`);
     results.push(['千问办公已接入超级智能体', qoClicked === true]);
+
+    // ⑪b 库库AI（百度文库 / 网盘，原 GenFlow）已接入超级智能体。
+    //     它没有公开更新日志，信源是「官网版本号变化」，所以断言落在「Tab 存在 + 来源标是官网版本」，
+    //     不假设一定有条目（窗口内没发版就是空的，这是信源的正常状态）。
+    const kukuTab = await evalJs(`(() => {
+      const b = [...document.querySelectorAll('.tab.tab-vendor')].find(x => x.textContent.includes('库库AI'));
+      if (!b) return null;
+      b.click();
+      return b.textContent.trim();
+    })()`);
+    await settle(); await sleep(600);
+    const kukuView = await evalJs(`(() => {
+      const cards = [...document.querySelectorAll('a.card')];
+      return {
+        cards: cards.length,
+        srcTags: [...new Set(cards.map(c => c.querySelector('.src-tag')?.textContent?.trim() ?? ''))].filter(Boolean),
+        firstTitle: cards[0]?.querySelector('.card-title')?.textContent?.trim() ?? '',
+      };
+    })()`);
+    console.log(
+      `⑪b 库库AI：Tab 命中=${kukuTab !== null} · ${kukuView.cards} 张卡片 · 来源=${kukuView.srcTags.join('/') || '—'} · 首条「${kukuView.firstTitle}」`,
+    );
+    results.push(['库库AI 已接入超级智能体', kukuTab !== null]);
+    results.push([
+      '库库AI 卡片来源标为官网版本',
+      kukuView.cards === 0 || kukuView.srcTags.every((s) => s === '官网版本'),
+    ]);
 
     // ⑫ WaytoAGI 精选（独立页 /reading）：与厂商序列分开的「AI 圈在读」模块
     await send('Page.navigate', { url: 'http://127.0.0.1:3000/reading' });
@@ -354,6 +414,75 @@ async function main() {
     })()`);
     console.log(`⑬b 切周榜：切换=${trWeekly.clicked} · ${trWeekly.rows} 个项目 · 增量口径=${trWeekly.label}`);
     results.push(['热榜日/周榜切换可用', trWeekly.clicked === true && trWeekly.rows > 0 && trWeekly.label === '本周']);
+
+    // ⑬c 新项目口径：排序维度从「区间增量」换成「日均星」，断言格式必须跟着变
+    const trRising = await evalJs(`(async () => {
+      const btn = [...document.querySelectorAll('.window-switch[aria-label="榜单口径"] button')]
+        .find(b => b.textContent.trim() === '新项目');
+      if (!btn) return { clicked: false, rows: 0, label: '', rates: [], ageBadges: 0 };
+      btn.click();
+      await new Promise(r => setTimeout(r, 400));
+      const rows = [...document.querySelectorAll('a.trend-row')];
+      const parse = (s) => {
+        const m = (s || '').replace(/[,\\s]/g, '').match(/^均([\\d.]+)(k?)$/);
+        return m ? Number(m[1]) * (m[2] === 'k' ? 1000 : 1) : NaN;
+      };
+      return {
+        clicked: true,
+        rows: rows.length,
+        label: document.querySelector('.trend-delta span')?.textContent?.trim() ?? '',
+        rates: rows.map(r => parse(r.querySelector('.trend-delta strong')?.textContent?.trim() ?? '')),
+        ageBadges: [...document.querySelectorAll('.trend-badge')].filter(b => /建仓 \\d+ 天/.test(b.textContent)).length,
+      };
+    })()`);
+    const ratesDescending = trRising.rates.every(
+      (n, i) => Number.isFinite(n) && (i === 0 || trRising.rates[i - 1] >= n),
+    );
+    console.log(`⑬c 切新项目：切换=${trRising.clicked} · ${trRising.rows} 个项目 · 单位=${trRising.label} · 日均降序=${ratesDescending} · 建仓标签 ${trRising.ageBadges}`);
+    results.push([
+      '新项目口径可用（按日均星排序）',
+      trRising.clicked === true && trRising.rows > 0 && trRising.label === '星/天' && ratesDescending,
+    ]);
+    results.push(['新项目卡片带建仓天数', trRising.ageBadges > 0]);
+
+    // ⑬d 「新项目」只展示最新一期快照：时间范围开关对它没有意义，应当隐藏
+    const trRisingMeta = await evalJs(`(() => ({
+      hasRange: !!document.querySelector('.window-switch[aria-label="时间范围"]'),
+      emptyMark: !!document.querySelector('.empty-mark'),
+    }))()`);
+    console.log(`⑬d 新项目下时间范围开关：${trRisingMeta.hasRange ? '仍显示（应为隐藏）' : '已隐藏'} · 无数据空态=${trRisingMeta.emptyMark}`);
+    results.push(['新项目口径隐藏时间范围开关（只展示最新一期）', trRisingMeta.hasRange === false]);
+
+    // ⑬e 搜索框：在 60 条里直接定位某个项目（受控输入要走原生 setter 才能触发 React）
+    const trSearch = await evalJs(`(async () => {
+      const input = document.querySelector('.trend-search-input');
+      if (!input) return { found: false, rows: 0, names: [], count: '' };
+      const setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;
+      setter.call(input, 'filee');
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      await new Promise(r => setTimeout(r, 500));
+      const rows = [...document.querySelectorAll('a.trend-row')];
+      return {
+        found: true,
+        rows: rows.length,
+        names: rows.map(r => r.querySelector('.trend-repo')?.textContent?.trim() ?? ''),
+        count: document.querySelector('.trend-search-count')?.textContent?.replace(/\\s+/g, ' ').trim() ?? '',
+      };
+    })()`);
+    const searchHitFilee = trSearch.names.some((n) => /filee/i.test(n));
+    console.log(`⑬e 搜索 filee：${trSearch.rows} 条命中 ${trSearch.names.join(', ')} · 计数「${trSearch.count}」`);
+    results.push(['热榜搜索能直接定位到项目', trSearch.found === true && trSearch.rows === 1 && searchHitFilee]);
+
+    // ⑬f 清空搜索后应恢复完整榜单
+    const trSearchCleared = await evalJs(`(async () => {
+      const btn = document.querySelector('.trend-search-clear');
+      if (!btn) return { rows: 0 };
+      btn.click();
+      await new Promise(r => setTimeout(r, 400));
+      return { rows: document.querySelectorAll('a.trend-row').length };
+    })()`);
+    console.log(`⑬f 清空搜索：恢复 ${trSearchCleared.rows} 条`);
+    results.push(['清空搜索恢复完整榜单', trSearchCleared.rows > 1]);
 
     writeFileSync('/tmp/trending-page.png',
       Buffer.from((await send('Page.captureScreenshot', { format: 'png' })).data, 'base64'));

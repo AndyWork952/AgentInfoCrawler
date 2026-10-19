@@ -1,5 +1,5 @@
 /** 主题（一级 Tab）标识 */
-export type TopicId = 'super-agent' | 'ai-drama' | 'llm-update' | 'ai-coding';
+export type TopicId = 'super-agent' | 'ai-drama' | 'llm-update' | 'ai-coding' | 'new-products';
 
 /** 厂商（二级 Tab）标识 */
 export type VendorId =
@@ -17,6 +17,8 @@ export type VendorId =
   | 'eastmoney-miaoxiang'
   | 'xiaomi-mimo'
   | 'qwen-office'
+  /* 百度文库 / 网盘的通用办公智能体（原 GenFlow） */
+  | 'baidu-kuku'
   /** 发现型：Product Hunt 上当前在榜的 AI 新产品（榜单快照，非某家厂商） */
   | 'product-hunt'
   /* AI 漫剧 */
@@ -190,6 +192,21 @@ export interface TrendingRepo {
   rank: number;
   /** 是否 AI 相关（按名称 + 描述的关键词判定，仅用于页面筛选） */
   aiRelated: boolean;
+  /**
+   * 建仓至今平均每天涨多少星（仅「新项目」口径有值）。
+   * 用法：`stars ÷ ageDays`。GitHub 不给历史 star 曲线，这是不建台账时最接近
+   * 「最近涨得快不快」的代理指标——总量低但日均高的，就是早期冒头的那批。
+   */
+  starsPerDay?: number;
+  /** 建仓日期 YYYY-MM-DD（仅「新项目」口径有值） */
+  createdAt?: string;
+  /** 建仓至抓取时过了多少天（仅「新项目」口径有值） */
+  ageDays?: number;
+  /**
+   * 同一组织在本期新仓池里有几个项目（≥3 时才写）。
+   * 一个 owner 短期内冒出好几个高星新仓，是刷星/批量生成的强信号——只标注，不过滤。
+   */
+  sameOwner?: number;
 }
 
 /** 一天一期热榜，对应 data/trending/ 下的一个 JSON 文件 */
@@ -204,6 +221,11 @@ export interface TrendingSnapshot {
   daily: TrendingRepo[];
   /** 周榜（stars this week） */
   weekly: TrendingRepo[];
+  /**
+   * 新项目（建仓 ≤30 天、按日均星排序）。
+   * 老快照没有这个字段，读取时按空数组处理。
+   */
+  rising?: TrendingRepo[];
 }
 
 /** 某个仓库的「在榜履历」，由跨批次比对算出来 */
@@ -221,6 +243,8 @@ export interface TrendingIssue {
   date: string;
   daily: TrendingRepo[];
   weekly: TrendingRepo[];
+  /** 新项目口径；早期快照没有该字段时为空数组 */
+  rising: TrendingRepo[];
 }
 
 /** 「GitHub 热榜」页面聚合后的数据包 */

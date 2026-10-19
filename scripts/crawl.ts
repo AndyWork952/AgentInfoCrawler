@@ -263,7 +263,7 @@ async function main() {
   // 与「AI 圈在读」同理：不属于任何主题，失败了也不影响厂商快照。
   if (!opts.only) {
     try {
-      const { daily, weekly } = await collectGithubTrending();
+      const { daily, weekly, rising } = await collectGithubTrending();
 
       // 与当天已有快照合并：新抓的覆盖同 id 的旧记录（star 数会变），
       // 然后按增量重排名次——榜单的语义就是「按今天涨了多少排」。
@@ -285,17 +285,39 @@ async function main() {
       const mergedDaily = mergeRepos(existingTrending?.daily, daily);
       const mergedWeekly = mergeRepos(existingTrending?.weekly, weekly);
 
+      // 新项目口径按「日均星」排序，不能用 mergeRepos（那是按区间增量排的）。
+      // 同一天跑两轮时取并集，但保留 50 条上限，避免第二轮把上一轮掉榜的项目又堆回来。
+      const mergeRising = (
+        prev: TrendingRepo[] | undefined,
+        next: TrendingRepo[],
+      ): TrendingRepo[] => {
+        const byId = new Map<string, TrendingRepo>();
+        for (const r of prev ?? []) byId.set(r.id, r);
+        for (const r of next) {
+          const old = byId.get(r.id);
+          byId.set(r.id, old?.descriptionZh ? { ...r, descriptionZh: old.descriptionZh } : r);
+        }
+        return [...byId.values()]
+          .sort((a, b) => (b.starsPerDay ?? 0) - (a.starsPerDay ?? 0) || b.stars - a.stars)
+          .slice(0, 60)
+          .map((r, i) => ({ ...r, rank: i + 1 }));
+      };
+      const mergedRising = mergeRising(existingTrending?.rising, rising);
+
       // ── 中文对照（可选）──
       // 没配 LLM_PROVIDER / 没 Key 时 translateShortLines 返回空 Map，
       // 快照里就不写 descriptionZh，页面自然只显示英文原文：不编造、不占位。
       let dailyOut = mergedDaily;
       let weeklyOut = mergedWeekly;
+      let risingOut = mergedRising;
       let zhCount = 0;
       let zhTotal = 0;
       try {
         const descs = [
           ...new Set(
-            [...mergedDaily, ...mergedWeekly].map((r) => r.description.trim()).filter(Boolean),
+            [...mergedDaily, ...mergedWeekly, ...mergedRising]
+              .map((r) => r.description.trim())
+              .filter(Boolean),
           ),
         ];
         zhTotal = descs.length;
@@ -309,6 +331,7 @@ async function main() {
             });
           dailyOut = attach(mergedDaily);
           weeklyOut = attach(mergedWeekly);
+          risingOut = attach(mergedRising);
           zhCount = descs.filter((d) => i18n.translated.has(d)).length;
           console.log(
             `  中文对照：${zhCount}/${zhTotal} 条（词库命中 ${i18n.cached} 条 · ${i18n.provider}${i18n.failedBatches > 0 ? ` · ${i18n.failedBatches} 批失败` : ''}）`,
@@ -326,9 +349,10 @@ async function main() {
         source: 'live',
         daily: dailyOut,
         weekly: weeklyOut,
+        rising: risingOut,
       });
       console.log(
-        `\n✓ GitHub 热榜 → ${trendingFile}\n  日榜 ${dailyOut.length} 条 / 周榜 ${weeklyOut.length} 条`,
+        `\n✓ GitHub 热榜 → ${trendingFile}\n  日榜 ${dailyOut.length} 条 / 周榜 ${weeklyOut.length} 条 / 新项目 ${risingOut.length} 条`,
       );
     } catch (err) {
       console.warn(`\n⚠ GitHub 热榜抓取失败（不影响厂商快照）：${(err as Error).message}`);

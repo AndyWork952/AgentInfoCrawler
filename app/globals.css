@@ -768,8 +768,10 @@ button {
   border: 1px solid var(--border-strong);
   background: var(--surface-solid);
   color: var(--accent-strong);
+  font-family: inherit;
   font-size: 13px;
   font-weight: 500;
+  cursor: pointer;
   transition: all 0.16s ease;
 }
 
@@ -955,6 +957,86 @@ button {
 
 /* ---------- GitHub 热榜（独立页 /trending） ---------- */
 
+/* ---------- 热榜搜索 ---------- */
+
+.trend-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: -6px 0 18px;
+}
+
+.trend-search-input {
+  flex: 1;
+  min-width: 0;
+  max-width: 380px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  backdrop-filter: blur(10px);
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--text-1);
+  transition: all 0.16s ease;
+}
+
+.trend-search-input::placeholder {
+  color: var(--text-3);
+}
+
+.trend-search-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(83, 74, 183, 0.12);
+}
+
+.trend-search-count {
+  font-size: 12.5px;
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.trend-search-count strong {
+  color: var(--text-1);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.trend-search-clear {
+  height: 28px;
+  padding: 0 11px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-solid);
+  font-family: inherit;
+  font-size: 12.5px;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.trend-search-clear:hover {
+  color: var(--text-1);
+  border-color: var(--border-strong);
+}
+
+/* 滚到底自动接下一批的落脚点 */
+.trend-more {
+  margin: 22px 0 4px;
+  padding: 14px;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--text-3);
+  border-radius: var(--radius);
+  border: 1px dashed var(--border);
+}
+
+.trend-more.is-end {
+  border-color: transparent;
+}
+
 .trend-list {
   display: flex;
   flex-direction: column;
@@ -1038,6 +1120,12 @@ button {
 .trend-badge.is-general {
   color: var(--text-2);
   background: rgba(38, 33, 92, 0.07);
+}
+
+/* 「同组织 N 仓」：可疑聚集的提示色，克制一点，不抢主信息 */
+.trend-badge.is-warn {
+  color: #8a6116;
+  background: rgba(214, 158, 46, 0.16);
 }
 
 .trend-desc {

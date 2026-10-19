@@ -114,7 +114,8 @@ jobs:
           if [ -e "$tf" ]; then
             d=$(node -e "console.log(require('./$tf').daily.length)")
             w=$(node -e "console.log(require('./$tf').weekly.length)")
-            echo "- \`$tf\`：日榜 $d 条 / 周榜 $w 条「GitHub 热榜」" >> $GITHUB_STEP_SUMMARY
+            r=$(node -e "console.log((require('./$tf').rising||[]).length)")
+            echo "- \`$tf\`：日榜 $d 条 / 周榜 $w 条 / 新项目 $r 条「GitHub 热榜」" >> $GITHUB_STEP_SUMMARY
             # 中文对照覆盖率：一眼看出翻译层是开着还是没配
             zh=$(node -e "const t=require('./$tf'),a=[...t.daily,...t.weekly],s=new Set(a.map(r=>r.description).filter(Boolean)),z=new Set(a.filter(r=>r.descriptionZh).map(r=>r.description));console.log(z.size+'/'+s.size)")
             echo "  - 中文对照：$zh 条描述已译（未配 \`LLM_PROVIDER\` 时为 0）" >> $GITHUB_STEP_SUMMARY

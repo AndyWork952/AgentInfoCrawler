@@ -1,6 +1,6 @@
 {
   "date": "2026-10-19",
-  "generatedAt": "2026-10-19T02:23:13.157Z",
+  "generatedAt": "2026-10-19T03:40:46.941Z",
   "source": "live",
   "items": [
     {
@@ -44,300 +44,6 @@
       "sourceType": "media",
       "publishedAt": "2026-10-19T06:52:00+08:00",
       "lang": "zh"
-    },
-    {
-      "id": "product-hunt-baf71f4b8301",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Tomo for ChatGPT",
-      "titleZh": "Tomo for ChatGPT",
-      "summary": "Ask anything. Then play it, Duolingo-style.",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/tomo-for-chatgpt",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-0c7f31acfec9",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "MyLens",
-      "titleZh": "MyLens",
-      "summary": "1-1 Live Presentations at Scale with AI.",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/mylens-ai",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-be7969562f7e",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "shim-cli",
-      "titleZh": "shim-cli",
-      "summary": "See what your coding agent sends. Mask what you can.",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/shim-cli",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-ca5fa81dade8",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Gravity Notes",
-      "titleZh": "Gravity Notes",
-      "summary": "One list of notes, for you and your AI agents",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/gravity-notes-for-mac",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-56d683d5d4d5",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Bee Frontier and Bee Eclipse",
-      "titleZh": "Bee Frontier and Bee Eclipse",
-      "summary": "Amazon's personal AI memory, now on your wrist or phone",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/bee-frontier-and-bee-eclipse",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-1a7c5fa90eee",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Openbroca",
-      "titleZh": "Openbroca",
-      "summary": "Lightweight AI dictation for Mac that sounds like you",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/openbroca",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-5deafa686f69",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Krea 3",
-      "titleZh": "Krea 3",
-      "summary": "Krea's AI image model: 2K edits in under 8 seconds",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/krea",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-d72ebbb33464",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Popcraft",
-      "titleZh": "Popcraft",
-      "summary": "Generate video, images & audio from any AI agent",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/popcraft",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-ed861b6f87dc",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Craft Agents",
-      "titleZh": "Craft Agents",
-      "summary": "The world's most powerful agents, with the UX they deserve",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/craft-agents",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-adfe612fc7c1",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Notion: Context for your agents",
-      "titleZh": "Notion: Context for your agents",
-      "summary": "Switch AI agents without re-explaining your work",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/notion",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-f48481c3f7d1",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "NitroStack",
-      "titleZh": "NitroStack",
-      "summary": "Build, test, and deploy MCP servers in one place",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/nitrostack",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-17e30d637783",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Ultracite v8",
-      "titleZh": "Ultracite v8",
-      "summary": "The linter and formatter for agentic development",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/ultracite",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-8af07af80b54",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "CrewTower Mod for Claude Code",
-      "titleZh": "CrewTower Mod for Claude Code",
-      "summary": "Talk to Claude Code right from your MacBook notch",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/crew-tower",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-52bdbca9ee42",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Step 5 Preview",
-      "titleZh": "Step 5 Preview",
-      "summary": "600B open weights, trained for long-running agents",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/step-3-5-flash",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-2b22d0b0b178",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Palomino",
-      "titleZh": "Palomino",
-      "summary": "Ultrafast workspace for agents to run in parallel",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/palomino",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-4b7a47ae03c0",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Dottr",
-      "titleZh": "Dottr",
-      "summary": "Agent that drafts contracts, flags risks + gets them signed",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/dottr",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-4b4f0d081c28",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Fish Audio Drama 3",
-      "titleZh": "Fish Audio Drama 3",
-      "summary": "AI voice acting you can direct, not just generate",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/fish-speech",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-c3121311bd95",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Nemotron 3.5 Super VL",
-      "titleZh": "Nemotron 3.5 Super VL",
-      "summary": "NVIDIA’s open multimodal model for specialized agents",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/nvidia",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-2b9bd497f239",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Grablo Spot",
-      "titleZh": "Grablo Spot",
-      "summary": "Free AI NVR that finds any person or vehicle in seconds",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/grablo-spot",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-8546b92ca610",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "SpeechFast",
-      "titleZh": "SpeechFast",
-      "summary": "Local Whisper for Mac",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/speechfast",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-7b6134d373b4",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Harness by Autonomous",
-      "titleZh": "Harness by Autonomous",
-      "summary": "Every coding agent, every machine, one command center.",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/harness-by-autonomous",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-19T02:23:13.157Z",
-      "lang": "en"
     },
     {
       "id": "codex-05e72f1fb660",
@@ -421,6 +127,20 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-10-19T00:12:45.721Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-92b871189da5",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "5.8.3 版本发布 🚀（2026-10-19）",
+      "titleZh": "5.8.3 版本发布 🚀（2026-10-19）",
+      "summary": "修复内置运行时随版本切换时同步弹出闪屏的问题修复账号刷新串号导致会话错乱，以及企微助理会话结束后入口默认回到本地助理的问题修复 5.8.3 中语音功能因被异常覆盖导致不可用的问题优化本地沙箱内存占用，修复长期运行后内存膨胀导致的卡死优化企业代理与系统证书环境下的连接稳定性，修复切换代理后连接异常",
+      "summaryZh": "",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-8-3-版本发布-🚀-2026-10-19",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-10-19T00:00:00+08:00",
       "lang": "zh"
     },
     {
@@ -628,34 +348,6 @@
       ]
     },
     {
-      "id": "product-hunt-575e9499815c",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Atelier",
-      "titleZh": "Atelier",
-      "summary": "The studio your AI coding agents work in",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/atelier-9",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-18T23:52:06.391Z",
-      "lang": "en"
-    },
-    {
-      "id": "product-hunt-71255465aa71",
-      "topicId": "super-agent",
-      "vendorId": "product-hunt",
-      "title": "Parallax",
-      "titleZh": "Parallax",
-      "summary": "Every coding agent you run, in one place.",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/parallax-5",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-18T23:52:06.391Z",
-      "lang": "en"
-    },
-    {
       "id": "anthropic-37af36e5ff9f",
       "topicId": "super-agent",
       "vendorId": "anthropic",
@@ -682,6 +374,179 @@
       "sourceType": "media",
       "publishedAt": "2026-10-18T12:27:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "product-hunt-128d5de0c67a",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Inbox Zero",
+      "titleZh": "Inbox Zero",
+      "summary": "Open source AI email assistant and email client.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/inbox-zero-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-18T12:00:00.000Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "日榜",
+          "value": "第 1"
+        },
+        {
+          "label": "票数",
+          "value": "304"
+        }
+      ],
+      "tags": [
+        "Email",
+        "Open Source",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "id": "product-hunt-0c7f31acfec9",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "MyLens",
+      "titleZh": "MyLens",
+      "summary": "MyLens is AI for live 1-1 presentations at scale. You add your raw sources, say what matters, and invite your audience. MyLens AI gives every person a live, private presentation, answers their questions using your sources, and can create new slides and layers in real time during the presentation. Th…",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/mylens-ai",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-18T12:00:00.000Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "日榜",
+          "value": "第 2"
+        },
+        {
+          "label": "票数",
+          "value": "186"
+        }
+      ],
+      "tags": [
+        "Productivity",
+        "Education",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "id": "product-hunt-be7969562f7e",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "shim-cli",
+      "titleZh": "shim-cli",
+      "summary": "An open-source hook and local proxy for Claude Code, Codex, Copilot CLI and VS Code. In Claude Code it masks secrets and personal data in tool results before the model reads them, and shim watch shows what a session sent and cost. No account, no telemetry.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/shim-cli",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-18T12:00:00.000Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "日榜",
+          "value": "第 3"
+        },
+        {
+          "label": "票数",
+          "value": "164"
+        }
+      ],
+      "tags": [
+        "Open Source",
+        "Privacy",
+        "Developer Tools"
+      ]
+    },
+    {
+      "id": "product-hunt-02ceb88cbf52",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "3AM Super Intelligence",
+      "titleZh": "3AM Super Intelligence",
+      "summary": "Meet 3AM, the AI on-call engineer for systems you can’t rewrite. It finds the root cause, rehearses the fix, and resolves the incident with one tap in Slack, all from inside your network.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/3am-super-intelligence",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-18T12:00:00.000Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "日榜",
+          "value": "第 7"
+        },
+        {
+          "label": "票数",
+          "value": "98"
+        }
+      ],
+      "tags": [
+        "Developer Tools",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "id": "product-hunt-56d683d5d4d5",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Bee Frontier and Bee Eclipse",
+      "titleZh": "Bee Frontier and Bee Eclipse",
+      "summary": "Bee Frontier and Bee Eclipse are Amazon's new personal AI devices that help you remember what matters. Frontier is a wearable for your wrist or clothing, while Eclipse attaches magnetically to your phone. Both capture conversations and turn them into useful summaries, reminders, and follow-ups witho…",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/bee-frontier-and-bee-eclipse",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-18T12:00:00.000Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "日榜",
+          "value": "第 8"
+        },
+        {
+          "label": "票数",
+          "value": "91"
+        }
+      ],
+      "tags": [
+        "Productivity",
+        "Wearables",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "id": "product-hunt-baf71f4b8301",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Tomo for ChatGPT",
+      "titleZh": "Tomo for ChatGPT",
+      "summary": "Tomo is a learning app that turns any topic into a short course you play like Duolingo, with hearts, streaks, XP and instant feedback. Not just languages: black holes, sourdough, Roman history, whatever you’re curious about. AI builds the course in minutes, and you pick who teaches it, from The Prof…",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/tomo-for-chatgpt",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-18T12:00:00.000Z",
+      "lang": "en",
+      "metrics": [
+        {
+          "label": "日榜",
+          "value": "第 9"
+        },
+        {
+          "label": "票数",
+          "value": "90"
+        }
+      ],
+      "tags": [
+        "Education",
+        "Artificial Intelligence",
+        "Games"
+      ]
     },
     {
       "id": "meta-muse-70bdb9d8dab5",
@@ -751,6 +616,20 @@
       "sourceName": "DataEye",
       "sourceType": "ranking",
       "publishedAt": "2026-10-18T03:46:53.983Z",
+      "lang": "zh"
+    },
+    {
+      "id": "baidu-kuku-7f54c6666e92",
+      "topicId": "super-agent",
+      "vendorId": "baidu-kuku",
+      "title": "网页端 1.6.19 版本发布（构建于 10-17 18:24）",
+      "titleZh": "网页端 1.6.19 版本发布（构建于 10-17 18:24）",
+      "summary": "官网首页声明的当前 Web 版版本号为 1.6.19，构建时间 2026-10-17 18:24:05。官网不公布变更明细，这条只记发版节点，具体改了什么要看后续报道或官方公告。",
+      "summaryZh": "",
+      "url": "https://kukuai.cn/?v=1.6.19",
+      "sourceName": "官网版本",
+      "sourceType": "changelog",
+      "publishedAt": "2026-10-17T18:24:00+08:00",
       "lang": "zh"
     },
     {

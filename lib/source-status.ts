@@ -113,14 +113,21 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     caveat:
       '官方客户端更新日志（含版本号与变更明细）；另有 IT之家「千问办公」标签页与科技媒体关键词检索作补充。注意这是独立于「通义千问」的办公产品，通义只收模型上架',
   },
+  'baidu-kuku': {
+    status: 'active',
+    label: '官网版本',
+    url: 'https://kukuai.cn/',
+    caveat:
+      '库库AI（原 GenFlow）官网是纯前端 SPA，没有公开的更新日志，公众号也没有公开的文章列表接口；主信源监控官网首页的 app-version，只在版本号变化时产出一条发版记录；另挂科技媒体关键词检索作补充（媒体对它的独立报道还很少，命中稀疏）',
+  },
   'product-hunt': {
     status: 'active',
     // 卡片上会同时显示厂商名（新品雷达）与公司名（Product Hunt），
-    // 信源标签再用「Product Hunt」就三里重复，这里用「日榜」指代来源
+    // 信源标签再用「Product Hunt」就三重重复，这里用「日榜」指代来源
     label: '日榜',
-    url: 'https://www.producthunt.com/feed',
+    url: 'https://www.producthunt.com/leaderboard/daily',
     caveat:
-      '发现型信源：取 Product Hunt 当前在榜的 AI 新产品（按产品名与标语过滤），用来发现「新玩家」，不追踪某家厂商的更新；榜单无逐条发布时间，条目时间显示为雷达首次收录时刻',
+      '发现型信源：取 Product Hunt 日榜的 AI 新产品，带官方名次与社区票数，用来发现「新玩家」，不追踪某家厂商的更新；只收当天榜、不累积历史',
   },
 
   /* ─────────────── AI 漫剧 ─────────────── */

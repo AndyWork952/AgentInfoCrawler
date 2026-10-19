@@ -28,6 +28,7 @@ import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHuny
 import { collectCursor, collectTrae, collectClaudeCode, collectCopilot, collectVscode, collectReplit, collectCodex } from './coding';
 import { collectMetaMuse, collectMetaMuseSpark, collectMetaMuseSparkMedia } from './meta';
 import { collectProductHunt } from './discovery';
+import { collectKukuRelease } from './kuku';
 import type { CollectContext, RawItem, SourceDef } from './types';
 
 const SHORT = (s: string, n = 600) => (s.length > n ? `${s.slice(0, n)}…` : s);
@@ -149,6 +150,15 @@ const MEDIA_RULES: MediaRule[] = [
   { vendorId: 'qoderwake', locale: 'zh', matchIn: 'title', keywords: ['Qoder'] },
   { vendorId: 'xiaomi-mimo', locale: 'zh', matchIn: 'title', keywords: ['MiMo'] },
   { vendorId: 'qwen-office', locale: 'zh', matchIn: 'title', keywords: ['千问办公', 'QwenWork'] },
+  // 库库AI 官方站是纯前端 SPA、没有更新日志，媒体侧是它唯一能讲「改了什么」的补充；
+  // 「库库」单独两个字会命中「小库」「库库商城」这类无关主体，只用完整产品名与英文名
+  {
+    vendorId: 'baidu-kuku',
+    locale: 'zh',
+    matchIn: 'title',
+    keywords: ['库库AI', '库库 AI', 'GenFlow', 'Kooko'],
+    exclude: /小库|库库商城/,
+  },
 
   /* 36氪热榜是中文媒体里 AI 报道密度最高的源之一，但内容以海外大模型厂商为主
    * （Claude / Gemini / Codex / Muse）；海外厂商默认只扫英文源，会整片漏掉。
@@ -480,6 +490,18 @@ export const SOURCES: SourceDef[] = [
   },
 
   {
+    /**
+     * 库库AI（原 GenFlow）：官网是纯前端 SPA，没有更新日志页，
+     * 只能拿首页 meta 里的 app-version + build-time 当发版信号（详见 sources/kuku.ts）。
+     */
+    vendorId: 'baidu-kuku',
+    ...VENDOR_SOURCES['baidu-kuku'],
+    sourceType: 'changelog',
+    topicId: 'super-agent',
+    collect: collectKukuRelease,
+  },
+
+  {
     vendorId: 'alibaba-qwen',
     ...VENDOR_SOURCES['alibaba-qwen'],
     sourceType: 'release-note',
@@ -781,11 +803,11 @@ export const SOURCES: SourceDef[] = [
    */
 
   {
-    /** Product Hunt 当前在榜的 AI 新产品——答案是「谁又做 Agent / AI 工具了」 */
+    /** Product Hunt 当日榜里的 AI 新产品——回答「市面上又冒出了谁」 */
     vendorId: 'product-hunt',
     ...VENDOR_SOURCES['product-hunt'],
     sourceType: 'ranking',
-    topicId: 'super-agent',
+    topicId: 'new-products',
     collect: collectProductHunt,
   },
   // GitHub 热榜已迁出主题体系：不再是「某家厂商的信源」，而是一条独立数据线
