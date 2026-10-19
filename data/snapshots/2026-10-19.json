@@ -1,8 +1,330 @@
 {
   "date": "2026-10-19",
-  "generatedAt": "2026-10-19T03:40:46.941Z",
+  "generatedAt": "2026-10-19T09:21:11.742Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-d652be064352",
+      "topicId": "super-agent",
+      "vendorId": "anthropic",
+      "title": "消息称 Anthropic 首次“下单”加拿大数据中心算力",
+      "titleZh": "消息称 Anthropic 首次“下单”加拿大数据中心算力",
+      "summary": "为 Anthropic 建设数据中心的是加拿大能源企业 EverWind。EverWind 计划在加拿大新斯科舍省建设一座 420MW 数据中心。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/014/873.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-19T16:21:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-e1c720187724",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包刘星回应“国内超一半算力在造爽剧”：字节总算力中，只有约 10% 用于视频生成模型的训练和推理",
+      "titleZh": "豆包刘星回应“国内超一半算力在造爽剧”：字节总算力中，只有约 10% 用于视频生成模型的训练和推理",
+      "summary": "豆包公关负责人刘星今日发文表示，就字节来说，我们公司的总算力中，只有约 10%，用于视频生成模型的训练和推理。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/014/729.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-19T11:30:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "product-hunt-0c7f31acfec9",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "MyLens",
+      "titleZh": "MyLens",
+      "summary": "1-1 Live Presentations at Scale with AI.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/mylens-ai",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-be7969562f7e",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "shim-cli",
+      "titleZh": "shim-cli",
+      "summary": "See what your coding agent sends. Mask what you can.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/shim-cli",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-56d683d5d4d5",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Bee Frontier and Bee Eclipse",
+      "titleZh": "Bee Frontier and Bee Eclipse",
+      "summary": "Amazon's personal AI memory, now on your wrist or phone",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/bee-frontier-and-bee-eclipse",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-baf71f4b8301",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Tomo for ChatGPT",
+      "titleZh": "Tomo for ChatGPT",
+      "summary": "Ask anything. Then play it, Duolingo-style.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/tomo-for-chatgpt",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-f89cc8fbb9a2",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Beam",
+      "titleZh": "Beam",
+      "summary": "Highly efficient agentic 501B parameter open model",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/beam-13",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-83310439724a",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Starkomand",
+      "titleZh": "Starkomand",
+      "summary": "Run your AI coding agents on an infinite canvas.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/starkomand",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-1b15909b2f7f",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Own 1",
+      "titleZh": "Own 1",
+      "summary": "Own your data. Own your AI. A mind of your own.",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/own-1-a-powerful-personal-ai-computer",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-259adef60b81",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "walkai-talkai",
+      "titleZh": "walkai-talkai",
+      "summary": "Talk to your AI coding agent over a walkie-talkie",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/walkai-talkai",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-c223cb58d9c3",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Wally by Willow",
+      "titleZh": "Wally by Willow",
+      "summary": "Your Scribe agent that learns how you write",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-43445251b98a",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "buddylist",
+      "titleZh": "buddylist",
+      "summary": "Chat with your coding agents like it's 2005",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/buddylist-2",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-0336a6821856",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Point and Yap",
+      "titleZh": "Point and Yap",
+      "summary": "Point at your screen and start yapping to your agent via MCP",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/point-and-yap",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-fd8240429eaf",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "CrawlForge MCP",
+      "titleZh": "CrawlForge MCP",
+      "summary": "Give your AI agent 31 web tools in one MCP server",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/crawlforge-mcp",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-858c2516fef8",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Tori",
+      "titleZh": "Tori",
+      "summary": "The smartest AI support agent for customer success",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/tori-3",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-e00b056f6151",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Beam.win",
+      "titleZh": "Beam.win",
+      "summary": "Run AI agents on one Mac and use its windows on another",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/beam-win",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-8546b92ca610",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "SpeechFast",
+      "titleZh": "SpeechFast",
+      "summary": "Local Whisper for Mac",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/speechfast",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-ca5fa81dade8",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Gravity Notes",
+      "titleZh": "Gravity Notes",
+      "summary": "One list of notes, for you and your AI agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/gravity-notes-for-mac",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-1a7c5fa90eee",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Openbroca",
+      "titleZh": "Openbroca",
+      "summary": "Lightweight AI dictation for Mac that sounds like you",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/openbroca",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-5deafa686f69",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Krea 3",
+      "titleZh": "Krea 3",
+      "summary": "Krea's AI image model: 2K edits in under 8 seconds",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/krea",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-d72ebbb33464",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Popcraft",
+      "titleZh": "Popcraft",
+      "summary": "Generate video, images & audio from any AI agent",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/popcraft",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-17e30d637783",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Ultracite v8",
+      "titleZh": "Ultracite v8",
+      "summary": "The linter and formatter for agentic development",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/ultracite",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
+    {
+      "id": "product-hunt-52bdbca9ee42",
+      "topicId": "new-products",
+      "vendorId": "product-hunt",
+      "title": "Step 5 Preview",
+      "titleZh": "Step 5 Preview",
+      "summary": "600B open weights, trained for long-running agents",
+      "summaryZh": "",
+      "url": "https://www.producthunt.com/products/step-3-5-flash",
+      "sourceName": "日榜",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T09:21:11.742Z",
+      "lang": "en"
+    },
     {
       "id": "anthropic-1dd4b54af492",
       "topicId": "super-agent",
@@ -16,6 +338,82 @@
       "sourceType": "media",
       "publishedAt": "2026-10-19T09:14:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-1105a8f4d5e9",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包当\"主干\"的两个月：四条Agent线归队，暴露的不是入口野心",
+      "titleZh": "豆包当\"主干\"的两个月：四条Agent线归队，暴露的不是入口野心",
+      "summary": "飞书、TRAE、扣子相继并入豆包，个人助理\"小豆\"内测，市场普遍把这轮动作读成\"字节在抢Agent的下一代入口\"。但按时间线重排：酒旅12%的价签早于Muse爆火，组织收编早于产品发布。本文的判断是：这不是入口战争的开场，而是注意力经济收口的延续——Agent不是新入口，是平台收银台的新工装。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8173176.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-10-19T08:55:22.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-f4f90c1a8fe5",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "AI重构短剧出海：告别粗铺量，本土化、IP资产成核心竞争力",
+      "titleZh": "AI重构短剧出海：告别粗铺量，本土化、IP资产成核心竞争力",
+      "summary": "2026年10月15日，DataEye L!NK 2026短剧出海全球增长大会于深圳南山顺利举办。本次大会由DataEye L!NK主办，深圳市微短剧产业协会担任指导单位，创想数维、Airwallex空中云汇、OiiOii、生数科技、通力律师事务所、万兴科技、掌阅泡漫联合协办。 本次大会汇聚掌阅科技、Vidu、OiiOii、TikTok for Business、麦芽、万兴科技、通力律师事务所、创想数维、余禾文化、和雅文化、西安卓渊影视、花样年华、扶光Ai等众多企业嘉宾，围绕短剧出海IP孵化、译制制作、发行投流、本地化运营等核心议题展开深度分享，共同解码短剧出海的增长破局路径。 一、大咖分享合集 在本次大会，DataEye、掌阅科技…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34263675",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T08:25:57.022Z",
+      "lang": "zh"
+    },
+    {
+      "id": "hongguo-6f40c4cb7a9c",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "9月AI剧漫剧：播放2093亿创新高！",
+      "titleZh": "9月AI剧漫剧：播放2093亿创新高！",
+      "summary": "2026年9月，国内AI剧漫剧市场进入规模扩张与效率分化并行的“高位放量期”，抖音端原生供给首破5万部、播放增量首破2000亿，红果端在热度和上榜剧数方面也再破新高，头部集中度再上台阶。 抖音原生端AI剧/漫剧数据 （1）新剧基本盘：1.46%的剧，拿走64.6%的流量 从新剧的数量来看，DataEye-ADX行业版数据显示，9月抖音端原生剧AI剧漫剧新剧数为5.18万部，环比上月增长10.7%，今年上线AI剧漫剧数首次突破单月5万部大关。 从新剧的播放增量来看，DataEye-ADX行业版数据显示，9月新剧播放增量达2093.04亿，较8月的1647.5亿出现较大幅度增长，环比上月增长27%。 不到1.5%的剧目贡献近三分之二的播…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34279143",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-19T08:25:56.828Z",
+      "lang": "zh",
+      "metrics": [
+        {
+          "label": "《一墙之隔，皆是人心》",
+          "value": "播放增量 17.11亿"
+        },
+        {
+          "label": "《绿意萌熹：蛙系萌娃闹翻忧郁老爸》",
+          "value": "播放量 16.95亿"
+        },
+        {
+          "label": "《八岁鉴真心，寻得良母归》",
+          "value": "播放增量 16.18亿"
+        },
+        {
+          "label": "《万妖图录传第十二季》",
+          "value": "峰值热度 1.37亿"
+        },
+        {
+          "label": "《糯糯下山，师兄们都慌了第三季》",
+          "value": "峰值热度 1.14亿"
+        },
+        {
+          "label": "《糯糯下山，师兄们都慌了第二季》",
+          "value": "峰值热度 1.01亿"
+        },
+        {
+          "label": "《无灵证道》",
+          "value": "峰值热度 5567万"
+        },
+        {
+          "label": "《聚宝仙盆之杂灵根才是真BOSS第十二季》",
+          "value": "峰值热度 9477万"
+        }
+      ]
     },
     {
       "id": "anthropic-80f19611c32d",
@@ -142,6 +540,40 @@
       "sourceType": "changelog",
       "publishedAt": "2026-10-19T00:00:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-9db5b3839668::super-agent",
+      "topicId": "super-agent",
+      "vendorId": "alibaba-qwen",
+      "title": "xiaomi/mimo-v2.6-pro-ultraspeed（文本生成、深度思考、视觉理解、音频理解）",
+      "titleZh": "xiaomi/mimo-v2.6-pro-ultraspeed（文本生成、深度思考、视觉理解、音频理解）",
+      "summary": "MiMo-V2.6-Pro-UltraSpeed 是小米旗舰模型 MiMo-V2.6-Pro 的高速版本。该模型基于同一 1 万亿参数 MiMo-V2.6-Pro 检查点构建，在保持与原模型同等质量的前提下，输出速度提升约 10 倍。模型支持 100 万 token 上下文窗口，具备原生多模态能力，支持文本、图片、视频和音频输入。针对智能体工作流做了专项优化，在代码、视觉、通用问答与科研场景下均拥有顶尖性能，擅长处理复杂、长周期任务。",
+      "summaryZh": "",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#xiaomi/mimo-v2.6-pro-ultraspeed",
+      "sourceName": "模型上架",
+      "sourceType": "release-note",
+      "publishedAt": "2026-10-19T00:00:00+08:00",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "alibaba-qwen-9db5b3839668::llm-update",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "xiaomi/mimo-v2.6-pro-ultraspeed（文本生成、深度思考、视觉理解、音频理解）",
+      "titleZh": "xiaomi/mimo-v2.6-pro-ultraspeed（文本生成、深度思考、视觉理解、音频理解）",
+      "summary": "MiMo-V2.6-Pro-UltraSpeed 是小米旗舰模型 MiMo-V2.6-Pro 的高速版本。该模型基于同一 1 万亿参数 MiMo-V2.6-Pro 检查点构建，在保持与原模型同等质量的前提下，输出速度提升约 10 倍。模型支持 100 万 token 上下文窗口，具备原生多模态能力，支持文本、图片、视频和音频输入。针对智能体工作流做了专项优化，在代码、视觉、通用问答与科研场景下均拥有顶尖性能，擅长处理复杂、长周期任务。",
+      "summaryZh": "",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#xiaomi/mimo-v2.6-pro-ultraspeed",
+      "sourceName": "模型上架",
+      "sourceType": "release-note",
+      "publishedAt": "2026-10-19T00:00:00+08:00",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
     },
     {
       "id": "github-trending-9b75bda91938",
@@ -405,64 +837,6 @@
       ]
     },
     {
-      "id": "product-hunt-0c7f31acfec9",
-      "topicId": "new-products",
-      "vendorId": "product-hunt",
-      "title": "MyLens",
-      "titleZh": "MyLens",
-      "summary": "MyLens is AI for live 1-1 presentations at scale. You add your raw sources, say what matters, and invite your audience. MyLens AI gives every person a live, private presentation, answers their questions using your sources, and can create new slides and layers in real time during the presentation. Th…",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/mylens-ai",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-18T12:00:00.000Z",
-      "lang": "en",
-      "metrics": [
-        {
-          "label": "日榜",
-          "value": "第 2"
-        },
-        {
-          "label": "票数",
-          "value": "186"
-        }
-      ],
-      "tags": [
-        "Productivity",
-        "Education",
-        "Artificial Intelligence"
-      ]
-    },
-    {
-      "id": "product-hunt-be7969562f7e",
-      "topicId": "new-products",
-      "vendorId": "product-hunt",
-      "title": "shim-cli",
-      "titleZh": "shim-cli",
-      "summary": "An open-source hook and local proxy for Claude Code, Codex, Copilot CLI and VS Code. In Claude Code it masks secrets and personal data in tool results before the model reads them, and shim watch shows what a session sent and cost. No account, no telemetry.",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/shim-cli",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-18T12:00:00.000Z",
-      "lang": "en",
-      "metrics": [
-        {
-          "label": "日榜",
-          "value": "第 3"
-        },
-        {
-          "label": "票数",
-          "value": "164"
-        }
-      ],
-      "tags": [
-        "Open Source",
-        "Privacy",
-        "Developer Tools"
-      ]
-    },
-    {
       "id": "product-hunt-02ceb88cbf52",
       "topicId": "new-products",
       "vendorId": "product-hunt",
@@ -488,64 +862,6 @@
       "tags": [
         "Developer Tools",
         "Artificial Intelligence"
-      ]
-    },
-    {
-      "id": "product-hunt-56d683d5d4d5",
-      "topicId": "new-products",
-      "vendorId": "product-hunt",
-      "title": "Bee Frontier and Bee Eclipse",
-      "titleZh": "Bee Frontier and Bee Eclipse",
-      "summary": "Bee Frontier and Bee Eclipse are Amazon's new personal AI devices that help you remember what matters. Frontier is a wearable for your wrist or clothing, while Eclipse attaches magnetically to your phone. Both capture conversations and turn them into useful summaries, reminders, and follow-ups witho…",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/bee-frontier-and-bee-eclipse",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-18T12:00:00.000Z",
-      "lang": "en",
-      "metrics": [
-        {
-          "label": "日榜",
-          "value": "第 8"
-        },
-        {
-          "label": "票数",
-          "value": "91"
-        }
-      ],
-      "tags": [
-        "Productivity",
-        "Wearables",
-        "Artificial Intelligence"
-      ]
-    },
-    {
-      "id": "product-hunt-baf71f4b8301",
-      "topicId": "new-products",
-      "vendorId": "product-hunt",
-      "title": "Tomo for ChatGPT",
-      "titleZh": "Tomo for ChatGPT",
-      "summary": "Tomo is a learning app that turns any topic into a short course you play like Duolingo, with hearts, streaks, XP and instant feedback. Not just languages: black holes, sourdough, Roman history, whatever you’re curious about. AI builds the course in minutes, and you pick who teaches it, from The Prof…",
-      "summaryZh": "",
-      "url": "https://www.producthunt.com/products/tomo-for-chatgpt",
-      "sourceName": "日榜",
-      "sourceType": "ranking",
-      "publishedAt": "2026-10-18T12:00:00.000Z",
-      "lang": "en",
-      "metrics": [
-        {
-          "label": "日榜",
-          "value": "第 9"
-        },
-        {
-          "label": "票数",
-          "value": "90"
-        }
-      ],
-      "tags": [
-        "Education",
-        "Artificial Intelligence",
-        "Games"
       ]
     },
     {
