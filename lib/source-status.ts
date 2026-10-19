@@ -245,12 +245,16 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     url: 'https://docs.replit.com/updates',
     caveat: '官方产品更新日志',
   },
+  /**
+   * 已迁出主题体系：GitHub 热榜现在是一条独立数据线（页面 /trending，数据 data/trending/）。
+   * 这条定义保留只为让历史快照里的旧条目仍能安全解析——它已不在任何主题的厂商列表里，
+   * 因此不会出现在主页，也不参与信源覆盖率统计。
+   */
   'github-trending': {
     status: 'active',
     label: 'GitHub Trending',
     url: 'https://github.com/trending',
-    caveat:
-      '发现型信源：抓 GitHub 每日 Trending 榜，按 AI 关键词过滤出「当下涨得最快的 AI 开源项目」，带「今日 Star」与语言标签；榜单没有发布时间，条目时间显示为雷达首次收录时刻',
+    caveat: '已迁至独立页「GitHub 热榜」(/trending)：收日榜 + 周榜全榜，按 star 增量排名',
   },
 };
 

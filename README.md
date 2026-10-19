@@ -6,9 +6,12 @@
   - **超级智能体** —— 各家 Agent 型产品（ChatGPT / Claude / Gemini / Meta Muse / WorkBuddy / 豆包 / 扣子 Coze / 通义千问 / QoderWake / 妙想 Work / MiMo 桌面端 / 千问办公…）的功能更新与生态动作，外加「新品雷达」（Product Hunt 上当前在榜的 AI 新产品）
   - **AI 漫剧** —— 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向（含红果 / 抖音 / 快手的站内热度）
   - **大模型更新** —— 国内外基础大模型的发版与迭代（含 Meta Muse Spark / World Labs 等），可按「大语言模型 / 多模态 / 世界模型」筛选
-  - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…），外加「开源风向」（GitHub Trending 上涨得最快的 AI 开源项目）
-- **覆盖厂商**：共 33 家（详见「信源覆盖情况」）
-- **独立页**：`/reading`「**WaytoAGI 精选**」——收录 WaytoAGI（通往 AGI 之路）每日「知识库精选」的文章清单，一天一期；它既不是厂商也不是产品，所以单独成页，不参与厂商 Tab 与「来源」筛选
+  - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…）的产品进展
+- **覆盖厂商**：共 32 家（详见「信源覆盖情况」）
+- **独立页**：
+  - `/reading`「**WaytoAGI 精选**」——收录 WaytoAGI（通往 AGI 之路）每日「知识库精选」的文章清单，一天一期
+  - `/trending`「**GitHub 热榜**」——近期 star 涨得最快的开源项目，日榜 / 周榜切换，按增量排名，一天一期
+  - 两个模块都**既不是厂商也不是产品**，所以单独成页，不参与厂商 Tab 与「来源」筛选
 - **部署目标**：Vercel
 
 ## 当前进度
@@ -27,6 +30,8 @@
 | M10 | 接入 36氪热榜（官方网关 POST 接口）；为海外厂商补「只扫 36氪」规则；修复并发下媒体源被重复请求 | ✅ |
 | M11 | 新增千问办公（超级智能体）：官方更新日志 + IT之家标签页 + 媒体关键词；通义千问排除千问办公避免重复归类 | ✅ |
 | M12 | 新增独立页「WaytoAGI 精选」(`/reading`)：WaytoAGI 每日精选，一天一期 + 文章清单；独立数据线 `data/reading/`，不接入厂商 Tab | ✅ |
+| M13 | 新增独立页「GitHub 热榜」(`/trending`)：日榜 + 周榜全榜，按 star 增量排名；独立数据线 `data/trending/`。原「开源风向」（AI 编程下的发现型条目）迁出并停用，避免同源数据两处展示 | ✅ |
+| M14 | 中文对照层：`scripts/lib/i18n.ts` 逐句直译 + `data/i18n/zh.json` 词库，热榜卡片「中文为主 + 英文小字」；定时任务加 12:00 补抓一轮，修掉源站上午补发导致线上晚一天 | 🟡 代码就绪，待配 `LLM_PROVIDER` 后生效 |
 
 ## 架构：谁负责什么
 
@@ -88,27 +93,31 @@ app/
   layout.tsx          根布局
   page.tsx            首页（构建期读取数据，静态输出）
   reading/page.tsx    「WaytoAGI 精选」独立页（构建期读取数据，静态输出）
+  trending/page.tsx   「GitHub 热榜」独立页（构建期读取数据，静态输出）
   globals.css         设计系统：浅色 + 紫色 + 轻玻璃拟态
   icon.svg            站点图标（Next 文件约定，自动注入 <link rel="icon">）
 components/
   NewsDashboard.tsx   两级 Tab + 时间范围筛选 + 资讯卡片流（客户端交互）
   ReadingView.tsx     「WaytoAGI 精选」独立页视图（一天一期 + 文章清单）
+  TrendingView.tsx    「GitHub 热榜」独立页视图（日/周榜 + 按天分期的排名列表）
   BrandMark.tsx       左上角品牌标记
 lib/
-  types.ts            数据模型：NewsItem / Snapshot / Topic / Vendor / ReadingEntry
+  types.ts            数据模型：NewsItem / Snapshot / Topic / Vendor / ReadingEntry / TrendingRepo
   catalog.ts          主题与厂商字典（新增厂商只改这里）
   source-status.ts    各厂商信源接入状态（前端与抓取脚本共用）
   format.ts           北京时间格式化与相对时间
   data.ts             读取并合并 data/snapshots 下的全部批次
   reading.ts          读取并合并 data/reading 下的全部批次（独立于厂商快照）
+  trending.ts         读取并合并 data/trending 下的全部批次，并算「连续在榜天数」
 scripts/
-  crawl.ts            抓取入口（厂商快照 + 「AI 圈在读」快照）
+  crawl.ts            抓取入口（厂商快照 + 「AI 圈在读」+「GitHub 热榜」）
   e2e-ui.mjs          前端交互回归（真实 Chrome + CDP，跑「来源」下拉筛选全流程）
   lib/http.ts         带 UA / 超时 / 重试的 fetch
   lib/dates.ts        日期解析与北京时间换算
   lib/summarize.ts    可插拔 AI 摘要层
   lib/snapshot.ts     厂商快照读写与 id 生成
   lib/reading-store.ts 「AI 圈在读」快照读写（data/reading/）
+  lib/trending-store.ts 「GitHub 热榜」快照读写（data/trending/）
   sources/registry.ts 全部信源注册表（一手官方 + 补充媒体）
   sources/rss.ts      RSS / Atom 解析
   sources/media.ts    科技媒体关键词聚合（国内 12 家 + 海外 4 家）
@@ -119,11 +128,14 @@ scripts/
   sources/meta.ts     Meta Muse / Muse Spark（Newsroom RSS + 站点地图回填）
   sources/coding.ts   AI 编程：Cursor / Trae / Claude Code / Copilot / VS Code / Replit / Codex
   sources/reading.ts  「AI 圈在读」：WaytoAGI 每日「知识库精选」（独立数据线）
+  sources/trending.ts 「GitHub 热榜」：Trending 日榜 + 周榜（独立数据线）
 data/
   snapshots/
     YYYY-MM-DD.json   每日抓取快照（提交进仓库，即历史存档）
   reading/
     YYYY-MM-DD.json   「AI 圈在读」快照（独立于厂商快照，同样提交进仓库）
+  trending/
+    YYYY-MM-DD.json   「GitHub 热榜」快照（日榜 daily / 周榜 weekly 两段）
 ```
 
 ## 信源覆盖情况
@@ -166,6 +178,27 @@ WaytoAGI（通往 AGI 之路）是中文 AI 圈的知识库与共学社区，它
 > 之所以记成「一天一期」而不是「一条资讯」：它的每条内容是**当天的精选书单**，本身是二次加工（聚合别人的文章），与一手厂商更新不是一回事，混在一起会把两种语义搅乱。
 
 > **为什么不去并采首页**：首页的「知识库精选」模块曾挂着一张 2026-10-12 的卡（标题、5 篇清单、配图俱全，`href` 指向 `/zh/blog/news-20261012`），但那期详情页实测 **HTTP 404**——同期的 10-09 / 10 / 11 / 13 / 14 全部 200 且有正文；而且**主列表本身就跳过了 10-12**（…10-14 → 10-13 → 10-11 → 10-10…）。可见那是源站一张没走完发布流程的坏卡，主列表才是它自己的权威索引。早期版本曾把首页当作「补漏源」，结果只补进来这一张点了打不开的卡，现已回退为**单信源**；也刻意不加逐条可达性探测——省掉每天几十次多余请求，也不必去猜源站的发布状态。
+
+### 独立页：GitHub 热榜（`/trending`）
+
+回答的是「**最近哪些开源项目在猛涨**」——抖音/推特上被博主安利的那类提效工具，大多先在这里冒头。它和「厂商更新」是两种东西：没有发布时间、不属于任何厂商、排序维度是 star 增量而非时间，所以独立成页。
+
+| 项目 | 说明 |
+| --- | --- |
+| 信源 | `github.com/trending?since=daily`（日榜）与 `?since=weekly`（周榜），服务端直出、无需鉴权 |
+| 抓取方式 | 解析 `article.Box-row`：仓库名、描述、语言、**star 增量**（`N stars today` / `this week`）、总 star、fork；取不到增量的条目直接跳过（不写 0 误导） |
+| 数据 | 独立快照 `data/trending/YYYY-MM-DD.json`，`{ daily, weekly }` 两段 |
+| 条目粒度 | 一天一期，期内按增量降序排名；页面按天往回翻 |
+| 口径 | **不过滤 AI**，卡面用「AI / 通用工具」标签区分并可筛选——榜单本身 AI 浓度已经很高（实测日榜 9/13、周榜 6/10），但「filee 这类通用提效工具」也不该被漏掉 |
+| 在榜统计 | 跨批次比对算出「新上榜」「连续在榜 N 天」；连续只在**日期真的连续**时累加，中间断一天就重新计数，避免把「隔了三周又上榜」标成连续 |
+| 中文描述 | 可选。配了摘要模型后，抓取时把英文描述**逐句直译**进 `descriptionZh`，页面按「中文为主 + 英文小字」对照展示；译法缓存在 `data/i18n/zh.json`，同一个仓库只翻一次。没配就只显示英文原文，不占位、不机翻 |
+| 与其他模块的边界 | 不进任何主题 / 厂商 Tab，不参与「来源」下拉，首页只放一个顶栏入口 |
+
+> **为什么没有「star 增长曲线」**：GitHub 官方只给「今日 / 本周涨了多少」这一个数字，不提供历史序列。想要曲线必须自建台账（每天记总 star、自己算差值），要攒几天才有东西看——先按官方口径上线，后续再考虑。
+
+> **和旧「开源风向」的关系**：原来「AI 编程」下有个 `github-trending` 条目，只收 AI 关键词命中的项目、每天 5~22 条、混在时间流里。新模块是它的超集（同源数据、全榜、带排名与历史），所以旧入口已停用——数据层会把「未登记在任何主题下的厂商」条目过滤掉，历史快照里的旧数据不会再出现在主页。
+
+> **本地跑抓取的注意点**：`github.com` 在部分网络下直连不通，而 Node 的 `fetch` 不读 macOS 系统代理。采集器检测到 `HTTPS_PROXY` 时会改用 `curl -x` 走代理；CI（海外 runner）不设该变量，直接 `fetch`。本地命令：`HTTPS_PROXY=http://127.0.0.1:10808 npm run crawl`。
 
 ### M7 新增的三个主题
 
@@ -245,21 +278,21 @@ WaytoAGI（通往 AGI 之路）是中文 AI 圈的知识库与共学社区，它
 2. **只认标题命中**（`matchIn: 'title'`），摘要里顺带提一句的稿件不收；
 3. **过滤栏目稿与拼盘稿**——「早报 / 盘点」类，以及标题里用分号串起 N 件事的（判据：分隔符 ≥ 2 个）。
 
-### 发现型信源（新品雷达 / 开源风向）
+### 发现型信源（新品雷达）
 
-前面所有信源都是「盯着一家厂商的官方入口」，看得深，但看不到**新玩家**。这两个来源补的是另一路信号——当下冒出来了什么新东西。实现见 `scripts/sources/discovery.ts`。
+前面所有信源都是「盯着一家厂商的官方入口」，看得深，但看不到**新玩家**。这条来源补的是另一路信号——当下冒出来了什么新东西。实现见 `scripts/sources/discovery.ts`。
 
 | 主题 | 条目名 | 来源 | 说明 |
 | --- | --- | --- | --- |
 | 超级智能体 | 新品雷达 | Product Hunt `producthunt.com/feed` | 取 Atom feed 里当前在榜的 AI 新产品，按「产品名 + 标语」过滤，只留近 30 天发布的新品 |
-| AI 编程 | 开源风向 | `github.com/trending?since=daily` | 抓每日 Trending 榜，按 AI 关键词过滤出涨得最快的开源项目，带「今日 Star」与语言标签 |
 
 设计要点：
 
-- **两者都当「榜单快照」处理**：Product Hunt 的 Atom `<updated>` 是整表的 feed 构建时间（50 条全一样，不能当发布时间），GitHub Trending 干脆没有日期。所以条目的 `publishedAt` 记成**本次抓取的时刻**，语义是「雷达首次收录这条的时间」，页面时间范围里按这个算。这样默认的 24 小时视图里能看到「今天新上榜的东西」，也不用编造发布时间。`sourceType` 记 `ranking`，和 AI 漫剧的热度榜同类。
-- **为什么不给它们开新 Tab**：沿用 AI 漫剧里「行业情报」的做法——把信源本身当成一个 Tab，免得硬塞进某家厂商、又解释不清归属。
-- **GitHub Trending 有降级路径**：`github.com` 主站在部分网络下不稳（本机实测时通时断），抓不到时自动回退到官方 Search API（`api.github.com`，本机稳定可达），取「近一个月创建、star 最多」的仓库再按 AI 关键词过滤，指标从「今日 Star」换成总「Star」。
-- **AI 过滤**用的是稍宽的关键词表（`discovery.ts` 的 `AI_RE`）：`ai / ml / mcp / rag` 带词边界避免误伤，`agent / llm / gpt / claude…` 不限边界以兜住 `litellm`、`agent-skills` 这类拼进名字的写法。
+- **当「榜单快照」处理**：Product Hunt 的 Atom `<updated>` 是整表的 feed 构建时间（50 条全一样，不能当发布时间）。所以条目的 `publishedAt` 记成**本次抓取的时刻**，语义是「雷达首次收录这条的时间」，页面时间范围里按这个算。这样默认的 24 小时视图里能看到「今天新上榜的东西」，也不用编造发布时间。`sourceType` 记 `ranking`，和 AI 漫剧的热度榜同类。
+- **为什么不给它开新 Tab**：沿用 AI 漫剧里「行业情报」的做法——把信源本身当成一个 Tab，免得硬塞进某家厂商、又解释不清归属。
+- **AI 过滤**用的是稍宽的关键词表（`discovery.ts` 的 `AI_RE`）：`ai / ml / mcp / rag` 带词边界避免误伤，`agent / llm / gpt / claude…` 不限边界以兜住 `litellm`、`agent-skills` 这类拼进名字的写法。同一个 `AI_RE` 也用在 GitHub 热榜的「AI / 通用工具」标注上。
+
+> GitHub 热榜曾是这里的第二个发现型条目（「AI 编程 → 开源风向」），现已迁成独立页 `/trending`，见上文「独立页：GitHub 热榜」。
 
 ### 官网抓不到时怎么办
 
@@ -360,6 +393,21 @@ LLM_PROVIDER=openai      # 需要 OPENAI_API_KEY
 - **只影响"新抓到"的条目**。已存档的历史条目不会自动补摘要；要补就跑一次长窗口回填（`--hours=168` 等），单轮摘要上限由 `--limit` 控制（默认 200 条）。
 - 单条调用失败只记日志、不中断整批，跑完会打印「成功 N 条 / 失败 N 条」——首次配好后建议看一眼这个数字。
 
+### 中英对照（同一个开关，两个用途）
+
+开了 `LLM_PROVIDER` 之后，除了厂商条目的中文标题与摘要，还有两处会变成双语：
+
+| 位置 | 行为 | 落盘字段 |
+| --- | --- | --- |
+| 「GitHub 热榜」仓库描述 | **逐句直译**（不是摘要，不扩写不加评论），页面「中文为主 + 英文小字」 | `TrendingRepo.descriptionZh` |
+| 「新品雷达」/ 英文信源卡片 | 中文摘要为主，英文原文压成浅色小字附在下面 | `NewsItem.summaryZh` + 原文 `summary` |
+
+译法与摘要分两个模块：`scripts/lib/summarize.ts` 负责「重写成一句话中文」，`scripts/lib/i18n.ts` 负责「原文照译」。后者带 `data/i18n/zh.json` 长期词库——热门仓库天天在榜，同一个描述只翻一次，也保证历史页面不会因为换模型而改口。
+
+另外支持 `LLM_BASE_URL`：指向任意 OpenAI 兼容端点（SiliconFlow、月之暗面、本地 Ollama…），只换地址不改代码。
+
+> **试过但不可用的免费通道**：Google 翻译网页接口（429 拦截）、微软 Edge 免密 token 接口（已 404）、Pollinations（改为必须申请 key）、MyMemory（免费额度 1000 词/天，且把 "Mask what you can" 译成「尽量戴上口罩」）。所以默认不机翻——宁可只显示英文，也不放劣质译文上站。
+
 ## 新增一个厂商
 
 1. `lib/catalog.ts` 的 `VENDORS` 里加一条（id、显示名、公司、主题色、官网）。
@@ -377,7 +425,14 @@ LLM_PROVIDER=openai      # 需要 OPENAI_API_KEY
 
 ### GitHub Actions
 
-工作流在 `.github/workflows/daily-crawl.yml`，每天 UTC 22:00（北京时间 06:00）跑。
+工作流在 `.github/workflows/daily-crawl.yml`，一天跑**两轮**：
+
+| 时间（北京） | cron（UTC） | 作用 |
+| --- | --- | --- |
+| 06:00 | `0 22 * * *` | 主抓取，早于用户上班时间 |
+| 12:00 | `0 4 * * *` | 补抓一轮，专门补源站上午的迟到更新 |
+
+为什么要有 12:00 这轮：WaytoAGI 的「知识库精选」不是准点发，经常上午才把前一天的期数补上（实测 10-16 / 10-17 两期是 10-19 上午才出现在列表页）。只跑 06:00 的话，线上要等到**第二天**才看得到，看起来就像「没抓到」。厂商快照按 id 合并，多跑一轮不会产生重复条目。
 
 ⚠️ **首次启用必须先改权限**：仓库 Settings → Actions → General → Workflow permissions 改成 **Read and write**。默认是只读的，Action 跑完没权限把快照提交回仓库，日志里会报 403。
 

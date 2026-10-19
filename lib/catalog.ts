@@ -276,7 +276,14 @@ export const VENDORS: Record<VendorId, Vendor> = {
     tint: 'rgba(242,98,7,0.10)',
     homepage: 'https://docs.replit.com/updates',
   },
-  /** 发现型条目：当下涨得最快的 AI 开源项目（榜单快照，非某家厂商） */
+  /**
+   * 发现型条目：GitHub 上当下涨得最快的开源项目。
+   *
+   * 已迁出主题体系 —— 它没有「发布时间」、不属于任何厂商，做进时间流里很别扭，
+   * 现在由独立页 /trending 呈现（数据走 data/trending/）。
+   * 这条定义保留是为了让历史快照里的旧条目仍能安全解析（数据层已把未登记在任何主题下的
+   * 厂商条目过滤掉，页面上不会再出现）。
+   */
   'github-trending': {
     id: 'github-trending',
     name: '开源风向',
@@ -345,7 +352,7 @@ export const TOPICS: Topic[] = [
     id: 'ai-coding',
     name: 'AI 编程',
     description: 'AI 编程助手与代码 Agent 的产品进展',
-    vendors: ['cursor', 'trae', 'codex', 'claude-code', 'bytedance-coze', 'qoderwake', 'github-copilot', 'vscode', 'replit', 'github-trending'],
+    vendors: ['cursor', 'trae', 'codex', 'claude-code', 'bytedance-coze', 'qoderwake', 'github-copilot', 'vscode', 'replit'],
     available: true,
   },
 ];

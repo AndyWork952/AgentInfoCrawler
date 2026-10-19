@@ -1,8 +1,34 @@
 {
   "date": "2026-10-19",
-  "generatedAt": "2026-10-18T23:52:06.391Z",
+  "generatedAt": "2026-10-19T02:23:13.157Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-10-17",
+      "date": "2026-10-17",
+      "url": "https://www.waytoagi.com/blog/news-20261017",
+      "posts": [
+        "当AI越来越强，人类还剩下什么？——关于taste的一次分享",
+        "一个 Personal Agent 创业者的思考｜42章经",
+        "从0搭建个人网站：8大类60+UI设计必备清单",
+        "DeepSeek升级了：从故宫3D到赛车游戏，价格没涨"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-10-16",
+      "date": "2026-10-16",
+      "url": "https://www.waytoagi.com/blog/news-20261016",
+      "posts": [
+        "DeepSeek V4.1 Flash 新版发布： api 自带搜索能力",
+        "Claude太能写，Anthropic把内部Git换了",
+        "用Gemini 4 Argon跑完这篇测评，我的Pro额度也用完了",
+        "如何用 Grok Bot 构建任何东西（完整路径）",
+        "动动嘴就能做AI短剧，还能自动剪辑！可灵4.0全流程教程（附提示词）",
+        "一文讲清：如何用 AI 制作各种办公图表"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-10-15",
       "date": "2026-10-15",

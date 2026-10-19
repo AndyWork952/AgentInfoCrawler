@@ -158,6 +158,87 @@ export interface ReadingSnapshot {
   entries: ReadingEntry[];
 }
 
+/**
+ * 「GitHub 热榜」里的一个仓库 —— 某一期榜单上的一行。
+ *
+ * 为什么不复用 NewsItem：它的排序维度是「榜单名次 + star 增量」，
+ * 历史形态是「一天一期」，而且没有发布时间（榜单是滚动快照）。
+ * 塞进 NewsItem 会把「主题 → 厂商」模型搅乱，所以独立成一条数据线：
+ * 写入 data/trending/，页面由 /trending 独立呈现。
+ */
+export interface TrendingRepo {
+  /** 全局唯一：github:owner/repo，用于跨批次去重 */
+  id: string;
+  /** owner/repo */
+  fullName: string;
+  url: string;
+  description: string;
+  /**
+   * 中文描述（抓取时由 LLM 翻译，译法缓存在 data/i18n/zh.json）。
+   * 没有配置翻译模型时缺省为空，页面就只显示英文原文——不降级、不占位。
+   */
+  descriptionZh?: string;
+  /** 主语言，如 Python；识别不到为 null */
+  language: string | null;
+  /** 抓取时刻的总 star 数 */
+  stars: number;
+  /** 抓取时刻的 fork 数 */
+  forks: number;
+  /** 该榜单口径下的新增 star（日榜 = 今日，周榜 = 本周） */
+  starsDelta: number;
+  /** 在榜名次，从 1 起 */
+  rank: number;
+  /** 是否 AI 相关（按名称 + 描述的关键词判定，仅用于页面筛选） */
+  aiRelated: boolean;
+}
+
+/** 一天一期热榜，对应 data/trending/ 下的一个 JSON 文件 */
+export interface TrendingSnapshot {
+  /** 数据覆盖日期（北京时间）YYYY-MM-DD */
+  date: string;
+  /** 本批次生成时间，ISO 8601 */
+  generatedAt: string;
+  /** demo = 内置示例数据，live = 真实抓取 */
+  source: 'demo' | 'live';
+  /** 日榜（stars today） */
+  daily: TrendingRepo[];
+  /** 周榜（stars this week） */
+  weekly: TrendingRepo[];
+}
+
+/** 某个仓库的「在榜履历」，由跨批次比对算出来 */
+export interface TrendingRepoStat {
+  /** 从最新一期往回，连续出现在日榜上的天数（日期中断即重新计数） */
+  streak: number;
+  /** 第一次被我们看到的日期 */
+  firstSeen: string;
+  /** 累计出现在多少期日榜里 */
+  appearances: number;
+}
+
+/** 聚合后的一期，供页面直接渲染 */
+export interface TrendingIssue {
+  date: string;
+  daily: TrendingRepo[];
+  weekly: TrendingRepo[];
+}
+
+/** 「GitHub 热榜」页面聚合后的数据包 */
+export interface TrendingFeed {
+  /** 按日期倒序的全部期数 */
+  issues: TrendingIssue[];
+  /** fullName → 在榜履历 */
+  stats: Record<string, TrendingRepoStat>;
+  /** 「现在」的基准时间（最近一期快照的生成时间） */
+  now: string;
+  /** 最近一次数据刷新时间 */
+  latestGeneratedAt: string | null;
+  /** 当前展示的是否含示例数据 */
+  isDemo: boolean;
+  /** 涵盖了多少个批次的快照 */
+  snapshotCount: number;
+}
+
 /** 页面聚合后的数据包 */
 export interface Feed {
   items: NewsItem[];

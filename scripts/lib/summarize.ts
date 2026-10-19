@@ -57,16 +57,25 @@ function readEnv(name: string): string {
   return (process.env[name] ?? '').trim();
 }
 
-export function resolveProvider(): LlmProvider {
-  const raw = (process.env.LLM_PROVIDER ?? '').trim().toLowerCase();
-  if (!raw || raw === 'none' || raw === 'off' || raw === 'false') return 'none';
-  if (raw === 'deepseek' || raw === 'qwen' || raw === 'openai') return raw;
-  console.warn(`[summarize] 未知的 LLM_PROVIDER="${raw}"，按 none 处理`);
-  return 'none';
+/**
+ * 实际请求地址。默认用各家官方端点；
+ * 配了 LLM_BASE_URL 就指向任意 OpenAI 兼容服务（SiliconFlow、月之暗面、本地 Ollama…），
+ * 便于换供应商而不改代码，本地也能对着 mock 服务验通路。
+ */
+function endpointOf(spec: ProviderSpec): string {
+  const base = readEnv('LLM_BASE_URL');
+  return base ? `${base.replace(/\/+$/, '')}/chat/completions` : spec.endpoint;
 }
 
-/** 返回可用的摘要器；未配置或缺少 Key 时返回 null（调用方应据此跳过摘要） */
-export function createSummarizer(provider: LlmProvider): Summarizer | null {
+/** 一次 JSON 模式的对话调用。失败直接抛错，由调用方决定怎么降级。 */
+export interface LlmCaller {
+  provider: Exclude<LlmProvider, 'none'>;
+  label: string;
+  model: string;
+  json(system: string, user: string): Promise<unknown>;
+}
+
+export function createLlmCaller(provider: LlmProvider): LlmCaller | null {
   if (provider === 'none') return null;
   const spec = PROVIDERS[provider];
   const apiKey = readEnv(spec.keyEnv);
@@ -74,23 +83,14 @@ export function createSummarizer(provider: LlmProvider): Summarizer | null {
     console.warn(`[summarize] LLM_PROVIDER=${provider} 但未设置 ${spec.keyEnv}，本次跳过摘要`);
     return null;
   }
+  const endpoint = endpointOf(spec);
 
   return {
     provider,
     label: spec.label,
     model: spec.model,
-    async summarize(item) {
-      const userPrompt = [
-        `厂商：${item.vendorId}`,
-        `信源类型：${item.sourceType}`,
-        `原文标题：${item.title}`,
-        item.summary ? `原文摘要：${item.summary}` : '',
-        item.lang === 'zh' ? '（原文为中文）' : '（原文为英文）',
-      ]
-        .filter(Boolean)
-        .join('\n');
-
-      const res = await fetch(spec.endpoint, {
+    async json(system, user) {
+      const res = await fetch(endpoint, {
         method: 'POST',
         headers: {
           'content-type': 'application/json',
@@ -101,8 +101,8 @@ export function createSummarizer(provider: LlmProvider): Summarizer | null {
           temperature: 0.2,
           response_format: { type: 'json_object' },
           messages: [
-            { role: 'system', content: SYSTEM_PROMPT },
-            { role: 'user', content: userPrompt },
+            { role: 'system', content: system },
+            { role: 'user', content: user },
           ],
         }),
       });
@@ -116,7 +116,34 @@ export function createSummarizer(provider: LlmProvider): Summarizer | null {
       };
       const content = data.choices?.[0]?.message?.content ?? '';
       const jsonText = content.replace(/^```(?:json)?/i, '').replace(/```$/, '').trim();
-      const parsed = JSON.parse(jsonText) as { titleZh?: string; summaryZh?: string };
+      return JSON.parse(jsonText);
+    },
+  };
+}
+
+export function createSummarizer(provider: LlmProvider): Summarizer | null {
+  const caller = createLlmCaller(provider);
+  if (!caller) return null;
+
+  return {
+    provider: caller.provider,
+    label: caller.label,
+    model: caller.model,
+    async summarize(item) {
+      const userPrompt = [
+        `厂商：${item.vendorId}`,
+        `信源类型：${item.sourceType}`,
+        `原文标题：${item.title}`,
+        item.summary ? `原文摘要：${item.summary}` : '',
+        item.lang === 'zh' ? '（原文为中文）' : '（原文为英文）',
+      ]
+        .filter(Boolean)
+        .join('\n');
+
+      const parsed = (await caller.json(SYSTEM_PROMPT, userPrompt)) as {
+        titleZh?: string;
+        summaryZh?: string;
+      };
       return {
         titleZh: (parsed.titleZh ?? '').trim() || item.title,
         summaryZh: (parsed.summaryZh ?? '').trim(),
@@ -124,6 +151,16 @@ export function createSummarizer(provider: LlmProvider): Summarizer | null {
     },
   };
 }
+
+export function resolveProvider(): LlmProvider {
+  const raw = (process.env.LLM_PROVIDER ?? '').trim().toLowerCase();
+  if (!raw || raw === 'none' || raw === 'off' || raw === 'false') return 'none';
+  if (raw === 'deepseek' || raw === 'qwen' || raw === 'openai') return raw;
+  console.warn(`[summarize] 未知的 LLM_PROVIDER="${raw}"，按 none 处理`);
+  return 'none';
+}
+
+/** 返回可用的摘要器；未配置或缺少 Key 时返回 null（调用方应据此跳过摘要） */
 
 /**
  * 并发给条目补充中文标题与摘要。

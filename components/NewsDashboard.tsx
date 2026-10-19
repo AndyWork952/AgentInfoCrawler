@@ -115,6 +115,9 @@ function NewsCard({ item, nowIso }: { item: NewsItem; nowIso: string }) {
   const showOriginalTitle = item.titleZh !== item.title;
   // 接了摘要模型就展示中文摘要，否则退回信源原文摘要，保证卡片不只有一行标题
   const body = item.summaryZh || item.summary || '';
+  // 中文摘要 + 英文原文都在时，把原文压成小字附在下面做对照；
+  // 只对英文原文这么做——中文信源的原文本身就是中文，再挂一行没有意义
+  const bodyEn = item.lang === 'en' && item.summaryZh && item.summary ? item.summary : '';
   const channel = sourceChannel(item);
 
   return (
@@ -161,6 +164,7 @@ function NewsCard({ item, nowIso }: { item: NewsItem; nowIso: string }) {
       </h3>
 
       {body ? <p className="card-summary">{body}</p> : null}
+      {bodyEn ? <p className="card-summary-en">{bodyEn}</p> : null}
 
       {item.metrics && item.metrics.length > 0 ? (
         <div className="card-metrics" aria-label="热度指标">
@@ -337,6 +341,10 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
         </div>
 
         <div className="topbar-meta">
+          <Link className="meta-pill is-link" href="/trending">
+            <span className="dot" />
+            GitHub 热榜 ↗
+          </Link>
           <Link className="meta-pill is-link" href="/reading">
             <span className="dot" />
             WaytoAGI 精选 ↗

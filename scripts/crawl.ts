@@ -10,13 +10,16 @@
  */
 import { TOPICS, VENDORS } from '../lib/catalog';
 import { beijingDayKey } from '../lib/format';
-import type { NewsItem, VendorId, TopicId, ReadingEntry } from '../lib/types';
+import type { NewsItem, VendorId, TopicId, ReadingEntry, TrendingRepo } from '../lib/types';
 import { windowStart, logTime } from './lib/dates';
 import { createSummarizer, resolveProvider, summarizeItems } from './lib/summarize';
 import { itemId, readSnapshot, removeDemoSnapshots, writeSnapshot } from './lib/snapshot';
 import { readReading, writeReading } from './lib/reading-store';
+import { readTrending, writeTrending } from './lib/trending-store';
+import { translateShortLines } from './lib/i18n';
 import { SOURCES } from './sources/registry';
 import { collectWaytoagi } from './sources/reading';
+import { collectGithubTrending } from './sources/trending';
 import type { RawItem, SourceDef } from './sources/types';
 
 interface Options {
@@ -253,6 +256,82 @@ async function main() {
       );
     } catch (err) {
       console.warn(`\n⚠ AI 圈在读抓取失败（不影响厂商快照）：${(err as Error).message}`);
+    }
+  }
+
+  // ── GitHub 热榜：另一条独立数据线，写进 data/trending/ ──
+  // 与「AI 圈在读」同理：不属于任何主题，失败了也不影响厂商快照。
+  if (!opts.only) {
+    try {
+      const { daily, weekly } = await collectGithubTrending();
+
+      // 与当天已有快照合并：新抓的覆盖同 id 的旧记录（star 数会变），
+      // 然后按增量重排名次——榜单的语义就是「按今天涨了多少排」。
+      // 注意 descriptionZh 要保住：抓取器给的是英文原文，中文对照是后补的，
+      // 直接 {...prev, ...next} 会把上一轮已经译好的中文冲掉。
+      const mergeRepos = (prev: TrendingRepo[] | undefined, next: TrendingRepo[]): TrendingRepo[] => {
+        const byId = new Map<string, TrendingRepo>();
+        for (const r of prev ?? []) byId.set(r.id, r);
+        for (const r of next) {
+          const old = byId.get(r.id);
+          byId.set(r.id, old?.descriptionZh ? { ...r, descriptionZh: old.descriptionZh } : r);
+        }
+        return [...byId.values()]
+          .sort((a, b) => b.starsDelta - a.starsDelta)
+          .map((r, i) => ({ ...r, rank: i + 1 }));
+      };
+
+      const existingTrending = readTrending(runDay);
+      const mergedDaily = mergeRepos(existingTrending?.daily, daily);
+      const mergedWeekly = mergeRepos(existingTrending?.weekly, weekly);
+
+      // ── 中文对照（可选）──
+      // 没配 LLM_PROVIDER / 没 Key 时 translateShortLines 返回空 Map，
+      // 快照里就不写 descriptionZh，页面自然只显示英文原文：不编造、不占位。
+      let dailyOut = mergedDaily;
+      let weeklyOut = mergedWeekly;
+      let zhCount = 0;
+      let zhTotal = 0;
+      try {
+        const descs = [
+          ...new Set(
+            [...mergedDaily, ...mergedWeekly].map((r) => r.description.trim()).filter(Boolean),
+          ),
+        ];
+        zhTotal = descs.length;
+        const i18n = await translateShortLines(descs);
+        if (i18n.provider) {
+          // 直译结果按原文精确匹配挂回去；挂不上的保持只有英文
+          const attach = (rows: TrendingRepo[]) =>
+            rows.map((r) => {
+              const zh = i18n.translated.get(r.description.trim());
+              return zh ? { ...r, descriptionZh: zh } : r;
+            });
+          dailyOut = attach(mergedDaily);
+          weeklyOut = attach(mergedWeekly);
+          zhCount = descs.filter((d) => i18n.translated.has(d)).length;
+          console.log(
+            `  中文对照：${zhCount}/${zhTotal} 条（词库命中 ${i18n.cached} 条 · ${i18n.provider}${i18n.failedBatches > 0 ? ` · ${i18n.failedBatches} 批失败` : ''}）`,
+          );
+        } else {
+          console.log('  中文对照：未启用（没配 LLM_PROVIDER / Key），页面只显示英文原文');
+        }
+      } catch (err) {
+        console.warn(`  中文对照失败（不影响热榜本身）：${(err as Error).message}`);
+      }
+
+      const trendingFile = writeTrending({
+        date: runDay,
+        generatedAt: new Date(nowMs).toISOString(),
+        source: 'live',
+        daily: dailyOut,
+        weekly: weeklyOut,
+      });
+      console.log(
+        `\n✓ GitHub 热榜 → ${trendingFile}\n  日榜 ${dailyOut.length} 条 / 周榜 ${weeklyOut.length} 条`,
+      );
+    } catch (err) {
+      console.warn(`\n⚠ GitHub 热榜抓取失败（不影响厂商快照）：${(err as Error).message}`);
     }
   }
 

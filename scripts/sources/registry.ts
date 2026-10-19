@@ -27,7 +27,7 @@ import { collectAiDrama } from './dataeye';
 import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHunyuan, collectErnie, collectWorldLabs, collectOpenAiModels, collectAnthropicModels, collectGoogleModels, classifyModelType } from './models';
 import { collectCursor, collectTrae, collectClaudeCode, collectCopilot, collectVscode, collectReplit, collectCodex } from './coding';
 import { collectMetaMuse, collectMetaMuseSpark, collectMetaMuseSparkMedia } from './meta';
-import { collectProductHunt, collectGithubTrending } from './discovery';
+import { collectProductHunt } from './discovery';
 import type { CollectContext, RawItem, SourceDef } from './types';
 
 const SHORT = (s: string, n = 600) => (s.length > n ? `${s.slice(0, n)}…` : s);
@@ -788,12 +788,6 @@ export const SOURCES: SourceDef[] = [
     topicId: 'super-agent',
     collect: collectProductHunt,
   },
-  {
-    /** GitHub 每日 Trending 里涨得最快的 AI 开源项目——答案是「技术风向吹向哪」 */
-    vendorId: 'github-trending',
-    ...VENDOR_SOURCES['github-trending'],
-    sourceType: 'ranking',
-    topicId: 'ai-coding',
-    collect: collectGithubTrending,
-  },
+  // GitHub 热榜已迁出主题体系：不再是「某家厂商的信源」，而是一条独立数据线
+  // （抓取在 sources/trending.ts，存储在 data/trending/，页面在 /trending）。
 ];

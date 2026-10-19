@@ -11,6 +11,12 @@ on:
   schedule:
     # 北京时间 06:00 = UTC 22:00。比目标 09:00 提前 3 小时，留足抓取与重新部署的时间。
     - cron: '0 22 * * *'
+    # 北京时间 12:00 再补一轮 = UTC 04:00。
+    # 为什么需要：WaytoAGI 的「知识库精选」经常在上午才补发前一天的期数
+    # （实测 10-16 / 10-17 两期是 10-19 上午才上列表页），只跑 06:00 的话
+    # 线上要等到第二天才看得到。补跑一轮，当天中午就能补上。
+    # 厂商快照按 id 合并，重跑不会产生重复条目。
+    - cron: '0 4 * * *'
   # 手动触发：可用于首次回填历史数据，或抓挂了之后补跑
   workflow_dispatch:
     inputs:
@@ -51,7 +57,11 @@ jobs:
           # 想开启，在仓库 Settings → Secrets and variables → Actions 里加
           #   变量 LLM_PROVIDER = deepseek | qwen | openai
           #   密钥 对应的 *_API_KEY
+          # 开了之后：厂商条目会有中文标题 + 中文摘要，「GitHub 热榜」的仓库描述
+          # 也会自动补中文（中英对照展示），译法缓存在 data/i18n/zh.json。
           LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          # 可选：指向任意 OpenAI 兼容服务（SiliconFlow / 月之暗面 / 本地 Ollama…）
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -66,12 +76,15 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # data/ 下同时有厂商快照（snapshots/）与「AI 圈在读」快照（reading/），一起提交
+          # data/ 下同时有三条数据线：厂商快照（snapshots/）、AI 圈在读（reading/）、
+          # GitHub 热榜（trending/），一起提交
           git add data
           if git diff --cached --quiet; then
             echo "没有新数据，跳过提交"
           else
-            git commit -m "chore(data): $(date -u +%Y-%m-%d) 抓取快照"
+            # 用北京时间命名：22:00 UTC 那一轮跑完时 UTC 还停在昨天，
+            # 直接用 date -u 会让「10-19 的快照」顶着「10-18」的提交信息，翻日志容易误判成断更。
+            git commit -m "chore(data): $(TZ=Asia/Shanghai date +%F) 抓取快照"
             git push
           fi
 
@@ -95,4 +108,16 @@ jobs:
           else
             # 变量一律用 ${} 包起来：紧跟全角括号时，$today）会被 shell 吞掉括号首字节，日期就没了
             echo "- ⚠ 「AI 圈在读」今日未生成（${today}），大概率是抓取失败——不影响厂商快照" >> $GITHUB_STEP_SUMMARY
+          fi
+          # GitHub 热榜同理：也是一条静默降级的独立数据线
+          tf="data/trending/$today.json"
+          if [ -e "$tf" ]; then
+            d=$(node -e "console.log(require('./$tf').daily.length)")
+            w=$(node -e "console.log(require('./$tf').weekly.length)")
+            echo "- \`$tf\`：日榜 $d 条 / 周榜 $w 条「GitHub 热榜」" >> $GITHUB_STEP_SUMMARY
+            # 中文对照覆盖率：一眼看出翻译层是开着还是没配
+            zh=$(node -e "const t=require('./$tf'),a=[...t.daily,...t.weekly],s=new Set(a.map(r=>r.description).filter(Boolean)),z=new Set(a.filter(r=>r.descriptionZh).map(r=>r.description));console.log(z.size+'/'+s.size)")
+            echo "  - 中文对照：$zh 条描述已译（未配 \`LLM_PROVIDER\` 时为 0）" >> $GITHUB_STEP_SUMMARY
+          else
+            echo "- ⚠ 「GitHub 热榜」今日未生成（${today}），大概率是抓取失败——不影响厂商快照" >> $GITHUB_STEP_SUMMARY
           fi

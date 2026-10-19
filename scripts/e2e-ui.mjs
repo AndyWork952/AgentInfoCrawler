@@ -4,8 +4,8 @@
  * 用法：先 npm start 把生产包跑在 3000 端口，然后 npm run e2e。
  * 会依次验证：来源筛选（全部 → 官方 → 媒体 → 具体来源 → 清除 → 切空内容厂商后回落）、
  * 大模型更新的模型类型筛选、AI 漫剧的热度指标、Meta Muse / Muse Spark 的接入、
- * 「新品雷达 / 开源风向」两个发现型条目的接入、千问办公的接入，
- * 以及独立页「WaytoAGI 精选」(/reading) 的渲染、时间范围切换与「不含厂商 Tab」的隔离性。
+ * 「新品雷达」发现型条目的接入、千问办公的接入，
+ * 以及两个独立页的渲染与隔离性：「WaytoAGI 精选」(/reading) 与「GitHub 热榜」(/trending)。
  * 断言只依赖交互逻辑、不依赖当天抓到多少条——所以先把时间范围放宽到「全部时间」。
  * 全绿打印「全部通过 ✅」。
  */
@@ -245,7 +245,8 @@ async function main() {
     console.log(`\n⑨ Meta 厂商 Tab：超级智能体 Muse=${museTab} · 大模型更新 Muse Spark=${sparkTab}`);
     results.push(['Meta Muse / Muse Spark 已接入对应主题', museTab === true && sparkTab === true]);
 
-    // ⑩ 新增两个「发现型」条目已接入对应主题（二级 Tab 出现）；有数据时校验指标
+    // ⑩ 发现型条目：超级智能体下仍有「新品雷达」；
+    //    GitHub 热榜已迁成独立页，AI 编程下不应再有旧「开源风向」入口（防止旧路复活）
     await clickTopic('超级智能体');
     await pickWindow('全部');
     await settle(); await sleep(400);
@@ -255,21 +256,12 @@ async function main() {
     await clickTopic('AI 编程');
     await pickWindow('全部');
     await settle(); await sleep(400);
-    const ghTab = await evalJs(
-      `[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('开源风向'))`,
+    const ghTabGone = await evalJs(
+      `![...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('开源风向'))`,
     );
-    console.log(`\n⑩ 发现型条目 Tab：超级智能体 新品雷达=${phTab} · AI 编程 开源风向=${ghTab}`);
-    results.push(['新品雷达 / 开源风向 已接入对应主题', phTab === true && ghTab === true]);
-
-    // 切到「开源风向」：有数据时确认每张卡都带指标（数据为空时跳过，不依赖当天抓取结果）
-    await evalJs(`(() => { const b=[...document.querySelectorAll('.tab.tab-vendor')].find(x=>x.textContent.includes('开源风向')); b && b.click(); return 'ok'; })()`);
-    await settle(); await sleep(500);
-    const ghView = await evalJs(`(() => ({
-      cards: document.querySelectorAll('a.card').length,
-      withMetrics: [...document.querySelectorAll('a.card')].filter(c => c.querySelector('.card-metrics .metric')).length,
-    }))()`);
-    console.log(`   开源风向：${ghView.cards} 张卡片 · 带指标 ${ghView.withMetrics}`);
-    results.push(['开源风向卡片带 Star 指标', ghView.cards === 0 || ghView.withMetrics === ghView.cards]);
+    console.log(`\n⑩ 发现型条目：超级智能体 新品雷达=${phTab} · AI 编程 已无开源风向=${ghTabGone}`);
+    results.push(['新品雷达已接入超级智能体', phTab === true]);
+    results.push(['AI 编程下已无「开源风向」旧入口', ghTabGone === true]);
 
     // ⑪ 千问办公已接入「超级智能体」（Tab 存在性；内容随当天数据波动，不作强断言）
     await clickTopic('超级智能体');
@@ -318,6 +310,52 @@ async function main() {
     console.log(`⑫b 「全部」范围：切换=${rdAll.clicked} · ${rdAll.entries} 期（默认 14 天为 ${rd.entries} 期）`);
     results.push(['独立页时间范围切换可用（全部 ≥ 默认）', rdAll.clicked === true && rdAll.entries >= rd.entries]);
     writeFileSync('/tmp/reading-page.png',
+      Buffer.from((await send('Page.captureScreenshot', { format: 'png' })).data, 'base64'));
+
+    // ⑬ GitHub 热榜（独立页 /trending）：同样与厂商序列分离
+    await send('Page.navigate', { url: 'http://127.0.0.1:3000/trending' });
+    const trendHydrated = await evalJs(`(async () => {
+      for (let i = 0; i < 60; i++) {
+        if (document.querySelector('.window-switch[aria-label="榜单口径"]')) return true;
+        await new Promise(r => setTimeout(r, 500));
+      }
+      return false;
+    })()`);
+    await settle(); await sleep(400);
+    const tr = await evalJs(`(() => ({
+      title: document.querySelector('.brand-title')?.textContent?.trim() ?? '',
+      rows: document.querySelectorAll('a.trend-row').length,
+      withDelta: [...document.querySelectorAll('a.trend-row')].filter(r => /^\\+[\\d.]+k?$/.test(r.querySelector('.trend-delta strong')?.textContent?.trim() ?? '')).length,
+      ranks: [...document.querySelectorAll('.trend-rank')].map(e => Number(e.textContent.trim())),
+      hasBack: !!document.querySelector('a[href="/"]'),
+      vendorTabs: document.querySelectorAll('.tab').length,
+    }))()`);
+    const ranksAscending = tr.ranks.every((n, i) => i === 0 || tr.ranks[i - 1] < n);
+    console.log(`\n⑬ GitHub 热榜独立页：水合=${trendHydrated} 标题=${tr.title} · ${tr.rows} 个项目 · 带增量 ${tr.withDelta} · 名次递增=${ranksAscending} · 厂商 Tab=${tr.vendorTabs}`);
+    results.push([
+      'GitHub 热榜独立页渲染正常',
+      trendHydrated === true && tr.title.includes('GitHub') && tr.rows > 0 && tr.withDelta === tr.rows,
+    ]);
+    results.push(['热榜按名次递增排列', tr.rows > 0 && ranksAscending]);
+    results.push(['热榜页不含厂商 Tab（与厂商序列分离）', tr.vendorTabs === 0]);
+
+    // 切周榜：口径切换应可用，条数可以变但必须仍能渲染
+    const trWeekly = await evalJs(`(async () => {
+      const btn = [...document.querySelectorAll('.window-switch[aria-label="榜单口径"] button')]
+        .find(b => b.textContent.trim() === '周榜');
+      if (!btn) return { clicked: false, rows: 0, label: '' };
+      btn.click();
+      await new Promise(r => setTimeout(r, 400));
+      return {
+        clicked: true,
+        rows: document.querySelectorAll('a.trend-row').length,
+        label: document.querySelector('.trend-delta span')?.textContent?.trim() ?? '',
+      };
+    })()`);
+    console.log(`⑬b 切周榜：切换=${trWeekly.clicked} · ${trWeekly.rows} 个项目 · 增量口径=${trWeekly.label}`);
+    results.push(['热榜日/周榜切换可用', trWeekly.clicked === true && trWeekly.rows > 0 && trWeekly.label === '本周']);
+
+    writeFileSync('/tmp/trending-page.png',
       Buffer.from((await send('Page.captureScreenshot', { format: 'png' })).data, 'base64'));
     await send('Page.navigate', { url: PAGE });
     await sleep(1200);

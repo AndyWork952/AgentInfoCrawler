@@ -644,6 +644,18 @@ button {
   white-space: nowrap;
 }
 
+/* 中文摘要下方的英文原文：小一号、浅一档，只作对照，不抢正文 */
+.card-summary-en {
+  margin: 4px 0 0;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--text-3);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
 /* ---------- 卡片上的模型类型标签 / 热度指标 ---------- */
 
 /* 模型类型（大语言模型 / 多模态 / 世界模型）：与大模型更新主题的筛选联动 */
@@ -941,6 +953,158 @@ button {
   background: rgba(38, 33, 92, 0.22);
 }
 
+/* ---------- GitHub 热榜（独立页 /trending） ---------- */
+
+.trend-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.trend-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  backdrop-filter: blur(12px) saturate(150%);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease,
+    background 0.16s ease;
+}
+
+.trend-row:hover {
+  transform: translateY(-1px);
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.trend-rank {
+  flex: none;
+  width: 24px;
+  text-align: right;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.trend-rank[data-top='true'] {
+  color: #1d9e75;
+}
+
+.trend-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.trend-title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.trend-repo {
+  font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, monospace;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-1);
+  overflow-wrap: anywhere;
+}
+
+.trend-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 18px;
+  padding: 0 6px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #0f6e56;
+  background: rgba(29, 158, 117, 0.12);
+  white-space: nowrap;
+}
+
+.trend-badge.is-new {
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+}
+
+.trend-badge.is-general {
+  color: var(--text-2);
+  background: rgba(38, 33, 92, 0.07);
+}
+
+.trend-desc {
+  margin: 4px 0 5px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-2);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 中文描述下方的英文原文：字号降一档、颜色降一档，只作对照 */
+.trend-desc-en {
+  margin: -2px 0 5px;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--text-3);
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.trend-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 11.5px;
+  color: var(--text-3);
+}
+
+.trend-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.trend-lang::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #8e8ba6;
+}
+
+.trend-delta {
+  flex: none;
+  text-align: right;
+  padding-left: 8px;
+}
+
+.trend-delta strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1d9e75;
+  font-variant-numeric: tabular-nums;
+}
+
+.trend-delta span {
+  font-size: 11px;
+  color: var(--text-3);
+}
+
 @media (max-width: 640px) {
   .shell {
     padding: 24px 16px 56px;
@@ -958,6 +1122,20 @@ button {
   .reading-open {
     margin-left: 0;
     width: 100%;
+  }
+
+  .trend-row {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .trend-rank {
+    width: 18px;
+    font-size: 13px;
+  }
+
+  .trend-delta strong {
+    font-size: 14px;
   }
 
   .card {
