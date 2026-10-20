@@ -1,8 +1,35 @@
 {
   "date": "2026-10-20",
-  "generatedAt": "2026-10-20T00:53:05.625Z",
+  "generatedAt": "2026-10-20T06:38:52.866Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-10-19",
+      "date": "2026-10-19",
+      "url": "https://www.waytoagi.com/blog/news-20261019",
+      "posts": [
+        "调用量霸榜12天！神秘兔子真身是MiniMax，新模型成本降70%",
+        "从 BERT、GPT 到 Jev：一文看懂大模型架构的演进与分化",
+        "AI音乐周刊 W.A 050",
+        "大模型学习地铁图：从 Transformer 到今天的主流大模型",
+        "实测Lovart 2.0，AI设计终于可以打破千篇一律的模板化死板了"
+      ],
+      "source": "WaytoAGI"
+    },
+    {
+      "id": "waytoagi:2026-10-18",
+      "date": "2026-10-18",
+      "url": "https://www.waytoagi.com/blog/news-20261018",
+      "posts": [
+        "【AI值得看】Grok Bot怎么用？｜vLLM 让 Kimi K3 解码快 1.5–2 倍",
+        "如何使用 Jev 重构 Agent 的运行框架",
+        "学完就用上了：AI 硬件训练营的小伙伴在安克黑客松的 24 小时",
+        "10.12—10.19｜本周精选 AI 论文",
+        "动态工程：一个机器人，五个部门，整个工作室",
+        "Netflix 在AI 时代的极简人才观：不再招专才，只要“系统思考者”｜Lenny 档案馆 002"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-10-17",
       "date": "2026-10-17",
