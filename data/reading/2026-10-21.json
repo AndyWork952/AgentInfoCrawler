@@ -1,8 +1,23 @@
 {
   "date": "2026-10-21",
-  "generatedAt": "2026-10-21T00:20:56.697Z",
+  "generatedAt": "2026-10-21T08:55:32.164Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-10-20",
+      "date": "2026-10-20",
+      "url": "https://www.waytoagi.com/blog/news-20261020",
+      "posts": [
+        "DeepSeek 开源推理框架：96% 的输入，都不用重新计算",
+        "灵巧手的“巧”不在手指上。看懂一只灵巧手，要看哪几件事？",
+        "Taste Skill V2来了，AI做的网站还会一眼认出来吗？",
+        "开源「提示语管理.skill」，就为快速选出最适合你的Prompt",
+        "如何用 Claude / DeepSeek 做资讯类视频",
+        "ESP32 新手怎么入门？芯片、开源项目和板子，一次讲清楚",
+        "拆解 9 个方法，让 AI 写代码帮你做视频起号"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-10-19",
       "date": "2026-10-19",
