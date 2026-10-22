@@ -1,8 +1,19 @@
 {
   "date": "2026-10-22",
-  "generatedAt": "2026-10-22T00:22:48.956Z",
+  "generatedAt": "2026-10-22T08:57:51.281Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-10-21",
+      "date": "2026-10-21",
+      "url": "https://www.waytoagi.com/blog/news-20261021",
+      "posts": [
+        "AI 搜索是怎么做出来的",
+        "一冠两季！这群在 AI 训练营相识的伙伴，把作品做上了安克黑客松领奖台",
+        "预训练之后，为什么还要后训练？"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-10-20",
       "date": "2026-10-20",
