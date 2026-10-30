@@ -49,10 +49,10 @@ export interface SourceDef extends VendorSource {
   sourceType: SourceType;
   /**
    * 这条信源属于哪个主题。
-   * 同一家厂商可以出现在多个主题下（Codex 既在「超级智能体」也在「AI 编程」），
+   * 同一家厂商可以出现在多个主题下（QoderWake 既在「AI 工作台」也在「AI 编程」），
    * 所以归属由信源自己声明，而不是由厂商反推。
    * 给数组时会为该信源产出的每条记录在每个主题下各生成一份（id 会加上主题后缀）。
-   * 缺省时回落到「超级智能体」。
+   * 缺省时回落到「AI 工作台」。
    */
   topicId?: TopicId | TopicId[];
   collect?: (ctx: CollectContext) => Promise<RawItem[]>;

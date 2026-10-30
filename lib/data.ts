@@ -7,7 +7,7 @@ const SNAPSHOT_DIR = path.join(process.cwd(), 'data', 'snapshots');
 
 /**
  * 厂商 → 它所属的主题。历史快照里可能残留归属调整前的错位条目
- * （模型厂商的消息挂在「超级智能体」下），读的时候统一剔掉，避免页面显示脏数据。
+ * （模型厂商的消息挂在「AI 工作台」——原「超级智能体」——下），读的时候统一剔掉，避免页面显示脏数据。
  */
 const TOPIC_VENDORS = new Map<string, Set<string>>(TOPICS.map((t) => [t.id, new Set(t.vendors)]));
 const belongsTo = (topicId: string, vendorId: string): boolean =>

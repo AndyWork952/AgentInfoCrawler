@@ -16,7 +16,7 @@
  * 因为 sitemap 的 lastmod 是「最后修改时间」，可能远晚于发布时间）。
  *
  * 两个产品分属两个主题（一个是「智能体产品」、一个是「底层模型」）：
- *   · Muse        —— Meta 的个人 AI 智能体 App        → 超级智能体
+ *   · Muse        —— Meta 的个人 AI 智能体 App        → AI 工作台
  *   · Muse Spark  —— Meta 超级智能实验室的旗舰大模型   → 大模型更新
  * 因此这里导出各自的 collector，只挑属于自己产品的条目，避免两个主题重复。
  */
@@ -47,7 +47,7 @@ const MUSE_RE = /\bmuse\b/i;
 /**
  * Meta 的「模型」系列：Muse Spark（旗舰多模态）与 Muse Wonder / Muse Wonder Full（视频生成）。
  * 这些是模型，归「大模型更新」主题（meta-muse-spark 信源）；
- * 超级智能体视角只留 Muse App 产品动态，所以两边都以这条正则做互斥。
+ * AI 工作台视角只留 Muse App 产品动态，所以两边都以这条正则做互斥。
  */
 const MUSE_MODEL_RE = /\bmuse\s+(spark|wonder)\b/i;
 const MUSE_SPARK_RE = MUSE_MODEL_RE;
@@ -105,7 +105,7 @@ async function scanNewsroom(
 /* ─────────────── Muse（个人 AI 智能体 App） ─────────────── */
 
 /**
- * 超级智能体视角的 Muse：Meta Newsroom 里提到 Muse 的稿件。
+ * AI 工作台视角的 Muse：Meta Newsroom 里提到 Muse 的稿件。
  * 标题或摘要命中 `Muse` 即收——Newsroom 是 Meta 自家站，这里出现的 Muse 不会指别的。
  * 但「Muse Spark」的模型发布归「大模型更新」主题，这里按标题排掉，避免两边重复。
  */

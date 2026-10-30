@@ -171,7 +171,7 @@ const MEDIA_RULES: MediaRule[] = [
    * （实测极客公园 RSS 一周内就有 Kimi×2、DeepSeek×2）。关键词只用产品名，
    * 「Kimi」「DeepSeek」「MiniMax」辨识度足够；智谱用「GLM」系列名 +「智谱」。
    * 澎湃新闻 RSS 已下线，它的稿件由 Readhub 聚合兜底。
-   * 都是模型厂商 → 条目落「大模型更新」（topicId 覆盖缺省的超级智能体）。 */
+   * 都是模型厂商 → 条目落「大模型更新」（topicId 覆盖缺省的 AI 工作台）。 */
   { vendorId: 'moonshot-kimi', locale: 'zh', matchIn: 'title', topicId: 'llm-update', keywords: ['Kimi', '月之暗面'] },
   { vendorId: 'deepseek', locale: 'zh', matchIn: 'title', topicId: 'llm-update', keywords: ['DeepSeek', '深度求索'] },
   { vendorId: 'minimax', locale: 'zh', matchIn: 'title', topicId: 'llm-update', keywords: ['MiniMax'] },
@@ -595,7 +595,7 @@ export const SOURCES: SourceDef[] = [
     vendorId: 'qoderwake',
     ...VENDOR_SOURCES.qoderwake,
     sourceType: 'official-blog',
-    // Qoder 系列既被当作超级智能体，也是 AI 编程赛道的主力，两个主题都挂
+    // Qoder 系列既是 AI 工作台，也是 AI 编程赛道的主力，两个主题都挂
     topicId: ['super-agent', 'ai-coding'],
     /**
      * QoderWake 没有独立更新日志，只能借 Qoder 官方博客。

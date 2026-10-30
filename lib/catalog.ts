@@ -297,7 +297,7 @@ export const VENDORS: Record<VendorId, Vendor> = {
 };
 
 /**
- * 主题字典。第一版只上线「超级智能体」，其余先占位。
+ * 主题字典。第一版只上线「AI 工作台」（原名「超级智能体」，改名见 M28b），其余先占位。
  */
 export const TOPICS: Topic[] = [
   {
@@ -307,7 +307,7 @@ export const TOPICS: Topic[] = [
      * 「大模型更新」），否则同一个厂商会在两个主题各挂一个同名 Tab，点进去内容还不一样。
      */
     id: 'super-agent',
-    name: '超级智能体',
+    name: 'AI 工作台',
     description: 'AI 工作台与 Agent 型产品：能替人干活的那些工具',
     vendors: [
       'tencent-workbuddy',

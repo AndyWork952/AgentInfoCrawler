@@ -92,7 +92,7 @@ function toNewsItem(raw: RawItem, topicId: TopicId, multiTopic = false): NewsIte
 
 /**
  * 条目归到哪些主题：以信源自己的声明为准。
- * 一家厂商可能横跨多个主题（Codex 既在「超级智能体」也在「AI 编程」），
+ * 一家厂商可能横跨多个主题（QoderWake 既在「AI 工作台」也在「AI 编程」），
  * 所以不能从厂商反推。信源可以声明多个主题，这时同一条内容会在每个主题下各出一份
  * （id 带主题后缀，避免互相覆盖）；只有信源没声明时才按「第一个引用该厂商的主题」兜底。
  */

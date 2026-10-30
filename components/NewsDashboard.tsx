@@ -452,7 +452,7 @@ export default function NewsDashboard({ feed, health }: { feed: Feed; health: He
         <section className="placeholder">
           <span className="badge">筹备中</span>
           <h2>{topic.name}</h2>
-          <p>{topic.description}。这个主题还没有接入信源，先按「超级智能体」跑通链路，后续再逐个补齐。</p>
+          <p>{topic.description}。这个主题还没有接入信源，先按「AI 工作台」跑通链路，后续再逐个补齐。</p>
         </section>
       ) : (
         <>

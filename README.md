@@ -3,7 +3,7 @@
 每天定时搜罗过去 24 小时内国内外 AI 产品的更新，按「**主题 → 厂商**」两级 Tab 分层浏览，用于竞品调研。
 
 - **四个主题**（主题行按此顺序）：
-  - **超级智能体** —— 各家 Agent 型产品（ChatGPT / Claude / Gemini / Meta Muse / WorkBuddy / 豆包 / 扣子 Coze / 通义千问 / QoderWake / 妙想 Work / MiMo 桌面端 / 千问办公 / 库库AI…）的功能更新与生态动作
+  - **AI 工作台**（原「超级智能体」）—— AI 工作台 / Agent 型产品（WorkBuddy / 豆包 / 扣子 Coze / QoderWake / 千问办公 / 妙想 Work / MiMo 桌面端 / 库库AI / Meta Muse）的功能更新与生态动作；基础模型公司不在此主题（见「大模型更新」）
   - **大模型更新** —— 国内外基础大模型的发版与迭代（含 Meta Muse Spark / World Labs 等），可按「大语言模型 / 多模态 / 世界模型」筛选
   - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…）的产品进展
   - **AI 漫剧** —— 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向（含红果 / 抖音 / 快手的站内热度）。排在最后：它是「内容赛道」的情报，与前面三个「工具 / 模型」主题不是同一类视角

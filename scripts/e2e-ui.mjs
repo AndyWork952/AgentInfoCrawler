@@ -274,25 +274,25 @@ async function main() {
     console.log(`\n⑦ AI 漫剧：${drama.cards} 张卡片 · ${drama.metrics} 个热度指标 例=${JSON.stringify(drama.sample)}`);
     results.push(['AI 漫剧卡片带热度指标', drama.cards > 0 && drama.metrics > 0]);
 
-    // ⑧ 切回超级智能体，模型类型筛选应消失（主题专属）
-    await clickTopic('超级智能体');
+    // ⑧ 切回 AI 工作台，模型类型筛选应消失（主题专属）
+    await clickTopic('AI 工作台');
     await settle(); await sleep(400);
     const back = await evalJs(`(() => ({
       cards: document.querySelectorAll('a.card').length,
       hasModelFilter: !!document.querySelector('.model-filter'),
     }))()`);
-    console.log(`\n⑧ 切回超级智能体：${back.cards} 张卡片 模型类型筛选=${back.hasModelFilter}`);
+    console.log(`\n⑧ 切回 AI 工作台：${back.cards} 张卡片 模型类型筛选=${back.hasModelFilter}`);
     results.push(['模型类型筛选仅大模型更新主题出现', !back.hasModelFilter]);
 
     // ⑨ 厂商归属：一对 Tab 只该出现一个主题下
-    //    · 超级智能体 = AI 工作台 / Agent 产品，不该出现基础模型公司
+    //    · AI 工作台 = 工作台 / Agent 产品，不该出现基础模型公司
     //    · 大模型更新   = 模型厂商，Meta 模型 / Grok / 海外三家都在这里
-    await clickTopic('超级智能体');
+    await clickTopic('AI 工作台');
     await settle(); await sleep(400);
     const agentTabs = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].map(b => b.textContent.trim())`);
     const museTab = agentTabs.some((t) => t.includes('Muse'));
     const workbuddyTab = agentTabs.some((t) => t.includes('WorkBuddy'));
-    // 这四家是模型公司，动态统一归「大模型更新」，不该在超级智能体里再挂一个同名 Tab
+    // 这四家是模型公司，动态统一归「大模型更新」，不该在AI 工作台里再挂一个同名 Tab
     const crossTopicVendors = ['ChatGPT', 'Claude', 'Gemini', '通义千问'].filter((n) =>
       agentTabs.some((t) => t.includes(n)),
     );
@@ -314,24 +314,24 @@ async function main() {
     const modelVendorsHere = ['ChatGPT', 'Claude', 'Gemini', '通义千问'].filter((n) =>
       modelTabs.some((t) => t.includes(n)),
     );
-    // xAI / Grok：官方 API 更新日志只挂「大模型更新」，不应出现在超级智能体
-    await clickTopic('超级智能体');
+    // xAI / Grok：官方 API 更新日志只挂「大模型更新」，不应出现在 AI 工作台
+    await clickTopic('AI 工作台');
     await settle(); await sleep(300);
     const grokInAgent = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('Grok'))`);
-    console.log(`\n⑨ 厂商归属：超级智能体 WorkBuddy=${workbuddyTab} · Muse=${museTab} · 串入的模型公司=${crossTopicVendors.join(',') || '无'}`);
+    console.log(`\n⑨ 厂商归属：AI 工作台 WorkBuddy=${workbuddyTab} · Muse=${museTab} · 串入的模型公司=${crossTopicVendors.join(',') || '无'}`);
     console.log(`   大模型更新 Meta 模型=${sparkTab} · Grok=${grokTab} · 四家模型公司归位=${modelVendorsHere.join(',')}`);
-    console.log(`   Grok 误入超级智能体=${grokInAgent} · 大模型更新默认窗口=${defaultWin}`);
-    results.push(['超级智能体只含工作台类厂商（Muse / WorkBuddy 在内）', museTab === true && workbuddyTab === true]);
-    results.push(['模型公司不再出现在超级智能体', crossTopicVendors.length === 0]);
+    console.log(`   Grok 误入 AI 工作台=${grokInAgent} · 大模型更新默认窗口=${defaultWin}`);
+    results.push(['AI 工作台只含工作台类厂商（Muse / WorkBuddy 在内）', museTab === true && workbuddyTab === true]);
+    results.push(['模型公司不再出现在 AI 工作台', crossTopicVendors.length === 0]);
     results.push(['四家模型公司都在大模型更新下', modelVendorsHere.length === 4]);
     results.push(['Meta 模型 / Meta Muse 归位到对应主题', museTab === true && sparkTab === true]);
     results.push(['大模型更新默认窗口为 7 天', defaultWin === '7 天']);
-    results.push(['Grok 已接入大模型更新且未串到超级智能体', grokTab === true && grokInAgent === false]);
+    results.push(['Grok 已接入大模型更新且未串到 AI 工作台', grokTab === true && grokInAgent === false]);
 
     // ⑩ 已下线的模块不能回来：Product Hunt「新品雷达」整块移除（CI 的 IP 段被 Cloudflare 拦，
     //    拿不到名次票数、只能退回无名次的 feed，噪音大于信号）；GitHub 热榜已迁成独立页，
     //    AI 编程下不应再有旧「开源风向」入口（防止旧路复活）
-    await clickTopic('超级智能体');
+    await clickTopic('AI 工作台');
     await pickWindow('全部');
     await settle(); await sleep(400);
     const phVendorGone = await evalJs(
@@ -346,21 +346,21 @@ async function main() {
     const ghTabGone = await evalJs(
       `![...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('开源风向'))`,
     );
-    console.log(`\n⑩ 主题归属：超级智能体无新品雷达=${phVendorGone} · 主题层无新品雷达=${!phTopicExists} · AI 编程 已无开源风向=${ghTabGone}`);
-    results.push(['超级智能体下已无「新品雷达」', phVendorGone === true]);
+    console.log(`\n⑩ 主题归属：AI 工作台无新品雷达=${phVendorGone} · 主题层无新品雷达=${!phTopicExists} · AI 编程 已无开源风向=${ghTabGone}`);
+    results.push(['AI 工作台下已无「新品雷达」', phVendorGone === true]);
     results.push(['主题行已无「新品雷达」（Product Hunt 下线）', phTopicExists === false]);
     results.push(['AI 编程下已无「开源风向」旧入口', ghTabGone === true]);
 
     // ⑩c 主题行顺序：AI 漫剧是「内容赛道」，排在所有工具 / 模型主题之后，
-    //     免得它插在中间打断「超级智能体 → 大模型 → 编程」的浏览路径
+    //     免得它插在中间打断「AI 工作台 → 大模型 → 编程」的浏览路径
     const topicOrder = await evalJs(
       `[...document.querySelectorAll('.tab-list[aria-label="主题"] .tab')].map(b => (b.childNodes[0]?.textContent ?? '').trim())`,
     );
     console.log(`⑩c 主题行顺序：${topicOrder.join(' → ')}`);
     results.push(['AI 漫剧排在主题行最后', topicOrder[topicOrder.length - 1] === 'AI 漫剧']);
 
-    // ⑪ 千问办公已接入「超级智能体」（Tab 存在性；内容随当天数据波动，不作强断言）
-    await clickTopic('超级智能体');
+    // ⑪ 千问办公已接入「AI 工作台」（Tab 存在性；内容随当天数据波动，不作强断言）
+    await clickTopic('AI 工作台');
     await pickWindow('全部');
     await settle(); await sleep(400);
     const qoClicked = await evalJs(
@@ -369,9 +369,9 @@ async function main() {
     await settle(); await sleep(600);
     const qoView = await evalJs(`({ cards: document.querySelectorAll('a.card').length })`);
     console.log(`\n⑪ 千问办公：Tab 命中=${qoClicked} · 「全部」下 ${qoView.cards} 张卡片`);
-    results.push(['千问办公已接入超级智能体', qoClicked === true]);
+    results.push(['千问办公已接入 AI 工作台', qoClicked === true]);
 
-    // ⑪b 库库AI（百度文库 / 网盘，原 GenFlow）已接入超级智能体。
+    // ⑪b 库库AI（百度文库 / 网盘，原 GenFlow）已接入 AI 工作台。
     //     它没有公开更新日志，信源是「官网版本号变化」，所以断言落在「Tab 存在 + 来源标是官网版本」，
     //     不假设一定有条目（窗口内没发版就是空的，这是信源的正常状态）。
     const kukuTab = await evalJs(`(() => {
@@ -392,7 +392,7 @@ async function main() {
     console.log(
       `⑪b 库库AI：Tab 命中=${kukuTab !== null} · ${kukuView.cards} 张卡片 · 来源=${kukuView.srcTags.join('/') || '—'} · 首条「${kukuView.firstTitle}」`,
     );
-    results.push(['库库AI 已接入超级智能体', kukuTab !== null]);
+    results.push(['库库AI 已接入 AI 工作台', kukuTab !== null]);
     results.push([
       '库库AI 卡片来源标为官网版本',
       kukuView.cards === 0 || kukuView.srcTags.every((s) => s === '官网版本'),
@@ -605,8 +605,8 @@ async function main() {
     results.push(['点空白处收起面板', healthDismissed === true]);
 
     // ⑯ 数据层：主题归类口径。UI 断言只能看到「渲染出来的东西」，
-    //    归类错误（模型消息落超级智能体、下线主题残留）在页面上不一定看得出来，直接校验快照。
-    //    规则：每个厂商只能出现在一个主题下——模型公司 → 大模型更新，工作台产品 → 超级智能体；
+    //    归类错误（模型消息落 AI 工作台、下线主题残留）在页面上不一定看得出来，直接校验快照。
+    //    规则：每个厂商只能出现在一个主题下——模型公司 → 大模型更新，工作台产品 → AI 工作台；
     //         快照里不允许出现已下线主题（如 new-products）的残留条目。
     //    这张表和 lib/catalog.ts 的 TOPICS 是两个主题的归属约定，改了那边记得同步这里。
     const TOPIC_OF_VENDOR = {

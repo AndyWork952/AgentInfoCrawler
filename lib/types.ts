@@ -3,7 +3,7 @@ export type TopicId = 'super-agent' | 'ai-drama' | 'llm-update' | 'ai-coding';
 
 /** 厂商（二级 Tab）标识 */
 export type VendorId =
-  /* 超级智能体 */
+  /* AI 工作台 */
   | 'openai'
   | 'codex'
   | 'anthropic'
