@@ -1,8 +1,64 @@
 {
   "date": "2026-10-30",
-  "generatedAt": "2026-10-30T06:20:11.829Z",
+  "generatedAt": "2026-10-30T10:29:56.435Z",
   "source": "live",
   "items": [
+    {
+      "id": "bytedance-doubao-a21d9a565193",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包再次面向用户推出免费额度活动：累计签到 30 天可得 8800 额度、新用户免费领一个月订阅",
+      "titleZh": "豆包再次面向用户推出免费额度活动：累计签到 30 天可得 8800 额度、新用户免费领一个月订阅",
+      "summary": "新用户首次登录电脑版可领 30 天免费体验套餐，所有用户每日签到得 200 额度、周一翻倍，累计签到 30 天可得 8800 额度，超过标准套餐月额度 8400，赠送额度有效期 30 天。#豆包免费额度#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/224.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T17:14:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qoderwake-08b5cb83e53d",
+      "topicId": "super-agent",
+      "vendorId": "qoderwake",
+      "title": "阿里 Qoder 上线桌面端互联功能",
+      "titleZh": "阿里 Qoder 上线桌面端互联功能",
+      "summary": "用户可以在常用的 Qoder 桌面客户端中，连接另一台设备的 Qoder 桌面端，并发起任务、跟进进度、补充要求，同时可预览远端生成的结果。",
+      "summaryZh": "",
+      "url": "https://wallstreetcn.com/livenews/3191493",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T10:14:08.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-65b03b2d34f4",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "AI写的代码，人类来不及审：英伟达1.2万行代码优化Kimi K3，另开新战场？",
+      "titleZh": "AI写的代码，人类来不及审：英伟达1.2万行代码优化Kimi K3，另开新战场？",
+      "summary": "多数报道只关注 Kimi K3 提速 1.68 倍，却忽略 vLLM 博客关键警示：AI 生成推理代码已快到人类来不及逐行审查。英伟达工程师借助 AI 写出 1.2 万行 Megakernel，不换硬件就压榨模型性能。算力竞争重心转向软件栈，人机 “人在回路” 范式正被重新定义。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8184634.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T08:50:44.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qoderwake-39a244e675d7",
+      "topicId": "super-agent",
+      "vendorId": "qoderwake",
+      "title": "Alibaba Cloud’s Qoder Passes $100 Million in Recurring Revenue as Product Lines Split",
+      "titleZh": "Alibaba Cloud’s Qoder Passes $100 Million in Recurring Revenue as Product Lines Split",
+      "summary": "Qoder has turned AI programming help into recurring enterprise revenue. Users pushed it beyond code into documents and data work. Alibaba is now splitting that demand across a desktop tool and a separate office product—and asking some customers to rebuy access.",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8187644.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T08:42:05.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-bc1ee62ddf1e",
       "topicId": "llm-update",
@@ -29,6 +85,107 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-10-30T08:20:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-07e6071be560",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "百度宣布将搜索 API 活动价压至 4.9 元 / 千次，低于 DeepSeek 标准 5 元定价",
+      "titleZh": "百度宣布将搜索 API 活动价压至 4.9 元 / 千次，低于 DeepSeek 标准 5 元定价",
+      "summary": "IT之家 10 月 30 日消息，百度今日在北京举办产品升级沟通会，宣布围绕搜索框、AI 镜头、GUI 可视化、AI 互动应用四大方向进行升级，并宣布推出搜索 AI API 优惠价 —— 活动期间最低价 4.9 元 / 千次，低于 DeepSeek 同类产品的 5 元 / 千次。 百度方面将此次升级概括为“搜索实现递归自我进化”。具体到产品层面，文心助手的定位从“一次问答”转向“一份交付”：针对复杂问题和高频事务，它可以直接交付成果物；对于长期任务，则提供持续跟踪和主动提醒，目前覆盖场景已超过 170 种。 同时，百度 AI 镜头从此前的“定格”识别升级为“流动”追踪，支持多目标同步识别与动态追踪，并新增东北话、四川话、粤语等 9 种方言的实时对话能力。GUI 互动场景数量提升 5 倍，接入政务、民生、央行等领域超过 50 亿条数据资源；AI 互动剧与互动应用也同步上线。 参考IT之家此前…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/165.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T08:19:58.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-699dd4b913ec",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "第一批用上WorkBuddy的乙方，已经提前下班了",
+      "titleZh": "第一批用上WorkBuddy的乙方，已经提前下班了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4048085285763584",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T08:12:08.149Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-995c10676312",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 官网代码曝光 Cyber 网安独立模型：分企业版与个人版，小范围灰度中",
+      "titleZh": "DeepSeek 官网代码曝光 Cyber 网安独立模型：分企业版与个人版，小范围灰度中",
+      "summary": "IT之家 10 月 30 日消息，今日有大量开发者在 DeepSeek 官网的前端代码中发现了一组与“Cyber”网络安全模型相关的申请入口与接口逻辑。 从流出的代码信息来看，申请页面的路由指向 /usage/ model-application，并设置了 feature gate 开关，未获得权限的账号访问时会被重定向回用量页面。代码中还出现了与 Cyber Key 创建、额度管理相关的接口，以及企业版与个人版两套不同的申请模板。 代码中出现的模型标识有两个，分别为 cyber-personal-v3 和 cyber-enterprise-v4。前者面向个人安全从业者，申请条件包括提供身份证信息并完成人脸核验；后者面向企业主体，除实名材料外还需提交营业执照与授权书。 根据流出的申请须知，两类渠道的共同门槛包括：账号已完成实名认证且状态正常、注册地为中国大陆并绑定大陆手机号、近 90 天内…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/154.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T07:50:19.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-1325a3b3bedc",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "马斯克脑机接口最狠升级，Grok接入大脑，意念可操控AI了",
+      "titleZh": "马斯克脑机接口最狠升级，Grok接入大脑，意念可操控AI了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4048035636558087",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T07:43:08.721Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "minimax-b10f4376d756",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "英伟达团队基于 MiniMax H3 开源视频增强方案，最高支持 4K 重生成",
+      "titleZh": "英伟达团队基于 MiniMax H3 开源视频增强方案，最高支持 4K 重生成",
+      "summary": "英伟达与麻省理工学院团队，在 Hugging Face 发布了视频增强项目 Open-H3-Regenerate-2K 的模型权重",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/10/506743.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T07:31:11.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-8beff4792f13",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax H3 开源生态持续拓展，英伟达团队开源 4K 视频增强方案",
+      "titleZh": "MiniMax H3 开源生态持续拓展，英伟达团队开源 4K 视频增强方案",
+      "summary": "近日，由英伟达与麻省理工学院研究人员组成的 Efficient-Large-Model 团队，在 Hugging Face 发布视频增强项目 Open-H3-Regenerate-2K 的模型权重，配套推理代码已在 NVlabs/Sana 仓库开放。该方案基于 MiniMax H3，将低分辨率视频草稿重新生成为高分辨率视频，支持 2560×1440 的 2K 输出，最高可实现 3840×2160 的原生 4K 重生成。 MiniMax H3 的完整系统包含多模态上下文处理、基础音视频生成和高分辨率重生成等环节。其中，已开放权重的 H3-Base 负责生成 768P 音视频，官方 H3-Regenerate-2K 模块通过 API 提供服务。此次发布的项目复用 H3 基础模型的生成能力，为高分辨率重生成环节提供了一套可自行部署的开放实现。 在细化模型的训练阶段，研究团队保持 H3 Trans…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/eJ3swacisd2iTByo.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T07:06:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-3babc44869ef",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包再送免费福利：累计签到30天可得8800额度，新用户免费领一个月订阅",
+      "titleZh": "豆包再送免费福利：累计签到30天可得8800额度，新用户免费领一个月订阅",
+      "summary": "近日，豆包再次面向用户推出免费福利活动：所有用户每日签到即可获取更多额度，累计签到30天可得8800额度；新用户还可领取30天免费体验套餐。 新用户免费领一个月订阅 据介绍，首次登录豆包电脑版或豆包工作电脑版的新用户，可直接领取30天免费体验套餐，该套餐提供的免费额度可用于除生视频、Pro模型以外的所有能力，用户可在订阅页查看权益生效情况。 所有用户签到领额度，累计30天可得8800额度 除了新用户外，豆包此次还面向所有用户推出了签到领额度的活动。在豆包官方最新的每日签到活动中，所有新老用户每日签到可得200额度，周一额度翻倍；达到累计获得500、2000、5000额度的里程碑，还可分别额外获得200、500、1300额度；累计签到30天即可得8800额度。用户签到获得的额度可立即使用且优先消耗。 据了解，目前豆包的订阅页面已经更新了相应的额度显示，按每7天可用额度计算，分别为标准套餐21…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/zUR47PS79V5yRTMq.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T06:58:00.000Z",
       "lang": "zh"
     },
     {
@@ -1892,7 +2049,7 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
@@ -1906,7 +2063,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -1969,14 +2126,14 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "claude-code/更新日志",
@@ -2032,7 +2189,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
@@ -2144,7 +2301,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -2158,7 +2315,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/36氪",
@@ -2207,7 +2364,7 @@
       "vendor": "QoderWake",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "qwen-office/IT之家",
@@ -2256,7 +2413,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "trae/更新日志",
@@ -2291,7 +2448,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "xiaomi-mimo/更新日志",
@@ -2319,7 +2476,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ]
 }
