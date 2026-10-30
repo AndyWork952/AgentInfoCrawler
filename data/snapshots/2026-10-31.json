@@ -1,0 +1,790 @@
+{
+  "date": "2026-10-31",
+  "generatedAt": "2026-10-30T16:23:14.997Z",
+  "source": "live",
+  "items": [
+    {
+      "id": "baidu-kuku-d2d816c32590",
+      "topicId": "super-agent",
+      "vendorId": "baidu-kuku",
+      "title": "网页端 1.7.3 版本发布（构建于 10-30 17:33）",
+      "titleZh": "网页端 1.7.3 版本发布（构建于 10-30 17:33）",
+      "summary": "官网首页声明的当前 Web 版版本号为 1.7.3，构建时间 2026-10-30 17:33:58。官网不公布变更明细，这条只记发版节点，具体改了什么要看后续报道或官方公告。",
+      "summaryZh": "",
+      "url": "https://kukuai.cn/?v=1.7.3",
+      "sourceName": "官网版本",
+      "sourceType": "changelog",
+      "publishedAt": "2026-10-30T17:33:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-a21d9a565193",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包再次面向用户推出免费额度活动：累计签到 30 天可得 8800 额度、新用户免费领一个月订阅",
+      "titleZh": "豆包再次面向用户推出免费额度活动：累计签到 30 天可得 8800 额度、新用户免费领一个月订阅",
+      "summary": "新用户首次登录电脑版可领 30 天免费体验套餐，所有用户每日签到得 200 额度、周一翻倍，累计签到 30 天可得 8800 额度，超过标准套餐月额度 8400，赠送额度有效期 30 天。#豆包免费额度#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/224.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T17:14:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-5cfbd02556ec",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "Sam Altman sympathizes with mathematicians, but says OpenAI’s math onslaught won’t stop",
+      "titleZh": "Sam Altman sympathizes with mathematicians, but says OpenAI’s math onslaught won’t stop",
+      "summary": "After months of bombarding mathematicians with a relentless stream of AI-generated results, OpenAI CEO Sam Altman says he sympathizes with researchers struggling to make sense of it all. But he has no intention of stopping - and hints there could be much more to come from the company's stockpile of discoveries. \"I think, on net, [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1023054/altman-cheeky-pint-ai-math-interview",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T13:30:14.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-41385c2f1bb1",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "GPT-6“看不懂 3D”实锤，250道题只拿0.53分，Claude没及格",
+      "titleZh": "GPT-6“看不懂 3D”实锤，250道题只拿0.53分，Claude没及格",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4048320092912129",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T12:55:14.029Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-14ce71c2e73a",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek千亿融资曝光：估值达6155亿元",
+      "titleZh": "DeepSeek千亿融资曝光：估值达6155亿元",
+      "summary": "DeepSeek的融资故事讲到这里，真正的考验也才刚刚开始。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8187857.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T10:56:57.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-9b28941de760",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 千亿融资名单曝光，国资占比从 2% 跳到 27%",
+      "titleZh": "DeepSeek 千亿融资名单曝光，国资占比从 2% 跳到 27%",
+      "summary": "DeepSeek 第二轮融资拿下了 1055 亿元人民币，约 158 亿美元。The Information 拿到了出资名单，近 30 家投资者——比金额更有意思的是名单的构成变化。 腾讯和宁德时代仍是两大主力。腾讯两轮各出 100 亿；宁德时代及其董事长两轮分别出 50 亿和 100 亿。长鑫存储和中芯国际这两家芯片厂商也在里面，金额未披露。互联网...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/503318",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T10:56:51.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-f867a00adc46",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "沙钢接入千问办公，已将Agent落地核心业务场景",
+      "titleZh": "沙钢接入千问办公，已将Agent落地核心业务场景",
+      "summary": "近日，江苏沙钢钢铁有限公司（以下简称“沙钢”）正式接入千问办公，已将Agent落地到电炉冶炼复盘、变压器状态评估、财务经营分析等业务场景，让分散的关键数据更快进入生产工作流，部分核心业务场景提效可达数百倍。 沙钢是全国最大的电炉钢生产基地，产品应用于港珠澳大桥、“西气东输”等国家重大工程，远销100多个国家和地区。钢铁生产流程长、工序多，大量关键数据分散在生产系统、Excel表格和纸质台账中，工艺分析、设备管理与经营决策长期依赖人工整理。随着“智慧沙钢”建设推进，企业需要能打通数据、自主完成分析的Agent产品。 目前，沙钢已将千问办公应用于电炉冶炼复盘、变压器状态评估、财务经营分析等场景，并取得显著成效。 在电炉炼钢厂，过去工艺人员每炼完一炉钢，需从生产系统导出数张明细表，手工拼合比对，单炉复盘耗时约30分钟；如今千问办公按炉号自动关联配料、能耗、合金、温度等七类数据，集中筛查异常炉次并…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/mxLii4LkfIz829iH.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T10:38:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "codex-ef1f6b72eef7",
+      "topicId": "ai-coding",
+      "vendorId": "codex",
+      "title": "单人Codex游戏研发干货分享：如何100%用AI重制一款游戏？",
+      "titleZh": "单人Codex游戏研发干货分享：如何100%用AI重制一款游戏？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4048042922326279",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T08:55:48.032Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-65b03b2d34f4",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "AI写的代码，人类来不及审：英伟达1.2万行代码优化Kimi K3，另开新战场？",
+      "titleZh": "AI写的代码，人类来不及审：英伟达1.2万行代码优化Kimi K3，另开新战场？",
+      "summary": "多数报道只关注 Kimi K3 提速 1.68 倍，却忽略 vLLM 博客关键警示：AI 生成推理代码已快到人类来不及逐行审查。英伟达工程师借助 AI 写出 1.2 万行 Megakernel，不换硬件就压榨模型性能。算力竞争重心转向软件栈，人机 “人在回路” 范式正被重新定义。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8184634.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T08:50:44.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-bc1ee62ddf1e",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "消息称英伟达商讨为 Nscale 数据中心提供信用担保，项目供 Anthropic 使用",
+      "titleZh": "消息称英伟达商讨为 Nscale 数据中心提供信用担保，项目供 Anthropic 使用",
+      "summary": "英伟达正商讨为 Nscale 西弗吉尼亚州 AI 数据中心项目提供信用担保，覆盖电力与建设成本，园区将部署英伟达芯片并供 Anthropic 使用。Nscale 正筹备上市但估值遭部分投资方反对，近期新云企业上市遇冷。#英伟达# #AI算力#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/019/850.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T08:42:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-165e4da22dba",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "消息称 Anthropic 已成为马斯克旗下 SpaceX 最大单一客户，贡献超三分之一营收",
+      "titleZh": "消息称 Anthropic 已成为马斯克旗下 SpaceX 最大单一客户，贡献超三分之一营收",
+      "summary": "一位知情人士透露，Anthropic 已成为 SpaceX 的最大单一客户。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/019/845.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T08:20:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-699dd4b913ec",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "第一批用上WorkBuddy的乙方，已经提前下班了",
+      "titleZh": "第一批用上WorkBuddy的乙方，已经提前下班了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4048085285763584",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T08:12:08.149Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-1325a3b3bedc",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "马斯克脑机接口最狠升级，Grok接入大脑，意念可操控AI了",
+      "titleZh": "马斯克脑机接口最狠升级，Grok接入大脑，意念可操控AI了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4048035636558087",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T07:43:08.721Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "minimax-b10f4376d756",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "英伟达团队基于 MiniMax H3 开源视频增强方案，最高支持 4K 重生成",
+      "titleZh": "英伟达团队基于 MiniMax H3 开源视频增强方案，最高支持 4K 重生成",
+      "summary": "英伟达与麻省理工学院团队，在 Hugging Face 发布了视频增强项目 Open-H3-Regenerate-2K 的模型权重",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/10/506743.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T07:31:11.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-8beff4792f13",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax H3 开源生态持续拓展，英伟达团队开源 4K 视频增强方案",
+      "titleZh": "MiniMax H3 开源生态持续拓展，英伟达团队开源 4K 视频增强方案",
+      "summary": "近日，由英伟达与麻省理工学院研究人员组成的 Efficient-Large-Model 团队，在 Hugging Face 发布视频增强项目 Open-H3-Regenerate-2K 的模型权重，配套推理代码已在 NVlabs/Sana 仓库开放。该方案基于 MiniMax H3，将低分辨率视频草稿重新生成为高分辨率视频，支持 2560×1440 的 2K 输出，最高可实现 3840×2160 的原生 4K 重生成。 MiniMax H3 的完整系统包含多模态上下文处理、基础音视频生成和高分辨率重生成等环节。其中，已开放权重的 H3-Base 负责生成 768P 音视频，官方 H3-Regenerate-2K 模块通过 API 提供服务。此次发布的项目复用 H3 基础模型的生成能力，为高分辨率重生成环节提供了一套可自行部署的开放实现。 在细化模型的训练阶段，研究团队保持 H3 Trans…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/eJ3swacisd2iTByo.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T07:06:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-e72071956c10",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT Pro 额度翻倍：是让步，不是福利？",
+      "titleZh": "ChatGPT Pro 额度翻倍：是让步，不是福利？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4047841517484292",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T04:12:18.940Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-e903364cd8cd",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax Code 团队把自己每天用的 16 个 Agent 技能开源了",
+      "titleZh": "MiniMax Code 团队把自己每天用的 16 个 Agent 技能开源了",
+      "summary": "MiniMax Code 团队把他们自己天天在用的工作流和 skills 开源了。仓库开头第一句就把定位说清楚了：这不是提示词合集，也不是\"最佳实践\"清单，而是团队里的人每天真在用的东西——怎么让 AI 写的代码保持高标准、怎么判断一个任务该不该交给子 agent、一条长命令该等多久、长会话怎么不变得迟钝、每一轮到底是什么进了上...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/503308",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T02:57:23.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-91d729ff7d31",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "拿注意力层当内存——有人在 Qwen 权重里编译了一颗 RISC-V CPU",
+      "titleZh": "拿注意力层当内存——有人在 Qwen 权重里编译了一颗 RISC-V CPU",
+      "summary": "开发者 Divyansh Agrawal 往 Qwen 3.5 4B 的权重里编译了一颗真正的 RISC-V CPU，然后用模型自己的 Gated DeltaNet 注意力层当内存。他给这东西起名 Qwenputer。 先把话说明白：这不是插件、不是工具调用、也不是沙箱。CPU 完全跑在模型的前向传播里，能执行算术、跑 C 和 MicroPython 代码，不需要任何外部运行时。 原理...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/503307/qwenputer-risc-v",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T02:50:44.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-e2e176b41b7c",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic's Elvis lawsuit shows why AI companies need to face the music",
+      "titleZh": "Anthropic's Elvis lawsuit shows why AI companies need to face the music",
+      "summary": "Anthropic's latest copyright lawsuit over Elvis Presley songs exposes the AI industry's troubling dependence on other people's creative work.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-sued-for-allegedly-using-274-elvis-presley-songs-in-ai-training-and-its-about-time-ai-companies-faced-the-music",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T01:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "alibaba-qwen-990a7d5dce00",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里AI双线战：阿里云守B端底仓，千问赌C端入口",
+      "titleZh": "阿里AI双线战：阿里云守B端底仓，千问赌C端入口",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4046995399677829",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T00:25:26.179Z",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-c4db0296f395",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Nvidia is set to work even closer with Meta's slightly creepy Muse AI models — and it's even investing $3bn in Meta to show its support",
+      "titleZh": "Nvidia is set to work even closer with Meta's slightly creepy Muse AI models — and it's even investing $3bn in Meta to show its support",
+      "summary": "Nvidia plans $3 billion investment in Meta’s share offering as companies expand their partnership on Muse AI models and infrastructure.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/nvidia-is-set-to-work-even-closer-with-metas-slightly-creepy-muse-ai-models-and-its-even-investing-usd3bn-in-meta-to-show-its-support",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T00:25:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-1ee7bf1f066c",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "即日起，ChatGPT Pro使用额度翻倍",
+      "titleZh": "即日起，ChatGPT Pro使用额度翻倍",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4047560652405000",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T00:09:05.816Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-df62c6c01e4f",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "启元 CEO 田华：启元机器人接入WorkBuddy，不仅看见你的世界，还能走得到你身边",
+      "titleZh": "启元 CEO 田华：启元机器人接入WorkBuddy，不仅看见你的世界，还能走得到你身边",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/fHXiS2bsEFHDXdwVK6KP?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-10-29T20:22:05.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-56fa7327f2b2",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI-backed Thrive Holdings acquires ADT",
+      "titleZh": "OpenAI-backed Thrive Holdings acquires ADT",
+      "summary": "OpenAI-backed Thrive Holdings is buying ADT in a $15.3 billion deal, with plans to bring AI to the home security business.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-10-29T19:56:19.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "google-2a1a8a7c88a0",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "You can generate and edit Google Docs files directly in Gemini chats now",
+      "titleZh": "You can generate and edit Google Docs files directly in Gemini chats now",
+      "summary": "Now you can generate, preview, and edit PDFs, Google Docs, Google Sheets, slide decks, Markdown files, TXT files, and code directly within Google Gemini. The new file editing capabilities are available starting today for all Gemini users, and while PDF previews/editing works on both the web and mobile, all other file formats are only in [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-10-29T18:45:31.000Z",
+      "lang": "en"
+    }
+  ],
+  "health": [
+    {
+      "id": "ai-drama-insight/DataEye",
+      "vendor": "行业情报",
+      "label": "DataEye",
+      "ok": false,
+      "items": 0,
+      "error": "fetch failed"
+    },
+    {
+      "id": "alibaba-qwen/模型上架",
+      "vendor": "通义千问",
+      "label": "模型上架",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "alibaba-qwen/科技媒体",
+      "vendor": "通义千问",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "anthropic/36氪",
+      "vendor": "Claude",
+      "label": "36氪",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "anthropic/IT之家",
+      "vendor": "Claude",
+      "label": "IT之家",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "anthropic/Newsroom",
+      "vendor": "Claude",
+      "label": "Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "anthropic/海外媒体",
+      "vendor": "Claude",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "baidu-ernie/官方博客",
+      "vendor": "文心 ERNIE",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "baidu-kuku/官网版本",
+      "vendor": "库库AI",
+      "label": "官网版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "baidu-kuku/科技媒体",
+      "vendor": "库库AI",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-coze/更新动态",
+      "vendor": "扣子 Coze",
+      "label": "更新动态",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-coze/科技媒体",
+      "vendor": "扣子 Coze",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-doubao/IT之家",
+      "vendor": "豆包",
+      "label": "IT之家",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "bytedance-doubao/科技媒体",
+      "vendor": "豆包",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "claude-code/更新日志",
+      "vendor": "Claude Code",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "codex/36氪",
+      "vendor": "Codex",
+      "label": "36氪",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "codex/更新日志",
+      "vendor": "Codex",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "codex/海外媒体",
+      "vendor": "Codex",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cursor/更新日志",
+      "vendor": "Cursor",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cursor/海外媒体",
+      "vendor": "Cursor",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek/更新日志",
+      "vendor": "DeepSeek",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek/科技媒体",
+      "vendor": "DeepSeek",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "eastmoney-miaoxiang/妙想官方号",
+      "vendor": "妙想 Work",
+      "label": "妙想官方号",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "github-copilot/官方 Changelog",
+      "vendor": "GitHub Copilot",
+      "label": "官方 Changelog",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google/36氪",
+      "vendor": "Gemini",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google/官方博客",
+      "vendor": "Gemini",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google/海外媒体",
+      "vendor": "Gemini",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "line/reading",
+      "vendor": "AI 圈在读",
+      "label": "WaytoAGI 精选",
+      "ok": true,
+      "items": 14
+    },
+    {
+      "id": "line/trending",
+      "vendor": "GitHub 热榜",
+      "label": "trending 页抓取",
+      "ok": true,
+      "items": 88
+    },
+    {
+      "id": "meta-muse-spark/Meta Newsroom",
+      "vendor": "Meta 模型",
+      "label": "Meta Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse-spark/科技媒体",
+      "vendor": "Meta 模型",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/36氪",
+      "vendor": "Muse",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/IT之家",
+      "vendor": "Muse",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/Meta Newsroom",
+      "vendor": "Muse",
+      "label": "Meta Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/海外媒体",
+      "vendor": "Muse",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "minimax/官方博客",
+      "vendor": "MiniMax",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "minimax/科技媒体",
+      "vendor": "MiniMax",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "id": "moonshot-kimi/更新日志",
+      "vendor": "Kimi",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "moonshot-kimi/科技媒体",
+      "vendor": "Kimi",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "openai/36氪",
+      "vendor": "ChatGPT",
+      "label": "36氪",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "openai/IT之家",
+      "vendor": "ChatGPT",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/官方博客",
+      "vendor": "ChatGPT",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/海外媒体",
+      "vendor": "ChatGPT",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "qoderwake/Qoder 官方博客",
+      "vendor": "QoderWake",
+      "label": "Qoder 官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qoderwake/科技媒体",
+      "vendor": "QoderWake",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/IT之家",
+      "vendor": "千问办公",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/更新日志",
+      "vendor": "千问办公",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/科技媒体",
+      "vendor": "千问办公",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "replit/更新日志",
+      "vendor": "Replit",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-hunyuan/科技媒体",
+      "vendor": "腾讯混元",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-workbuddy/更新日志",
+      "vendor": "WorkBuddy",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-workbuddy/科技媒体",
+      "vendor": "WorkBuddy",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "trae/更新日志",
+      "vendor": "Trae",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "vscode/更新日志",
+      "vendor": "VS Code",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "worldlabs/官方博客",
+      "vendor": "World Labs",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xai-grok/API 更新日志",
+      "vendor": "Grok",
+      "label": "API 更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xai-grok/科技媒体",
+      "vendor": "Grok",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "xiaomi-mimo/更新日志",
+      "vendor": "MiMo 桌面端",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xiaomi-mimo/科技媒体",
+      "vendor": "MiMo 桌面端",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "zhipu/发布记录",
+      "vendor": "智谱 GLM",
+      "label": "发布记录",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "zhipu/科技媒体",
+      "vendor": "智谱 GLM",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    }
+  ]
+}
