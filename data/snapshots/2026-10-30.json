@@ -1,6 +1,6 @@
 {
   "date": "2026-10-30",
-  "generatedAt": "2026-10-30T03:22:08.857Z",
+  "generatedAt": "2026-10-30T03:36:21.774Z",
   "source": "live",
   "items": [
     {
@@ -886,8 +886,9 @@
       "id": "ai-drama-insight/DataEye",
       "vendor": "行业情报",
       "label": "DataEye",
-      "ok": true,
-      "items": 2
+      "ok": false,
+      "items": 0,
+      "error": "fetch failed"
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -901,7 +902,7 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
@@ -1047,8 +1048,9 @@
       "id": "eastmoney-miaoxiang/妙想官方号",
       "vendor": "妙想 Work",
       "label": "妙想官方号",
-      "ok": true,
-      "items": 0
+      "ok": false,
+      "items": 0,
+      "error": "取 JSON 失败（已重试 2 次）：https://caifuhao.eastmoney.com/gbapi/AuthorCFHList?listName=web&ps=30&p=1&uid=3786016976785808 — 抓取失败"
     },
     {
       "id": "github-copilot/官方 Changelog",
@@ -1292,9 +1294,8 @@
       "id": "xai-grok/API 更新日志",
       "vendor": "Grok",
       "label": "API 更新日志",
-      "ok": false,
-      "items": 0,
-      "error": "抓取失败 https://docs.x.ai/docs/release-notes — fetch failed"
+      "ok": true,
+      "items": 0
     },
     {
       "id": "xai-grok/科技媒体",
