@@ -5,6 +5,9 @@ const nextConfig = {
   outputFileTracingIncludes: {
     '/**': ['./data/**/*.json'],
   },
+  experimental: {
+    agentUpgrade: 'security',
+  },
 };
 
 export default nextConfig;
