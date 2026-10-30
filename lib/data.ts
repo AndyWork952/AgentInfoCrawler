@@ -1,17 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { TOPICS } from './catalog';
+import { ACTIVE_VENDOR_IDS } from './catalog';
 import type { Feed, NewsItem, Snapshot } from './types';
 
 const SNAPSHOT_DIR = path.join(process.cwd(), 'data', 'snapshots');
-
-/**
- * 只有登记在某个主题下的厂商，其条目才该出现在页面上。
- *
- * 退役的厂商（例如已迁到独立页 /trending 的 github-trending）历史数据还留在快照里，
- * 但不该再出现在主页——否则它既没有对应的二级 Tab、又会混进「全部」的时间流。
- */
-const ACTIVE_VENDORS = new Set<string>(TOPICS.flatMap((t) => t.vendors));
 
 function readSnapshots(): Snapshot[] {
   if (!fs.existsSync(SNAPSHOT_DIR)) return [];
@@ -43,7 +35,7 @@ export function loadFeed(): Feed {
   const byId = new Map<string, NewsItem>();
   for (const snapshot of snapshots) {
     for (const item of snapshot.items) {
-      if (!ACTIVE_VENDORS.has(item.vendorId)) continue;
+      if (!ACTIVE_VENDOR_IDS.has(item.vendorId)) continue;
       const prev = byId.get(item.id);
       if (!prev) {
         byId.set(item.id, item);

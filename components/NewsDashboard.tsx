@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import BrandMark from '@/components/BrandMark';
+import SourceHealthPill from '@/components/SourceHealthPill';
 import {
   MODEL_TYPE_HINT,
   MODEL_TYPE_LABEL,
@@ -22,6 +23,7 @@ import {
   windowLabel,
 } from '@/lib/format';
 import type { Feed, ModelType, NewsItem, TopicId, VendorId } from '@/lib/types';
+import type { HealthReport } from '@/lib/health';
 
 type VendorFilter = VendorId | 'all';
 type ModelTypeFilter = ModelType | 'all';
@@ -182,7 +184,7 @@ function NewsCard({ item, nowIso }: { item: NewsItem; nowIso: string }) {
   );
 }
 
-export default function NewsDashboard({ feed }: { feed: Feed }) {
+export default function NewsDashboard({ feed, health }: { feed: Feed; health: HealthReport }) {
   const [topicId, setTopicId] = useState<TopicId>('super-agent');
   const [vendorFilter, setVendorFilter] = useState<VendorFilter>('all');
   const [windowKey, setWindowKey] = useState<string>('24h');
@@ -353,6 +355,7 @@ export default function NewsDashboard({ feed }: { feed: Feed }) {
             <span className="dot" />
             数据更新于 {feed.latestGeneratedAt ? formatDateTime(feed.latestGeneratedAt) : '暂无'}
           </span>
+          <SourceHealthPill report={health} />
           {feed.isDemo ? <span className="meta-pill is-demo">示例数据</span> : null}
         </div>
       </header>

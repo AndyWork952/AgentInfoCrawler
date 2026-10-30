@@ -129,3 +129,6 @@ jobs:
           else
             echo "- ⚠ 「GitHub 热榜」今日未生成（${today}），大概率是抓取失败——不影响厂商快照" >> $GITHUB_STEP_SUMMARY
           fi
+          # 信源健康度：跨天比对快照里的 health 字段，把「连续失败」的信源标出来。
+          # 单源失败在抓取日志里只是一行 ⚠，静默降级久了没人知道少了一路数据——必须显式报。
+          node scripts/health-summary.mjs >> $GITHUB_STEP_SUMMARY

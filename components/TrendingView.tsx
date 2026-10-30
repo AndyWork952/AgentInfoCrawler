@@ -90,7 +90,13 @@ function TrendRow({
         </div>
       </div>
       <div className="trend-delta">
-        {isRising ? (
+        {isRising && repo.starsObserved ? (
+          <>
+            {/* star 台账攒出历史后，这里显示的是两次抓取间的真实观测差，比日均星代理可信 */}
+            <strong>+{formatCount(repo.starsObserved.delta)}</strong>
+            <span>{repo.starsObserved.days} 天实测</span>
+          </>
+        ) : isRising ? (
           <>
             <strong>均 {formatCount(repo.starsPerDay ?? 0)}</strong>
             <span>星/天</span>
@@ -357,7 +363,7 @@ export default function TrendingView({ feed }: { feed: TrendingFeed }) {
       <footer className="footer">
         <span>
           日榜/周榜来自 GitHub 官方 Trending（按区间 star 增量排）；「新项目」来自 GitHub Search
-          API（建仓 30 天内、按日均星排，只展示最新一期快照）。「AI / 通用工具」按项目名与描述的关键词自动标注
+          API（建仓 30 天内，有 star 台账历史时按实测增量排，否则按日均星排，只展示最新一期快照）。「AI / 通用工具」按项目名与描述的关键词自动标注
         </span>
         <span>共 {feed.snapshotCount} 个数据批次 · AgentInfoCrawler</span>
       </footer>

@@ -19,7 +19,6 @@ import * as cheerio from 'cheerio';
 import { fetchJson, fetchText } from '../lib/http';
 import { beijingDayKey } from '../../lib/format';
 import type { TrendingRepo } from '../../lib/types';
-import { AI_RE } from './discovery';
 
 const UA =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
@@ -28,6 +27,17 @@ const DAILY_URL = 'https://github.com/trending?since=daily';
 const WEEKLY_URL = 'https://github.com/trending?since=weekly';
 
 const clean = (s: string) => s.replace(/\s+/g, ' ').trim();
+
+/**
+ * AI 相关判据，只用于页面打「AI / 通用工具」标签，**不做过滤**。
+ *
+ * 刻意混用「词边界」与「不限边界的子串」：
+ *   带 \b 的（ai / ml / mcp / rag）避免命中 email、maintain 这类词；
+ *   不限边界的（agent / llm / gpt…）为了兜住 litellm、agent-skills、SwiftUI-Agent-Skill
+ *   这种把关键词拼进名字里的写法。
+ */
+const AI_RE =
+  /\bai\b|\bml\b|\bmcp\b|\brag\b|llm|gpt|copilot|claude|codex|gemini|openai|deepseek|qwen|llama|ollama|vllm|langchain|llamaindex|chatbot|agent|multimodal|diffusion|transformer|embedding|neural|machine learning|deep learning|world model|prompt|elevenlabs|voice clon|text-to-speech|\btts\b|\basr\b|whisper|comfyui|大模型|智能体/i;
 
 /** 「1,234」→ 1234；取不到数字时返回 0 */
 function toCount(raw: string): number {

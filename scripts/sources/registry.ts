@@ -24,10 +24,9 @@ import { collectFromMedia, MEDIA_FEEDS, MEDIA_FEEDS_EN, type MediaRule } from '.
 import { collectTagPage, ITHOME_TAGS, type TagPage } from './ithome-tag';
 import { collectMiaoxiang } from './caifuhao';
 import { collectAiDrama } from './dataeye';
-import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHunyuan, collectErnie, collectWorldLabs, collectOpenAiModels, collectAnthropicModels, collectGoogleModels, classifyModelType } from './models';
+import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHunyuan, collectErnie, collectWorldLabs, collectOpenAiModels, collectAnthropicModels, collectGoogleModels, collectXaiGrok, collectXaiGrokMedia, classifyModelType } from './models';
 import { collectCursor, collectTrae, collectClaudeCode, collectCopilot, collectVscode, collectReplit, collectCodex } from './coding';
 import { collectMetaMuse, collectMetaMuseSpark, collectMetaMuseSparkMedia } from './meta';
-import { collectProductHunt } from './discovery';
 import { collectKukuRelease } from './kuku';
 import type { CollectContext, RawItem, SourceDef } from './types';
 
@@ -150,6 +149,14 @@ const MEDIA_RULES: MediaRule[] = [
   { vendorId: 'qoderwake', locale: 'zh', matchIn: 'title', keywords: ['Qoder'] },
   { vendorId: 'xiaomi-mimo', locale: 'zh', matchIn: 'title', keywords: ['MiMo'] },
   { vendorId: 'qwen-office', locale: 'zh', matchIn: 'title', keywords: ['千问办公', 'QwenWork'] },
+  /* 国产模型四家：官方更新稀疏，媒体报道反而是主要发布渠道
+   * （实测极客公园 RSS 一周内就有 Kimi×2、DeepSeek×2）。关键词只用产品名，
+   * 「Kimi」「DeepSeek」「MiniMax」辨识度足够；智谱用「GLM」系列名 +「智谱」。
+   * 澎湃新闻 RSS 已下线，它的稿件由 Readhub 聚合兜底。 */
+  { vendorId: 'moonshot-kimi', locale: 'zh', matchIn: 'title', keywords: ['Kimi', '月之暗面'] },
+  { vendorId: 'deepseek', locale: 'zh', matchIn: 'title', keywords: ['DeepSeek', '深度求索'] },
+  { vendorId: 'minimax', locale: 'zh', matchIn: 'title', keywords: ['MiniMax'] },
+  { vendorId: 'zhipu', locale: 'zh', matchIn: 'title', keywords: ['智谱', 'GLM'] },
   // 库库AI 官方站是纯前端 SPA、没有更新日志，媒体侧是它唯一能讲「改了什么」的补充；
   // 「库库」单独两个字会命中「小库」「库库商城」这类无关主体，只用完整产品名与英文名
   {
@@ -703,6 +710,27 @@ export const SOURCES: SourceDef[] = [
     collect: collectWorldLabs,
   },
   {
+    /**
+     * xAI / Grok。一手源是官方 API 更新日志（日期精确到天，见 models.ts 注释）；
+     * 主站 x.ai/news 有 Cloudflare 拦截，抓不了。
+     */
+    vendorId: 'xai-grok',
+    ...VENDOR_SOURCES['xai-grok'],
+    sourceType: 'release-note',
+    topicId: 'llm-update',
+    collect: collectXaiGrok,
+  },
+  {
+    /** Grok 的媒体补充：官方日志偏 API，产品 / 舆论侧的动静靠媒体关键词兜 */
+    vendorId: 'xai-grok',
+    status: 'active',
+    label: '科技媒体',
+    url: MEDIA_FEEDS[0].url,
+    sourceType: 'media',
+    topicId: 'llm-update',
+    collect: collectXaiGrokMedia,
+  },
+  {
     /** 大模型更新视角下的 OpenAI：只看模型发版，与「超级智能体」的产品公告分开 */
     vendorId: 'openai',
     status: 'active',
@@ -795,21 +823,9 @@ export const SOURCES: SourceDef[] = [
     collect: collectReplit,
   },
 
-  /* ═══════════════ 发现型信源（榜单快照，非厂商更新） ═══════════════
-   *
-   * 官方博客 / 更新日志都是「盯着一家厂商看」，看不到「新玩家」。
-   * 这两个来源补的是另一路信号：当下冒出来的新东西。实现见 discovery.ts。
-   * sourceType 记成 ranking（榜单），页面上和 AI 漫剧的热度榜是同一类。
-   */
-
-  {
-    /** Product Hunt 当日榜里的 AI 新产品——回答「市面上又冒出了谁」 */
-    vendorId: 'product-hunt',
-    ...VENDOR_SOURCES['product-hunt'],
-    sourceType: 'ranking',
-    topicId: 'new-products',
-    collect: collectProductHunt,
-  },
-  // GitHub 热榜已迁出主题体系：不再是「某家厂商的信源」，而是一条独立数据线
+  // 发现型信源（Product Hunt 日榜）已下线：CI 的数据中心 IP 段被 Cloudflare 拦，
+  // 日榜拿不到名次与票数、只能回退 Atom feed（一天 40 多条无名次的新品，噪音大于信号）。
+  // 「新玩家」这一路信号现在由 /trending 的「新项目」口径承担（GitHub 新仓，带真实增量）。
+  // GitHub 热榜也早已迁出主题体系：不再是「某家厂商的信源」，而是一条独立数据线
   // （抓取在 sources/trending.ts，存储在 data/trending/，页面在 /trending）。
 ];

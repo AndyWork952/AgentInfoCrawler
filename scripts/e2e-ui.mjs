@@ -4,7 +4,7 @@
  * 用法：先 npm start 把生产包跑在 3000 端口，然后 npm run e2e。
  * 会依次验证：来源筛选（全部 → 官方 → 媒体 → 具体来源 → 清除 → 切空内容厂商后回落）、
  * 大模型更新的模型类型筛选、AI 漫剧的热度指标、Meta Muse / Muse Spark 的接入、
- * 「新品雷达」发现型条目的接入、千问办公的接入，
+ * 千问办公的接入、时间线页的筛选，
  * 以及两个独立页的渲染与隔离性：「WaytoAGI 精选」(/reading) 与「GitHub 热榜」(/trending)。
  * 断言只依赖交互逻辑、不依赖当天抓到多少条——所以先把时间范围放宽到「全部时间」。
  * 全绿打印「全部通过 ✅」。
@@ -242,11 +242,17 @@ async function main() {
     await pickWindow('全部');
     await settle(); await sleep(400);
     const sparkTab = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('Muse Spark'))`);
-    console.log(`\n⑨ Meta 厂商 Tab：超级智能体 Muse=${museTab} · 大模型更新 Muse Spark=${sparkTab}`);
+    // xAI / Grok：官方 API 更新日志只挂「大模型更新」，不应出现在超级智能体
+    const grokTab = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('Grok'))`);
+    await clickTopic('超级智能体');
+    await settle(); await sleep(300);
+    const grokInAgent = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('Grok'))`);
+    console.log(`\n⑨ Meta/xAI 厂商 Tab：超级智能体 Muse=${museTab} · 大模型更新 Muse Spark=${sparkTab} · Grok=${grokTab} · Grok 误入超级智能体=${grokInAgent}`);
     results.push(['Meta Muse / Muse Spark 已接入对应主题', museTab === true && sparkTab === true]);
+    results.push(['Grok 已接入大模型更新且未串到超级智能体', grokTab === true && grokInAgent === false]);
 
-    // ⑩ 新品雷达已从「超级智能体」移出、成为独立主题（它回答的是「市面上又冒出了谁」，
-    //    和「我盯的这几家做了什么」是两个问题）；GitHub 热榜已迁成独立页，
+    // ⑩ 已下线的模块不能回来：Product Hunt「新品雷达」整块移除（CI 的 IP 段被 Cloudflare 拦，
+    //    拿不到名次票数、只能退回无名次的 feed，噪音大于信号）；GitHub 热榜已迁成独立页，
     //    AI 编程下不应再有旧「开源风向」入口（防止旧路复活）
     await clickTopic('超级智能体');
     await pickWindow('全部');
@@ -263,9 +269,9 @@ async function main() {
     const ghTabGone = await evalJs(
       `![...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('开源风向'))`,
     );
-    console.log(`\n⑩ 主题归属：超级智能体已无新品雷达=${phVendorGone} · 主题层有新品雷达=${phTopicExists} · AI 编程 已无开源风向=${ghTabGone}`);
-    results.push(['新品雷达已移出超级智能体', phVendorGone === true]);
-    results.push(['新品雷达成为独立主题', phTopicExists === true]);
+    console.log(`\n⑩ 主题归属：超级智能体无新品雷达=${phVendorGone} · 主题层无新品雷达=${!phTopicExists} · AI 编程 已无开源风向=${ghTabGone}`);
+    results.push(['超级智能体下已无「新品雷达」', phVendorGone === true]);
+    results.push(['主题行已无「新品雷达」（Product Hunt 下线）', phTopicExists === false]);
     results.push(['AI 编程下已无「开源风向」旧入口', ghTabGone === true]);
 
     // ⑩c 主题行顺序：AI 漫剧是「内容赛道」，排在所有工具 / 模型主题之后，
@@ -275,26 +281,6 @@ async function main() {
     );
     console.log(`⑩c 主题行顺序：${topicOrder.join(' → ')}`);
     results.push(['AI 漫剧排在主题行最后', topicOrder[topicOrder.length - 1] === 'AI 漫剧']);
-
-    // ⑩b 新品雷达主题：卡片必须带「日榜名次 + 票数」两个指标，否则等于退回了没有热度信息的 feed
-    await clickTopic('新品雷达');
-    await pickWindow('全部');
-    await settle(); await sleep(500);
-    const phCards = await evalJs(`(() => {
-      const cards = [...document.querySelectorAll('.card')];
-      const names = cards.map(c => c.querySelector('.metric-name')?.textContent?.trim() ?? '');
-      return {
-        cards: cards.length,
-        withRank: cards.filter(c => [...c.querySelectorAll('.metric-name')].some(m => m.textContent.trim() === '日榜')).length,
-        withScore: cards.filter(c => [...c.querySelectorAll('.metric-name')].some(m => m.textContent.trim() === '票数')).length,
-        sample: cards.slice(0, 3).map(c => [...c.querySelectorAll('.metric')].map(m => m.textContent.trim()).join(' ')),
-      };
-    })()`);
-    console.log(`⑩b 新品雷达：${phCards.cards} 张卡片 · 带名次 ${phCards.withRank} · 带票数 ${phCards.withScore} · 样例「${phCards.sample.join(' / ')}」`);
-    results.push([
-      '新品雷达卡片带日榜名次与票数',
-      phCards.cards > 0 && phCards.withRank === phCards.cards && phCards.withScore === phCards.cards,
-    ]);
 
     // ⑪ 千问办公已接入「超级智能体」（Tab 存在性；内容随当天数据波动，不作强断言）
     await clickTopic('超级智能体');
@@ -386,7 +372,10 @@ async function main() {
       title: document.querySelector('.brand-title')?.textContent?.trim() ?? '',
       rows: document.querySelectorAll('a.trend-row').length,
       withDelta: [...document.querySelectorAll('a.trend-row')].filter(r => /^\\+[\\d.]+k?$/.test(r.querySelector('.trend-delta strong')?.textContent?.trim() ?? '')).length,
-      ranks: [...document.querySelectorAll('.trend-rank')].map(e => Number(e.textContent.trim())),
+      // 名次只检查最新一期（第一个 .day-group）内部递增——日榜是按天分期的，
+      // 每期名次各自从 1 开始，对整页累积列表断言全局递增本身就是错的
+      ranks: [...(document.querySelector('.day-group')?.querySelectorAll('.trend-rank') ?? [])].map(e => Number(e.textContent.trim())),
+      firstRepo: document.querySelector('.day-group a.trend-row .trend-repo')?.textContent?.trim() ?? '',
       hasBack: !!document.querySelector('a[href="/"]'),
       vendorTabs: document.querySelectorAll('.tab').length,
     }))()`);
@@ -396,7 +385,7 @@ async function main() {
       'GitHub 热榜独立页渲染正常',
       trendHydrated === true && tr.title.includes('GitHub') && tr.rows > 0 && tr.withDelta === tr.rows,
     ]);
-    results.push(['热榜按名次递增排列', tr.rows > 0 && ranksAscending]);
+    results.push(['热榜按名次递增排列', tr.ranks.length > 0 && ranksAscending]);
     results.push(['热榜页不含厂商 Tab（与厂商序列分离）', tr.vendorTabs === 0]);
 
     // 切周榜：口径切换应可用，条数可以变但必须仍能渲染
@@ -453,12 +442,18 @@ async function main() {
     console.log(`⑬d 新项目下时间范围开关：${trRisingMeta.hasRange ? '仍显示（应为隐藏）' : '已隐藏'} · 无数据空态=${trRisingMeta.emptyMark}`);
     results.push(['新项目口径隐藏时间范围开关（只展示最新一期）', trRisingMeta.hasRange === false]);
 
-    // ⑬e 搜索框：在 60 条里直接定位某个项目（受控输入要走原生 setter 才能触发 React）
+    // ⑬e 搜索框：用当前榜首的仓库名去搜（写死某个项目名会因榜单轮换而失效）。
+    // 注意先切回日榜——firstRepo 取自日榜第一期，而搜索前停留在「新项目」口径下，
+    // 两个口径的仓库池不同，跨口径搜索会假阴性。受控输入要走原生 setter 才能触发 React
+    const searchKeyword = (tr.firstRepo || '').split('/').pop();
     const trSearch = await evalJs(`(async () => {
+      const daily = [...document.querySelectorAll('.window-switch[aria-label="榜单口径"] button')]
+        .find(b => b.textContent.trim() === '日榜');
+      if (daily) { daily.click(); await new Promise(r => setTimeout(r, 400)); }
       const input = document.querySelector('.trend-search-input');
-      if (!input) return { found: false, rows: 0, names: [], count: '' };
+      if (!input || !${JSON.stringify(searchKeyword || '')}) return { found: false, rows: 0, names: [], count: '' };
       const setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;
-      setter.call(input, 'filee');
+      setter.call(input, ${JSON.stringify(searchKeyword || '')});
       input.dispatchEvent(new Event('input', { bubbles: true }));
       await new Promise(r => setTimeout(r, 500));
       const rows = [...document.querySelectorAll('a.trend-row')];
@@ -469,9 +464,11 @@ async function main() {
         count: document.querySelector('.trend-search-count')?.textContent?.replace(/\\s+/g, ' ').trim() ?? '',
       };
     })()`);
-    const searchHitFilee = trSearch.names.some((n) => /filee/i.test(n));
-    console.log(`⑬e 搜索 filee：${trSearch.rows} 条命中 ${trSearch.names.join(', ')} · 计数「${trSearch.count}」`);
-    results.push(['热榜搜索能直接定位到项目', trSearch.found === true && trSearch.rows === 1 && searchHitFilee]);
+    const searchHit = trSearch.names.some((n) =>
+      n.toLowerCase().includes((searchKeyword || '').toLowerCase()),
+    );
+    console.log(`⑬e 搜索「${searchKeyword}」：${trSearch.rows} 条命中 ${trSearch.names.join(', ')} · 计数「${trSearch.count}」`);
+    results.push(['热榜搜索能直接定位到项目', trSearch.found === true && trSearch.rows >= 1 && searchHit]);
 
     // ⑬f 清空搜索后应恢复完整榜单
     const trSearchCleared = await evalJs(`(async () => {
@@ -484,10 +481,51 @@ async function main() {
     console.log(`⑬f 清空搜索：恢复 ${trSearchCleared.rows} 条`);
     results.push(['清空搜索恢复完整榜单', trSearchCleared.rows > 1]);
 
+
+    await send('Page.navigate', { url: PAGE });
+    await sleep(1200);
+
     writeFileSync('/tmp/trending-page.png',
       Buffer.from((await send('Page.captureScreenshot', { format: 'png' })).data, 'base64'));
     await send('Page.navigate', { url: PAGE });
     await sleep(1200);
+
+    // ⑮ 信源健康度：顶栏 pill 能开合，面板要给出「按主题分组」的覆盖情况。
+    //    这条改动原本只做在 Actions Summary 里，等于没人看；既然搬到页面上，就得验证它真的能看。
+    const healthPill = await evalJs(`(() => {
+      const pill = document.querySelector('.health-pill');
+      return {
+        exists: !!pill,
+        text: pill?.textContent?.trim() ?? '',
+        panelBeforeClick: !!document.querySelector('.health-panel'),
+      };
+    })()`);
+
+    const healthOpen = await evalJs(`(async () => {
+      document.querySelector('.health-pill')?.click();
+      await new Promise(r => setTimeout(r, 350));
+      const panel = document.querySelector('.health-panel');
+      if (!panel) return { open: false, groups: [], head: '', note: '' };
+      return {
+        open: true,
+        head: panel.querySelector('.health-panel-head strong')?.textContent?.trim() ?? '',
+        groups: [...panel.querySelectorAll('.health-group')].map(g => g.textContent.replace(/\\s+/g, ' ').trim()),
+        note: panel.querySelector('.health-note')?.textContent?.replace(/\\s+/g, ' ').trim() ?? '',
+      };
+    })()`);
+
+    // 点外面应收起（面板是浮层，不关会一直挡内容）。
+    // 关闭监听挂的是 mousedown 而不是 click——只会点 click 是关不掉的。
+    await evalJs(`document.body.dispatchEvent(new MouseEvent('mousedown', { bubbles: true }))`);
+    await sleep(250);
+    const healthDismissed = await evalJs(`!document.querySelector('.health-panel')`);
+
+    console.log(`⑮ 信源健康度：pill「${healthPill.text}」· 面板标题「${healthOpen.head}」· 分组 ${healthOpen.groups.length} 组：${healthOpen.groups.join(' / ')}`);
+    console.log(`   说明行：${healthOpen.note}`);
+    results.push(['顶栏有信源健康度入口', healthPill.exists === true && /路信源(正常|异常)/.test(healthPill.text)]);
+    results.push(['默认不展开面板', healthPill.panelBeforeClick === false]);
+    results.push(['点开后面板按主题给出覆盖情况', healthOpen.open === true && healthOpen.groups.length >= 3]);
+    results.push(['点空白处收起面板', healthDismissed === true]);
 
     // 截一张最终整页图
     writeFileSync('/tmp/board-final.png',

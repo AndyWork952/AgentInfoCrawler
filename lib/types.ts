@@ -1,5 +1,5 @@
 /** 主题（一级 Tab）标识 */
-export type TopicId = 'super-agent' | 'ai-drama' | 'llm-update' | 'ai-coding' | 'new-products';
+export type TopicId = 'super-agent' | 'ai-drama' | 'llm-update' | 'ai-coding';
 
 /** 厂商（二级 Tab）标识 */
 export type VendorId =
@@ -19,8 +19,6 @@ export type VendorId =
   | 'qwen-office'
   /* 百度文库 / 网盘的通用办公智能体（原 GenFlow） */
   | 'baidu-kuku'
-  /** 发现型：Product Hunt 上当前在榜的 AI 新产品（榜单快照，非某家厂商） */
-  | 'product-hunt'
   /* AI 漫剧 */
   | 'hongguo'
   | 'douyin-drama'
@@ -35,6 +33,8 @@ export type VendorId =
   | 'baidu-ernie'
   | 'meta-muse-spark'
   | 'worldlabs'
+  /* xAI：Grok 系列模型（官方 API 更新日志） */
+  | 'xai-grok'
   /* AI 编程 */
   | 'cursor'
   | 'trae'
@@ -118,6 +118,26 @@ export interface NewsItem {
   tags?: string[];
 }
 
+/**
+ * 单个信源一轮抓取的健康状态。
+ * 写进当天快照，CI 的汇总步骤跨天比对它，就能发现「连续失败」的信源——
+ * 否则单源失败只留在日志里，静默降级久了没人知道少了一路数据。
+ */
+export interface SourceHealth {
+  /** 稳定 key：`vendorId/label`（独立数据线用 `line/reading` 这类），跨天可比对 */
+  id: string;
+  /** 厂商显示名，汇总里直接可读 */
+  vendor: string;
+  /** 信源名 */
+  label: string;
+  /** 本轮抓取是否抛错（0 条不算失败——低频信源没更新是正常态） */
+  ok: boolean;
+  /** 本轮窗口内抓到的条数 */
+  items: number;
+  /** 失败原因摘要（截到 120 字符，避免快照被长堆栈撑爆） */
+  error?: string;
+}
+
 /** 一次抓取产出的快照，对应 data/snapshots/ 下的一个 JSON 文件 */
 export interface Snapshot {
   /** 数据覆盖日期（北京时间）YYYY-MM-DD */
@@ -127,6 +147,8 @@ export interface Snapshot {
   /** demo = 内置示例数据，live = 真实抓取 */
   source: 'demo' | 'live';
   items: NewsItem[];
+  /** 本轮各信源健康状态；老快照没有该字段。同日多轮时与已有条目按键合并 */
+  health?: SourceHealth[];
 }
 
 /**
@@ -207,6 +229,22 @@ export interface TrendingRepo {
    * 一个 owner 短期内冒出好几个高星新仓，是刷星/批量生成的强信号——只标注，不过滤。
    */
   sameOwner?: number;
+  /**
+   * 实测 star 增量（仅当 star 台账里有 ≤31 天前的一次历史观测时才有）。
+   * 与 starsPerDay 的区别：这是**真实观测差**（当前 star − 上次抓到时的 star），
+   * 而 starsPerDay 是 `总量 ÷ 建仓天数` 的代理指标，区分不出「早期爆发、近期停滞」。
+   * 新项目口径的排序：有它就按 `delta / days` 排，没有再回落 starsPerDay。
+   */
+  starsObserved?: {
+    /** 上次观测日期 */
+    prevDate: string;
+    /** 上次观测时的 star 数 */
+    prevStars: number;
+    /** 间隔天数 */
+    days: number;
+    /** 实测增量 */
+    delta: number;
+  };
 }
 
 /** 一天一期热榜，对应 data/trending/ 下的一个 JSON 文件 */

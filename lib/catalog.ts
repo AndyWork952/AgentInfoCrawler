@@ -118,19 +118,6 @@ export const VENDORS: Record<VendorId, Vendor> = {
     homepage: 'https://kukuai.cn/',
   },
 
-  /**
-   * 发现型条目：不是一家厂商，而是「当天冒出来的 AI 新产品」这一路信号。
-   * 挂在独立主题「新品雷达」下，不往厂商堆里塞——它回答的是另一个问题。
-   */
-  'product-hunt': {
-    id: 'product-hunt',
-    name: '新品雷达',
-    company: 'Product Hunt',
-    color: '#DA552F',
-    tint: 'rgba(218,85,47,0.10)',
-    homepage: 'https://www.producthunt.com/leaderboard/daily',
-  },
-
   /* ─────────────── AI 漫剧 ─────────────── */
 
   hongguo: {
@@ -232,6 +219,14 @@ export const VENDORS: Record<VendorId, Vendor> = {
     tint: 'rgba(124,58,237,0.10)',
     homepage: 'https://www.worldlabs.ai/blog',
   },
+  'xai-grok': {
+    id: 'xai-grok',
+    name: 'Grok',
+    company: 'xAI',
+    color: '#111827',
+    tint: 'rgba(17,24,39,0.08)',
+    homepage: 'https://x.ai/news',
+  },
 
   /* ─────────────── AI 编程 ─────────────── */
 
@@ -328,18 +323,6 @@ export const TOPICS: Topic[] = [
     available: true,
   },
   {
-    /**
-     * 单独成一个主题，而不是塞进「超级智能体」当第 14 个厂商。
-     * 它讲的是「市面上又冒出了哪些新玩家」，和「我盯着的那几家今天做了什么」
-     * 是两个问题；混在一起时，一天 20 多条新品会把真实厂商的动态整个压住。
-     */
-    id: 'new-products',
-    name: '新品雷达',
-    description: 'Product Hunt 当日榜：AI 新产品按社区投票排名，用来发现还没进视野的新玩家',
-    vendors: ['product-hunt'],
-    available: true,
-  },
-  {
     id: 'llm-update',
     name: '大模型更新',
     description: '国内外基础大模型的版本发布与能力迭代',
@@ -355,6 +338,7 @@ export const TOPICS: Topic[] = [
       'anthropic',
       'google',
       'meta-muse-spark',
+      'xai-grok',
       'worldlabs',
     ],
     available: true,
@@ -410,6 +394,18 @@ export const MODEL_TYPE_HINT: Record<ModelType, string> = {
 export function isModelType(value: string): value is ModelType {
   return (MODEL_TYPE_ORDER as string[]).includes(value);
 }
+
+/**
+ * 当前仍在运行的厂商 id 集合。
+ *
+ * 下线厂商（例如已移除的 product-hunt）的条目与 health 记录还留在历史快照里，
+ * 任何「当前状态」类的统计都必须把它排除——否则页面会显示一路已经不存在的信源。
+ * 抓取脚本与页面都应该用这一份定义，避免两边口径漂移。
+ */
+export const ACTIVE_VENDOR_IDS = new Set<string>(TOPICS.flatMap((t) => t.vendors));
+
+/** 独立数据线（不是厂商）：health 里的 id 形如 `line/reading`、`line/trending` */
+export const STANDALONE_VENDOR_ID = 'line';
 
 export function getTopic(id: TopicId): Topic {
   const topic = TOPICS.find((t) => t.id === id);

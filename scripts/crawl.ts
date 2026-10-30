@@ -8,14 +8,22 @@
  *
  * 流程：并发抓取各信源 → 窗口过滤 → 去重 → 厂商归类 → （可选）AI 摘要 → 写当天快照
  */
-import { TOPICS, VENDORS } from '../lib/catalog';
+import { ACTIVE_VENDOR_IDS, STANDALONE_VENDOR_ID, TOPICS, VENDORS } from '../lib/catalog';
 import { beijingDayKey } from '../lib/format';
-import type { NewsItem, VendorId, TopicId, ReadingEntry, TrendingRepo } from '../lib/types';
+import type {
+  NewsItem,
+  VendorId,
+  TopicId,
+  ReadingEntry,
+  TrendingRepo,
+  SourceHealth,
+} from '../lib/types';
 import { windowStart, logTime } from './lib/dates';
 import { createSummarizer, resolveProvider, summarizeItems } from './lib/summarize';
 import { itemId, readSnapshot, removeDemoSnapshots, writeSnapshot } from './lib/snapshot';
 import { readReading, writeReading } from './lib/reading-store';
 import { readTrending, writeTrending } from './lib/trending-store';
+import { appendToLedger, readLedger, observedDelta } from './lib/star-ledger';
 import { translateShortLines } from './lib/i18n';
 import { SOURCES } from './sources/registry';
 import { collectWaytoagi } from './sources/reading';
@@ -127,6 +135,21 @@ async function main() {
 
   results.sort((a, b) => a.source.vendorId.localeCompare(b.source.vendorId));
 
+  // ── 信源健康度：每轮抓取的结果记下来，最后写进快照，供 CI 汇总跨天比对 ──
+  // key 用 `vendorId/label` 保证跨天稳定；0 条不算失败——低频信源没更新是正常态。
+  const healthMap = new Map<string, SourceHealth>();
+  for (const { source, raw, error } of results) {
+    const inWin = raw.filter((r) => r.publishedAt && Date.parse(r.publishedAt) >= sinceMs).length;
+    healthMap.set(`${source.vendorId}/${source.label}`, {
+      id: `${source.vendorId}/${source.label}`,
+      vendor: VENDORS[source.vendorId].name,
+      label: source.label,
+      ok: !error,
+      items: inWin,
+      ...(error ? { error: error.slice(0, 120) } : {}),
+    });
+  }
+
   // ── 汇总 + 去重 ──
   const byId = new Map<string, NewsItem>();
   const duplicates = new Set<string>();
@@ -216,19 +239,6 @@ async function main() {
   }
 
   const items = [...merged.values()].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
-  const file = writeSnapshot({
-    date: runDay,
-    generatedAt: new Date(nowMs).toISOString(),
-    source: 'live',
-    items,
-  });
-
-  const removedDemo = removeDemoSnapshots();
-  console.log(`\n✓ 已写入 ${file}`);
-  console.log(`  批次条目 ${items.length} 条（本轮新增 ${added} 条）`);
-  if (removedDemo.length > 0) {
-    console.log(`  已移除示例数据批次：${removedDemo.join(', ')}`);
-  }
 
   // ── AI 圈在读（WaytoAGI 每日精选）：独立数据线，写进 data/reading/ ──
   // 它不是厂商、不属于任何主题，所以不参与上面的归类/去重，也不因它失败而中断主流程。
@@ -236,6 +246,14 @@ async function main() {
   if (!opts.only) {
     try {
       const entries = await collectWaytoagi(nowMs);
+      // 独立数据线也纳入健康度台账：CI 汇总要靠它发现「reading 断更」
+      healthMap.set('line/reading', {
+        id: 'line/reading',
+        vendor: 'AI 圈在读',
+        label: 'WaytoAGI 精选',
+        ok: true,
+        items: entries.length,
+      });
       const existingReading = readReading(runDay);
       const mergedReading = new Map<string, ReadingEntry>();
       for (const e of existingReading?.entries ?? []) mergedReading.set(e.id, e);
@@ -255,6 +273,14 @@ async function main() {
         `\n✓ AI 圈在读（WaytoAGI）→ ${readingFile}\n  累计 ${readingItems.length} 期（本轮新增 ${readingAdded} 期）`,
       );
     } catch (err) {
+      healthMap.set('line/reading', {
+        id: 'line/reading',
+        vendor: 'AI 圈在读',
+        label: 'WaytoAGI 精选',
+        ok: false,
+        items: 0,
+        error: (err as Error).message.slice(0, 120),
+      });
       console.warn(`\n⚠ AI 圈在读抓取失败（不影响厂商快照）：${(err as Error).message}`);
     }
   }
@@ -264,6 +290,13 @@ async function main() {
   if (!opts.only) {
     try {
       const { daily, weekly, rising } = await collectGithubTrending();
+      healthMap.set('line/trending', {
+        id: 'line/trending',
+        vendor: 'GitHub 热榜',
+        label: 'trending 页抓取',
+        ok: true,
+        items: daily.length + weekly.length + rising.length,
+      });
 
       // 与当天已有快照合并：新抓的覆盖同 id 的旧记录（star 数会变），
       // 然后按增量重排名次——榜单的语义就是「按今天涨了多少排」。
@@ -304,6 +337,39 @@ async function main() {
       };
       const mergedRising = mergeRising(existingTrending?.rising, rising);
 
+      // ── star 台账：本轮抓到的 star 数按天记录（daily/weekly/rising 全记）──
+      // 抓取流程本来就拿到每个在榜仓库的当前 star 数，记下来跨天做差，
+      // 「新项目」口径就能从日均星代理指标升级为真实观测增量，零额外 API 请求。
+      try {
+        const seen = new Set<string>();
+        const observations = [...mergedDaily, ...mergedWeekly, ...mergedRising]
+          .filter((r) => (seen.has(r.fullName) ? false : seen.add(r.fullName)))
+          .map((r) => ({ fullName: r.fullName, stars: r.stars }));
+        const size = appendToLedger(observations, runDay, new Date(nowMs).toISOString());
+        console.log(`  star 台账：本轮记录 ${observations.length} 个仓库，累计 ${size} 个`);
+      } catch (err) {
+        console.warn(`  star 台账写入失败（不影响热榜本身）：${(err as Error).message}`);
+      }
+
+      // 给新项目挂实测增量并重排：有台账观测的按实测日均排，没有的回落日均星代理。
+      // 头几天台账只有一天数据，全员回落——这是预期行为，攒几天后实测增量会逐渐接管排序。
+      const ledger = readLedger();
+      const enrichedRising = mergedRising
+        .map((r) => {
+          const obs = observedDelta(ledger, r.fullName, r.stars, runDay);
+          return obs ? { ...r, starsObserved: obs } : r;
+        })
+        .sort((a, b) => {
+          const rateA = a.starsObserved
+            ? a.starsObserved.delta / a.starsObserved.days
+            : (a.starsPerDay ?? 0);
+          const rateB = b.starsObserved
+            ? b.starsObserved.delta / b.starsObserved.days
+            : (b.starsPerDay ?? 0);
+          return rateB - rateA || b.stars - a.stars;
+        })
+        .map((r, i) => ({ ...r, rank: i + 1 }));
+
       // ── 中文对照（可选）──
       // 没配 LLM_PROVIDER / 没 Key 时 translateShortLines 返回空 Map，
       // 快照里就不写 descriptionZh，页面自然只显示英文原文：不编造、不占位。
@@ -315,7 +381,7 @@ async function main() {
       try {
         const descs = [
           ...new Set(
-            [...mergedDaily, ...mergedWeekly, ...mergedRising]
+            [...mergedDaily, ...mergedWeekly, ...enrichedRising]
               .map((r) => r.description.trim())
               .filter(Boolean),
           ),
@@ -331,7 +397,7 @@ async function main() {
             });
           dailyOut = attach(mergedDaily);
           weeklyOut = attach(mergedWeekly);
-          risingOut = attach(mergedRising);
+          risingOut = attach(enrichedRising);
           zhCount = descs.filter((d) => i18n.translated.has(d)).length;
           console.log(
             `  中文对照：${zhCount}/${zhTotal} 条（词库命中 ${i18n.cached} 条 · ${i18n.provider}${i18n.failedBatches > 0 ? ` · ${i18n.failedBatches} 批失败` : ''}）`,
@@ -355,8 +421,44 @@ async function main() {
         `\n✓ GitHub 热榜 → ${trendingFile}\n  日榜 ${dailyOut.length} 条 / 周榜 ${weeklyOut.length} 条 / 新项目 ${risingOut.length} 条`,
       );
     } catch (err) {
+      healthMap.set('line/trending', {
+        id: 'line/trending',
+        vendor: 'GitHub 热榜',
+        label: 'trending 页抓取',
+        ok: false,
+        items: 0,
+        error: (err as Error).message.slice(0, 120),
+      });
       console.warn(`\n⚠ GitHub 热榜抓取失败（不影响厂商快照）：${(err as Error).message}`);
     }
+  }
+
+  // 与当天已有快照的 health 按键合并：--only 调试只碰指定厂商，其他信源状态保留。
+  // 合并时剔除已下线厂商的记录，否则它们会作为「幽灵信源」一直留在快照里。
+  const mergedHealth = [
+    ...new Map<string, SourceHealth>(
+      [...(existing?.health ?? []), ...healthMap.values()]
+        .filter((h) => {
+          const vendorId = h.id.split('/')[0];
+          return ACTIVE_VENDOR_IDS.has(vendorId) || vendorId === STANDALONE_VENDOR_ID;
+        })
+        .map((h) => [h.id, h]),
+    ).values(),
+  ].sort((a, b) => a.id.localeCompare(b.id));
+
+  const file = writeSnapshot({
+    date: runDay,
+    generatedAt: new Date(nowMs).toISOString(),
+    source: 'live',
+    items,
+    health: mergedHealth,
+  });
+
+  const removedDemo = removeDemoSnapshots();
+  console.log(`\n✓ 已写入 ${file}`);
+  console.log(`  批次条目 ${items.length} 条（本轮新增 ${added} 条）`);
+  if (removedDemo.length > 0) {
+    console.log(`  已移除示例数据批次：${removedDemo.join(', ')}`);
   }
 
   // 全部信源都失败时以非零码退出，让 CI 报警

@@ -7,11 +7,11 @@
  *   · VS Code   —— 整页就是「当前这一期」，h1 是版本号、p.release-metadata 里有日期
  *   · Trae      —— 博客列表，日期在详情页
  *   · Claude Code —— 官方 CHANGELOG.md（GitHub 原始文件）
- *   · Replit    —— 侧栏按日期分组，正文里是条目
+ *   · Replit    —— 更新入口按月份分组，日期在链接路径里（/updates/YYYY/MM/DD/changelog）
  */
 import * as cheerio from 'cheerio';
 import { fetchText } from '../lib/http';
-import { parseDate, partsToIso, parseFeedDate } from '../lib/dates';
+import { parseDate, partsToIso, parseFeedDate, beijingIso } from '../lib/dates';
 import { parseFeed } from './rss';
 import type { CollectContext, RawItem } from './types';
 
@@ -19,6 +19,23 @@ const clean = (s: string) => s.replace(/\u200b/g, '').replace(/\s+/g, ' ').trim(
 const SHORT = (s: string, n = 400) => (s.length > n ? `${s.slice(0, n)}…` : s);
 const inWindow = (iso: string | null, ctx: CollectContext): iso is string =>
   !!iso && !Number.isNaN(Date.parse(iso)) && Date.parse(iso) >= ctx.sinceMs;
+
+const decodeEntities = (s: string) =>
+  s
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .trim();
+
+/** 抽取 <meta property="..." content="..."> 的值（Replit 详情页标题要用） */
+function metaContent(html: string, key: string): string {
+  const tag = html.match(new RegExp(`<meta[^>]*(?:property|name)=["']${key}["'][^>]*>`, 'i'))?.[0];
+  if (!tag) return '';
+  return decodeEntities(tag.match(/content=["']([^"']*)["']/i)?.[1] ?? '');
+}
 
 /* ─────────────── Cursor ─────────────── */
 
@@ -226,29 +243,55 @@ export async function collectClaudeCode(ctx: CollectContext): Promise<RawItem[]>
 
 /* ─────────────── Replit ─────────────── */
 
-/** 侧栏列了所有日期，正文按日期分段。抓每条日期 + 其后的小标题 */
+/**
+ * Replit 更新日志。
+ *
+ * ⚠️ 2026-10 起 docs.replit.com/updates 改版：原来正文里用「YYYY年M月D日」当分段标题，
+ * 现在标题退化成月份分组（`October 2026`），日期只存在于每条链接的路径里——
+ * `/updates/2026/10/23/changelog`。旧解析从此恒为 0（页面有更新、抓不到）。
+ *
+ * 现在按链接路径取日期，标题则要进详情页拿（列表上的文字统一是 "Changelog"，没有信息量）。
+ * 列表按时间倒序，只对窗口内的条目取详情页，正常一天只有 0~1 篇。
+ */
 export async function collectReplit(ctx: CollectContext): Promise<RawItem[]> {
-  const url = 'https://docs.replit.com/updates';
-  const $ = cheerio.load(await fetchText(url));
+  const origin = 'https://docs.replit.com';
+  const $ = cheerio.load(await fetchText(`${origin}/updates`));
   const out: RawItem[] = [];
+  const seen = new Set<string>();
 
-  // 每个日期是一个 <div>YYYY年M月D日</div> 风格的块标题
-  $('h1, h2, h3').each((_, el) => {
-    const $el = $(el);
-    const text = clean($el.text());
-    const d = parseDate(text);
-    if (!d || d.precision !== 'day') return;
-    const iso = partsToIso(d);
+  const candidates: { url: string; iso: string }[] = [];
+  $('a[href*="/updates/"]').each((_, el) => {
+    const href = ($(el).attr('href') ?? '').trim();
+    const m = href.match(/^\/updates\/(\d{4})\/(\d{2})\/(\d{2})\/changelog\/?$/);
+    if (!m || seen.has(href)) return;
+    const iso = beijingIso(+m[1], +m[2], +m[3], 0, 0);
     if (!inWindow(iso, ctx)) return;
+    seen.add(href);
+    candidates.push({ url: `${origin}${href}`, iso });
+  });
+
+  for (const c of candidates) {
+    // 标题取详情页 h1 / og:title；拿不到就退回日期，至少不丢条目
+    let title = '';
+    try {
+      const html = await fetchText(c.url, { retries: 0 });
+      const $d = cheerio.load(html);
+      title =
+        clean(metaContent(html, 'og:title')) ||
+        clean($d('h1').first().text()) ||
+        clean($d('main h2').first().text());
+    } catch {
+      // 详情页失败不影响条目本身
+    }
     out.push({
       vendorId: 'replit',
-      title: text,
-      url: `${url}#${encodeURIComponent(text)}`,
-      publishedAt: iso,
+      title: title || `Replit 更新（${c.iso.slice(0, 10)}）`,
+      url: c.url,
+      publishedAt: c.iso,
       summary: '',
       lang: 'en',
     });
-  });
+  }
 
   return out;
 }

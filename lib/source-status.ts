@@ -120,16 +120,6 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     caveat:
       '库库AI（原 GenFlow）官网是纯前端 SPA，没有公开的更新日志，公众号也没有公开的文章列表接口；主信源监控官网首页的 app-version，只在版本号变化时产出一条发版记录；另挂科技媒体关键词检索作补充（媒体对它的独立报道还很少，命中稀疏）',
   },
-  'product-hunt': {
-    status: 'active',
-    // 卡片上会同时显示厂商名（新品雷达）与公司名（Product Hunt），
-    // 信源标签再用「Product Hunt」就三重重复，这里用「日榜」指代来源
-    label: '日榜',
-    url: 'https://www.producthunt.com/leaderboard/daily',
-    caveat:
-      '发现型信源：取 Product Hunt 日榜的 AI 新产品，带官方名次与社区票数，用来发现「新玩家」，不追踪某家厂商的更新；只收当天榜、不累积历史',
-  },
-
   /* ─────────────── AI 漫剧 ─────────────── */
 
   hongguo: {
@@ -171,8 +161,8 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
   'moonshot-kimi': {
     status: 'active',
     label: '更新日志',
-    url: 'https://platform.moonshot.cn/docs/update',
-    caveat: '官方开放平台更新日志',
+    url: 'https://www.kimi.com/en/blog/',
+    caveat: '官方博客；2026-10 改版后列表迁到 /en/blog（旧 /blog/<slug> 需带 en 前缀），详情页日期在正文第 1300 字之后，解析按放宽后的窗口取',
   },
   zhipu: {
     status: 'active',
@@ -212,6 +202,13 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     url: 'https://www.worldlabs.ai/blog',
     caveat:
       '世界模型 / 空间智能方向；官方博客多数文章不公开发布日期，仅在能解析到日期时收录，条目会偏少（世界模型动态也可用「世界模型」类型筛选）',
+  },
+  'xai-grok': {
+    status: 'active',
+    label: 'API 更新日志',
+    url: 'https://docs.x.ai/docs/release-notes',
+    caveat:
+      'xAI 官方 API 更新日志，日期在每条左侧（月+日）、年份按月份分组推算，可精确到天；x.ai/news 首页有 Cloudflare 拦截（403）、无 RSS，故以文档站为准。Grok Bot 这类产品条目也在这条日志里，暂归「大模型更新」',
   },
 
   /* ─────────────── AI 编程 ─────────────── */
