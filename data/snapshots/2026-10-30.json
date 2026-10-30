@@ -1,6 +1,6 @@
 {
   "date": "2026-10-30",
-  "generatedAt": "2026-10-30T05:38:45.578Z",
+  "generatedAt": "2026-10-30T06:20:11.829Z",
   "source": "live",
   "items": [
     {
@@ -29,6 +29,62 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-10-30T08:20:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-5015ecc81099",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "Qwenputer 问世：把 RISC-V CPU 指令集塞进模型，AI 算数不再靠外部工具",
+      "titleZh": "Qwenputer 问世：把 RISC-V CPU 指令集塞进模型，AI 算数不再靠外部工具",
+      "summary": "IT之家 10 月 30 日消息，开发者 Divyansh Agrawal 于 10 月 22 日发布实验性模型 Qwenputer，基于阿里 Qwen3.5-4B 构建， 在神经网络内部实现了 32 位 RISC-V CPU 与内存功能，让大语言模型无需调用 Python 等外部工具，也能执行程序和精确计算。 IT之家援引博文介绍，传统 AI 大模型依靠预测下一个词元（Token）生成回答，遇到大整数乘除、长链运算时容易出错，通常需要调用外部计算器或代码解释器。 而 Qwenputer 的解决思路是将 RISC-V 的 RV32IM 指令集及相关扩展“编译”进模型权重，并利用 Qwen3.5 的门控 DeltaNet 内部状态充当 RAM，从而在模型中构建可执行算术、条件分支和程序的 CPU。 测试结果显示，在大整数乘法中，原版 Qwen3.5-4B 准确率为 55%，Qwenputer…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/059.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T06:12:50.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-66844a37e44c",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "签到 30 天白拿 8800 额度：豆包向新老用户敞开 30 天免费订阅",
+      "titleZh": "签到 30 天白拿 8800 额度：豆包向新老用户敞开 30 天免费订阅",
+      "summary": "字节跳动旗下 AI 助手豆包于 10 月 30 日上线新一轮免费福利活动，面向新老用户推出签到领额度与新用户订阅权益 ... 在额度规则方面，豆包近期已更新订阅权益的额度显示与使用规则，标准、加强、高级三档套餐分别对应每 7 天可用 2100、5600、14000 额度，使不同档位的资源配额更加清晰透明 ... 参与方式为打开豆包电脑版或豆包工作电脑版，通过左下角弹窗提醒或点击头像打开侧边栏选择「",
+      "summaryZh": "",
+      "url": "https://www.aibase.com/zh/news/31988",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T06:02:52.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-d764b86b2bf3",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "专访花样年华创始人周楠：技术平权时代，原创正在被系统性绞杀",
+      "titleZh": "专访花样年华创始人周楠：技术平权时代，原创正在被系统性绞杀",
+      "summary": "“120分钟的AI短剧，最快2天就能做出来。” 这个速度意味着什么？ 意味着一部原创作品在第一批20分钟视频上线后的几天时间里，洗稿的版本已经可以走完改编、制作、改名、上线的全流程，甚至先一步登上榜单。 AI短剧的火热，已经从产能端烧到了创作端。当模型把制作门槛抹平，“能不能做出来”不再是壁垒，“做出来的是不是你的”成了一个不得不面对的新问题。 随之而来的，是一个更深层次的问题：当AI在大幅度解放创作效率的同时，开始系统性批量绞杀原创，作为内容创作者的我们到底该坚持什么？如何坚持下去？ 带着这些问题，DataEye研究院独家专访了花样年华创始人、总制片人周楠老师。她作为短剧及影视行业的资深从业者，从2020年前后在郑州做信息流小说导…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34366235",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-10-30T05:39:07.653Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-e72071956c10",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT Pro 额度翻倍：是让步，不是福利？",
+      "titleZh": "ChatGPT Pro 额度翻倍：是让步，不是福利？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4047841517484292",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T04:12:18.940Z",
       "lang": "zh"
     },
     {
@@ -1822,21 +1878,21 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 13
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
       "vendor": "通义千问",
       "label": "模型上架",
       "ok": true,
-      "items": 14
+      "items": 0
     },
     {
       "id": "alibaba-qwen/科技媒体",
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "anthropic/36氪",
@@ -1850,14 +1906,14 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 20
+      "items": 3
     },
     {
       "id": "anthropic/Newsroom",
       "vendor": "Claude",
       "label": "Newsroom",
       "ok": true,
-      "items": 4
+      "items": 0
     },
     {
       "id": "anthropic/模型公告",
@@ -1871,7 +1927,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 6
+      "items": 3
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -1913,14 +1969,14 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 0
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "claude-code/更新日志",
@@ -1983,14 +2039,14 @@
       "vendor": "妙想 Work",
       "label": "妙想官方号",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "github-copilot/官方 Changelog",
       "vendor": "GitHub Copilot",
       "label": "官方 Changelog",
       "ok": true,
-      "items": 24
+      "items": 0
     },
     {
       "id": "google/36氪",
@@ -2004,7 +2060,7 @@
       "vendor": "Gemini",
       "label": "官方博客",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "id": "google/模型公告",
@@ -2018,7 +2074,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 1
     },
     {
       "id": "line/reading",
@@ -2032,7 +2088,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 83
+      "items": 82
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -2060,14 +2116,14 @@
       "vendor": "Muse",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "meta-muse/Meta Newsroom",
       "vendor": "Muse",
       "label": "Meta Newsroom",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "meta-muse/海外媒体",
@@ -2095,35 +2151,35 @@
       "vendor": "Kimi",
       "label": "更新日志",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "moonshot-kimi/科技媒体",
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "openai/36氪",
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "id": "openai/官方博客",
       "vendor": "ChatGPT",
       "label": "官方博客",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/模型公告",
@@ -2137,7 +2193,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 2
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -2165,7 +2221,7 @@
       "vendor": "千问办公",
       "label": "更新日志",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qwen-office/科技媒体",
@@ -2193,7 +2249,7 @@
       "vendor": "WorkBuddy",
       "label": "更新日志",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "tencent-workbuddy/科技媒体",
@@ -2214,7 +2270,7 @@
       "vendor": "VS Code",
       "label": "更新日志",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "worldlabs/官方博客",
@@ -2227,9 +2283,8 @@
       "id": "xai-grok/API 更新日志",
       "vendor": "Grok",
       "label": "API 更新日志",
-      "ok": false,
-      "items": 0,
-      "error": "抓取失败 https://docs.x.ai/docs/release-notes — fetch failed"
+      "ok": true,
+      "items": 0
     },
     {
       "id": "xai-grok/科技媒体",
