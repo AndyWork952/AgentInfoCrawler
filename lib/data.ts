@@ -1,9 +1,17 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { ACTIVE_VENDOR_IDS } from './catalog';
+import { ACTIVE_VENDOR_IDS, TOPICS } from './catalog';
 import type { Feed, NewsItem, Snapshot } from './types';
 
 const SNAPSHOT_DIR = path.join(process.cwd(), 'data', 'snapshots');
+
+/**
+ * 厂商 → 它所属的主题。历史快照里可能残留归属调整前的错位条目
+ * （模型厂商的消息挂在「超级智能体」下），读的时候统一剔掉，避免页面显示脏数据。
+ */
+const TOPIC_VENDORS = new Map<string, Set<string>>(TOPICS.map((t) => [t.id, new Set(t.vendors)]));
+const belongsTo = (topicId: string, vendorId: string): boolean =>
+  TOPIC_VENDORS.get(topicId)?.has(vendorId) ?? false;
 
 function readSnapshots(): Snapshot[] {
   if (!fs.existsSync(SNAPSHOT_DIR)) return [];
@@ -36,13 +44,18 @@ export function loadFeed(): Feed {
   for (const snapshot of snapshots) {
     for (const item of snapshot.items) {
       if (!ACTIVE_VENDOR_IDS.has(item.vendorId)) continue;
+      if (!belongsTo(item.topicId, item.vendorId)) continue;
       const prev = byId.get(item.id);
       if (!prev) {
         byId.set(item.id, item);
         continue;
       }
-      // 优先保留带摘要、带中文标题的版本
-      const score = (x: NewsItem) => (x.summaryZh ? 2 : 0) + (x.titleZh !== x.title ? 1 : 0);
+      // 优先保留带摘要、带中文标题的版本；类型标签也算「信息更全」——
+      // 媒体条目的模型类型是后加的，老快照里没有，不这么排会被老记录挡住
+      const score = (x: NewsItem) =>
+        (x.summaryZh ? 2 : 0) +
+        (x.titleZh !== x.title ? 1 : 0) +
+        ((x.tags?.length ?? 0) > 0 ? 1 : 0);
       if (score(item) > score(prev)) byId.set(item.id, item);
     }
   }

@@ -1,12 +1,12 @@
 /**
  * 大模型更新主题的信源集合。
  *
- * 这一主题要的是「模型发版」而不是「产品公告」，所以除了各家的更新日志，
+ * 这一主题要的是「模型发版 / 模型厂商动态」，所以除了各家的更新日志，
  * 还会给每条打一个「模型类型」标签（大语言模型 / 多模态 / 世界模型），
  * 让前端可以按类型筛。分类只做关键词启发——宁可少标也不要乱标。
  *
- * 三家海外头部（OpenAI / Anthropic / Google）复用它们在「超级智能体」下的同一份
- * 官方源，只是换一个主题挂在「模型公告」下，两边关注的点不同但抓的是同一个 feed。
+ * 三家海外头部（OpenAI / Anthropic / Google）的官方源只挂在这一主题下，
+ * 采集实现见 registry.ts；它们的产品公告与模型发布不再拆成两条互相排除的信源。
  */
 import * as cheerio from 'cheerio';
 import type { CheerioAPI } from 'cheerio';
@@ -15,6 +15,7 @@ import { fetchText } from '../lib/http';
 import { parseDate, partsToIso, parseFeedDate, beijingIso } from '../lib/dates';
 import { parseFeed } from './rss';
 import { collectFromMedia, type MediaRule } from './media';
+import { classifyModelType } from './model-type';
 import type { CollectContext, RawItem } from './types';
 
 const clean = (s: string) => s.replace(/\u200b/g, '').replace(/\s+/g, ' ').trim();
@@ -35,28 +36,8 @@ function inWindow(iso: string | null, ctx: CollectContext): iso is string {
   return !!iso && !Number.isNaN(Date.parse(iso)) && Date.parse(iso) >= ctx.sinceMs;
 }
 
-/**
- * 按标题/摘要猜模型类型，优先级：世界模型 > 多模态 > 大语言模型。
- * 只在标题和摘要里找，不去翻正文——正文里的「视频」可能只是举例，容易误判。
- */
-export function classifyModelType(title: string, summary = ''): string[] {
-  const t = `${title} ${summary}`.toLowerCase();
-  if (
-    /世界模型|world\s*model|spatial intelligence|空间智能|world\s*labs|genie|世界生成|三维世界|3d 世界/.test(
-      t,
-    )
-  ) {
-    return ['world'];
-  }
-  if (
-    /多模态|multimodal|omni|vision|visual|视觉|图像|图片|画质|video|视频|语音|音频|audio|speech|音乐|music|vlm|tts|文生图|图像生成|text-to-image|image generation/.test(
-      t,
-    )
-  ) {
-    return ['multimodal'];
-  }
-  return ['llm'];
-}
+/** 分类逻辑本身在 model-type.ts，这里转出去给 registry / meta 用 */
+export { classifyModelType } from './model-type';
 
 /**
  * 从详情页拿发布日期：meta > time[datetime] > JSON-LD > 正文首段可见日期。
@@ -529,96 +510,10 @@ export async function collectWorldLabs(ctx: CollectContext): Promise<RawItem[]> 
   return result;
 }
 
-/* ─────────────── 海外三家 · 模型公告 ─────────────── */
+/* ─────────────── 海外三家 ─────────────── */
 
-/** OpenAI 官方 feed，只留 product 类（模型发布都在这一类） */
-export async function collectOpenAiModels(ctx: CollectContext): Promise<RawItem[]> {
-  const xml = await fetchText('https://openai.com/news/rss.xml');
-  const out: RawItem[] = [];
-  for (const e of parseFeed(xml)) {
-    if (!e.categories.some((c) => c.toLowerCase() === 'product')) continue;
-    if (/\bcodex\b/i.test(e.title)) continue; // Codex 归 AI 编程主题
-    const iso = parseFeedDate(e.pubDate);
-    if (!inWindow(iso, ctx)) continue;
-    out.push({
-      vendorId: 'openai',
-      title: e.title,
-      url: e.link,
-      publishedAt: iso,
-      summary: SHORT(e.description, 400),
-      lang: 'en',
-      tags: classifyModelType(e.title, e.description),
-    });
-  }
-  return out;
-}
+/**
+ * 海外三家的官方源现在只服务「大模型更新」一个主题（见 registry.ts），
+ * 采集逻辑直接在 registry 里做，这里只保留模型类型打标能力。
+ */
 
-/** Anthropic Newsroom（无官方 RSS，抓列表页） */
-export async function collectAnthropicModels(ctx: CollectContext): Promise<RawItem[]> {
-  const $ = cheerio.load(await fetchText('https://www.anthropic.com/news'));
-  const out: RawItem[] = [];
-  const seen = new Set<string>();
-
-  $('a[href^="/"]').each((_, el) => {
-    const $a = $(el);
-    const href = ($a.attr('href') ?? '').trim();
-    if (!/^\/[a-z0-9/-]+$/i.test(href) || seen.has(href)) return;
-    const $h = $a.find('h2, h3, h4').first();
-    if (!$h.length) return;
-    const title = clean($h.text());
-    if (!title) return;
-
-    let timeText = clean($a.find('time').first().text());
-    if (!timeText) {
-      let $p = $a.parent();
-      for (let i = 0; i < 3 && $p.length && !timeText; i++) {
-        timeText = clean($p.find('time').first().text());
-        $p = $p.parent();
-      }
-    }
-    const iso = timeText ? parseFeedDate(timeText) : null;
-    if (!inWindow(iso, ctx)) return;
-
-    seen.add(href);
-    out.push({
-      vendorId: 'anthropic',
-      title,
-      url: `https://www.anthropic.com${href}`,
-      publishedAt: iso,
-      summary: SHORT(clean($a.find('p').first().text()), 300),
-      lang: 'en',
-      tags: classifyModelType(title),
-    });
-  });
-
-  return out;
-}
-
-/** Google AI 博客 + DeepMind 博客 */
-export async function collectGoogleModels(ctx: CollectContext): Promise<RawItem[]> {
-  const feeds = ['https://blog.google/technology/ai/rss/', 'https://deepmind.google/blog/rss.xml'];
-  const out: RawItem[] = [];
-  const seen = new Set<string>();
-
-  for (const feed of feeds) {
-    try {
-      for (const e of parseFeed(await fetchText(feed))) {
-        const iso = parseFeedDate(e.pubDate);
-        if (!inWindow(iso, ctx) || seen.has(e.link)) continue;
-        seen.add(e.link);
-        out.push({
-          vendorId: 'google',
-          title: e.title,
-          url: e.link,
-          publishedAt: iso,
-          summary: SHORT(e.description, 400),
-          lang: 'en',
-          tags: classifyModelType(e.title, e.description),
-        });
-      }
-    } catch (err) {
-      console.warn(`  [google·模型] 子源失败 ${feed}: ${(err as Error).message}`);
-    }
-  }
-  return out;
-}

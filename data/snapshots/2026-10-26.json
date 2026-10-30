@@ -397,7 +397,7 @@
     },
     {
       "id": "anthropic-ebfc5e3a4cd8",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic Claude 被曝绕过付费墙，调取美国佐治亚州选民数据",
       "titleZh": "Anthropic Claude 被曝绕过付费墙，调取美国佐治亚州选民数据",
@@ -411,7 +411,7 @@
     },
     {
       "id": "anthropic-a9050f0bc500",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "猫王音乐版权方起诉 Anthropic，指控其未经授权用 274 首歌曲训练 AI 模型",
       "titleZh": "猫王音乐版权方起诉 Anthropic，指控其未经授权用 274 首歌曲训练 AI 模型",
@@ -425,7 +425,7 @@
     },
     {
       "id": "anthropic-c7aa9a31808f",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "一位开发者让电视服用了 Claude，这是它系统发生的变化",
       "titleZh": "一位开发者让电视服用了 Claude，这是它系统发生的变化",
@@ -711,7 +711,7 @@
     },
     {
       "id": "anthropic-24a418d779df",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Claude 桌面应用推出新版界面，从草图到上线用时不到 3 周",
       "titleZh": "Claude 桌面应用推出新版界面，从草图到上线用时不到 3 周",
@@ -739,7 +739,7 @@
     },
     {
       "id": "alibaba-qwen-ae0a28d4e8f7",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "阿里千问蒋冠军谈个人 AI 智能体技术框架：需要模型、记忆与生态协同推进",
       "titleZh": "阿里千问蒋冠军谈个人 AI 智能体技术框架：需要模型、记忆与生态协同推进",
@@ -753,7 +753,7 @@
     },
     {
       "id": "anthropic-b00b6559d9ab",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "不能逆向一切了？Anthropic 被曝悄悄限制 Claude Opus 5.5 逆向工程能力",
       "titleZh": "不能逆向一切了？Anthropic 被曝悄悄限制 Claude Opus 5.5 逆向工程能力",

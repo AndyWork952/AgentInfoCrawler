@@ -5,7 +5,7 @@
   "items": [
     {
       "id": "anthropic-a346a6f7f091",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 推出 Claude 智能报告工具，可监控员工使用 AI 的情况与开销",
       "titleZh": "Anthropic 推出 Claude 智能报告工具，可监控员工使用 AI 的情况与开销",
@@ -467,7 +467,7 @@
     },
     {
       "id": "anthropic-1c0ecff45c2f",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 致信加州州长纽森：法院应有权阻止严重风险 AI 模型",
       "titleZh": "Anthropic 致信加州州长纽森：法院应有权阻止严重风险 AI 模型",
@@ -481,7 +481,7 @@
     },
     {
       "id": "codex-110e0575fcdc",
-      "topicId": "super-agent",
+      "topicId": "ai-coding",
       "vendorId": "codex",
       "title": "最后一天赶紧蹬，Codex 200刀额度砍半，ChatGPT入口大更新",
       "titleZh": "最后一天赶紧蹬，Codex 200刀额度砍半，ChatGPT入口大更新",
@@ -691,7 +691,7 @@
     },
     {
       "id": "openai-5c13613ad753",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "openai",
       "title": "ChatGPT建议减药致华人女工程师离世，OpenAI遭起诉",
       "titleZh": "ChatGPT建议减药致华人女工程师离世，OpenAI遭起诉",
@@ -705,7 +705,7 @@
     },
     {
       "id": "google-e8a2cd5bd402",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "google",
       "title": "刚刚，Gemini 4 Carbon发布，谷歌重回世界第一",
       "titleZh": "刚刚，Gemini 4 Carbon发布，谷歌重回世界第一",
@@ -733,7 +733,7 @@
     },
     {
       "id": "google-fc7d1d71bde9",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "google",
       "title": "Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity",
       "titleZh": "Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity",
@@ -747,7 +747,7 @@
     },
     {
       "id": "google-bfd6acefc1fb",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "google",
       "title": "Google announces Gemini 4 Carbon, its latest frontier AI model that you can&#039;t use",
       "titleZh": "Google announces Gemini 4 Carbon, its latest frontier AI model that you can&#039;t use",
@@ -761,7 +761,7 @@
     },
     {
       "id": "google-b0da25ea6c1a",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "google",
       "title": "Gemini 4 Carbon: Our next frontier model",
       "titleZh": "Gemini 4 Carbon: Our next frontier model",
@@ -775,7 +775,7 @@
     },
     {
       "id": "google-1e8ba9106ed8",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "google",
       "title": "As AI agents reshape the web, Google opens Gemini and Search to more apps",
       "titleZh": "As AI agents reshape the web, Google opens Gemini and Search to more apps",
@@ -803,7 +803,7 @@
     },
     {
       "id": "anthropic-a14122a32fb2",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 上市文件披露多平台算力布局，英伟达定价权或承压",
       "titleZh": "Anthropic 上市文件披露多平台算力布局，英伟达定价权或承压",
@@ -859,7 +859,7 @@
     },
     {
       "id": "openai-343f719d2e17",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "openai",
       "title": "New app brings ChatGPT and other AI models to old Nokia phones",
       "titleZh": "New app brings ChatGPT and other AI models to old Nokia phones",
@@ -873,7 +873,7 @@
     },
     {
       "id": "anthropic-fe9676f0df54",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "“编程面试已死”：Anthropic 称 AI 时代编程题已无法筛选程序员",
       "titleZh": "“编程面试已死”：Anthropic 称 AI 时代编程题已无法筛选程序员",
@@ -915,7 +915,7 @@
     },
     {
       "id": "openai-c4dd731d8813",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "openai",
       "title": "OpenAI 开放 ChatGPT 新插件：苹果用户授权后可充当 AI 管家，管理 iCloud 邮件、日程等",
       "titleZh": "OpenAI 开放 ChatGPT 新插件：苹果用户授权后可充当 AI 管家，管理 iCloud 邮件、日程等",
@@ -929,7 +929,7 @@
     },
     {
       "id": "anthropic-84b2745ac684",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 创始人阿莫迪兄妹：“7 人共同创业”是公司成功的关键",
       "titleZh": "Anthropic 创始人阿莫迪兄妹：“7 人共同创业”是公司成功的关键",
@@ -943,7 +943,7 @@
     },
     {
       "id": "openai-068ddcf6794c",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "openai",
       "title": "ChatGPT 被指教唆癫痫患者减药致其去世，OpenAI 遭起诉",
       "titleZh": "ChatGPT 被指教唆癫痫患者减药致其去世，OpenAI 遭起诉",
@@ -971,7 +971,7 @@
     },
     {
       "id": "anthropic-b63d1c3cad3f",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "别学编程了！Anthropic CEO 直言：代码工作快速消失，人类应该学弹钢琴",
       "titleZh": "别学编程了！Anthropic CEO 直言：代码工作快速消失，人类应该学弹钢琴",

@@ -21,9 +21,10 @@
 import { fetchText, fetchJson, postJson } from '../lib/http';
 import { parseFeed } from './rss';
 import { parseFeedDate } from '../lib/dates';
-import type { VendorId } from '../../lib/types';
+import type { TopicId, VendorId } from '../../lib/types';
 import type { CollectContext, RawItem } from './types';
 import type { FeedEntry } from './rss';
+import { classifyMediaModelType } from './model-type';
 
 export interface MediaFeed {
   /** 媒体名，会写进条目的「来源」标签 */
@@ -201,7 +202,13 @@ function loadFeed(feed: MediaFeed, vendorId: VendorId): Promise<FeedEntry[] | nu
 export interface MediaRule {
   vendorId: VendorId;
   /** 标题（或标题+摘要）命中任意一个即视为该厂商相关。只用产品名，别用公司名 */
-  keywords: string[];
+  keywords?: string[];
+  /**
+   * 标题必须匹配的正则。与 keywords 二选一或并用：
+   * 模型发布的标题是「Claude Opus 4.5」这类「品牌 + 版本号」结构，
+   * 用 includes 关键词列不全，改成正则表达（复用 models.ts 的 MODEL_RELEASE_RES）。
+   */
+  includeRe?: RegExp;
   /** 命中则丢弃，用来排掉已知的噪音（例如同一情报站里的兄弟品牌） */
   exclude?: RegExp;
   /**
@@ -212,6 +219,12 @@ export interface MediaRule {
   matchIn?: 'title' | 'both';
   /** 用哪一批媒体源：zh=国内媒体，en=海外媒体，both=两批都扫 */
   locale?: 'zh' | 'en' | 'both';
+  /**
+   * 条目级主题覆盖（写进 RawItem.topicId）。
+   * 给「模型厂商」的媒体规则标 llm-update：官方更新稀疏的国产模型，
+   * 媒体报道是主要消息来源，条目应落「大模型更新」而不是缺省的「超级智能体」。
+   */
+  topicId?: TopicId;
   /**
    * 只扫指定的媒体源（按 label 精确匹配，如 ['36氪']）。
    *
@@ -248,7 +261,8 @@ export async function collectFromMedia(rule: MediaRule, ctx: CollectContext): Pr
       if (rule.exclude?.test(e.title)) continue;
 
       const haystack = matchIn === 'title' ? e.title : `${e.title} ${e.description}`;
-      if (!rule.keywords.some((k) => haystack.includes(k))) continue;
+      if (rule.keywords && !rule.keywords.some((k) => haystack.includes(k))) continue;
+      if (rule.includeRe && !rule.includeRe.test(e.title)) continue;
 
       const iso = parseFeedDate(e.pubDate);
       if (!iso) continue;
@@ -256,6 +270,9 @@ export async function collectFromMedia(rule: MediaRule, ctx: CollectContext): Pr
       if (Number.isNaN(ts) || ts < ctx.sinceMs) continue;
 
       seen.add(e.link);
+      // 只有「发布动作 + 具体模型版本」同时命中的稿子才带类型标签，其余留空——
+      // 详见 model-type.ts 里两档严格度的说明
+      const tags = classifyMediaModelType(e.title, e.description);
       out.push({
         vendorId: rule.vendorId,
         title: e.title,
@@ -264,6 +281,8 @@ export async function collectFromMedia(rule: MediaRule, ctx: CollectContext): Pr
         summary: SHORT(e.description),
         lang: feed.lang,
         sourceName: feed.label,
+        ...(tags.length ? { tags } : {}),
+        ...(rule.topicId ? { topicId: rule.topicId } : {}),
       });
     }
   }

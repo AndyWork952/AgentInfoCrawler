@@ -10,7 +10,7 @@
  * 全绿打印「全部通过 ✅」。
  */
 import { spawn } from 'node:child_process';
-import { existsSync, writeFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const CHROME =
   process.argv[2] ??
@@ -212,6 +212,56 @@ async function main() {
       console.log('\n⑥（当前范围没有多模态条目，跳过类型筛选断言）');
     }
 
+    // ⑥b 模型类型筛选排在时间范围之后，并且只在最右按需出现。
+    //     它以前排在时间范围左边，一切窗口就出现、把时间按钮整体推走，
+    //     刚点完「3 天」想再点「7 天」会点空——这里锁住「时间按钮位置不随它变化」。
+    const orderOk = await evalJs(`(() => {
+      const kids = [...document.querySelector('.toolbar-controls').children];
+      const win = kids.findIndex(k => k.matches('.window-switch[aria-label="时间范围"]'));
+      const mf = kids.findIndex(k => k.matches('.model-filter'));
+      return { win, mf, total: kids.length };
+    })()`);
+    await pickWindow('7 天'); await settle(); await sleep(400);
+    const geo = await evalJs(`(() => {
+      const win = document.querySelector('.window-switch[aria-label="时间范围"]');
+      const mf = document.querySelector('.model-filter');
+      if (!mf) return { hasMf: false };
+      const w = win.getBoundingClientRect(), m = mf.getBoundingClientRect();
+      return { hasMf: true, winRight: Math.round(w.right), mfLeft: Math.round(m.left), winLeft: Math.round(w.left) };
+    })()`);
+    console.log(
+      `\n⑥b 工具栏顺序：时间范围在第 ${orderOk.win + 1}/${orderOk.total} 位，模型类型在第 ${orderOk.mf + 1} 位（-1=未出现）`,
+    );
+    console.log(
+      geo.hasMf
+        ? `    几何：时间范围 [${geo.winLeft}, ${geo.winRight}] · 模型类型左边界 ${geo.mfLeft}`
+        : '    几何：（当前范围没有模型类型筛选，跳过）',
+    );
+    results.push([
+      '模型类型筛选排在时间范围之后（不推动时间按钮）',
+      orderOk.mf === -1 || orderOk.mf > orderOk.win,
+    ]);
+    results.push(['模型类型筛选靠最右，不占时间按钮的位置', !geo.hasMf || geo.mfLeft >= geo.winRight]);
+
+    // ⑥c 形态一致：24 小时窗口下模型类型筛选也常驻。
+    //     曾按「有带标签条目才显示」，24 小时恰逢全是无标签媒体稿时整块消失，与 3 天/7 天不一致。
+    await evalJs(`(() => {
+      const b = [...document.querySelectorAll('.model-filter button')].find(x => x.textContent.startsWith('全部'));
+      b?.click(); return 'ok'; })()`);
+    await settle();
+    await pickWindow('24 小时'); await settle(); await sleep(400);
+    const mt24 = await evalJs(`(() => {
+      const mf = document.querySelector('.model-filter');
+      const btns = mf ? [...mf.querySelectorAll('button')].map((b) => b.textContent.trim()) : [];
+      const pressed = mf?.querySelector('[aria-pressed="true"]')?.textContent?.trim() ?? '';
+      return { hasMf: !!mf, btns, pressed, cards: document.querySelectorAll('a.card').length };
+    })()`);
+    console.log(`\n⑥c 24 小时下：筛选=${mt24.hasMf} 按钮=${JSON.stringify(mt24.btns)} 选中=${mt24.pressed} 卡片=${mt24.cards}`);
+    results.push([
+      '24 小时窗口下模型类型筛选也常驻（形态一致）',
+      mt24.hasMf && mt24.btns.length === 4 && mt24.pressed.startsWith('全部'),
+    ]);
+
     // ⑦ AI 漫剧：卡片带热度指标（榜单数据）
     await clickTopic('AI 漫剧');
     await pickWindow('全部');
@@ -234,21 +284,48 @@ async function main() {
     console.log(`\n⑧ 切回超级智能体：${back.cards} 张卡片 模型类型筛选=${back.hasModelFilter}`);
     results.push(['模型类型筛选仅大模型更新主题出现', !back.hasModelFilter]);
 
-    // ⑨ 新增的 Meta 两个厂商已接入对应主题（二级 Tab 出现）
+    // ⑨ 厂商归属：一对 Tab 只该出现一个主题下
+    //    · 超级智能体 = AI 工作台 / Agent 产品，不该出现基础模型公司
+    //    · 大模型更新   = 模型厂商，Meta 模型 / Grok / 海外三家都在这里
     await clickTopic('超级智能体');
     await settle(); await sleep(400);
-    const museTab = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('Muse'))`);
+    const agentTabs = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].map(b => b.textContent.trim())`);
+    const museTab = agentTabs.some((t) => t.includes('Muse'));
+    const workbuddyTab = agentTabs.some((t) => t.includes('WorkBuddy'));
+    // 这四家是模型公司，动态统一归「大模型更新」，不该在超级智能体里再挂一个同名 Tab
+    const crossTopicVendors = ['ChatGPT', 'Claude', 'Gemini', '通义千问'].filter((n) =>
+      agentTabs.some((t) => t.includes(n)),
+    );
+
     await clickTopic('大模型更新');
+    // 切到「大模型更新」时默认窗口应为 7 天：模型发布低频，24 小时窗口经常空着
+    await settle(); await sleep(400);
+    const defaultWin = await evalJs(`(() => {
+      const group = document.querySelector('.window-switch[aria-label="时间范围"]');
+      if (!group) return null;
+      const active = [...group.querySelectorAll('button')].find(b => b.getAttribute('aria-pressed') === 'true');
+      return active ? active.textContent.trim() : null;
+    })()`);
     await pickWindow('全部');
     await settle(); await sleep(400);
-    const sparkTab = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('Muse Spark'))`);
+    const modelTabs = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].map(b => b.textContent.trim())`);
+    const sparkTab = modelTabs.some((t) => t.includes('Meta 模型'));
+    const grokTab = modelTabs.some((t) => t.includes('Grok'));
+    const modelVendorsHere = ['ChatGPT', 'Claude', 'Gemini', '通义千问'].filter((n) =>
+      modelTabs.some((t) => t.includes(n)),
+    );
     // xAI / Grok：官方 API 更新日志只挂「大模型更新」，不应出现在超级智能体
-    const grokTab = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('Grok'))`);
     await clickTopic('超级智能体');
     await settle(); await sleep(300);
     const grokInAgent = await evalJs(`[...document.querySelectorAll('.tab.tab-vendor')].some(b => b.textContent.includes('Grok'))`);
-    console.log(`\n⑨ Meta/xAI 厂商 Tab：超级智能体 Muse=${museTab} · 大模型更新 Muse Spark=${sparkTab} · Grok=${grokTab} · Grok 误入超级智能体=${grokInAgent}`);
-    results.push(['Meta Muse / Muse Spark 已接入对应主题', museTab === true && sparkTab === true]);
+    console.log(`\n⑨ 厂商归属：超级智能体 WorkBuddy=${workbuddyTab} · Muse=${museTab} · 串入的模型公司=${crossTopicVendors.join(',') || '无'}`);
+    console.log(`   大模型更新 Meta 模型=${sparkTab} · Grok=${grokTab} · 四家模型公司归位=${modelVendorsHere.join(',')}`);
+    console.log(`   Grok 误入超级智能体=${grokInAgent} · 大模型更新默认窗口=${defaultWin}`);
+    results.push(['超级智能体只含工作台类厂商（Muse / WorkBuddy 在内）', museTab === true && workbuddyTab === true]);
+    results.push(['模型公司不再出现在超级智能体', crossTopicVendors.length === 0]);
+    results.push(['四家模型公司都在大模型更新下', modelVendorsHere.length === 4]);
+    results.push(['Meta 模型 / Meta Muse 归位到对应主题', museTab === true && sparkTab === true]);
+    results.push(['大模型更新默认窗口为 7 天', defaultWin === '7 天']);
     results.push(['Grok 已接入大模型更新且未串到超级智能体', grokTab === true && grokInAgent === false]);
 
     // ⑩ 已下线的模块不能回来：Product Hunt「新品雷达」整块移除（CI 的 IP 段被 Cloudflare 拦，
@@ -526,6 +603,68 @@ async function main() {
     results.push(['默认不展开面板', healthPill.panelBeforeClick === false]);
     results.push(['点开后面板按主题给出覆盖情况', healthOpen.open === true && healthOpen.groups.length >= 3]);
     results.push(['点空白处收起面板', healthDismissed === true]);
+
+    // ⑯ 数据层：主题归类口径。UI 断言只能看到「渲染出来的东西」，
+    //    归类错误（模型消息落超级智能体、下线主题残留）在页面上不一定看得出来，直接校验快照。
+    //    规则：每个厂商只能出现在一个主题下——模型公司 → 大模型更新，工作台产品 → 超级智能体；
+    //         快照里不允许出现已下线主题（如 new-products）的残留条目。
+    //    这张表和 lib/catalog.ts 的 TOPICS 是两个主题的归属约定，改了那边记得同步这里。
+    const TOPIC_OF_VENDOR = {
+      'llm-update': [
+        'deepseek', 'alibaba-qwen', 'moonshot-kimi', 'zhipu', 'minimax',
+        'tencent-hunyuan', 'baidu-ernie', 'meta-muse-spark', 'xai-grok', 'worldlabs',
+        'openai', 'anthropic', 'google',
+      ],
+      'super-agent': [
+        'tencent-workbuddy', 'bytedance-doubao', 'bytedance-coze', 'qoderwake',
+        'qwen-office', 'eastmoney-miaoxiang', 'xiaomi-mimo', 'baidu-kuku', 'meta-muse',
+      ],
+    };
+    const snapDir = 'data/snapshots'; // 从项目根运行（npm run e2e / node scripts/e2e-ui.mjs）
+    const latestSnap = existsSync(snapDir)
+      ? readdirSync(snapDir).filter((f) => f.endsWith('.json')).sort().pop()
+      : null;
+    let topicAudit = { checked: false, misplaced: [], staleTopics: [], total: 0, media: null };
+    if (latestSnap) {
+      const snap = JSON.parse(readFileSync(`${snapDir}/${latestSnap}`, 'utf8'));
+      const items = snap.items ?? [];
+      const LIVE_TOPICS = ['super-agent', 'llm-update', 'ai-coding', 'ai-drama'];
+      const expectedTopic = new Map();
+      for (const [topicId, vendors] of Object.entries(TOPIC_OF_VENDOR)) {
+        for (const v of vendors) expectedTopic.set(v, topicId);
+      }
+      topicAudit = {
+        checked: true,
+        total: items.length,
+        misplaced: items
+          .filter((it) => expectedTopic.has(it.vendorId) && it.topicId !== expectedTopic.get(it.vendorId))
+          .map((it) => `${it.vendorId} 在 ${it.topicId}（应在 ${expectedTopic.get(it.vendorId)}）`),
+        staleTopics: [...new Set(items.filter((it) => !LIVE_TOPICS.includes(it.topicId)).map((it) => it.topicId))],
+      };
+
+      // 模型类型标签：媒体条目以前一个标签都不打，导致「模型类型」筛选只在官方源有料时出现。
+      // 现在媒体侧按「发布动作 + 具体模型版本」打标，这里守住两条：
+      //   ① 媒体条目确实能被打上标；② 打上标的一定是模型发版稿，不能拿商业 / 诉讼稿凑数。
+      const mediaItems = items.filter((it) => it.topicId === 'llm-update' && it.sourceType === 'media');
+      const mediaTagged = mediaItems.filter((it) => (it.tags ?? []).length > 0);
+      const MODEL_VERSION =
+        /gpt-?\d|claude\s*\d|gemini\s*\d|gemma\s*\d|qwen\s*-?\d|glm-?\d|kimi\s*k\d|\bm\d(\.\d+)?\b|llama\s*\d|grok\s*\d|deepseek[- ]?(v|r)\d|world\s*model|世界模型|大模型/i;
+      topicAudit.media = {
+        total: mediaItems.length,
+        tagged: mediaTagged.length,
+        badTag: mediaTagged.filter((it) => !MODEL_VERSION.test(it.title)).map((it) => it.title),
+      };
+    }
+    console.log(`\n⑯ 归类体检（${latestSnap ?? '无快照'}，${topicAudit.total} 条）：厂商串主题 ${topicAudit.misplaced.length} 例 · 下线主题残留 ${topicAudit.staleTopics.length} 种`);
+    if (topicAudit.misplaced.length) console.log(`   ${topicAudit.misplaced.slice(0, 5).join(' / ')}`);
+    results.push(['快照无下线主题残留（如新品雷达）', topicAudit.checked === true && topicAudit.staleTopics.length === 0]);
+    results.push(['每个厂商的条目都落在它自己的主题里', topicAudit.checked === true && topicAudit.misplaced.length === 0]);
+
+    const mt2 = topicAudit.media ?? { total: 0, tagged: 0, badTag: [] };
+    console.log(`   媒体条目标签：${mt2.tagged}/${mt2.total} 带类型 · 误标 ${mt2.badTag.length} 例`);
+    if (mt2.badTag.length) console.log(`   ${mt2.badTag.slice(0, 3).join(' / ')}`);
+    results.push(['媒体条目也能带上模型类型标签', mt2.total === 0 || mt2.tagged > 0]);
+    results.push(['媒体侧类型标签只打在模型发版稿上', mt2.badTag.length === 0]);
 
     // 截一张最终整页图
     writeFileSync('/tmp/board-final.png',

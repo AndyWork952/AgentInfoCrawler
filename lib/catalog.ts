@@ -205,7 +205,7 @@ export const VENDORS: Record<VendorId, Vendor> = {
   },
   'meta-muse-spark': {
     id: 'meta-muse-spark',
-    name: 'Muse Spark',
+    name: 'Meta 模型',
     company: 'Meta',
     color: '#3B4FD8',
     tint: 'rgba(59,79,216,0.10)',
@@ -301,31 +301,33 @@ export const VENDORS: Record<VendorId, Vendor> = {
  */
 export const TOPICS: Topic[] = [
   {
+    /**
+     * 边界：这里只放「AI 工作台 / Agent 产品」——能替人干活的那一层。
+     * ChatGPT / Claude / Gemini / 通义千问 这类基础模型公司不进这里（它们的动态统一归
+     * 「大模型更新」），否则同一个厂商会在两个主题各挂一个同名 Tab，点进去内容还不一样。
+     */
     id: 'super-agent',
     name: '超级智能体',
-    description: '各家 Agent 型产品的功能更新、能力升级与生态动作',
+    description: 'AI 工作台与 Agent 型产品：能替人干活的那些工具',
     vendors: [
-      'openai',
-      'codex',
-      'anthropic',
-      'google',
-      'meta-muse',
       'tencent-workbuddy',
       'bytedance-doubao',
       'bytedance-coze',
-      'alibaba-qwen',
       'qoderwake',
+      'qwen-office',
       'eastmoney-miaoxiang',
       'xiaomi-mimo',
-      'qwen-office',
       'baidu-kuku',
+      'meta-muse',
     ],
     available: true,
   },
   {
     id: 'llm-update',
     name: '大模型更新',
-    description: '国内外基础大模型的版本发布与能力迭代',
+    description: '模型厂商的版本发布与能力迭代',
+    // 模型发布低频：默认看 7 天，否则新版本隔天就滚出窗口、看着像「没数据」
+    defaultWindow: '7d',
     vendors: [
       'deepseek',
       'alibaba-qwen',

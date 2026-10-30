@@ -274,13 +274,26 @@ export default function NewsDashboard({ feed, health }: { feed: Feed; health: He
     }
     return counts;
   }, [vendorScoped]);
-  // 与来源同理：换厂商/主题后原选中的类型若在当前范围里不存在，就自动回落
+  // 与来源同理：换厂商/主题后范围里没数据就回落「全部」；
+  // 有数据但该类型 0 条时保留筛选——让空态明说「没有这个类型的」，而不是悄悄弹回
   const effectiveModelType = useMemo<ModelTypeFilter>(() => {
     if (!showModelFilter || modelTypeFilter === 'all') return 'all';
     if (vendorScoped.length === 0) return 'all';
-    return vendorScoped.some((i) => matchesModelType(i, modelTypeFilter)) ? modelTypeFilter : 'all';
+    return modelTypeFilter;
   }, [showModelFilter, modelTypeFilter, vendorScoped]);
-  const modelTypeTotal = modelTypeCounts.llm + modelTypeCounts.multimodal + modelTypeCounts.world;
+  // 「全部」按钮的真实计数 = 当前来源范围下的所有条目（含没打标签的）。
+  // 不能用各类型计数之和——24 小时下若全是无标签媒体稿，会出现「全部 0 但列表有 14 条」的矛盾
+  const modelAllCount = useMemo(
+    () => vendorScoped.filter((i) => matchesSource(i, effectiveSource)).length,
+    [vendorScoped, effectiveSource],
+  );
+  // 类型筛选生效时，把「因为没打标签而筛不到」的条数说出来，免得看起来像数据被吞了
+  const untaggedCount = useMemo(() => {
+    if (effectiveModelType === 'all') return 0;
+    return vendorScoped.filter(
+      (i) => matchesSource(i, effectiveSource) && modelTypesOf(i).length === 0,
+    ).length;
+  }, [effectiveModelType, effectiveSource, vendorScoped]);
 
   const visible = useMemo(
     () =>
@@ -329,6 +342,10 @@ export default function NewsDashboard({ feed, health }: { feed: Feed; health: He
     setVendorFilter('all');
     setSourceFilter('all');
     setModelTypeFilter('all');
+    // 切主题时带上该主题的默认窗口：大模型更新低频，默认 7 天（见 catalog.Topic.defaultWindow）
+    const next = TOPICS.find((t) => t.id === id);
+    if (next?.defaultWindow) setWindowKey(next.defaultWindow);
+    else setWindowKey('24h');
   }
 
   return (
@@ -458,6 +475,9 @@ export default function NewsDashboard({ feed, health }: { feed: Feed; health: He
                   </button>
                 </span>
               ) : null}
+              {untaggedCount > 0 ? (
+                <span className="stats-note">· 另有 {untaggedCount} 条未标类型，仅在「全部」下显示</span>
+              ) : null}
               <span style={{ color: 'var(--text-3)' }}>
                 {' '}
                 · {windowLabel(activeWindow.hours)}（截至 {formatDateTime(feed.now)}）
@@ -503,7 +523,21 @@ export default function NewsDashboard({ feed, health }: { feed: Feed; health: He
                   </span>
                 </label>
               ) : null}
-              {showModelFilter && modelTypeTotal > 0 ? (
+              <div className="window-switch" role="group" aria-label="时间范围">
+                {WINDOWS.map((w) => (
+                  <button
+                    key={w.key}
+                    aria-pressed={w.key === activeWindow.key}
+                    onClick={() => setWindowKey(w.key)}
+                  >
+                    {w.label}
+                  </button>
+                ))}
+              </div>
+              {/* 排在最右、整个主题常驻：24 小时/3 天/7 天的产品形态保持一致，
+                  不会因为某个窗口恰好没有带标签的条目就整块消失。
+                  放在时间范围右边（而不是左边），出现与否都不推动时间按钮 */}
+              {showModelFilter ? (
                 <div className="model-filter">
                   <span className="model-filter-label">模型类型</span>
                   <div className="window-switch" role="group" aria-label="按模型类型筛选">
@@ -511,7 +545,7 @@ export default function NewsDashboard({ feed, health }: { feed: Feed; health: He
                       aria-pressed={effectiveModelType === 'all'}
                       onClick={() => setModelTypeFilter('all')}
                     >
-                      全部<span className="mf-count">{modelTypeTotal}</span>
+                      全部<span className="mf-count">{modelAllCount}</span>
                     </button>
                     {MODEL_TYPE_ORDER.map((mt) => (
                       <button
@@ -527,17 +561,6 @@ export default function NewsDashboard({ feed, health }: { feed: Feed; health: He
                   </div>
                 </div>
               ) : null}
-              <div className="window-switch" role="group" aria-label="时间范围">
-                {WINDOWS.map((w) => (
-                  <button
-                    key={w.key}
-                    aria-pressed={w.key === activeWindow.key}
-                    onClick={() => setWindowKey(w.key)}
-                  >
-                    {w.label}
-                  </button>
-                ))}
-              </div>
             </div>
           </div>
 
@@ -619,8 +642,8 @@ export default function NewsDashboard({ feed, health }: { feed: Feed; health: He
 
       <footer className="footer">
         <span>
-          抓取窗口：北京时间每日 06:00 · 覆盖此前 24 小时 · 来源含官方博客 / 更新日志 / 模型公告
-          / 榜单数据，并辅以 IT之家产品标签页与科技媒体检索
+          抓取窗口：北京时间每日 06:00 / 12:00 / 18:00 各跑一轮，每轮覆盖此前 24 小时 · 来源含官方博客
+          / 更新日志 / 榜单数据，并辅以 IT之家产品标签页与科技媒体检索
         </span>
         <span>
           信源已接入 {coverage.active}/{coverage.total} 家 · AgentInfoCrawler · 共 {feed.snapshotCount} 个数据批次

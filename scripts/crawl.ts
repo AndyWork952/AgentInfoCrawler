@@ -102,6 +102,17 @@ function topicsOf(source: SourceDef): TopicId[] {
   return [topic?.id ?? 'super-agent'];
 }
 
+/**
+ * 条目归属校验：主题的 vendors 里必须包含这条的厂商。
+ *
+ * 有了条目级 topicId 之后，采集器可以逐条分流，但也可能把条目塞进它不该在的主题
+ * （历史上「超级智能体」里就积了一批 OpenAI / Anthropic 的模型消息）。
+ * 这里统一兜一道：对不上的直接丢弃，快照合并时同样过滤。
+ */
+const TOPIC_VENDORS = new Map<string, Set<string>>(TOPICS.map((t) => [t.id, new Set(t.vendors)]));
+const belongsTo = (topicId: string, vendorId: string): boolean =>
+  TOPIC_VENDORS.get(topicId)?.has(vendorId) ?? false;
+
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   const nowMs = Date.now();
@@ -162,8 +173,12 @@ async function main() {
       const key = `${source.vendorId}::${r.url}`;
       if (duplicates.has(key)) continue;
       duplicates.add(key);
-      for (const topicId of topics) {
-        const item = toNewsItem(r, topicId, topics.length > 1);
+      // 条目级 topicId 优先：采集器对「模型发布 vs 产品动态」这类混合内容逐条分流，
+      // 只有条目没声明时才用信源级声明（见 RawItem.topicId 注释）
+      const itemTopics: TopicId[] = r.topicId ? [r.topicId] : topics;
+      for (const topicId of itemTopics) {
+        if (!belongsTo(topicId, r.vendorId)) continue;
+        const item = toNewsItem(r, topicId, itemTopics.length > 1);
         if (!item) continue;
         item.sourceName = r.sourceName ?? source.label;
         item.sourceType = source.sourceType;
@@ -229,9 +244,15 @@ async function main() {
   }
 
   // ── 写快照（与当天已有快照合并，避免同日重复运行丢数据） ──
+  // 旧快照里可能残留已下线的主题/厂商条目（如下线前的 Product Hunt「新品雷达」），
+  // 也可能残留厂商归属调整前的错位条目（模型厂商的消息挂在「超级智能体」下）。
+  // 两者当前代码都不会再生产，合并时一并过滤，防止快照越攒越脏。
   const existing = readSnapshot(runDay);
   const merged = new Map<string, NewsItem>();
-  for (const it of existing?.items ?? []) merged.set(it.id, it);
+  for (const it of existing?.items ?? []) {
+    if (!ACTIVE_VENDOR_IDS.has(it.vendorId) || !belongsTo(it.topicId, it.vendorId)) continue;
+    merged.set(it.id, it);
+  }
   let added = 0;
   for (const it of collected) {
     if (!merged.has(it.id)) added++;

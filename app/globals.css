@@ -433,12 +433,21 @@ button {
   border-color: var(--accent);
 }
 
+/* 类型筛选生效后，说明还有多少条因为没打标签而没被算进来 */
+.stats-note {
+  color: var(--text-3);
+  font-size: 12px;
+  margin-left: 6px;
+}
+
 /* ---------- 模型类型筛选（大模型更新主题） ---------- */
 
 .model-filter {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  /* 排在最右、按需出现：出现/消失只影响右侧留白，不推动左边的「时间范围」按钮 */
+  margin-left: auto;
 }
 
 .model-filter-label {

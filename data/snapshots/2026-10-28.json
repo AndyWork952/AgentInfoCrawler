@@ -19,7 +19,7 @@
     },
     {
       "id": "anthropic-a14122a32fb2",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 上市文件披露多平台算力布局，英伟达定价权或承压",
       "titleZh": "Anthropic 上市文件披露多平台算力布局，英伟达定价权或承压",
@@ -33,7 +33,7 @@
     },
     {
       "id": "anthropic-fe9676f0df54",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "“编程面试已死”：Anthropic 称 AI 时代编程题已无法筛选程序员",
       "titleZh": "“编程面试已死”：Anthropic 称 AI 时代编程题已无法筛选程序员",
@@ -439,7 +439,7 @@
     },
     {
       "id": "openai-c4dd731d8813",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "openai",
       "title": "OpenAI 开放 ChatGPT 新插件：苹果用户授权后可充当 AI 管家，管理 iCloud 邮件、日程等",
       "titleZh": "OpenAI 开放 ChatGPT 新插件：苹果用户授权后可充当 AI 管家，管理 iCloud 邮件、日程等",
@@ -453,7 +453,7 @@
     },
     {
       "id": "anthropic-84b2745ac684",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 创始人阿莫迪兄妹：“7 人共同创业”是公司成功的关键",
       "titleZh": "Anthropic 创始人阿莫迪兄妹：“7 人共同创业”是公司成功的关键",
@@ -467,7 +467,7 @@
     },
     {
       "id": "openai-068ddcf6794c",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "openai",
       "title": "ChatGPT 被指教唆癫痫患者减药致其去世，OpenAI 遭起诉",
       "titleZh": "ChatGPT 被指教唆癫痫患者减药致其去世，OpenAI 遭起诉",
@@ -495,7 +495,7 @@
     },
     {
       "id": "anthropic-b63d1c3cad3f",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "别学编程了！Anthropic CEO 直言：代码工作快速消失，人类应该学弹钢琴",
       "titleZh": "别学编程了！Anthropic CEO 直言：代码工作快速消失，人类应该学弹钢琴",
@@ -761,7 +761,7 @@
     },
     {
       "id": "anthropic-550cc3c266f9",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 确认其内部系统遭访问：客户对话、模型权重未受影响",
       "titleZh": "Anthropic 确认其内部系统遭访问：客户对话、模型权重未受影响",
@@ -775,7 +775,7 @@
     },
     {
       "id": "anthropic-73f8aeb853b0",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 重申：我们永远不会在 Claude 对话中展示广告",
       "titleZh": "Anthropic 重申：我们永远不会在 Claude 对话中展示广告",
@@ -806,7 +806,7 @@
     },
     {
       "id": "google-a60188d04998",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "google",
       "title": "DeepMind unveils Genie 4 world model promising more realistic physics and humans",
       "titleZh": "DeepMind unveils Genie 4 world model promising more realistic physics and humans",
@@ -834,7 +834,7 @@
     },
     {
       "id": "anthropic-6543fd6348b7",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic“史上最大 IPO”在即，或为澳大利亚最大银行带来数十亿澳元意外之财",
       "titleZh": "Anthropic“史上最大 IPO”在即，或为澳大利亚最大银行带来数十亿澳元意外之财",
@@ -862,7 +862,7 @@
     },
     {
       "id": "anthropic-664044507aa8",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 上市文件披露：当今 AI 产业严重依赖天然气",
       "titleZh": "Anthropic 上市文件披露：当今 AI 产业严重依赖天然气",
@@ -904,7 +904,7 @@
     },
     {
       "id": "anthropic-204643179750",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 提交 IPO 招股文件，亚洲芯片股走强",
       "titleZh": "Anthropic 提交 IPO 招股文件，亚洲芯片股走强",
@@ -918,7 +918,7 @@
     },
     {
       "id": "anthropic-8c38e4289f43",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "AI 造富：Anthropic 七位联合创始人身家均超 130 亿美元",
       "titleZh": "AI 造富：Anthropic 七位联合创始人身家均超 130 亿美元",
@@ -946,7 +946,7 @@
     },
     {
       "id": "google-4e77eeb88934",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "google",
       "title": "Google's Gemini 4 Argon may be overkill for most tasks",
       "titleZh": "Google's Gemini 4 Argon may be overkill for most tasks",

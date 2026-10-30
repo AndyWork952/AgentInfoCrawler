@@ -22,6 +22,13 @@ export interface RawItem {
   metrics?: Metric[];
   /** 分类标签，如大模型更新主题的「多模态 / 世界模型」 */
   tags?: string[];
+  /**
+   * 条目级主题覆盖。同一个 feed 里常混着「模型发布」和「产品动态」两类内容
+   * （如 OpenAI 官方博客既有 GPT-5.2 发布也有 ChatGPT 功能更新），
+   * 信源级 topicId 只能给整条信源定主题，分不开的就靠采集器在条目上覆盖。
+   * 声明后以条目为准，忽略信源的 topicId（详见 crawl.ts 的汇总逻辑）。
+   */
+  topicId?: TopicId;
 }
 
 export interface CollectContext {

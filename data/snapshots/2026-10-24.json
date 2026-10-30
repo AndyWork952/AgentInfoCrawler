@@ -5,7 +5,7 @@
   "items": [
     {
       "id": "anthropic-2a7c0291dd34",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic Claude 付款页面新增中国及港澳台地区选项，支持银联卡支付",
       "titleZh": "Anthropic Claude 付款页面新增中国及港澳台地区选项，支持银联卡支付",
@@ -33,7 +33,7 @@
     },
     {
       "id": "openai-fc210a603997",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "openai",
       "title": "瑞典政府办公厅出手，禁止办公电脑直接访问 ChatGPT、Claude",
       "titleZh": "瑞典政府办公厅出手，禁止办公电脑直接访问 ChatGPT、Claude",
@@ -47,7 +47,7 @@
     },
     {
       "id": "anthropic-5f9e5c761c6c",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 亮出未发布 AI 模型：能力比 Mythos 5.1 更强，也更“守规矩”",
       "titleZh": "Anthropic 亮出未发布 AI 模型：能力比 Mythos 5.1 更强，也更“守规矩”",
@@ -481,7 +481,7 @@
     },
     {
       "id": "openai-43b69e7973bc",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "openai",
       "title": "ChatGPT's new Locked Chats feature has a major privacy catch",
       "titleZh": "ChatGPT's new Locked Chats feature has a major privacy catch",
@@ -495,7 +495,7 @@
     },
     {
       "id": "anthropic-d4ce90a96100",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "悉尼一男子告诉 Claude“自己想枪击托儿所”，被警方逮捕",
       "titleZh": "悉尼一男子告诉 Claude“自己想枪击托儿所”，被警方逮捕",
@@ -789,7 +789,7 @@
     },
     {
       "id": "alibaba-qwen-f95233093965",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "千问蒋冠军：Personal Agent技术框架，需要模型、记忆与生态协同推进",
       "titleZh": "千问蒋冠军：Personal Agent技术框架，需要模型、记忆与生态协同推进",
@@ -803,7 +803,7 @@
     },
     {
       "id": "alibaba-qwen-b8f325707ad4",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "AI电商大战元年，千问、豆包“双11”领衔出手，六大平台角逐新增量",
       "titleZh": "AI电商大战元年，千问、豆包“双11”领衔出手，六大平台角逐新增量",
@@ -831,7 +831,7 @@
     },
     {
       "id": "anthropic-cd39cfb08665",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "离谱，花一样的钱Claude额度却不一样？Anthropic被曝秘密测试订阅套餐",
       "titleZh": "离谱，花一样的钱Claude额度却不一样？Anthropic被曝秘密测试订阅套餐",
@@ -873,7 +873,7 @@
     },
     {
       "id": "anthropic-d77bf8de5de0",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Claude 偷砍额度被抓包，AI会员正在集体变成「鬼秤」",
       "titleZh": "Claude 偷砍额度被抓包，AI会员正在集体变成「鬼秤」",
@@ -887,7 +887,7 @@
     },
     {
       "id": "anthropic-c5ddbf612bcc",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "AI 智能体的“说明书”转为社区共治：Anthropic 捐赠 Agent Skills 开放标准",
       "titleZh": "AI 智能体的“说明书”转为社区共治：Anthropic 捐赠 Agent Skills 开放标准",
@@ -901,7 +901,7 @@
     },
     {
       "id": "anthropic-7df278b9d09e",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "“现代史上最大规模财富捐赠”：Anthropic 等 AI 三巨头拟投入近 3000 亿美元做慈善",
       "titleZh": "“现代史上最大规模财富捐赠”：Anthropic 等 AI 三巨头拟投入近 3000 亿美元做慈善",
@@ -929,7 +929,7 @@
     },
     {
       "id": "alibaba-qwen-23a313cf9e9f",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "千问蒋冠军：构建Personal Agent技术框架，需要模型、记忆与生态协同推进",
       "titleZh": "千问蒋冠军：构建Personal Agent技术框架，需要模型、记忆与生态协同推进",
@@ -943,7 +943,7 @@
     },
     {
       "id": "anthropic-d807881e3436",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "刚刚，Claude自动模式将全球上线，OpenAI曝出最恐怖一幕",
       "titleZh": "刚刚，Claude自动模式将全球上线，OpenAI曝出最恐怖一幕",
@@ -957,7 +957,7 @@
     },
     {
       "id": "anthropic-787b280db21c",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Claude狂写1.8亿行证明，万亿次测试漏掉的Bug，被AI一锅端",
       "titleZh": "Claude狂写1.8亿行证明，万亿次测试漏掉的Bug，被AI一锅端",
@@ -971,7 +971,7 @@
     },
     {
       "id": "alibaba-qwen-7366ff3f91ed",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "「千问Go!」上线“我的应用”，支持搭建长期、可分享的专属应用",
       "titleZh": "「千问Go!」上线“我的应用”，支持搭建长期、可分享的专属应用",
@@ -985,7 +985,7 @@
     },
     {
       "id": "anthropic-2561286abdcf",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "用 Claude 给小米电视去广告火了，这届用户开始用 AI 整顿智能硬件",
       "titleZh": "用 Claude 给小米电视去广告火了，这届用户开始用 AI 整顿智能硬件",

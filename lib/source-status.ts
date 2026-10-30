@@ -194,7 +194,7 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     label: 'Meta Newsroom',
     url: 'https://about.fb.com/news/category/product-news/feed/',
     caveat:
-      'Muse Spark 是 Meta 超级智能实验室的旗舰模型（Muse App 的底层模型）；官方发布同步在 Meta Newsroom，按「Muse Spark」关键词识别，模型类型固定归「多模态」；另有科技媒体关键词检索作补充',
+      'Meta 的模型系列（旗舰多模态 Muse Spark、视频生成 Muse Wonder）；官方发布同步在 Meta Newsroom，按「Muse Spark / Muse Wonder」关键词识别，模型类型固定归「多模态」；另有科技媒体关键词检索作补充',
   },
   worldlabs: {
     status: 'active',

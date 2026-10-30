@@ -5,7 +5,7 @@
   "items": [
     {
       "id": "anthropic-550cc3c266f9",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 确认其内部系统遭访问：客户对话、模型权重未受影响",
       "titleZh": "Anthropic 确认其内部系统遭访问：客户对话、模型权重未受影响",
@@ -19,7 +19,7 @@
     },
     {
       "id": "anthropic-73f8aeb853b0",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 重申：我们永远不会在 Claude 对话中展示广告",
       "titleZh": "Anthropic 重申：我们永远不会在 Claude 对话中展示广告",
@@ -383,7 +383,7 @@
     },
     {
       "id": "anthropic-6543fd6348b7",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic“史上最大 IPO”在即，或为澳大利亚最大银行带来数十亿澳元意外之财",
       "titleZh": "Anthropic“史上最大 IPO”在即，或为澳大利亚最大银行带来数十亿澳元意外之财",
@@ -397,7 +397,7 @@
     },
     {
       "id": "anthropic-664044507aa8",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 上市文件披露：当今 AI 产业严重依赖天然气",
       "titleZh": "Anthropic 上市文件披露：当今 AI 产业严重依赖天然气",
@@ -439,7 +439,7 @@
     },
     {
       "id": "anthropic-204643179750",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 提交 IPO 招股文件，亚洲芯片股走强",
       "titleZh": "Anthropic 提交 IPO 招股文件，亚洲芯片股走强",
@@ -467,7 +467,7 @@
     },
     {
       "id": "anthropic-8c38e4289f43",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "AI 造富：Anthropic 七位联合创始人身家均超 130 亿美元",
       "titleZh": "AI 造富：Anthropic 七位联合创始人身家均超 130 亿美元",
@@ -495,7 +495,7 @@
     },
     {
       "id": "anthropic-11df0cd3cf52",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 招股书披露：曾因安全顾虑暂停旗舰 AI 模型训练一个多月",
       "titleZh": "Anthropic 招股书披露：曾因安全顾虑暂停旗舰 AI 模型训练一个多月",
@@ -509,7 +509,7 @@
     },
     {
       "id": "anthropic-1aa8cdd3369d",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "630 亿美元！华尔街银行与黑石为 Anthropic 采购博通 AI 芯片提供融资",
       "titleZh": "630 亿美元！华尔街银行与黑石为 Anthropic 采购博通 AI 芯片提供融资",
@@ -523,7 +523,7 @@
     },
     {
       "id": "anthropic-d61532a32f51",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic 招股书披露生态打法：打造高粘性企业客户体系",
       "titleZh": "Anthropic 招股书披露生态打法：打造高粘性企业客户体系",
@@ -579,7 +579,7 @@
     },
     {
       "id": "google-4e77eeb88934",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "google",
       "title": "Google's Gemini 4 Argon may be overkill for most tasks",
       "titleZh": "Google's Gemini 4 Argon may be overkill for most tasks",
@@ -746,8 +746,8 @@
       "lang": "en"
     },
     {
-      "id": "alibaba-qwen-811e54135384::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-811e54135384",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "qwen-audio-3.1-realtime-flash（实时语音对话）",
       "titleZh": "qwen-audio-3.1-realtime-flash（实时语音对话）",
@@ -780,8 +780,8 @@
       ]
     },
     {
-      "id": "alibaba-qwen-43589550373b::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-43589550373b",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "Tripo/Tripo-ImageToSplat（3D生成）",
       "titleZh": "Tripo/Tripo-ImageToSplat（3D生成）",
@@ -814,8 +814,8 @@
       ]
     },
     {
-      "id": "alibaba-qwen-d315e3129407::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-d315e3129407",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "Tripo/Tripo-Texture（3D生成）",
       "titleZh": "Tripo/Tripo-Texture（3D生成）",
@@ -848,8 +848,8 @@
       ]
     },
     {
-      "id": "alibaba-qwen-1f6790675526::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-1f6790675526",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "Tripo/Tripo-Segmentation（3D生成）",
       "titleZh": "Tripo/Tripo-Segmentation（3D生成）",
@@ -882,8 +882,8 @@
       ]
     },
     {
-      "id": "alibaba-qwen-fcc96931197a::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-fcc96931197a",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "Tripo/Tripo-SmartSegmentation（3D生成）",
       "titleZh": "Tripo/Tripo-SmartSegmentation（3D生成）",
@@ -916,8 +916,8 @@
       ]
     },
     {
-      "id": "alibaba-qwen-e317ab9a1ea6::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-e317ab9a1ea6",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "Tripo/Tripo-MeshCompletion（3D生成）",
       "titleZh": "Tripo/Tripo-MeshCompletion（3D生成）",
@@ -950,8 +950,8 @@
       ]
     },
     {
-      "id": "alibaba-qwen-856bcc48161a::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-856bcc48161a",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "Tripo/Tripo-Retopology（3D生成）",
       "titleZh": "Tripo/Tripo-Retopology（3D生成）",
@@ -984,8 +984,8 @@
       ]
     },
     {
-      "id": "alibaba-qwen-10fc4c221f69::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-10fc4c221f69",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "Tripo/Tripo-ConvertFormat（3D生成）",
       "titleZh": "Tripo/Tripo-ConvertFormat（3D生成）",
@@ -1018,8 +1018,8 @@
       ]
     },
     {
-      "id": "alibaba-qwen-0acea57b4542::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-0acea57b4542",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "Tripo/Tripo-RigCheck（3D生成）",
       "titleZh": "Tripo/Tripo-RigCheck（3D生成）",
@@ -1052,8 +1052,8 @@
       ]
     },
     {
-      "id": "alibaba-qwen-7aa8bfef18c6::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-7aa8bfef18c6",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "Tripo/Tripo-AutoRig（3D生成）",
       "titleZh": "Tripo/Tripo-AutoRig（3D生成）",
@@ -1086,8 +1086,8 @@
       ]
     },
     {
-      "id": "alibaba-qwen-bc6aefe143b1::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-bc6aefe143b1",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "Tripo/Tripo-AnimationRetarget（3D生成）",
       "titleZh": "Tripo/Tripo-AnimationRetarget（3D生成）",
@@ -1120,8 +1120,8 @@
       ]
     },
     {
-      "id": "alibaba-qwen-aaaca7601761::super-agent",
-      "topicId": "super-agent",
+      "id": "alibaba-qwen-aaaca7601761",
+      "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
       "title": "qwen3.8-flash（文本生成、深度思考、视觉理解）",
       "titleZh": "qwen3.8-flash（文本生成、深度思考、视觉理解）",
@@ -1155,7 +1155,7 @@
     },
     {
       "id": "openai-1886d54c1ae0",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "openai",
       "title": "字节把剪映国际版嵌入ChatGPT",
       "titleZh": "字节把剪映国际版嵌入ChatGPT",
@@ -1183,7 +1183,7 @@
     },
     {
       "id": "anthropic-7a4e862fb720",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "IPO 文件阐述 Anthropic 的野心：AI 有望解决过去几代人未能攻克的难题",
       "titleZh": "IPO 文件阐述 Anthropic 的野心：AI 有望解决过去几代人未能攻克的难题",
@@ -1197,7 +1197,7 @@
     },
     {
       "id": "anthropic-b71c5785c7a0",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "人类史上最大 IPO！Anthropic 提交纳斯达克 IPO 申请，股票代码为“ANT”",
       "titleZh": "人类史上最大 IPO！Anthropic 提交纳斯达克 IPO 申请，股票代码为“ANT”",
@@ -1273,7 +1273,7 @@
     },
     {
       "id": "google-560655cd7e04",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "google",
       "title": "AI教科书全错，底层公式惊天Bug曝光，Gemini率先自我修复",
       "titleZh": "AI教科书全错，底层公式惊天Bug曝光，Gemini率先自我修复",
@@ -1287,7 +1287,7 @@
     },
     {
       "id": "openai-4a3c4f8b2bf9",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "openai",
       "title": "ChatGPT攻克26年猜想，千位数学家宣战AI，数学界彻底撕裂了",
       "titleZh": "ChatGPT攻克26年猜想，千位数学家宣战AI，数学界彻底撕裂了",
@@ -1315,7 +1315,7 @@
     },
     {
       "id": "anthropic-1bc94edba820",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "ChatGPT and Claude blocked by Swedish government over \"problematic\" security concerns",
       "titleZh": "ChatGPT and Claude blocked by Swedish government over \"problematic\" security concerns",
@@ -1329,7 +1329,7 @@
     },
     {
       "id": "openai-1bc94edba820",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "openai",
       "title": "ChatGPT and Claude blocked by Swedish government over \"problematic\" security concerns",
       "titleZh": "ChatGPT and Claude blocked by Swedish government over \"problematic\" security concerns",
@@ -1357,7 +1357,7 @@
     },
     {
       "id": "anthropic-2f250b5b7126",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Claude Code桌面之父官宣离职，从高中辍学逆袭AI之巅",
       "titleZh": "Claude Code桌面之父官宣离职，从高中辍学逆袭AI之巅",
@@ -1371,7 +1371,7 @@
     },
     {
       "id": "anthropic-ebfc5e3a4cd8",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic Claude 被曝绕过付费墙，调取美国佐治亚州选民数据",
       "titleZh": "Anthropic Claude 被曝绕过付费墙，调取美国佐治亚州选民数据",
@@ -1385,7 +1385,7 @@
     },
     {
       "id": "anthropic-a9050f0bc500",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "猫王音乐版权方起诉 Anthropic，指控其未经授权用 274 首歌曲训练 AI 模型",
       "titleZh": "猫王音乐版权方起诉 Anthropic，指控其未经授权用 274 首歌曲训练 AI 模型",
@@ -1399,7 +1399,7 @@
     },
     {
       "id": "anthropic-c7aa9a31808f",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "一位开发者让电视服用了 Claude，这是它系统发生的变化",
       "titleZh": "一位开发者让电视服用了 Claude，这是它系统发生的变化",
@@ -1447,7 +1447,7 @@
     },
     {
       "id": "anthropic-edf59637f599",
-      "topicId": "super-agent",
+      "topicId": "llm-update",
       "vendorId": "anthropic",
       "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
       "titleZh": "Anthropic files S-1 with the SEC for proposed initial public offering",

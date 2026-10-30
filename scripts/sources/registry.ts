@@ -24,7 +24,7 @@ import { collectFromMedia, MEDIA_FEEDS, MEDIA_FEEDS_EN, type MediaRule } from '.
 import { collectTagPage, ITHOME_TAGS, type TagPage } from './ithome-tag';
 import { collectMiaoxiang } from './caifuhao';
 import { collectAiDrama } from './dataeye';
-import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHunyuan, collectErnie, collectWorldLabs, collectOpenAiModels, collectAnthropicModels, collectGoogleModels, collectXaiGrok, collectXaiGrokMedia, classifyModelType } from './models';
+import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHunyuan, collectErnie, collectWorldLabs, collectXaiGrok, collectXaiGrokMedia, classifyModelType } from './models';
 import { collectCursor, collectTrae, collectClaudeCode, collectCopilot, collectVscode, collectReplit, collectCodex } from './coding';
 import { collectMetaMuse, collectMetaMuseSpark, collectMetaMuseSparkMedia } from './meta';
 import { collectKukuRelease } from './kuku';
@@ -122,27 +122,45 @@ const ITHOME_TAG_SOURCES: SourceDef[] = (Object.entries(ITHOME_TAGS) as [VendorI
  * 国内厂商走国内科技媒体源。
  */
 const MEDIA_RULES: MediaRule[] = [
-  { vendorId: 'openai', locale: 'en', matchIn: 'title', keywords: ['ChatGPT'], exclude: /Codex/i },
-  { vendorId: 'codex', locale: 'en', matchIn: 'title', keywords: ['Codex'] },
+  /* 海外四家（OpenAI / Anthropic / Google / 通义）：都是模型厂商，整条线归「大模型更新」，
+   * 不再拆「产品向 / 模型向」两条互斥规则——同一个 Tab 分流只会让同一条新闻两边打架。 */
+  {
+    vendorId: 'openai',
+    locale: 'en',
+    matchIn: 'title',
+    topicId: 'llm-update',
+    keywords: ['ChatGPT', 'GPT-', 'OpenAI'],
+    exclude: /Codex/i,
+  },
+  { vendorId: 'codex', locale: 'en', matchIn: 'title', topicId: 'ai-coding', keywords: ['Codex'] },
   { vendorId: 'cursor', locale: 'en', matchIn: 'title', keywords: ['Cursor'] },
-  { vendorId: 'anthropic', locale: 'en', matchIn: 'title', keywords: ['Claude'] },
-  // Meta Muse 是海外产品，媒体侧走英文源；`Muse` 本身是常用词，排掉音乐 / 博物馆语境
+  {
+    vendorId: 'anthropic',
+    locale: 'en',
+    matchIn: 'title',
+    topicId: 'llm-update',
+    keywords: ['Claude', 'Anthropic'],
+  },
+  // Meta Muse 是海外产品，媒体侧走英文源；`Muse` 本身是常用词，排掉音乐 / 博物馆语境，
+  // 模型系列（Muse Spark / Wonder）归「大模型更新」的 meta-muse-spark 信源
   {
     vendorId: 'meta-muse',
     locale: 'en',
     matchIn: 'title',
     keywords: ['Muse'],
-    exclude: /museum|muse\s*score|\bmuse\b\s*(?:band|album|tour|concert|festival)/i,
+    exclude: /museum|muse\s*score|muse\s+(spark|wonder)|\bmuse\b\s*(?:band|album|tour|concert|festival)/i,
   },
-  { vendorId: 'google', locale: 'en', matchIn: 'title', keywords: ['Gemini', 'DeepMind'] },
+  { vendorId: 'google', locale: 'en', matchIn: 'title', topicId: 'llm-update', keywords: ['Gemini', 'Gemma', 'DeepMind'] },
   { vendorId: 'tencent-workbuddy', locale: 'zh', matchIn: 'title', keywords: ['WorkBuddy'] },
   { vendorId: 'bytedance-doubao', locale: 'zh', matchIn: 'title', keywords: ['豆包', 'Doubao'], exclude: /扣子|Coze|豆包爱学/ },
   { vendorId: 'bytedance-coze', locale: 'zh', matchIn: 'title', keywords: ['扣子', 'Coze'], exclude: /豆包/ },
-  // 「千问办公」是独立于「通义千问」的办公产品，单独建 Tab —— 通义这边排掉它，免得一条稿子归两家
+  // 「千问办公」是独立于「通义千问」的办公产品，单独建 Tab —— 通义这边排掉它，免得一条稿子归两家。
+  // 通义千问是模型品牌，整条线只归「大模型更新」。
   {
     vendorId: 'alibaba-qwen',
     locale: 'zh',
     matchIn: 'title',
+    topicId: 'llm-update',
     keywords: ['通义', '千问', 'Qwen'],
     exclude: /千问办公|QwenWork/i,
   },
@@ -152,11 +170,12 @@ const MEDIA_RULES: MediaRule[] = [
   /* 国产模型四家：官方更新稀疏，媒体报道反而是主要发布渠道
    * （实测极客公园 RSS 一周内就有 Kimi×2、DeepSeek×2）。关键词只用产品名，
    * 「Kimi」「DeepSeek」「MiniMax」辨识度足够；智谱用「GLM」系列名 +「智谱」。
-   * 澎湃新闻 RSS 已下线，它的稿件由 Readhub 聚合兜底。 */
-  { vendorId: 'moonshot-kimi', locale: 'zh', matchIn: 'title', keywords: ['Kimi', '月之暗面'] },
-  { vendorId: 'deepseek', locale: 'zh', matchIn: 'title', keywords: ['DeepSeek', '深度求索'] },
-  { vendorId: 'minimax', locale: 'zh', matchIn: 'title', keywords: ['MiniMax'] },
-  { vendorId: 'zhipu', locale: 'zh', matchIn: 'title', keywords: ['智谱', 'GLM'] },
+   * 澎湃新闻 RSS 已下线，它的稿件由 Readhub 聚合兜底。
+   * 都是模型厂商 → 条目落「大模型更新」（topicId 覆盖缺省的超级智能体）。 */
+  { vendorId: 'moonshot-kimi', locale: 'zh', matchIn: 'title', topicId: 'llm-update', keywords: ['Kimi', '月之暗面'] },
+  { vendorId: 'deepseek', locale: 'zh', matchIn: 'title', topicId: 'llm-update', keywords: ['DeepSeek', '深度求索'] },
+  { vendorId: 'minimax', locale: 'zh', matchIn: 'title', topicId: 'llm-update', keywords: ['MiniMax'] },
+  { vendorId: 'zhipu', locale: 'zh', matchIn: 'title', topicId: 'llm-update', keywords: ['智谱', 'GLM'] },
   // 库库AI 官方站是纯前端 SPA、没有更新日志，媒体侧是它唯一能讲「改了什么」的补充；
   // 「库库」单独两个字会命中「小库」「库库商城」这类无关主体，只用完整产品名与英文名
   {
@@ -182,7 +201,7 @@ const MEDIA_RULES: MediaRule[] = [
     label: '36氪',
     matchIn: 'title',
     keywords: ['Muse'],
-    exclude: /音乐|博物馆|缪斯|muse\s*score/i,
+    exclude: /音乐|博物馆|缪斯|muse\s*score|muse\s+(spark|wonder)/i,
   },
 ];
 
@@ -202,22 +221,25 @@ export const SOURCES: SourceDef[] = [
     vendorId: 'openai',
     ...VENDOR_SOURCES.openai,
     sourceType: 'official-blog',
-    // 同一个 feed 里混着 ChatGPT 与 Codex，按标题关键词分流
+    // OpenAI 只归「大模型更新」，模型发布与产品公告一起收（不再拆两条源）；
+    // Codex 属「AI 编程」，同一 feed 里遇到 Codex 条目直接跳过，交给 collectCodex
     async collect(ctx) {
       const xml = await fetchText(this.url);
       const out: RawItem[] = [];
       for (const e of parseFeed(xml)) {
         // 只留产品类公告，滤掉客户案例 / 政策 / 研究
         if (!e.categories.some((c) => c.toLowerCase() === OPENAI_PRODUCT_CATEGORY)) continue;
+        if (/\bcodex\b/i.test(e.title)) continue;
         const iso = parseFeedDate(e.pubDate);
         if (!inWindow(iso, ctx)) continue;
         out.push({
-          vendorId: /\bcodex\b/i.test(e.title) ? 'codex' : 'openai',
+          vendorId: 'openai',
           title: e.title,
           url: e.link,
           publishedAt: iso,
           summary: SHORT(e.description, 400),
           lang: 'en',
+          tags: classifyModelType(e.title, e.description),
         });
       }
       return out;
@@ -228,8 +250,8 @@ export const SOURCES: SourceDef[] = [
     vendorId: 'codex',
     ...VENDOR_SOURCES.codex,
     sourceType: 'changelog',
-    // Codex 是「超级智能体」和「AI 编程」共同关注的厂商，两边各出一份（id 带主题后缀）
-    topicId: ['super-agent', 'ai-coding'],
+    // Codex 是编程向产品，只归「AI 编程」
+    topicId: 'ai-coding',
     // 复用 OpenAI 官方 feed，按标题关键词识别 Codex 相关条目；实现见 coding.ts
     collect: collectCodex,
   },
@@ -238,6 +260,7 @@ export const SOURCES: SourceDef[] = [
     vendorId: 'google',
     ...VENDOR_SOURCES.google,
     sourceType: 'official-blog',
+    // Google 只归「大模型更新」，Gemini / Gemma / DeepMind 一并收
     async collect(ctx) {
       const feeds = [
         'https://blog.google/technology/ai/rss/',
@@ -258,6 +281,7 @@ export const SOURCES: SourceDef[] = [
               publishedAt: iso,
               summary: SHORT(e.description, 400),
               lang: 'en',
+              tags: classifyModelType(e.title, e.description),
             });
           }
         } catch (err) {
@@ -276,6 +300,7 @@ export const SOURCES: SourceDef[] = [
      * 官方无 RSS，抓 newsroom 卡片列表。
      * 注意：头条用 <h2>、侧栏条目用 <h4>；侧栏的 <time> 在 <a> 内部，
      * 头条的 <time> 却在 <a> 的兄弟节点里——所以「含标题」+「找得到 time」两个条件缺一不可。
+     * Anthropic 只归「大模型更新」，模型与产品公告一并收。
      */
     async collect() {
       const $ = await load(this.url);
@@ -310,6 +335,7 @@ export const SOURCES: SourceDef[] = [
           publishedAt: iso,
           summary: SHORT(clean($a.find('p').first().text()), 300),
           lang: 'en',
+          tags: classifyModelType(title),
         });
       });
 
@@ -512,8 +538,8 @@ export const SOURCES: SourceDef[] = [
     vendorId: 'alibaba-qwen',
     ...VENDOR_SOURCES['alibaba-qwen'],
     sourceType: 'release-note',
-    // 通义千问的「模型上架」本质就是大模型发版，两个主题共用一份
-    topicId: ['super-agent', 'llm-update'],
+    // 通义千问是模型品牌，整条线只归「大模型更新」
+    topicId: 'llm-update',
     // 标准表格：模型类型 | 时间 | 模型ID | 功能说明。同一模型在多个地域表格里重复，按 模型ID+日期 去重
     async collect() {
       const $ = await load(this.url);
@@ -731,36 +757,10 @@ export const SOURCES: SourceDef[] = [
     collect: collectXaiGrokMedia,
   },
   {
-    /** 大模型更新视角下的 OpenAI：只看模型发版，与「超级智能体」的产品公告分开 */
-    vendorId: 'openai',
-    status: 'active',
-    label: '模型公告',
-    url: 'https://openai.com/news/rss.xml',
-    sourceType: 'release-note',
-    topicId: 'llm-update',
-    collect: collectOpenAiModels,
-  },
-  {
-    vendorId: 'anthropic',
-    status: 'active',
-    label: '模型公告',
-    url: 'https://www.anthropic.com/news',
-    sourceType: 'release-note',
-    topicId: 'llm-update',
-    collect: collectAnthropicModels,
-  },
-  {
-    vendorId: 'google',
-    status: 'active',
-    label: '模型公告',
-    url: 'https://blog.google/technology/ai/rss/',
-    sourceType: 'release-note',
-    topicId: 'llm-update',
-    collect: collectGoogleModels,
-  },
-
-  {
-    /** 大模型更新视角下的 Meta：只看 Muse Spark 这个模型本身的发布 */
+    /**
+     * Meta 的 Muse（个人 AI 智能体 App）与 Muse Spark / Wonder（模型）
+     * 分属两个主题，走各自的采集器。
+     */
     vendorId: 'meta-muse-spark',
     ...VENDOR_SOURCES['meta-muse-spark'],
     sourceType: 'release-note',

@@ -44,7 +44,13 @@ const NEWS_FEEDS = [
 
 /** 用词边界匹配，免得 Museum / MuseScore 这类词被误伤 */
 const MUSE_RE = /\bmuse\b/i;
-const MUSE_SPARK_RE = /\bmuse\s+spark\b/i;
+/**
+ * Meta 的「模型」系列：Muse Spark（旗舰多模态）与 Muse Wonder / Muse Wonder Full（视频生成）。
+ * 这些是模型，归「大模型更新」主题（meta-muse-spark 信源）；
+ * 超级智能体视角只留 Muse App 产品动态，所以两边都以这条正则做互斥。
+ */
+const MUSE_MODEL_RE = /\bmuse\s+(spark|wonder)\b/i;
+const MUSE_SPARK_RE = MUSE_MODEL_RE;
 
 /**
  * feed 缓存：两个 collector 都要读同一批 Newsroom feed，缓存 promise 可以把
@@ -115,7 +121,7 @@ export async function collectMetaMuse(ctx: CollectContext): Promise<RawItem[]> {
 /** 媒体补充：中英媒体都扫。「Muse Spark」是专有名词，误报极少，所以只认标题命中 */
 const SPARK_MEDIA_RULE: MediaRule = {
   vendorId: 'meta-muse-spark',
-  keywords: ['Muse Spark'],
+  keywords: ['Muse Spark', 'Muse Wonder'],
   matchIn: 'title',
   locale: 'both',
 };
@@ -206,13 +212,13 @@ async function collectFromSitemap(
   return out;
 }
 
-/** 官方发布：Meta Newsroom 里带「Muse Spark」的公告 + 站点地图历史回填 */
+/** 官方发布：Meta Newsroom 里带「Muse Spark / Muse Wonder」的公告 + 站点地图历史回填 */
 export async function collectMetaMuseSpark(ctx: CollectContext): Promise<RawItem[]> {
   const out = await scanNewsroom('meta-muse-spark', ctx, (e) =>
-    MUSE_SPARK_RE.test(`${e.title} ${e.description}`),
+    MUSE_MODEL_RE.test(`${e.title} ${e.description}`),
   );
   const seen = new Set(out.map((it) => it.url));
-  for (const it of await collectFromSitemap(ctx, 'meta-muse-spark', /muse-spark/i)) {
+  for (const it of await collectFromSitemap(ctx, 'meta-muse-spark', /muse-(spark|wonder)/i)) {
     if (seen.has(it.url)) continue;
     seen.add(it.url);
     out.push(it);
@@ -220,7 +226,7 @@ export async function collectMetaMuseSpark(ctx: CollectContext): Promise<RawItem
   return out.map((it) => ({ ...it, tags: museSparkTags(it.title, it.summary ?? '') }));
 }
 
-/** 媒体补充：科技媒体里的 Muse Spark 报道，同样打模型类型标签 */
+/** 媒体补充：科技媒体里的 Muse Spark / Muse Wonder 报道，同样打模型类型标签 */
 export async function collectMetaMuseSparkMedia(ctx: CollectContext): Promise<RawItem[]> {
   const items = await collectFromMedia(SPARK_MEDIA_RULE, ctx);
   return items.map((it) => ({ ...it, tags: museSparkTags(it.title, it.summary ?? '') }));
