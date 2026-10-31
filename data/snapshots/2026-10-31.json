@@ -1,8 +1,22 @@
 {
   "date": "2026-10-31",
-  "generatedAt": "2026-10-31T09:59:27.550Z",
+  "generatedAt": "2026-10-31T15:32:58.440Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-db6dcbf1fbaf",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "史上最大 IPO 前夕，黑石突然改口称 Anthropic 或无法获得投资级信用评级",
+      "titleZh": "史上最大 IPO 前夕，黑石突然改口称 Anthropic 或无法获得投资级信用评级",
+      "summary": "黑石集团向投资者透露，Anthropic 上市后可能暂时拿不到投资级信用评级。这一预期与黑石此前的说法出现反转，也给 Anthropic 为庞大支出筹集资金增加了难度。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/610.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T21:10:00+08:00",
+      "lang": "zh"
+    },
     {
       "id": "openai-57b8dbfc78a7",
       "topicId": "llm-update",
@@ -32,6 +46,48 @@
       "lang": "zh"
     },
     {
+      "id": "deepseek-d307be06f163",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 重磅发布全新 Agent 架构：AI 开始指挥 AI 干活",
+      "titleZh": "DeepSeek 重磅发布全新 Agent 架构：AI 开始指挥 AI 干活",
+      "summary": "AI Agent 的下一个瓶颈，可能是人类自己 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1687026?utm_source=rss&utm_medium=rss&utm_campaign=",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T13:59:57.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-645d9d133ab0",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "上汽荣威家越 07 明日开启全国交付：首搭豆包座舱助手，限时权益价 11.98 万元起",
+      "titleZh": "上汽荣威家越 07 明日开启全国交付：首搭豆包座舱助手，限时权益价 11.98 万元起",
+      "summary": "IT之家 10 月 31 日消息，上汽集团宣布荣威家越 07 将于 11 月 1 日开启全国交付。荣威家越 07 于 10 月 23 日上市，包含四款车型，限时权益价区间 11.98-14.48 万元。 荣威家越 07 长宽高为 4900*1910*1745mm， 轴距 2908mm ，提供龙晶紫、玛瑙灰、宝石蓝、珍溪黑、钻石白、翡翠绿等宝石车色，可选绵云青空、坚果可可、云绒暖灰内饰色，车内还配有 AI 灵光氛围灯、双 15.6 英寸 2.5K 超清大屏。此次新车搭载 AI 极速制冰冷暖两用冰箱，可实现最快十分钟制冰。 IT之家注意到，该车行业 首搭豆包座舱助手 支持拟人化表情、FaceID 账号识别记忆、豆包 App 联动、方言外语，实现一句话联动全车、多人交流不打断等。 该车还将搭载最新 Momenta R7 世界模型与新芯航图 XHEART X7 大模型专用芯片组成的软硬一体方案。可…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/618.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T13:55:36.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-755df7eb2f3d",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 提出 Super-agent 架构设计：Router 与 Worker 双层架构，探索更自主的 Agent 系统",
+      "titleZh": "DeepSeek 提出 Super-agent 架构设计：Router 与 Worker 双层架构，探索更自主的 Agent 系统",
+      "summary": "IT之家 10 月 31 日消息，DeepSeek Harness 官方团队今日发布《Super-agent 设计探索：迈向更自主的 Agent 系统》一文，介绍了其面向工程实践的 Super-agent 架构设计思路。 随着大模型执行单个任务时越来越不需要人的干预，限制生产力进一步提升的因素正逐渐转向人的注意力，Agent 系统需要从被动响应指令的单任务工具，向持续在线、能够并行处理多项任务的自主协作者演进。 DeepSeek 表示，现有主流 Agent 设计仍以单一 Session（会话）为基本单位，不同 Session 之间相互独立。用户并行推进多项工作时，需要手动切换并维护各个 Session 的上下文。 根据 DeepSeek 团队观察，一个人通常只能同时跟进 3 至 5 个活跃 Session。即使通过 CLI、MCP 或外部连接器扩展本地 Agent，也仍可能面临单会话同步阻…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/615.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T13:36:35.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-8ebddbd33edc",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -44,6 +100,20 @@
       "sourceType": "media",
       "publishedAt": "2026-10-31T11:25:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "meta-muse-2ec3abacf294",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta’s Muse Could Upend All Kinds of Businesses. It Hasn’t Yet",
+      "titleZh": "Meta’s Muse Could Upend All Kinds of Businesses. It Hasn’t Yet",
+      "summary": "Companies have spent the past several weeks trying to reassure investors that Muse and other AI agents pose more of an opportunity than a threat.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/metas-muse-could-upend-all-kinds-of-businesses-it-hasnt-yet/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T10:30:00.000Z",
+      "lang": "en"
     },
     {
       "id": "xai-grok-d86d799846c2",
@@ -769,14 +839,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "anthropic/Newsroom",
@@ -839,7 +909,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -895,7 +965,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
@@ -944,7 +1014,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 88
+      "items": 89
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -986,7 +1056,7 @@
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "minimax/官方博客",
@@ -1042,7 +1112,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -1077,7 +1147,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "replit/更新日志",
@@ -1140,7 +1210,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "xiaomi-mimo/更新日志",
