@@ -1,8 +1,67 @@
 {
   "date": "2026-10-31",
-  "generatedAt": "2026-10-31T01:23:04.157Z",
+  "generatedAt": "2026-10-31T09:59:27.550Z",
   "source": "live",
   "items": [
+    {
+      "id": "openai-57b8dbfc78a7",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "AI 热潮降温？消息称 OpenAI 最新融资目标缩水 100 亿美元，降幅 33%",
+      "titleZh": "AI 热潮降温？消息称 OpenAI 最新融资目标缩水 100 亿美元，降幅 33%",
+      "summary": "金融时报（FT）今天（10 月 31 日）发布博文，报道称 ChatGPT 开发商 OpenAI 已下调最新一轮融资目标，将原先的 300 亿美元（IT之家注：现汇率约合 2,000.87 亿元人民币）目标下调约 100 亿美元（现汇率约合 666.96 亿元人民币），目前正寻求以约 1.25 万亿美元（现汇率约合 8.34 万亿元人民币）估值融资约 200 亿美元（现汇率约合 1,333.91 亿元人民币）。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/478.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T14:54:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-8e654aca483c",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "不用反复退登了：ChatGPT 支持多账号切换，AI 工作号 / 生活号不再打架",
+      "titleZh": "不用反复退登了：ChatGPT 支持多账号切换，AI 工作号 / 生活号不再打架",
+      "summary": "OpenAI 核心产品与平台负责人蒂博 · 索蒂奥（Thibault Sottiaux）今天（10 月 31 日）在 X 平台发布推文，宣布已在网页端、iOS 和安卓端推出 ChatGPT 账号切换功能，并计划很快上线桌面端。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/470.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T14:13:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-8ebddbd33edc",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 未来“隐性债务”规模近 9000 亿美元，人类史上最大 IPO 招股文件暗藏细节",
+      "titleZh": "Anthropic 未来“隐性债务”规模近 9000 亿美元，人类史上最大 IPO 招股文件暗藏细节",
+      "summary": "招股文件显示，Anthropic 计划通过未来在服务器、建筑和电力等领域投入近 9,000 亿美元（IT之家注：现汇率约合 6 万亿元人民币）债务，远超资产负债表上报告的流动负债。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/444.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T11:25:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-d86d799846c2",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "马斯克 SpaceXAI 收购 Cursor 后，Grok 已支持中国银联和支付宝付款",
+      "titleZh": "马斯克 SpaceXAI 收购 Cursor 后，Grok 已支持中国银联和支付宝付款",
+      "summary": "IT之家 10 月 31 日消息，有用户反馈，马斯克旗下 xAI（又称 SpaceXAI）的 Grok 现已支持中国银联和支付宝付款，订阅页面的地区选项还可选择中国大陆、中国香港、中国澳门和中国台湾。 IT之家查询发现属实。自 Cursor（2025 年 4 月 9 日就已支持支付宝支付）被 SpaceXAI 收购后就逐渐有人反馈称 Grok 出现了支付宝支付的灰度选项，直到近日大规模开放。 同时，由于 X（原 Twitter）跟 Grok 共享同一套支付系统，所以大家也可以用支付宝订阅 X Premium 并享受 Grok 的 Plus 级订阅。 另外，所有用户首次订阅 Grok 可享首月半价优惠。除此之外，有需要的用户还可以选择 Apple Pay 和 Google Pay，绑定银行账户支付还将返现 5 美元 （IT之家注：现汇率约合 33.3 元人民币） 。 不过，截至目前，尚未找到…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/504.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T07:52:06.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
     {
       "id": "anthropic-85f43ff25cb3",
       "topicId": "llm-update",
@@ -29,6 +88,93 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-10-31T07:09:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-43c648a2333d",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "OpenCode 启动 Cheepseek 第四阶段：10 美元订阅享 100 美元 DeepSeek V4.1 Flash 额度",
+      "titleZh": "OpenCode 启动 Cheepseek 第四阶段：10 美元订阅享 100 美元 DeepSeek V4.1 Flash 额度",
+      "summary": "IT之家 10 月 31 日消息，AI 编程工具 OpenCode 今天（10 月 31 日）在 X 平台发布推文，宣布启动 Operation Cheepseek 第四阶段， 订阅用户可使用价值 100 美元 （现汇率约合 667 元人民币） 的 DeepSeek V4.1 Flash 模型额度。 IT之家注：Operation Cheepseek 是 OpenCode 推出的低成本高额度模型使用计划，由“cheap（便宜）”和“DeepSeek”组合而来，主要是为订阅用户提供远超订阅价格的 DeepSeek V4.1 Flash 调用额度。 该计划主要面向每月 10 美元 （现汇率约合 66.7 元人民币） 的 OpenCode Go 订阅用户，让他们能以低价获得 DeepSeek V4.1 Flash 的大额模型用量： 第一阶段：提高 DeepSeek V4.1 Flash 用量，额…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/474.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T06:40:47.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-3963cf4a6f64",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "连续 16 天增长创纪录：Grok Bot 日活破 60 万，马斯克称增速“前所未见”",
+      "titleZh": "连续 16 天增长创纪录：Grok Bot 日活破 60 万，马斯克称增速“前所未见”",
+      "summary": "IT之家 10 月 31 日消息，科技媒体 tikr 昨日（10 月 30 日）发布博文，报道称 全球首富埃隆 · 马斯克旗下 SpaceXSI 公司的 AI 助手 Grok Bot 迎来强劲增长周期，连续 16 天增长，日活跃用户不到两个月增长逾 6 倍。 根据 Similarweb 等第三方数据及市场报道，Grok Bot 的日活跃用户已连续 16 天增加，创下该产品发布以来的最长连续增长纪录。 数据显示，Grok Bot 的日活跃用户在 9 月初尚不足 10 万人，到 10 月 26 日已突破 60 万人。若以 9 月 20 日约 15.5 万人的日活规模计算，其用户数在不到一个月内接近增长两倍；拉长至发布后的不足两个月，整体增幅超过 6 倍。 Grok Bot 于 2026 年 8 月 11 日以测试版形式上线，定位为可执行任务的 AI 智能体，而非单纯的聊天机器人。其功能包括交互…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/468.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T06:03:46.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "alibaba-qwen-fd0c5e781786",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "苹果中国官网上线 Apple 智能介绍页面：首批核心功能今年稍晚推出，千问整合一体",
+      "titleZh": "苹果中国官网上线 Apple 智能介绍页面：首批核心功能今年稍晚推出，千问整合一体",
+      "summary": "IT之家 10 月 31 日消息，据IT之家小伙伴反馈，苹果中国区官网今日上线了 Apple 智能的介绍页面 ，提示 Apple 智能的首批核心功能将于今年稍晚推出。 苹果今日宣布首批 Apple 智能功能即将在中国推出 ，并与阿里巴巴达成合作，在部分体验中接入千问。这是 Apple 智能自 2024 年发布以来，国行版本首次获得实质性落地进展。 这一系列 Apple 智能功能将自 11 月 4 日起随最新的 iOS 开发者 Beta 版开放测试， 并将于 12 月 iOS 27.3 正式发布时面向中国用户推出 。其他平台的支持将在获得必要审批后推出。 苹果中国区官网也列出了 Apple 智能兼容设备， iPhone 15 Pro 及更新机型均支持 Apple 智能 。 IT之家附介绍页内容如下： 沟通 联系更紧密，干扰巧屏蔽。 Apple 智能可简化日常沟通，助你保持专注。实时翻译功能，…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/456.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T04:39:03.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-388d1bf5c3a1",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek，怎么就变成了一条「大肥鱼」",
+      "titleZh": "DeepSeek，怎么就变成了一条「大肥鱼」",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4048457242835463",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T02:48:29.300Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-8622467490be",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "Someone found their lost Bose bud in a field of gravel using ChatGPT, and it's genius",
+      "titleZh": "Someone found their lost Bose bud in a field of gravel using ChatGPT, and it's genius",
+      "summary": "It's probably not the most environmentally-friendly earbud finder, but it's better than having to buy a new pair — ChatGPT has better eyes than humans",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/who-needs-find-my-earbuds-when-you-have-chatgpt-someone-found-their-lost-bose-bud-in-a-field-of-gravel-by-asking-chatgpt-to-spot-it-in-photos-of-the-ground",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T02:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-afa18540db12",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude套餐大升级！Max 20x 升级为 Ultra，5 小时限额直接取消",
+      "titleZh": "Claude套餐大升级！Max 20x 升级为 Ultra，5 小时限额直接取消",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4049021975886084",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T01:15:58.004Z",
       "lang": "zh"
     },
     {
@@ -267,6 +413,34 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-10-30T12:55:14.029Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-e8ebfa6e7ce3",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude Code：别再给Claude过多提示词了...",
+      "titleZh": "Claude Code：别再给Claude过多提示词了...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4048234121460233",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T11:48:13.771Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-5a7b69bb0c03",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "AI零帧起手写算子，反超DeepSeek人类手写巅峰：快了9.8%！",
+      "titleZh": "AI零帧起手写算子，反超DeepSeek人类手写巅峰：快了9.8%！",
+      "summary": "之前还连登昇腾三榜第一",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/10/506785.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T11:05:06.000Z",
       "lang": "zh"
     },
     {
@@ -588,21 +762,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 8
+      "items": 3
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -630,7 +804,7 @@
       "vendor": "库库AI",
       "label": "官网版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "baidu-kuku/科技媒体",
@@ -658,7 +832,7 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "bytedance-doubao/科技媒体",
@@ -679,7 +853,7 @@
       "vendor": "Codex",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "codex/更新日志",
@@ -721,7 +895,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 4
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
@@ -826,7 +1000,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -840,21 +1014,21 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/36氪",
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "openai/官方博客",
@@ -868,7 +1042,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -931,7 +1105,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "trae/更新日志",
@@ -966,7 +1140,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "xiaomi-mimo/更新日志",
