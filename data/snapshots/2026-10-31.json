@@ -1,8 +1,218 @@
 {
   "date": "2026-10-31",
-  "generatedAt": "2026-10-30T16:23:14.997Z",
+  "generatedAt": "2026-10-31T01:23:04.157Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-85f43ff25cb3",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic Claude Max 20x 订阅更名 Ultra，已验证账户无五小时限制",
+      "titleZh": "Anthropic Claude Max 20x 订阅更名 Ultra，已验证账户无五小时限制",
+      "summary": "Anthropic 调整了 Claude 针对个人消费者的付费套餐命名。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/398.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T07:26:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-8acb87f0bd61",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 称 ChatGPT 可自动终止表现出暴力执念的对话，并承诺定期发布社区安全报告",
+      "titleZh": "OpenAI 称 ChatGPT 可自动终止表现出暴力执念的对话，并承诺定期发布社区安全报告",
+      "summary": "OpenAI 于当地时间 10 月 30 日发布博文表示，维护社区安全始终是 OpenAI 的重中之重。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/394.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T07:09:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-7ef48229632a",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "Sam Altman says OpenAI won't slow its math and science paper barrage",
+      "titleZh": "Sam Altman says OpenAI won't slow its math and science paper barrage",
+      "summary": "OpenAI’s scientific breakthroughs are ‘really cool and terrible at the same time,’ scientists say.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/openai/sam-altman-says-openai-wont-slow-science-paper-blitz-even-though-academics-are-calling-it-a-giant-bomb",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T01:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "alibaba-qwen-31f1c1145131",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里巴巴与 Apple 达成合作：Apple 智能 11 月 4 日开放测试，采用千问模型",
+      "titleZh": "阿里巴巴与 Apple 达成合作：Apple 智能 11 月 4 日开放测试，采用千问模型",
+      "summary": "阿里巴巴宣布与 Apple 达成合作，将千问集成至 Apple 智能，中国用户可以在 Siri、写作工具及视觉智能中，直接调用千问的文本与图像理解、内容生成等能力 ... 启用后，用户可通过 Apple 登录或使用自己的千问 App 账户登录，在 Siri、写作工具和视觉智能中使用千问 ... 千问的集成功能将在 iOS 中提供，面向在中国购买了支持 Apple 智能的 iPhone 用户，或设备",
+      "summaryZh": "",
+      "url": "https://finance.sina.com.cn/tech/2026-10-31/doc-inixakvf4151143.shtml",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T00:16:40.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-440701820494",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里巴巴：苹果 Apple 智能国行用户可以自主选择是否开通千问集成功能",
+      "titleZh": "阿里巴巴：苹果 Apple 智能国行用户可以自主选择是否开通千问集成功能",
+      "summary": "IT之家 10 月 31 日消息，苹果今日（10 月 31 日）凌晨宣布 首批 Apple 智能功能即将在中国推出 ，并与阿里巴巴达成合作，在部分体验中接入千问。这是 Apple 智能自 2024 年发布以来，国行版本首次获得实质性落地进展。 根据阿里巴巴一同发布的公告， 中国用户可以在 Siri、写作工具及视觉智能中，直接调用千问的文本与图像理解、内容生成等能力 。这些功能将于 11 月 4 日起随最新的 iOS 开发者 Beta 版开放测试，并将于 12 月 iOS 27.3 正式发布时面向中国用户推出。 Siri 可以直接调用千问的知识，并在 Siri 中直接回复用户问答。通过 Siri，用户还能用自己选择的文档和照片，直接向千问提问。在任何问题、文档和图片发送给千问之前， 都会先征得用户同意 。 千问也已接入 Apple 的系统级写作工具中，为用户提供“千问创作”（Compose …",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/395.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T23:09:21.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-867eed385a78",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里巴巴与 Apple 达成合作，将千问集成至 Apple 智能",
+      "titleZh": "阿里巴巴与 Apple 达成合作，将千问集成至 Apple 智能",
+      "summary": "10月31日，阿里巴巴与Apple达成合作，将千问集成至 Apple 智能，中国用户可以在Siri、写作工具及视觉智能中，直接调用千问的文本与图像理解、内容生成等能力。这些功能将于11月4日起随最新的iOS 开发者 Beta 版开放测试，并将于12月iOS 27.3正式发布时面向中国用户推出。 Siri可以直接调用千问的广博知识，并在 Siri 中直接回复用户问答。通过 Siri，用户还能用自己选择的文档和照片，直接向千问提问。在任何问题、文档和图片发送给千问之前，都会先征得用户同意。 千问也已接入Apple 的系统级写作工具中，为用户提供“千问创作”（Compose with Qwen）功能。“千问创作”可以帮助用户基于任意主题生成内容。用户还可以使用这一功能来生成图像。 在 iPhone 上，用户可以通过视觉智能功能更深入地了解周围环境，其中包括选择“询问千问”来识别眼前所见。用户可通…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/es0ZV9LsDEsG7QLE.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T22:52:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-9ddbe324b558",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "Apple 智能官宣入华：阿里千问接入苹果生态，可帮用户写文案、读文档、识图像",
+      "titleZh": "Apple 智能官宣入华：阿里千问接入苹果生态，可帮用户写文案、读文档、识图像",
+      "summary": "IT之家 10 月 31 日消息，苹果公司今天（10 月 31 日）发布公告，宣布将面向中国 iPhone 18 Pro 等机型用户，于 11 月 4 日开放测试，并于 12 月推出的 iOS 27.3 更新，在国内上线首批 Apple 智能（Apple Intelligence）核心功能。 IT之家援引官方新闻稿介绍， 苹果公司明确在 Siri、写作工具及视觉智能这 3 类 Apple 智能体验中 ，使用阿里巴巴的千问，包括文本与图像理解相关功能。 在 Siri 方面，苹果公司表示在“处理特定请求”时接入千问，利用其知识协助用户。用户还可以针对照片以及包含 PDF 与演示文稿的文档进行提问。 在账号体验方面，苹果官网显示：“用户只需登录千问账户，或使用通过 Apple 登录，用户即可在 Apple 智能中顺畅访问千问。” 其体验应该和接入 ChatGPT 类似，在不登录情况下，用户可使用…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/392.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T22:47:48.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-ba0dcd9eb77f",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "iPhone 国行 AI 真的来了，千问成为 Siri 新搭档",
+      "titleZh": "iPhone 国行 AI 真的来了，千问成为 Siri 新搭档",
+      "summary": "苹果国行 AI 终于迈出关键一步 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1686969?utm_source=rss&utm_medium=rss&utm_campaign=",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T22:34:47.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-6caa23b25d6c",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "国行 Apple 智能官网正式上线：千问接入，11 月推送",
+      "titleZh": "国行 Apple 智能官网正式上线：千问接入，11 月推送",
+      "summary": "头图图片来源：Apple 10 月 31 日，苹果中国官网的 Newsroom 发布新闻稿《Apple 智能即将登陆中国》，给了一张具体的时间表：11 月 4 日起，首批 Apple 智能功能随最新的 iOS 开发者 Beta 版开放测试；12 月 iOS 27.3 正式发布时，面向中国用户推出。 苹果中国官网的 Apple 智能页面也改了口。9 月 iPhone 18 和 iPhone Duo 发布时，国行产品页上 Apple 智能后面跟着的是一句「推出时间依监管部门审批情况而定」，到这周新款 MacBook Pro 发布，国行页面还是这句话。现在页面顶部写的是：「Apple 智能的首批核心功能将于今年稍晚推出。」 从 2024 年 6 月在 WWDC 上亮相算起，国行 iPhone 等了整整两年半。 今年 3 月 31 日凌晨，有国行 iPhone 用户发现设置里的「Siri」变成了「…",
+      "summaryZh": "",
+      "url": "http://www.geekpark.net/news/373238",
+      "sourceName": "极客公园",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T22:26:23.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-a7904f9e100d",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "How a Contractor’s Claude Agent Got Into the Pentagon",
+      "titleZh": "How a Contractor’s Claude Agent Got Into the Pentagon",
+      "summary": "This week on Uncanny Valley, we also discuss Anthropic’s IPO filing and the volunteers gearing up to counter ICE at the midterms.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-how-a-contractors-claude-agent-got-into-the-pentagon/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T21:19:26.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-ce0cce9f3bc5",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
+      "titleZh": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
+      "summary": "It's still unknown how attackers got access to Anthropic's verified Cursor account.",
+      "summaryZh": "",
+      "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
+      "sourceName": "Ars Technica",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T21:09:54.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "cursor-ce0cce9f3bc5",
+      "topicId": "ai-coding",
+      "vendorId": "cursor",
+      "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
+      "titleZh": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
+      "summary": "It's still unknown how attackers got access to Anthropic's verified Cursor account.",
+      "summaryZh": "",
+      "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
+      "sourceName": "Ars Technica",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T21:09:54.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "alibaba-qwen-d0247f0dca2d",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "苹果 Apple 智能国行版官宣落地：接入阿里千问，11 月 4 日随 iOS 开发者 Beta 版开放测试",
+      "titleZh": "苹果 Apple 智能国行版官宣落地：接入阿里千问，11 月 4 日随 iOS 开发者 Beta 版开放测试",
+      "summary": "IT之家 10 月 31 日消息，苹果今日宣布首批 Apple 智能功能即将在中国推出，并与阿里巴巴达成合作，在部分体验中接入千问。这是 Apple 智能自 2024 年发布以来，国行版本首次获得实质性落地进展。 这一系列 Apple 智能功能将自 11 月 4 日起随最新的 iOS 开发者 Beta 版开放测试，并将于 12 月 iOS 27.3 正式发布时面向中国用户推出。其他平台的支持将在获得必要审批后推出。 根据苹果公布的信息，中国用户可直接在 Siri、写作工具和视觉智能中调用千问，覆盖文本与图像理解相关能力。 苹果用户登录千问账户，或通过“通过 Apple 登录”，即可在系统内访问千问，无需跳转至独立应用。阿里巴巴方面此前曾确认，千问的集成范围将延伸至 iOS、iPadOS、macOS 和 visionOS。 首批向中国用户开放的功能以基础高频场景为主。实时翻译集成在信息、Fa…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/389.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T21:02:33.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-cb35341467ad",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "AI-generated code is still frequently failing security checks — with Claude and GPT-6 topping the leader board",
+      "titleZh": "AI-generated code is still frequently failing security checks — with Claude and GPT-6 topping the leader board",
+      "summary": "Progress is there, but it's mending a small part of a large wound.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/security/ai-generated-code-is-still-frequently-failing-security-checks-with-claude-and-gpt-6-topping-the-leader-board",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T18:10:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-cb35341467ad",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "AI-generated code is still frequently failing security checks — with Claude and GPT-6 topping the leader board",
+      "titleZh": "AI-generated code is still frequently failing security checks — with Claude and GPT-6 topping the leader board",
+      "summary": "Progress is there, but it's mending a small part of a large wound.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/security/ai-generated-code-is-still-frequently-failing-security-checks-with-claude-and-gpt-6-topping-the-leader-board",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-10-30T18:10:00.000Z",
+      "lang": "en"
+    },
     {
       "id": "baidu-kuku-d2d816c32590",
       "topicId": "super-agent",
@@ -378,7 +588,7 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 8
     },
     {
       "id": "anthropic/36氪",
@@ -392,7 +602,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "anthropic/Newsroom",
@@ -406,7 +616,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -497,7 +707,7 @@
       "vendor": "Cursor",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "deepseek/更新日志",
@@ -546,7 +756,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "line/reading",
@@ -602,7 +812,7 @@
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "minimax/官方博客",
@@ -616,7 +826,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -637,14 +847,14 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/官方博客",
@@ -658,7 +868,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -721,7 +931,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "trae/更新日志",
