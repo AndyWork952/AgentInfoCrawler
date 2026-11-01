@@ -1,8 +1,36 @@
 {
   "date": "2026-11-01",
-  "generatedAt": "2026-11-01T00:38:14.398Z",
+  "generatedAt": "2026-11-01T10:50:28.175Z",
   "source": "live",
   "items": [
+    {
+      "id": "deepseek-c7f69dd79573",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek，怎么就变成了一条「大肥鱼」",
+      "titleZh": "DeepSeek，怎么就变成了一条「大肥鱼」",
+      "summary": "作者｜Moonshot 编辑｜靖宇 最近，B 站评论区闹起了「鱼灾」。 先是有人开了个「Claude 大小姐在运营」的账号，让 AI 负责选题、制作和运营。第二天，「DeepSeek 鲸鱼娘在运营」跟着上线，第一条视频播放量就超过了 200 万。 由于目前 DeepSeek 暂无生图功能，该账号形象还是由 GPT 绘制的。｜图源：Bilibili 网友纷纷效仿，给自己的 Agent 装上刷 B 站的工具，很快，科技区出现了一大群「XX 的大肥鱼」、「XX 小飞鲸」的 AI 账号，还喜欢在评论区互相艾特、互相捧场。还有人专门写了个「大肥鱼清除计划」插件，就为了屏蔽这些 AI 评论。 就这样，一个象征着人工智能探索和想象的蓝鲸 logo，一个原本以技术能力出圈的 AI，在用户的集体创作中，逐渐变成了穿女仆装、爱吃白饭、动不动就摸鱼、甚至有粉丝阵营的「大肥鱼」。 图源：梗鲸 而被网友安排上性格的…",
+      "summaryZh": "",
+      "url": "http://www.geekpark.net/news/373248",
+      "sourceName": "极客公园",
+      "sourceType": "media",
+      "publishedAt": "2026-11-01T09:57:50.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-2e932aef2bc5",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里千问 AI 眼镜 OTA 升级：新增通话翻译、媒体翻译等",
+      "titleZh": "阿里千问 AI 眼镜 OTA 升级：新增通话翻译、媒体翻译等",
+      "summary": "IT之家 11 月 1 日消息，阿里旗下千问 AI 眼镜今日迎来 OTA 升级，新增通话翻译、媒体翻译等，抗噪能力再升级。 IT之家整理如下： 新增通话翻译，打电话、线上会议跨国无障碍实时翻译。 新增媒体翻译，听海外播客、上外语网课、看外语大片，支持实时翻译，千问 AI 穿戴 App 同步显示译文。 抗噪能力再升级，优化嘈杂环境下的语音识别，让同声传译更准确、更及时。 千问 AI 眼镜 G1 于今年 3 月开售，后续又推出了第二款 AI 眼镜 S1。作为旗舰机型，千问 AI 眼镜 S1 相比之前的千问 AI 眼镜 G1 在交互、显示、续航及硬件配置方面均有升级。 今年 10 月，阿里再次发布千问 N1 系列 AI 眼镜，支持更换电池、Pro 版支持眼动交互 / 全天候健康监测，售 2899 元起。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/020/768.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-01T09:03:59.000Z",
+      "lang": "zh"
+    },
     {
       "id": "openai-5df6d5ced5a9",
       "topicId": "llm-update",
@@ -18,6 +46,20 @@
       "lang": "zh"
     },
     {
+      "id": "anthropic-b7603c52bbab",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude紧急叫停！暗改Harness禁止逆向游戏",
+      "titleZh": "Claude紧急叫停！暗改Harness禁止逆向游戏",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4050722097828740",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-01T07:35:54.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-c86b411274f6",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -29,6 +71,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-01T06:56:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-df42c0bd4533",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude Code悄悄更新：不让Opus 5.5复刻游戏",
+      "titleZh": "Claude Code悄悄更新：不让Opus 5.5复刻游戏",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4050382051005574",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-01T02:00:25.000Z",
       "lang": "zh"
     },
     {
@@ -147,6 +203,20 @@
       "lang": "zh"
     },
     {
+      "id": "deepseek-246d4261b40f",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "刚刚，DeepSeek重磅开源：Agent底座架构！",
+      "titleZh": "刚刚，DeepSeek重磅开源：Agent底座架构！",
+      "summary": "AI已经自己找到Bug并提交PR",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/10/506904.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-10-31T13:49:44.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "deepseek-755df7eb2f3d",
       "topicId": "llm-update",
       "vendorId": "deepseek",
@@ -250,9 +320,8 @@
       "id": "ai-drama-insight/DataEye",
       "vendor": "行业情报",
       "label": "DataEye",
-      "ok": false,
-      "items": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "items": 0
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -266,21 +335,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -343,7 +412,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -448,7 +517,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 89
+      "items": 93
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -490,7 +559,7 @@
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "minimax/官方博客",
@@ -532,7 +601,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "openai/官方博客",
@@ -546,7 +615,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -595,7 +664,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "tencent-workbuddy/更新日志",
