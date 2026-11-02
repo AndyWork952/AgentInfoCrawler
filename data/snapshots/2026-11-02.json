@@ -1,8 +1,106 @@
 {
   "date": "2026-11-02",
-  "generatedAt": "2026-11-02T01:11:53.612Z",
+  "generatedAt": "2026-11-02T11:44:07.456Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-23dfcc19d018",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 以“蚂蚁”为代号冲刺 IPO，昆虫学者有话要说",
+      "titleZh": "Anthropic 以“蚂蚁”为代号冲刺 IPO，昆虫学者有话要说",
+      "summary": "Anthropic 以蚂蚁为股票代码筹备史上最大规模 IPO，内部员工以蚂蚁互称彰显协作文化。昆虫学家指出蚁群无中央管控、个体行为盲目，与 AI 公司特质存在反差，还探讨了数据中心对野生蚁群的潜在影响。#AnthropicIPO#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/194.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T17:46:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-8cf3e1e60e0b",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "Qwen on China’s iPhones Is Less About Cloud Tokens Than Checkout",
+      "titleZh": "Qwen on China’s iPhones Is Less About Cloud Tokens Than Checkout",
+      "summary": "Apple will let mainland users add Alibaba’s Qwen as an optional system extension. List-price inference looks too small to move Alibaba’s cloud results. The real stake is whether shopping and payment intent still opens inside Alibaba’s world.",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8190486.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T10:12:05.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qoderwake-b17be9f044b9",
+      "topicId": "super-agent",
+      "vendorId": "qoderwake",
+      "title": "阿里Qoder获世界互联网大会领先科技奖，已服务超800万用户、10万家企业",
+      "titleZh": "阿里Qoder获世界互联网大会领先科技奖，已服务超800万用户、10万家企业",
+      "summary": "11月2日，2026世界互联网大会颁奖典礼在浙江乌镇举行，全球共20项成果入选，涵盖量子计算、芯片、具身智能及AI应用等领域。凭借在智能体Harness上的技术突破和领先的全球市场份额，阿里智能体平台Qoder荣获领先科技奖，是国内唯一获得该奖项的通用Agent产品。 Qoder产品线总裁丁宇在现场领奖 世界互联网大会领先科技奖是面向科技和互联网领域的国际性科技奖项，旨在奖励全球年度最具领先性的互联网科技成果。今年，大会共征集来自43个国家和地区的430多项科技成果，经国内外权威专家严格评选，最终仅20项成果入选。 目前，AI编程是全球大模型应用落地最快的领域之一，也是全球顶尖模型创业公司和科技公司竞争的核心战场。依托于阿里巴巴多年在大模型、云计算与大规模工程实践上的积累，Qoder实现了模型、Agent运行框架与产品的联合设计，让智能体做到真正理解工程、自主编写工具、循环探索推进、完成研…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/JrXpr0xuLSNA9sOY.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T09:26:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-c61c91eba859",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "百度搜索 AI API 千次仅需 4.9 元，低于 DeepSeek",
+      "titleZh": "百度搜索 AI API 千次仅需 4.9 元，低于 DeepSeek",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/HJgTwfsPAugNBJ2jUefj?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T09:12:15.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-6a5d243c0e19",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 团队把 Agent 设计成“操作系统”：多任务的上限不该是人的注意力",
+      "titleZh": "DeepSeek 团队把 Agent 设计成“操作系统”：多任务的上限不该是人的注意力",
+      "summary": "DeepSeek Harness 团队发了一篇架构长文，讲他们怎么做出一个\"永远在线\"的 Agent。文章有一句话很精辟： 单任务的上限取决于模型能力，多任务的上限取决于人的注意力。 他们观察到，一个人通常只能同时跟进 3 到 5 个活跃 Session。因为现有 Agent 都以单个 Session 为单位，Session 之间彼此独立——你并行推进多项工作...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/503338/deepseek-harness-super-agent",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T02:39:53.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-dab64c4cdeb5",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "“连真话都听不到，还怎么解决问题？”达里奥兄妹揭秘5年前离开OpenAI内幕、7人创办Anthropic、承诺Claude不会植入广告",
+      "titleZh": "“连真话都听不到，还怎么解决问题？”达里奥兄妹揭秘5年前离开OpenAI内幕、7人创办Anthropic、承诺Claude不会植入广告",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051979309225096",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T02:32:13.611Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-ec4502db46dd",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic wants to use Claude AI to help discover new lifesaving drugs, says 'the best way to identify and work through these bottlenecks is to get deeply involved in real drug programs'",
+      "titleZh": "Anthropic wants to use Claude AI to help discover new lifesaving drugs, says 'the best way to identify and work through these bottlenecks is to get deeply involved in real drug programs'",
+      "summary": "Anthropic is applying Claude to drug discovery, antibody development, pharmaceutical manufacturing, and clinical research.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/anthropic-wants-to-use-claude-ai-to-help-discover-new-lifesaving-drugs-says-the-best-way-to-identify-and-work-through-these-bottlenecks-is-to-get-deeply-involved-in-real-drug-programs",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T02:15:00.000Z",
+      "lang": "en"
+    },
     {
       "id": "deepseek-e1230f6d797a",
       "topicId": "llm-update",
@@ -387,8 +485,9 @@
       "id": "ai-drama-insight/DataEye",
       "vendor": "行业情报",
       "label": "DataEye",
-      "ok": true,
-      "items": 0
+      "ok": false,
+      "items": 0,
+      "error": "fetch failed"
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -402,21 +501,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 7
+      "items": 5
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -430,7 +529,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -479,7 +578,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -541,8 +640,9 @@
       "id": "eastmoney-miaoxiang/妙想官方号",
       "vendor": "妙想 Work",
       "label": "妙想官方号",
-      "ok": true,
-      "items": 0
+      "ok": false,
+      "items": 0,
+      "error": "取 JSON 失败（已重试 2 次）：https://caifuhao.eastmoney.com/gbapi/AuthorCFHList?listName=web&ps=30&p=1&uid=3786016976785808 — 抓取失败"
     },
     {
       "id": "github-copilot/官方 Changelog",
@@ -584,7 +684,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 93
+      "items": 91
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -640,7 +740,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -654,7 +754,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/36氪",
@@ -696,7 +796,7 @@
       "vendor": "QoderWake",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "qwen-office/IT之家",
