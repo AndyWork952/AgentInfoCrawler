@@ -1,8 +1,190 @@
 {
   "date": "2026-11-02",
-  "generatedAt": "2026-11-01T16:31:25.864Z",
+  "generatedAt": "2026-11-02T01:11:53.612Z",
   "source": "live",
   "items": [
+    {
+      "id": "deepseek-e1230f6d797a",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "千亿融资敲定后，DeepSeek发布了Super-agent架构",
+      "titleZh": "千亿融资敲定后，DeepSeek发布了Super-agent架构",
+      "summary": "大模型也有壁垒。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8189170.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:55:42.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-6e23a78eb9a5",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "老哥卖二手主机遇「豆包人」客户 被气醒盹霸气回怼",
+      "titleZh": "老哥卖二手主机遇「豆包人」客户 被气醒盹霸气回怼",
+      "summary": "一名买家的冗长要求让他半夜醒来后越看越精神，最终直接霸气拒绝交易，还将对方的专拍链接价格改成了 99999999 元 ... 电脑配置为 5600G 处理器、8GB DDR4 3200MHz 内存以及 512GB 存储，楼主将价格定为 1600 元，认为已经相当实惠，便挂到了闲鱼出售 ... 最终，他直接回复「不卖」，并将这位买家的专拍链接价格修改为 99999999 元，用行动表明了拒绝交易的态",
+      "summaryZh": "",
+      "url": "https://news.mydrivers.com/1/1162/1162304.htm",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:36:53.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "codex-ddaa985269db",
+      "topicId": "ai-coding",
+      "vendorId": "codex",
+      "title": "ChatGPT要和Codex共用额度，免费重置时代结束了",
+      "titleZh": "ChatGPT要和Codex共用额度，免费重置时代结束了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051737057088392",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:32:02.539Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-6aad4133a47e",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude 给活鼠做了场脑部手术，Opus 5.5 却不肯动手",
+      "titleZh": "Claude 给活鼠做了场脑部手术，Opus 5.5 却不肯动手",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051750786405505",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:31:35.023Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-2b0afef74406",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT 正在偷偷给你画像，用这段提示词让它交出来",
+      "titleZh": "ChatGPT 正在偷偷给你画像，用这段提示词让它交出来",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051737188209540",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:30:37.123Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-b2992631e7ee",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "iPhone 国行 AI 真的来了，千问成为 Siri 新搭档",
+      "titleZh": "iPhone 国行 AI 真的来了，千问成为 Siri 新搭档",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051767251735430",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:30:20.172Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-4d6b1bb08e0e",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "OpenAI、Claude新旗舰同日曝光",
+      "titleZh": "OpenAI、Claude新旗舰同日曝光",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051806214214530",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:30:01.626Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-d12a8eb34452",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "马斯克挖走Claude最强“产品大脑”Jenny Wen",
+      "titleZh": "马斯克挖走Claude最强“产品大脑”Jenny Wen",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051818861613955",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:28:20.786Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-1a16db01d965",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek刚发的下一代Agent，竟被这家硅谷团队提前半年实现了？",
+      "titleZh": "DeepSeek刚发的下一代Agent，竟被这家硅谷团队提前半年实现了？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051770972083075",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:24:47.765Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-ba32987abfcc",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi 半年三次道歉：模型越强，生意却越难做？",
+      "titleZh": "Kimi 半年三次道歉：模型越强，生意却越难做？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051802714297480",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:24:34.933Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-7311aa7911ac",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "AI推导出「外星数学」，38年无解混沌难题，被GPT-6联手Claude终结",
+      "titleZh": "AI推导出「外星数学」，38年无解混沌难题，被GPT-6联手Claude终结",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051783938774151",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:12:34.079Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-9761ac164cb7",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "0裁员，专家工资先降30%，DeepMind联创推演AI第一刀",
+      "titleZh": "0裁员，专家工资先降30%，DeepMind联创推演AI第一刀",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051781751903361",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:11:04.073Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-ac3aaff78027",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "难怪Claude突然封号，Anthropic自曝：你聊的每句话，它都在后台悄悄举报",
+      "titleZh": "难怪Claude突然封号，Anthropic自曝：你聊的每句话，它都在后台悄悄举报",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4051781915661193",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T00:10:49.834Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-5d73c455f9ee",
       "topicId": "llm-update",
@@ -16,6 +198,34 @@
       "sourceType": "media",
       "publishedAt": "2026-11-01T22:19:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "openai-33c086ca1438",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
+      "titleZh": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
+      "summary": "Data centers are deeply unpopular. But what if we called them something else?",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-11-01T21:55:23.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-113967b41c0a",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI pledges to buy Google AI chips in its first move away from depending solely on Nvidia",
+      "titleZh": "OpenAI pledges to buy Google AI chips in its first move away from depending solely on Nvidia",
+      "summary": "OpenAI plans to purchase Google's TPUs as it diversifies computing resources, develops custom chips, and responds to rising AI infrastructure costs.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/openai-pledges-to-buy-google-ai-chips-in-its-first-move-away-from-depending-solely-on-nvidia",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-01T18:20:00.000Z",
+      "lang": "en"
     },
     {
       "id": "openai-b10924cb539b",
@@ -177,9 +387,8 @@
       "id": "ai-drama-insight/DataEye",
       "vendor": "行业情报",
       "label": "DataEye",
-      "ok": false,
-      "items": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "items": 0
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -200,14 +409,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 2
+      "items": 7
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "anthropic/Newsroom",
@@ -221,7 +430,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -270,7 +479,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -284,7 +493,7 @@
       "vendor": "Codex",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "codex/更新日志",
@@ -326,15 +535,14 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
       "vendor": "妙想 Work",
       "label": "妙想官方号",
-      "ok": false,
-      "items": 0,
-      "error": "取 JSON 失败（已重试 2 次）：https://caifuhao.eastmoney.com/gbapi/AuthorCFHList?listName=web&ps=30&p=1&uid=3786016976785808 — 抓取失败"
+      "ok": true,
+      "items": 0
     },
     {
       "id": "github-copilot/官方 Changelog",
@@ -348,7 +556,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "google/官方博客",
@@ -446,21 +654,21 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/36氪",
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/官方博客",
@@ -474,7 +682,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "qoderwake/Qoder 官方博客",
