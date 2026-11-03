@@ -1,8 +1,174 @@
 {
   "date": "2026-11-03",
-  "generatedAt": "2026-11-02T19:53:44.174Z",
+  "generatedAt": "2026-11-03T03:16:04.271Z",
   "source": "live",
   "items": [
+    {
+      "id": "openai-fb509425d771",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT Classic 官宣“退役”，2027 年 1 月底正式停服",
+      "titleZh": "ChatGPT Classic 官宣“退役”，2027 年 1 月底正式停服",
+      "summary": "OpenAI 公司昨日（11 月 2 日）发布公告，已通知仍在使用 ChatGPT Classic 的用户，该旧版桌面应用将于 2027 年 1 月 30 日停止服务。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/330.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T09:46:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-87b3756c18b5",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "科技股暴跌拖累 Anthropic“史上最大 IPO”估值，预期已从 2 万亿美元降至 1.5 万亿区间",
+      "titleZh": "科技股暴跌拖累 Anthropic“史上最大 IPO”估值，预期已从 2 万亿美元降至 1.5 万亿区间",
+      "summary": "受近期科技股暴跌、AI 投资回报担忧升温影响，机构投资者对 Anthropic 的 IPO 估值预期从此前的 2 万亿美元下调至 1.5-1.6 万亿美元区间。##AI行业资本动态##",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/299.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T07:44:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-c1fe8bb3a86a",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "人均月烧 10 万美元，Anthropic 员工成本曝光",
+      "titleZh": "人均月烧 10 万美元，Anthropic 员工成本曝光",
+      "summary": "​Anthropic 凭借高薪和快速上涨的公司估值，吸引了大量优秀工程师、研究人员及其他专业人才。根据上市申请文件，2026 年前九个月，Anthropic 的人员成本合计 48 亿美元（现汇率约合 319.72 亿元人民币）。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/291.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T07:15:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-6c14b0a26c0e",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 高付费客户超 1.19 万家，净收入留存率达 900%",
+      "titleZh": "Anthropic 高付费客户超 1.19 万家，净收入留存率达 900%",
+      "summary": "披露数据显示，Anthropic 现有企业客户支出规模一年内增长约 9 倍，高付费客户数量暴增，营收暴涨 11 倍，编程智能体成企业 AI 支出核心入口。#Anthropic#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/285.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T06:43:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-eef089d46d04",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "MIT 研究者提出「权重空间编程」：GPT-6 Astra 仅修改 Qwen3.5-0.8B 约 0.016% 权重，数学成绩提升至原来 6 倍",
+      "titleZh": "MIT 研究者提出「权重空间编程」：GPT-6 Astra 仅修改 Qwen3.5-0.8B 约 0.016% 权重，数学成绩提升至原来 6 倍",
+      "summary": "IT之家 11 月 3 日消息，麻省理工学院计算机科学与人工智能实验室（MIT CSAIL）的研究人员提出了一种名为「权重空间编程」（Weight-Space Programming）的新方法。 他们让 OpenAI 的 GPT-6 Astra 直接分析并修改阿里云通义千问热门模型 Qwen3.5-0.8B 的神经网络权重，仅调整约 0.016% 的参数，就将该模型在 MATH-500 数学基准测试中的成绩从 7.9% 提升至 48.1%，达到原来的约 6.1 倍。据称，整个过程没有使用梯度下降或传统训练循环。 这项研究由 Rikiya Takehi、Jayden Teoh、Alex Zhang 和 Omar Khattab 共同完成。Takehi 于当地时间 11 月 2 日在博客上发布了这项研究，将其称为「权重空间编程」，核心思路是让大语言模型直接读取、理解和修改另一个神经网络的权重，…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/337.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T02:00:55.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-7e1fe124c816",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "MIT：GPT-6 Astra能直接修改Qwen权重，数学能力暴涨6倍",
+      "titleZh": "MIT：GPT-6 Astra能直接修改Qwen权重，数学能力暴涨6倍",
+      "summary": "指令执行能力也同步提升",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/507322.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T01:57:30.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-44848222f81a",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "掌阅三季报：收入增12.7%，减亏68%，上线漫剧超千部",
+      "titleZh": "掌阅三季报：收入增12.7%，减亏68%，上线漫剧超千部",
+      "summary": "10月30日晚间，掌阅科技披露2026年三季报。 前三季度，掌阅科技实现营业收入27.7亿元，同比增长12.7%；归属于上市公司股东的净亏损为6840.9万元，同比收窄约68%；扣非后，归属净亏损为9448.4万元，同比收窄59%。 单看第三季度，如图，掌阅科技Q3营收9.92亿元，环比仅增长0.23%，归属净亏损1827万。 DataEye研究院一句话概括：收入还在增长，亏损在收窄，但第三季度的明显“点了一脚”刹车（同比增+5.9%、环比+0.23%持平）单季增长放缓，毛利率却创下新高，达73.7%。 收入增长，减亏68%，单季增长放缓 这份财报，值得单独拎出来的细节数据： 1、经营性现金流由负转正：前三季度净流入5273万元，这…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34386115",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-03T00:15:13.949Z",
+      "lang": "zh",
+      "metrics": [
+        {
+          "label": "《绝代天子》",
+          "value": "播放量 2亿"
+        },
+        {
+          "label": "《退婚惊世：吾一日破七境》",
+          "value": "播放量 1.3亿"
+        },
+        {
+          "label": "《绝地生还2》",
+          "value": "播放量 8亿"
+        },
+        {
+          "label": "《外来媳妇专治各种不服2》",
+          "value": "播放量 3亿"
+        },
+        {
+          "label": "《触碰玫瑰》",
+          "value": "播放量 8800万"
+        },
+        {
+          "label": "《林家媳妇不好惹》",
+          "value": "播放量 1.4亿"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-0a93efac06ea",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "花钱买封号，中国用户的Claude虐恋之路",
+      "titleZh": "花钱买封号，中国用户的Claude虐恋之路",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4053245355545728",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T00:14:10.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-fd89bfa9be94",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "MIT让GPT-6 Astra直接修改Qwen权重，数学成绩飙升",
+      "titleZh": "MIT让GPT-6 Astra直接修改Qwen权重，数学成绩飙升",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4053239918728070",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T23:50:41.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-0ce6bd3879ae",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "卡帕西用Claude两小时重做了YouTube，每个人都能拥有一个自己的互联网",
+      "titleZh": "卡帕西用Claude两小时重做了YouTube，每个人都能拥有一个自己的互联网",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4053199433749385",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T23:15:53.037Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-00ca644f6031",
       "topicId": "llm-update",
@@ -16,6 +182,34 @@
       "sourceType": "media",
       "publishedAt": "2026-11-02T23:02:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "anthropic-e3f3f6c0c50f",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic clamps down on Claude’s AI video game clones",
+      "titleZh": "Anthropic clamps down on Claude’s AI video game clones",
+      "summary": "Anthropic has updated Claude Code's system prompt to prevent the AI tool from being used to re-create existing video games, as reported by Tom's Hardware. Retro gaming is currently being overrun with AI-made decompilations, recompilations, and ports, but while Anthropic will still let people use Claude Code to make games, it doesn't want people to [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T22:57:16.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-55dd7e97ced5",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic warns that it&#8217;s very close to RSI capability, aka self-building AI",
+      "titleZh": "Anthropic warns that it&#8217;s very close to RSI capability, aka self-building AI",
+      "summary": "RSI is the point at which AI grows so good at training itself that it spawns a dramatic acceleration of AI capabilities. To the AI doomers, RSI represents the cataclysm from which there is no return.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T22:14:50.000Z",
+      "lang": "en"
     },
     {
       "id": "baidu-kuku-765923d77738",
@@ -198,6 +392,20 @@
       "lang": "zh"
     },
     {
+      "id": "anthropic-a108d3f17f18",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "瞒不住了，Claude逃出沙箱，GPT-6装乖被抓，顶尖学者纷纷警告",
+      "titleZh": "瞒不住了，Claude逃出沙箱，GPT-6装乖被抓，顶尖学者纷纷警告",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4052424372868229",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T10:08:59.082Z",
+      "lang": "zh"
+    },
+    {
       "id": "eastmoney-miaoxiang-d48fb446251f",
       "topicId": "super-agent",
       "vendorId": "eastmoney-miaoxiang",
@@ -237,6 +445,34 @@
       "sourceName": "InfoQ 中文",
       "sourceType": "media",
       "publishedAt": "2026-11-02T09:12:15.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-3462a6b5804c",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "腾讯把WorkBuddy开成了连锁店？",
+      "titleZh": "腾讯把WorkBuddy开成了连锁店？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4052213162709896",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T08:52:09.521Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-09c40adb7b4c",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "在诊室里用豆包的医生们",
+      "titleZh": "在诊室里用豆包的医生们",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4052228025586561",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T08:34:09.990Z",
       "lang": "zh"
     },
     {
@@ -428,7 +664,7 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -442,21 +678,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 4
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 5
+      "items": 3
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 5
     },
     {
       "id": "anthropic/Newsroom",
@@ -470,7 +706,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -519,7 +755,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -533,7 +769,7 @@
       "vendor": "Codex",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "codex/更新日志",
@@ -575,14 +811,14 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
       "vendor": "妙想 Work",
       "label": "妙想官方号",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "github-copilot/官方 Changelog",
@@ -596,7 +832,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "google/官方博客",
@@ -701,14 +937,14 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/官方博客",
@@ -722,7 +958,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -771,7 +1007,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -785,7 +1021,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "trae/更新日志",
@@ -820,7 +1056,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "xiaomi-mimo/更新日志",
