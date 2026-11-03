@@ -1,8 +1,78 @@
 {
   "date": "2026-11-03",
-  "generatedAt": "2026-11-03T03:16:04.271Z",
+  "generatedAt": "2026-11-03T11:25:59.357Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-ed608d386817",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 警示：AI 递归自我改进（RSI）近在眼前",
+      "titleZh": "Anthropic 警示：AI 递归自我改进（RSI）近在眼前",
+      "summary": "Anthropic 在 S-1/A 招股补充文件中披露，已越来越多地借助 AI 加快自身研发，并可能在不久后触及《负责任扩缩策略》定义的“由 AI 带来的爆发式技术进展”。不过公司承诺，所有模型暂未跨过递归自我改进门槛，前沿模型研发将保留人类监督。#Anthropic招股文件# #递归自我改进#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/626.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T16:03:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-ea0609ea849f",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 将合并 ChatGPT 对话与工作台标签页，Codex 仍保持独立",
+      "titleZh": "OpenAI 将合并 ChatGPT 对话与工作台标签页，Codex 仍保持独立",
+      "summary": "OpenAI 将合并 ChatGPT 桌面端 ChatGPT 板块的对话和工作台标签页，优化界面布局、降低使用困惑，新功能先向部分用户开放。合并后 ChatGPT 与 Codex 将共用 token 额度池。#ChatGPT界面优化#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/615.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T15:43:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "eastmoney-miaoxiang-31ce93696fb0",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "妙想“工商企业Skill矩阵”重磅上线，让深度尽调进入“读秒时代”！",
+      "titleZh": "妙想“工商企业Skill矩阵”重磅上线，让深度尽调进入“读秒时代”！",
+      "summary": "一家企业出现经营异常，究竟意味着什么？一则负面舆情，可能只是市场情绪的短暂波动；一笔新增诉讼，背后可能涉及母公司、控股子公司或关联方。对银行信贷、企业尽调和投资研究而言，难点从来不只是找到信息，更是将分散的信息串联成有依据的结论。妙想正式上线\"工商企业Skill矩阵\"，首批推出企业预警监测、司法诉讼风险报告、贷后监测三大风险预警类Skill，覆盖近亿家工商主体，既可独立调用，也能围绕同一家企业层层...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20261103150303004247750",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-03T15:03:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-b5847b32ac29",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "报告称红果免费短剧用户量超越豆包，成为抖音集团第二大应用",
+      "titleZh": "报告称红果免费短剧用户量超越豆包，成为抖音集团第二大应用",
+      "summary": "在用户使用时长上，短剧视频、短视频的增长贡献率达到 111.5%（吞噬了在线视频、综合资讯等领域时长）。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/502.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T13:24:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "baidu-kuku-765923d77738",
+      "topicId": "super-agent",
+      "vendorId": "baidu-kuku",
+      "title": "网页端 1.8.0 版本发布（构建于 11-03 11:14）",
+      "titleZh": "网页端 1.8.0 版本发布（构建于 11-03 11:14）",
+      "summary": "官网首页声明的当前 Web 版版本号为 1.8.0，构建时间 2026-11-03 11:14:19。官网不公布变更明细，这条只记发版节点，具体改了什么要看后续报道或官方公告。",
+      "summaryZh": "",
+      "url": "https://kukuai.cn/?v=1.8.0",
+      "sourceName": "官网版本",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-03T11:14:00+08:00",
+      "lang": "zh"
+    },
     {
       "id": "openai-fb509425d771",
       "topicId": "llm-update",
@@ -18,6 +88,48 @@
       "lang": "zh"
     },
     {
+      "id": "deepseek-dce6e5008b8b",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek不满足于模型，还要让AI自己干活",
+      "titleZh": "DeepSeek不满足于模型，还要让AI自己干活",
+      "summary": "DeepSeek开源Super-agent原型，探索自主智能体架构。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8190971.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T09:38:34.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-f8d0af83c8d7",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI's shared ChatGPT limits could frustrate users",
+      "titleZh": "OpenAI's shared ChatGPT limits could frustrate users",
+      "summary": "OpenAI's plan to combine ChatGPT and Codex usage limits could make subscriptions more confusing and potentially less valuable",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/worst-decision-ever-by-openai-chatgpts-new-usage-limits-may-test-subscribers-patience",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T09:26:56.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "deepseek-0850d0314e45",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 网页 / API 服务出现部分中断，官方正在排查",
+      "titleZh": "DeepSeek 网页 / API 服务出现部分中断，官方正在排查",
+      "summary": "IT之家 11 月 3 日消息，据IT之家小伙伴反馈，DeepSeek 今日下午出现服务故障，提示“ 服务器繁忙，请稍后重试 ”。 DeepSeek 官方状态页面显示，今日（11 月 3 日）16:58， DeepSeek 网页 / API 出现部分中断 ，官方正在排查问题。 对话服务、DeepSeek V4 Pro 和 V4.1 Flash 的 API 服务均出现问题，大家可以耐心等待一下。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/648.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T09:06:16.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-87b3756c18b5",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -29,6 +141,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-03T07:44:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-022fd19b581a",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "GPT-6 Astra 爆改 Qwen 大脑：只动 0.016% 参数，数学成绩疯涨",
+      "titleZh": "GPT-6 Astra 爆改 Qwen 大脑：只动 0.016% 参数，数学成绩疯涨",
+      "summary": "我「编程」我自己 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1687285?utm_source=rss&utm_medium=rss&utm_campaign=",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T07:22:57.000Z",
       "lang": "zh"
     },
     {
@@ -57,6 +183,34 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-03T06:43:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-2a557cecf111",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek官方智能体教程来了：一句话造插件，7套提示词免费公开",
+      "titleZh": "DeepSeek官方智能体教程来了：一句话造插件，7套提示词免费公开",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4053409634800768",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T02:57:23.052Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-coze-b7cc8aee937d",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-coze",
+      "title": "字节AI大收拢：Coze企业版退场，赛马时代落幕",
+      "titleZh": "字节AI大收拢：Coze企业版退场，赛马时代落幕",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4053357449811588",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T02:32:35.657Z",
       "lang": "zh"
     },
     {
@@ -142,6 +296,20 @@
       "lang": "zh"
     },
     {
+      "id": "tencent-workbuddy-0b2fc8f041f3",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "5.11.0 版本发布 🚀（2026-11-03）[灰度中]",
+      "titleZh": "5.11.0 版本发布 🚀（2026-11-03）[灰度中]",
+      "summary": "首页全新改版，下线办公/开发/设计入口，统一任务栏、菜单与顶栏定时任务全面升级，支持立即运行、编辑、重命名、删除与启动/暂停独立文件浏览器支持标签页拖出独立窗口、右侧栏预览频道 IM 新增组件化消息卡片与自定义表情包，消息可跨端同步，频道与专家支持一键分享创意设计接入图片编辑，图片视频产物统一在画布打开并默认入库优化上传、浏览器操作与对话推荐等体验，并修复云电脑、频道、资料库等若干问题",
+      "summaryZh": "",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-11-0-版本发布-🚀-2026-11-03-灰度中",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-03T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "alibaba-qwen-fd89bfa9be94",
       "topicId": "llm-update",
       "vendorId": "alibaba-qwen",
@@ -153,6 +321,20 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-11-02T23:50:41.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-607a19074f89",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "受够YouTube「垃圾墙」，Karpathy让Claude两小时搓出纯净版",
+      "titleZh": "受够YouTube「垃圾墙」，Karpathy让Claude两小时搓出纯净版",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4052578670941313",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-02T23:22:57.808Z",
       "lang": "zh"
     },
     {
@@ -210,20 +392,6 @@
       "sourceType": "media",
       "publishedAt": "2026-11-02T22:14:50.000Z",
       "lang": "en"
-    },
-    {
-      "id": "baidu-kuku-765923d77738",
-      "topicId": "super-agent",
-      "vendorId": "baidu-kuku",
-      "title": "网页端 1.8.0 版本发布（构建于 11-02 19:47）",
-      "titleZh": "网页端 1.8.0 版本发布（构建于 11-02 19:47）",
-      "summary": "官网首页声明的当前 Web 版版本号为 1.8.0，构建时间 2026-11-02 19:47:26。官网不公布变更明细，这条只记发版节点，具体改了什么要看后续报道或官方公告。",
-      "summaryZh": "",
-      "url": "https://kukuai.cn/?v=1.8.0",
-      "sourceName": "官网版本",
-      "sourceType": "changelog",
-      "publishedAt": "2026-11-02T19:47:00+08:00",
-      "lang": "zh"
     },
     {
       "id": "openai-f2a225c4dcb2",
@@ -663,8 +831,9 @@
       "id": "ai-drama-insight/DataEye",
       "vendor": "行业情报",
       "label": "DataEye",
-      "ok": true,
-      "items": 1
+      "ok": false,
+      "items": 0,
+      "error": "fetch failed"
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -678,7 +847,7 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "anthropic/36氪",
@@ -741,21 +910,21 @@
       "vendor": "扣子 Coze",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "bytedance-doubao/IT之家",
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -811,14 +980,14 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
       "vendor": "妙想 Work",
       "label": "妙想官方号",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "github-copilot/官方 Changelog",
@@ -860,7 +1029,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 91
+      "items": 89
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -944,7 +1113,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "openai/官方博客",
@@ -958,7 +1127,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -972,7 +1141,7 @@
       "vendor": "QoderWake",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qwen-office/IT之家",
@@ -993,7 +1162,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "replit/更新日志",
@@ -1014,14 +1183,14 @@
       "vendor": "WorkBuddy",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/科技媒体",
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "trae/更新日志",
