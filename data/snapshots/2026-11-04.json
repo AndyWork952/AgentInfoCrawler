@@ -1,8 +1,78 @@
 {
   "date": "2026-11-04",
-  "generatedAt": "2026-11-03T17:26:25.612Z",
+  "generatedAt": "2026-11-04T01:50:36.514Z",
   "source": "live",
   "items": [
+    {
+      "id": "openai-6787df63ee84",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 高管会议室发现“窃听”设备后，知情人士称员工多年不断反映安全漏洞",
+      "titleZh": "OpenAI 高管会议室发现“窃听”设备后，知情人士称员工多年不断反映安全漏洞",
+      "summary": "据路透社援引 5 名知情人士消息称，早在 2022 年底 ChatGPT 问世之前，就有员工对 OpenAI 的安全管理提出质疑，并向公司高层和董事会反映问题。部分员工在沟通后认为，管理层更关心如何追赶谷歌、Anthropic 等竞争对手，对安全问题的重视程度反倒不够。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/892.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-04T08:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-ef61bf9892a0",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 证实：ChatGPT 搜索查询量已达谷歌 20%",
+      "titleZh": "OpenAI 证实：ChatGPT 搜索查询量已达谷歌 20%",
+      "summary": "OpenAI 挑战谷歌搜索现已“初见成效”。ChatGPT 消费者产品负责人亚当 · 弗莱证实：ChatGPT 上的搜索类查询量，约相当于谷歌搜索查询量的 20%。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/885.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-04T07:16:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-47d33fc0fdbe",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI ChatGPT 最新数据：周活跃用户达 12 亿，两个月新增 2 亿",
+      "titleZh": "OpenAI ChatGPT 最新数据：周活跃用户达 12 亿，两个月新增 2 亿",
+      "summary": "OpenAI 消费者产品负责人 Adam Fry 透露，ChatGPT 周活跃用户已达 12 亿，过去 60 天新增 2 亿。其搜索查询量约为 Google 的五分之一，语音交互与图像生成功能用户规模可观。#AI产品动态#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/021/878.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-04T06:39:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "baidu-kuku-eb1d502f4772",
+      "topicId": "super-agent",
+      "vendorId": "baidu-kuku",
+      "title": "网页端 1.8.2 版本发布（构建于 11-04 01:08）",
+      "titleZh": "网页端 1.8.2 版本发布（构建于 11-04 01:08）",
+      "summary": "官网首页声明的当前 Web 版版本号为 1.8.2，构建时间 2026-11-04 01:08:15。官网不公布变更明细，这条只记发版节点，具体改了什么要看后续报道或官方公告。",
+      "summaryZh": "",
+      "url": "https://kukuai.cn/?v=1.8.2",
+      "sourceName": "官网版本",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-04T01:08:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-f901cc10a3c4",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic is working on a system to prove AI models&#8217; identity",
+      "titleZh": "Anthropic is working on a system to prove AI models&#8217; identity",
+      "summary": "Called FlashProve, the system would let anyone check that an AI response really came from the model it claims to be from.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T22:41:03.000Z",
+      "lang": "en"
+    },
     {
       "id": "baidu-kuku-b9abf4601805",
       "topicId": "super-agent",
@@ -16,6 +86,48 @@
       "sourceType": "changelog",
       "publishedAt": "2026-11-03T20:06:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "openai-662bf89dbff2",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI says ChatGPT is catching up to Google in search",
+      "titleZh": "OpenAI says ChatGPT is catching up to Google in search",
+      "summary": "In many circles, \"Ask Chat\" has replaced \"Google it,\" and that's reflected in a new announcement from OpenAI: the volume of search queries run through ChatGPT now equals 20 percent of the volume run through Google. Adam Fry, OpenAI's consumer product lead for ChatGPT, made the announcement at a press event on Monday. He said [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T18:38:47.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "google-bc69ab3de564",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "The Gruffalo's illustrator is 'seriously considering' suing AI companies — so I tested whether ChatGPT and Gemini would recreate his famous characters",
+      "titleZh": "The Gruffalo's illustrator is 'seriously considering' suing AI companies — so I tested whether ChatGPT and Gemini would recreate his famous characters",
+      "summary": "The illustrator of the Gruffalo says his images are being pumped out of AI models, so I put that to the test.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/the-gruffalos-illustrator-is-seriously-considering-suing-ai-companies-so-i-tested-whether-chatgpt-and-gemini-would-recreate-his-famous-characters",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T18:20:50.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-bc69ab3de564",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "The Gruffalo's illustrator is 'seriously considering' suing AI companies — so I tested whether ChatGPT and Gemini would recreate his famous characters",
+      "titleZh": "The Gruffalo's illustrator is 'seriously considering' suing AI companies — so I tested whether ChatGPT and Gemini would recreate his famous characters",
+      "summary": "The illustrator of the Gruffalo says his images are being pumped out of AI models, so I put that to the test.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/the-gruffalos-illustrator-is-seriously-considering-suing-ai-companies-so-i-tested-whether-chatgpt-and-gemini-would-recreate-his-famous-characters",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T18:20:50.000Z",
+      "lang": "en"
     },
     {
       "id": "anthropic-2437af63b2f8",
@@ -147,6 +259,34 @@
       "lang": "zh"
     },
     {
+      "id": "anthropic-dc2c54fa0883",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "字节新规：限制使用Claude、Codex等外部AI工具",
+      "titleZh": "字节新规：限制使用Claude、Codex等外部AI工具",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4053803714549379",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T12:49:49.818Z",
+      "lang": "zh"
+    },
+    {
+      "id": "codex-dc2c54fa0883",
+      "topicId": "ai-coding",
+      "vendorId": "codex",
+      "title": "字节新规：限制使用Claude、Codex等外部AI工具",
+      "titleZh": "字节新规：限制使用Claude、Codex等外部AI工具",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4053803714549379",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T12:49:49.818Z",
+      "lang": "zh"
+    },
+    {
       "id": "openai-afaff6106d68",
       "topicId": "llm-update",
       "vendorId": "openai",
@@ -159,6 +299,48 @@
       "sourceType": "media",
       "publishedAt": "2026-11-03T12:47:29.000Z",
       "lang": "en"
+    },
+    {
+      "id": "deepseek-a2f6b586e11f",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "实测DeepSeek“创造模式”，插件门槛被干碎了",
+      "titleZh": "实测DeepSeek“创造模式”，插件门槛被干碎了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4053953837667975",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T12:40:59.021Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-0cd393aec0bf",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "大肥鱼取代豆包，DeepSeek被用户共创OC带火了",
+      "titleZh": "大肥鱼取代豆包，DeepSeek被用户共创OC带火了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4053852402504581",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T12:02:50.773Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-0cd393aec0bf",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "大肥鱼取代豆包，DeepSeek被用户共创OC带火了",
+      "titleZh": "大肥鱼取代豆包，DeepSeek被用户共创OC带火了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4053852402504581",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T12:02:50.773Z",
+      "lang": "zh"
     },
     {
       "id": "openai-fb509425d771",
@@ -201,6 +383,20 @@
       "sourceType": "media",
       "publishedAt": "2026-11-03T09:26:56.000Z",
       "lang": "en"
+    },
+    {
+      "id": "alibaba-qwen-0e39e72bd735",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "AI圈炸了，MIT 让 GPT-6 Astra直接改写神经网络权重，Qwen数学成绩暴涨6倍",
+      "titleZh": "AI圈炸了，MIT 让 GPT-6 Astra直接改写神经网络权重，Qwen数学成绩暴涨6倍",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4053676489888902",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-03T09:11:00.959Z",
+      "lang": "zh"
     },
     {
       "id": "anthropic-87b3756c18b5",
@@ -489,8 +685,9 @@
       "id": "ai-drama-insight/DataEye",
       "vendor": "行业情报",
       "label": "DataEye",
-      "ok": true,
-      "items": 2
+      "ok": false,
+      "items": 0,
+      "error": "fetch failed"
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -511,14 +708,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 1
     },
     {
       "id": "anthropic/Newsroom",
@@ -532,7 +729,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 5
+      "items": 3
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -581,7 +778,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -595,7 +792,7 @@
       "vendor": "Codex",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "codex/更新日志",
@@ -637,7 +834,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
@@ -651,7 +848,7 @@
       "vendor": "GitHub Copilot",
       "label": "官方 Changelog",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "google/36氪",
@@ -665,14 +862,14 @@
       "vendor": "Gemini",
       "label": "官方博客",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "google/海外媒体",
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "line/reading",
@@ -770,7 +967,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 4
     },
     {
       "id": "openai/官方博客",
@@ -784,7 +981,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 5
+      "items": 3
     },
     {
       "id": "qoderwake/Qoder 官方博客",
