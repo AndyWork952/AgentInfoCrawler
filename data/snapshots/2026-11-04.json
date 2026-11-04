@@ -1,8 +1,64 @@
 {
   "date": "2026-11-04",
-  "generatedAt": "2026-11-04T01:50:36.514Z",
+  "generatedAt": "2026-11-04T08:29:58.010Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-e5f2cdbde1ca",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 正开发 FlashProve 开源系统：用密码学证明 AI 输出来自哪个模型",
+      "titleZh": "Anthropic 正开发 FlashProve 开源系统：用密码学证明 AI 输出来自哪个模型",
+      "summary": "Anthropic 发布 FlashProve 开源系统，通过密码学证明验证 AI 输出来自哪个模型。用户可在本地验证，无需公开模型权重，能防止 AI 公司暗中偷换模型。#Anthropic# #AI可证明推理#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/022/231.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-04T16:04:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-39a950abf27c",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 展示员工“副业”硬件成果：一周出图、一月出样，外壳、电路板、固件 AI 全包办",
+      "titleZh": "OpenAI 展示员工“副业”硬件成果：一周出图、一月出样，外壳、电路板、固件 AI 全包办",
+      "summary": "OpenAI 公司昨日（11 月 3 日）发布博文，公布 AI 辅助实体产品研发的最新进展，展示 GPT‑6 Astra 在机械、电路及软件协同设计中的应用，并宣布与马自达开展研究合作，将模型用于汽车设计与仿真评估。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/022/204.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-04T15:40:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-158262940e52",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "周活全球第一：OpenAI 称印度反超美国，成 ChatGPT 最大消费者市场",
+      "titleZh": "周活全球第一：OpenAI 称印度反超美国，成 ChatGPT 最大消费者市场",
+      "summary": "OpenAI 印度区董事总经理辛格称，印度 ChatGPT 周活跃用户数已反超美国，且自 1 月以来翻了一番。低价策略 ChatGPT Go 套餐功不可没，未来增长将押注印地语、地方语言和语音功能。为支撑需求，OpenAI 正与 TCS 合作在印度扩充算力。#ChatGPT# #OpenAI#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/022/166.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-04T15:06:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-74ec328e8d98",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 工程师警告：AI 越准人类越容易丧失独立思考能力，越依赖越难保持警惕",
+      "titleZh": "Anthropic 工程师警告：AI 越准人类越容易丧失独立思考能力，越依赖越难保持警惕",
+      "summary": "Anthropic 工程师 Addy Osmani 提出“认知投降”概念，指出 AI 输出越精准，人类越易跳过验证丧失独立思考能力，还可能引发“认知债务”与“编排税”问题，他建议用户先形成初步假设再使用 AI，保留关键判断权。#AI思考#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/022/031.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-04T12:44:00+08:00",
+      "lang": "zh"
+    },
     {
       "id": "openai-6787df63ee84",
       "topicId": "llm-update",
@@ -46,6 +102,20 @@
       "lang": "zh"
     },
     {
+      "id": "douyin-drama-a0b23fbb3383",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "腾讯入股郑州奇想文化，占股15%！腾讯系“钞”能力布局AI漫剧，已是第三笔",
+      "titleZh": "腾讯入股郑州奇想文化，占股15%！腾讯系“钞”能力布局AI漫剧，已是第三笔",
+      "summary": "企查查数据显示，郑州奇想文化传播有限公司近期发生工商变更，新增广西腾讯创业投资有限公司为股东，占股15%。 爆款频出的郑州AI漫剧公司：已上120部AI漫剧 奇想文化注册资本也由100万元人民币增至约117万元人民币。 DataEye剧查查数据显示，奇想文化AI剧漫剧爆款不少，包括《全民诡异：开局掌握零元购 第一季》（抖音3.8亿播放）、《开局亿万冥币，我买爆了诡异末世》（抖音4亿播放）、《御兽：我敕令返祖上古大凶》（红果热度峰值3996万）。 DataEye剧查查数据显示，奇想文化旗下抖音号“龙王动漫剧场”有100万粉丝，已上线了超120部AI漫剧。2025年，该剧场关联播放增量总计达16.68亿，来自92部AI漫剧。 腾讯系“低…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34402634",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-04T04:20:44.345Z",
+      "lang": "zh"
+    },
+    {
       "id": "baidu-kuku-eb1d502f4772",
       "topicId": "super-agent",
       "vendorId": "baidu-kuku",
@@ -58,6 +128,34 @@
       "sourceType": "changelog",
       "publishedAt": "2026-11-04T01:08:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-f1051ee35d13",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "实测苹果智能Beta，千问 APP 成为Siri外援，可接力处理任务",
+      "titleZh": "实测苹果智能Beta，千问 APP 成为Siri外援，可接力处理任务",
+      "summary": "11月4日凌晨，苹果智能随最新iOS 开发者 Beta 版开放测试，用户可以在Siri、写作工具及视觉智能中，直接调用千问的文本与图像理解、内容生成等能力。记者体验发现，用户可以在iPhone上进行基础的问答、图文分析和内容生成，进一步的需求点击后可以直接跳转到千问APP，对话信息自动同步，体验丝滑。",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/jtrZN12WvcYpqi1q.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-04T00:03:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "vscode-e92e341cf7f4",
+      "topicId": "ai-coding",
+      "vendorId": "vscode",
+      "title": "Visual Studio Code 1.145",
+      "titleZh": "Visual Studio Code 1.145",
+      "summary": "Release highlights This week, your remote agent sessions feel a bit more local. Preview apps and use canvases right in VS Code, fine-tune automation schedules with cron, and turn down the noise in chat. And when you need a break, Blobby is ready to play. Remote agents: Preview apps and use interactive canvases from remote agent sessions without leaving the Agents window. Automations: Run recurring…",
+      "summaryZh": "",
+      "url": "https://code.visualstudio.com/updates",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-04T00:00:00+08:00",
+      "lang": "en"
     },
     {
       "id": "anthropic-f901cc10a3c4",
@@ -685,9 +783,15 @@
       "id": "ai-drama-insight/DataEye",
       "vendor": "行业情报",
       "label": "DataEye",
-      "ok": false,
-      "items": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "ai-drama-insight/科技媒体",
+      "vendor": "行业情报",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -701,21 +805,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -764,21 +868,21 @@
       "vendor": "扣子 Coze",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "bytedance-doubao/IT之家",
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -792,7 +896,7 @@
       "vendor": "Codex",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "codex/更新日志",
@@ -834,14 +938,14 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
       "vendor": "妙想 Work",
       "label": "妙想官方号",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "github-copilot/官方 Changelog",
@@ -967,7 +1071,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "id": "openai/官方博客",
@@ -981,7 +1085,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -1058,7 +1162,7 @@
       "vendor": "VS Code",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "worldlabs/官方博客",
