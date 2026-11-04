@@ -203,6 +203,18 @@ const MEDIA_RULES: MediaRule[] = [
     keywords: ['Muse'],
     exclude: /音乐|博物馆|缪斯|muse\s*score|muse\s+(spark|wonder)/i,
   },
+
+  /* AI 漫剧「行业情报」的媒体兜底：DataEye（澎湃号）从 2026-11 起在 Actions 的
+   * 海外出口 IP 上时好时坏（间歇性连接 reset），科技媒体关键词检索做第二路信源——
+   * DataEye 的稿件本来也常被这些媒体转载，行业政策 / 出海 / 融资类消息的覆盖只会更广。
+   * 注意：漫剧榜单的热度指标（metrics）只在 DataEye 正文里有，这条兜底只覆盖情报类条目，
+   * 所以是补充而不是替代；DataEye 主信源仍保留。 */
+  {
+    vendorId: 'ai-drama-insight',
+    locale: 'zh',
+    matchIn: 'title',
+    keywords: ['短剧', '漫剧', '红果'],
+  },
 ];
 
 const MEDIA_SOURCES: SourceDef[] = MEDIA_RULES.map((rule) => ({

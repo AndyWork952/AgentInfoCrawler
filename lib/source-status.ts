@@ -147,7 +147,7 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     label: 'DataEye',
     url: 'https://www.thepaper.cn/user_7241021',
     caveat:
-      '综合赛道情报（备案过审、平台政策、出海、产能），来自 DataEye 在澎湃号的「短剧观察」，无法归入具体平台时落在这里',
+      '综合赛道情报（备案过审、平台政策、出海、产能），来自 DataEye 在澎湃号的「短剧观察」，无法归入具体平台时落在这里；DataEye 在海外 IP 上间歇性抓取失败，另有科技媒体「短剧 / 漫剧 / 红果」关键词检索作兜底（榜单热度指标仍只有 DataEye 一家）',
   },
 
   /* ─────────────── 大模型更新 ─────────────── */

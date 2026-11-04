@@ -38,6 +38,38 @@ const MAX_DETAIL = 100;
 
 const clean = (s: string) => s.replace(/\s+/g, ' ').trim();
 const SHORT = (s: string, n = 400) => (s.length > n ? `${s.slice(0, n)}…` : s);
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+/**
+ * 带 timeout + retry 的 fetch。
+ *
+ * 为什么不用 scripts/lib/http.ts：那套 fetchText 只回文本，这里一跳要拿 Set-Cookie、
+ * 一跳要拿 Response 解析 JSON，得在 Response 层做重试。
+ *
+ * 为什么需要 retry：澎湃对海外数据中心出口 IP 的拦截是间歇性的——
+ * 2026-11 起 GitHub Actions 同一天的轮次里时好时坏（连接层直接 reset，
+ * undici 只报一句 "fetch failed"）。重试 + 多轮 cron 能显著提高命中率，
+ * 所以这里把 cause 里的网络错误码（ETIMEDOUT / ECONNRESET…）挖出来，
+ * 让 CI 日志和 health 台账能分辨「被 reset」和「超时」。
+ */
+async function fetchWithRetry(url: string, init: RequestInit, retries = 3): Promise<Response> {
+  let lastErr: unknown;
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 25_000);
+    try {
+      return await fetch(url, { ...init, signal: controller.signal });
+    } catch (err) {
+      lastErr = err;
+      if (attempt < retries) await sleep(1_000 * (attempt + 1));
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  const msg = lastErr instanceof Error ? lastErr.message : String(lastErr);
+  const code = (lastErr as { cause?: { code?: string } })?.cause?.code;
+  throw new Error(`fetch failed${code ? ` (${code})` : ''}：${url} — ${msg}`);
+}
 
 /* ─────────────── 一跳：文章列表 ─────────────── */
 
@@ -58,7 +90,7 @@ interface PaperArticle {
 
 /** 列表接口需要 cookie —— 先访问作者页拿一次 */
 async function fetchCookie(): Promise<string> {
-  const res = await fetch(MOBILE_AUTHOR_URL, {
+  const res = await fetchWithRetry(MOBILE_AUTHOR_URL, {
     headers: { 'user-agent': UA, accept: 'text/html,*/*' },
   });
   // Node 20+ 有 getSetCookie；拿不到就是空串（后面接口会明确报错，好过静默失败）
@@ -67,7 +99,7 @@ async function fetchCookie(): Promise<string> {
 }
 
 async function fetchListPage(cookie: string, cursor: number): Promise<RawPaperItem[]> {
-  const res = await fetch(LIST_API, {
+  const res = await fetchWithRetry(LIST_API, {
     method: 'POST',
     headers: {
       'content-type': 'application/json',
@@ -150,7 +182,7 @@ interface ArticleDetail {
 
 async function fetchDetail(contId: number): Promise<ArticleDetail | null> {
   const url = detailUrl(contId);
-  const res = await fetch(url, {
+  const res = await fetchWithRetry(url, {
     headers: { 'user-agent': UA, accept: 'text/html,application/xhtml+xml,*/*' },
   });
   if (!res.ok) return null;

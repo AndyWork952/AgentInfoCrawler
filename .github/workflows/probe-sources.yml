@@ -1,0 +1,71 @@
+name: Probe Sources
+
+# 从 Actions runner（海外数据中心出口 IP）实测各信源 / 候选源的可达性。
+# 手动触发：Actions → Probe Sources → Run workflow。
+#
+# 用途：
+#   1. 评估「哪些源在海外 IP 上抓得到」——DataEye 问题的教训是：本地能通 ≠ CI 能通，
+#      新源接入前先在这里过一遍，省得接进来才发现每天报 fetch failed；
+#   2. 澎湃到底挂在哪一跳（作者页 / 列表接口 / 详情页分开测）；
+#   3. 跑几次看稳定性——间歇性拦截（时好时坏）和稳定被封要区别对待。
+#
+# 结果写进 run 的 Summary，一行一个源：状态码 + 耗时。
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: 探测信源可达性
+        run: |
+          UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+          {
+            echo "### 信源可达性探测（run date：$(TZ=Asia/Shanghai date '+%F %T')）"
+            echo ""
+            echo "| 源 | 端点 | 结果 |"
+            echo "| --- | --- | --- |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          probe() {
+            local name="$1" endpoint="$2"; shift 2
+            # 3 次都测：间歇性拦截要跑几次才能看出来（curl 自带 --retry 只对传输错误生效）
+            local results=""
+            for i in 1 2 3; do
+              out=$(curl -s -o /dev/null -m 20 -w '%{http_code} %{time_total}s' \
+                -A "$UA" "$@" "$endpoint" 2>&1) || out="FAILED $out"
+              results="$results · $out"
+            done
+            echo "| $name | \`$endpoint\` | ${results# · } |" >> "$GITHUB_STEP_SUMMARY"
+            echo "$name → ${results# · }"
+          }
+
+          # ── 澎湃三跳（DataEye 主信源）：定位间歇性拦截到底断在哪一跳 ──
+          probe '澎湃·作者页(拿cookie)' 'https://m.thepaper.cn/user_7241021'
+          probe '澎湃·列表接口(POST)' 'https://api.thepaper.cn/comment/userComment/list/wap' \
+            -X POST -H 'content-type: application/json' -H 'client-type: 1' \
+            -H 'origin: https://m.thepaper.cn' -H 'referer: https://m.thepaper.cn/' \
+            -H 'cookie: route=probe' --data '{"commentStartTime":0,"commentType":0,"contStartTime":0,"pph":true,"pageNum":1,"pageSize":5,"userId":"7241021"}'
+          probe '澎湃·详情页' 'https://www.thepaper.cn/newsDetail_forward_34393622'
+
+          # ── 现有信源里走国内站点的那几路（对照组：它们失败说明出口被封得更宽） ──
+          probe '东方财富·财富号API' 'https://caifuhao.eastmoney.com/gbapi/AuthorCFHList?listName=web&ps=5&p=1&uid=3786016976785808'
+          probe '36氪·网关热榜' 'https://gateway.36kr.com/api/mis/nav/home/nav/rank/hot' \
+            -X POST -H 'content-type: application/json' \
+            --data '{"partner_id":"wap","param":{"siteId":1,"platformId":2},"timestamp":1}'
+
+          # ── 媒体兜底源（行业情报的第二路信源走这些，验证它们在 runner 上是通的） ──
+          probe 'IT之家·RSS' 'https://www.ithome.com/rss/'
+          probe '爱范儿·RSS' 'https://www.ifanr.com/feed'
+          probe '新浪科技·RSS' 'https://rss.sina.com.cn/tech/rollnews.xml'
+          probe 'Readhub·JSON' 'https://api.readhub.cn/news'
+
+          # ── 候选新源（评估接入价值时放开注释） ──
+          # probe '云合数据' 'https://www.vlink.cn/'
+          # probe 'DataEye官网' 'https://www.dataeye.com'
+          # probe '虎嗅·搜索' 'https://www.huxiu.com/search/'
+
+          echo "探测完成，结果见 Summary。"

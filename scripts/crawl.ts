@@ -454,18 +454,22 @@ async function main() {
     }
   }
 
-  // 与当天已有快照的 health 按键合并：--only 调试只碰指定厂商，其他信源状态保留。
+  // 与当天已有快照的 health 合并：--only 调试只碰指定厂商，其他信源状态保留。
   // 合并时剔除已下线厂商的记录，否则它们会作为「幽灵信源」一直留在快照里。
-  const mergedHealth = [
-    ...new Map<string, SourceHealth>(
-      [...(existing?.health ?? []), ...healthMap.values()]
-        .filter((h) => {
-          const vendorId = h.id.split('/')[0];
-          return ACTIVE_VENDOR_IDS.has(vendorId) || vendorId === STANDALONE_VENDOR_ID;
-        })
-        .map((h) => [h.id, h]),
-    ).values(),
-  ].sort((a, b) => a.id.localeCompare(b.id));
+  //
+  // 同一天内多轮 cron 对同一信源会有多条记录，按键合并时**成功优先**：
+  // 06:00 成功、12:00/18:00 失败的日子，快照记 ok —— 数据已经靠成功那轮落盘了，
+  // 记失败只会虚报（澎湃对海外 IP 间歇性拦截时，每天最后一轮常失败，但当天数据并不缺）。
+  // 告警关心的是「连续 N 天一路数据都没进来」，任一轮成功就不该算失败天。
+  const healthById = new Map<string, SourceHealth>();
+  for (const h of [...(existing?.health ?? []), ...healthMap.values()]) {
+    const vendorId = h.id.split('/')[0];
+    if (!ACTIVE_VENDOR_IDS.has(vendorId) && vendorId !== STANDALONE_VENDOR_ID) continue;
+    const prev = healthById.get(h.id);
+    // 后写覆盖先写；但「前一轮成功 + 本轮失败」时保住成功的记录
+    if (!prev || (!prev.ok && h.ok) || prev.ok === h.ok) healthById.set(h.id, h);
+  }
+  const mergedHealth = [...healthById.values()].sort((a, b) => a.id.localeCompare(b.id));
 
   const file = writeSnapshot({
     date: runDay,
