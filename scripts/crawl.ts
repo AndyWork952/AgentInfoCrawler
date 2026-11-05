@@ -261,7 +261,7 @@ async function main() {
 
   const items = [...merged.values()].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
-  // ── AI 圈在读（WaytoAGI 每日精选）：独立数据线，写进 data/reading/ ──
+  // ── AI 圈在读（WaytoAGI 近 7 日更新日志）：独立数据线，写进 data/reading/ ──
   // 它不是厂商、不属于任何主题，所以不参与上面的归类/去重，也不因它失败而中断主流程。
   // --only 是「只抓指定厂商」的调试开关，这时跳过，免得顺手写脏了阅读快照。
   if (!opts.only) {
@@ -271,7 +271,7 @@ async function main() {
       healthMap.set('line/reading', {
         id: 'line/reading',
         vendor: 'AI 圈在读',
-        label: 'WaytoAGI 精选',
+        label: 'WaytoAGI 更新日志',
         ok: true,
         items: entries.length,
       });
@@ -297,7 +297,7 @@ async function main() {
       healthMap.set('line/reading', {
         id: 'line/reading',
         vendor: 'AI 圈在读',
-        label: 'WaytoAGI 精选',
+        label: 'WaytoAGI 更新日志',
         ok: false,
         items: 0,
         error: (err as Error).message.slice(0, 120),

@@ -169,9 +169,9 @@ export interface ReadingEntry {
   id: string;
   /** 这一天，北京时间 YYYY-MM-DD */
   date: string;
-  /** 该日精选的原文页 */
+  /** 该期在源站的页面（现统一指向 WaytoAGI 飞书知识库首页） */
   url: string;
-  /** 当天精选的文章标题清单 */
+  /** 当天更新日志里的文章标题清单 */
   posts: string[];
   /** 精选来源，目前恒为 WaytoAGI */
   source: string;

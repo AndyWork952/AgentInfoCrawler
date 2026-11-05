@@ -73,7 +73,7 @@ export default function ReadingView({ feed }: { feed: ReadingFeed }) {
           <BrandMark />
           <div>
             <h1 className="brand-title">WaytoAGI 精选</h1>
-            <p className="brand-sub">AI 圈在读 · 每天一批编辑精选，看看大家在读什么</p>
+            <p className="brand-sub">AI 圈在读 · 取自 WaytoAGI 知识库的「近 7 日更新日志」</p>
           </div>
         </div>
         <div className="topbar-meta">
@@ -107,10 +107,10 @@ export default function ReadingView({ feed }: { feed: ReadingFeed }) {
         <section className="empty">
           <div className="empty-mark">∅</div>
           <h3>这个范围内还没有精选</h3>
-          <p>WaytoAGI 的每日精选暂未更新，或换个更长的时间范围看看。</p>
+          <p>WaytoAGI 的更新日志暂未同步，或换个更长的时间范围看看。</p>
           <a
             className="empty-link"
-            href="https://www.waytoagi.com/zh/blog"
+            href="https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -126,7 +126,7 @@ export default function ReadingView({ feed }: { feed: ReadingFeed }) {
       )}
 
       <footer className="footer">
-        <span>收录自 WaytoAGI（通往 AGI 之路）的「知识库精选」· 一天一期 · 与厂商更新序列分开呈现</span>
+        <span>收录自 WaytoAGI（通往 AGI 之路）的「近 7 日更新日志」· 一天一期 · 与厂商更新序列分开呈现</span>
         <span>共 {feed.snapshotCount} 个数据批次 · AgentInfoCrawler</span>
       </footer>
     </div>
