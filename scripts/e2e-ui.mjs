@@ -410,8 +410,8 @@ async function main() {
     await settle(); await sleep(400);
     const rd = await evalJs(`(() => ({
       title: document.querySelector('.brand-title')?.textContent?.trim() ?? '',
-      entries: document.querySelectorAll('a.reading-card').length,
-      posts: document.querySelectorAll('a.reading-card .reading-post').length,
+      entries: document.querySelectorAll('.reading-card').length,
+      posts: document.querySelectorAll('.reading-card .reading-post').length,
       hasBack: !!document.querySelector('a[href="/"]'),
       vendorTabs: document.querySelectorAll('.tab').length,
     }))()`);
@@ -428,7 +428,7 @@ async function main() {
       if (!btn) return { clicked: false, entries: 0 };
       btn.click();
       await new Promise(r => setTimeout(r, 400));
-      return { clicked: true, entries: document.querySelectorAll('a.reading-card').length };
+      return { clicked: true, entries: document.querySelectorAll('.reading-card').length };
     })()`);
     console.log(`⑫b 「全部」范围：切换=${rdAll.clicked} · ${rdAll.entries} 期（默认 14 天为 ${rd.entries} 期）`);
     results.push(['独立页时间范围切换可用（全部 ≥ 默认）', rdAll.clicked === true && rdAll.entries >= rd.entries]);

@@ -85,25 +85,34 @@ function parseLog(html: string, nowMs: number): ReadingEntry[] {
     if (tag === 'h3') {
       const date = dateFromHeading($(el).text(), nowMs);
       current = date
-        ? { id: `waytoagi:${date}`, date, url: WIKI_URL, posts: [], source: 'WaytoAGI' }
+        ? { id: `waytoagi:${date}`, date, url: WIKI_URL, posts: [], links: [], source: 'WaytoAGI' }
         : null;
       if (current) out.push(current);
       return;
     }
     if (tag === 'ul' && current) {
       const posts: string[] = [];
+      const links: string[] = [];
       $(el)
         .find('li')
         .each((__, li) => {
           // 标题优先取 li 内的链接文本（形如《标题》），没有链接时退回《…》里的内容
           const $li = $(li);
-          const linked = clean($li.find('a').first().text());
+          const $a = $li.find('a').first();
+          const linked = clean($a.text());
           const fallback = clean($li.text()).match(/《([^》]+)》/);
           const title = linked || (fallback ? clean(fallback[1]) : '');
-          if (title) posts.push(title);
+          if (title) {
+            posts.push(title);
+            links.push(($a.attr('href') ?? '').trim());
+          }
         });
-      // 同一天分多个 ul 时累加；同一条重复出现则跳过
-      for (const p of posts) if (!current.posts.includes(p)) current.posts.push(p);
+      // 同一天分多个 ul 时累加；同一条重复出现则跳过（两个数组保持同下标）
+      for (let i = 0; i < posts.length; i++) {
+        if (current.posts.includes(posts[i])) continue;
+        current.posts.push(posts[i]);
+        current.links!.push(links[i]);
+      }
     }
   });
 

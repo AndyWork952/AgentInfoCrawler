@@ -33,23 +33,34 @@ function ReadingCard({ entry, todayKey }: { entry: ReadingEntry; todayKey: strin
   const iso = `${entry.date}T00:00:00+08:00`;
 
   return (
-    <a className="reading-card" href={entry.url} target="_blank" rel="noopener noreferrer">
+    <div className="reading-card">
       <div className="reading-head">
         {rel ? <span className="reading-rel">{rel}</span> : null}
         <span className="reading-day">
           {monthDayCn(entry.date)} {beijingWeekday(iso)}
         </span>
         <span className="reading-count">{entry.posts.length} 篇</span>
-        <span className="reading-open">去 WaytoAGI ↗</span>
+        <a className="reading-open" href={entry.url} target="_blank" rel="noopener noreferrer">
+          去 WaytoAGI ↗
+        </a>
       </div>
       <ul className="reading-posts">
-        {entry.posts.map((p, i) => (
-          <li className="reading-post" key={`${entry.id}-${i}`}>
-            {p}
-          </li>
-        ))}
+        {entry.posts.map((p, i) => {
+          const href = entry.links?.[i];
+          return (
+            <li className="reading-post" key={`${entry.id}-${i}`}>
+              {href ? (
+                <a className="reading-post-link" href={href} target="_blank" rel="noopener noreferrer">
+                  {p}
+                </a>
+              ) : (
+                p
+              )}
+            </li>
+          );
+        })}
       </ul>
-    </a>
+    </div>
   );
 }
 

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-05",
-  "generatedAt": "2026-11-05T09:51:03.670Z",
+  "generatedAt": "2026-11-05T09:58:38.881Z",
   "source": "live",
   "entries": [
     {
@@ -12,6 +12,12 @@
         "开源「仓颉.Skill」3.0，你现在可以蒸馏任何视频（包含画面）！",
         "如何用 Grok Bot 从零到1开发上线一个网站？保姆级新手指南（附详细提示词）",
         "Codex改了又测、测了又改，我一查Token才发现这个坑"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/ZteLwVN3eiUnjakr0nWcxA76ncb?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/D56kwDYTiiv0BGkMDwnc7wP8nFf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/H6V8w2n6aiCYBtk5aCKcHDmznIf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/O1LGwlTliiAcx6khn24cAvgNnAd?from=from_copylink"
       ],
       "source": "WaytoAGI"
     },
@@ -27,6 +33,14 @@
         "豆包工作+Remotion：给娃做科普视频的保姆级教学",
         "我把几十个 Skill 改造成一套能自动跑的内容创作系统"
       ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/WdlHwXsSciLzKSk9swEcsUDnnuh?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/A39Aw8nL0i9Nntka5nPcwYQFnve?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/I483wE1iMiISKskYEfFcXBChnRb?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Q5iwwfUsKiAlUsk3l7ZcPiTlnBf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Xs2NwWl8vilAOYkjJqicSA69nhc?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Mam5wDUX7iPjnfk4lQYce8zvnff?from=from_copylink"
+      ],
       "source": "WaytoAGI"
     },
     {
@@ -41,6 +55,14 @@
         "DeepSeek这次，想把你从AI的监工岗位上解放出来",
         "Wispr Flow增长负责人：怎样让广告带来付费用户丨Lenny's Podcast"
       ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/VE77w87ZjiOe5pkvObacKqJAnbg?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/H5ONwc6FSihk8okZDvjcD3y6nnc?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/CefVwhHuXi0n28ktFMacs3R2n3e?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/VvMTwuga9iAZYgkCf4ccXbUanud?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/AqxWwTDC1iJypIkudQkctwASnXb?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/KzoRwFebNi953PkF5prcVonanBd?from=from_copylink"
+      ],
       "source": "WaytoAGI"
     },
     {
@@ -53,6 +75,13 @@
         "从DeepSeek Super-agent再谈Personal Agents",
         "使用GrokBot两个月后，我的GrokBot分工全公开分享。",
         "ChatGPT 12月合并额度：以后提问还得先打草稿？"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/BpSzwYlhpiUBp8kChxncPKexnih?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/NOQJwrqzaiO5ECkcRQBcxxWrnYW?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/UfVpwnAatibnLHkWlazcfmUTnVb?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Kb5OwnUHRi3b2tk9F5ecMoJQnph?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/NIN3wnFqoiVwGFkQE6Wc1rt8ncd?from=from_copylink"
       ],
       "source": "WaytoAGI"
     },
@@ -68,6 +97,14 @@
         "提升智能体的 3 种方法：模拟、轨迹与评估",
         "你也许根本不需要智能体"
       ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/Vz2ewFK4Aio6S0kznT2cevAcnPg?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Ewqzw4ygIilTkrkXQWvcuA3xnlc?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/W5I3wsjESihSIbkBZU3cD9H7nOe?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/WUXuwllwZiDZ14kyqqpcnNvWnjd?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/LNygwr1cEigqYpkb172cDTfenvd?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Gv9kw11yQiwGfEkPmyocw1JCnAb?from=from_copylink"
+      ],
       "source": "WaytoAGI"
     },
     {
@@ -80,6 +117,13 @@
         "集万家所长，一键复制的Agent.md！",
         "Personal Agents 工程实现：如何做到 Always-on？",
         "DSH Go：DeepSeek Harness 装进安卓手机，还能遥控电脑"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/YqF6wz4H7i2QUKkTbHscuMGlnVe?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Zk7lwQXBBiGycKkGDAdcpV7RnNe?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Nq13wkMIZieovVkw5dRc13wBnFd?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/X4pSwrZVTiFPARkkIl5cRTCHnoh?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/XP3ywIJ2Wi7TwkkSAn9c0MJrnVf?from=from_copylink"
       ],
       "source": "WaytoAGI"
     },
@@ -94,6 +138,13 @@
         "如何让 Opus 5.5 完成长任务：可复用的 Harness 工程设置",
         "如何构建你的评估测试框架"
       ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/MmK7wLH6miRPWpkCQl4cev1knW3?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/FiKhwYZoQiqiOgkaL7HcqCU8nKf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/GkEYw4TtciUQqdkXN08c1R1dnLc?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/H4tCw5eOpiTwplkfhK9cguV3nsr?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/EA5Iw9HeMii5NSk5Ll2c3tFQntf?from=from_copylink"
+      ],
       "source": "WaytoAGI"
     },
     {
@@ -107,6 +158,14 @@
         "《100 个问题》系列丛书",
         "WorkBuddy × LibTV强强联合：告别搬运，一站式搞定视频交互小游戏！",
         "Screen Studio 免费邪修用法：剪视频完全无痛（附提示词）"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/LAtuwgspNiRNDTkQ7OOclSJinZg?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Ng5Hws9gqilI9DkfAOucb7RKnsc?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/ApQwwAsbMiUNQukGk1ochmm5nTw?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/YTt3wPPIeixEK5kbJPnc0YL7nTf",
+        "https://waytoagi.feishu.cn/wiki/G0jkwDh5Fi5Ndrkp2h6ckwY5nRe?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/JwBrwalOZieEHdkjaWocZFcHnhd?from=from_copylink"
       ],
       "source": "WaytoAGI"
     },

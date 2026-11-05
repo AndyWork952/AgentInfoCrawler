@@ -173,6 +173,11 @@ export interface ReadingEntry {
   url: string;
   /** 当天更新日志里的文章标题清单 */
   posts: string[];
+  /**
+   * 与 posts 等长、按下标对齐的原文链接；取不到链接的位置是空串。
+   * 老快照没有该字段（那时整期只挂一个页面地址），前端按缺失处理即可。
+   */
+  links?: string[];
   /** 精选来源，目前恒为 WaytoAGI */
   source: string;
 }
