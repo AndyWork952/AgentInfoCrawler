@@ -642,7 +642,7 @@ export default function NewsDashboard({ feed, health }: { feed: Feed; health: He
 
       <footer className="footer">
         <span>
-          抓取窗口：北京时间每日 08:30 / 14:30 各跑一轮，每轮覆盖此前 24 小时 · 来源含官方博客
+          抓取窗口：北京时间每日 06:00 / 12:00 各跑一轮，每轮覆盖此前 24 小时 · 来源含官方博客
           / 更新日志 / 榜单数据，并辅以 IT之家产品标签页与科技媒体检索
         </span>
         <span>
