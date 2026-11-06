@@ -1,0 +1,75 @@
+name: Daily Crawl Guard
+
+# 兜底 GitHub 的 schedule 不可靠：
+#   主流程（daily-crawl.yml）的 06:00 / 12:00 两个槽是 best-effort 的，
+#   实测会被排队 1~5 小时，甚至整槽被丢弃（2026-11-04~06 连续几天没有自动触发）。
+#   这个工作流只做一件事：在稍晚的时点检查「今天有没有抓到快照」，
+#   没有就通过 API 补发一次 workflow_dispatch —— 不重复实现抓取逻辑。
+#
+# 它自己也走 schedule，同样可能被延迟；但多两个唤醒点，能兜住主流程整槽被丢的情况。
+
+on:
+  schedule:
+    # 北京时间 08:30 / 14:30。实测主流程 06:00 的槽常被排到 08:00~10:00，
+    # 上班前看不到数据；这里的补发是立即执行的，能赶在 9 点前落盘。
+    # 若主流程随后才启动，两个 run 会被并发的 daily-crawl group 串行化，不会互相覆盖。
+    - cron: '30 0 * * *'
+    - cron: '30 6 * * *'
+  workflow_dispatch:
+
+# 需要 actions: write 才能调用 workflow_dispatch 接口；
+# contents 只读用于查今天的快照是否存在。
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: daily-crawl-guard
+  cancel-in-progress: false
+
+jobs:
+  ensure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: 今天没有数据就补跑
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          day=$(TZ=Asia/Shanghai date +%F)
+          since=$(TZ=Asia/Shanghai date -d 'today 00:00' -u +%Y-%m-%dT%H:%M:%SZ)
+          api="https://api.github.com/repos/${GITHUB_REPOSITORY}"
+
+          # 1) 今天的快照已经落盘（自动或手动跑过都算），直接收工
+          code=$(curl -s -o /dev/null -w '%{http_code}' \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            "${api}/contents/data/snapshots/${day}.json")
+          if [ "$code" = "200" ]; then
+            echo "今天（${day}）的快照已存在，无需补跑"
+            exit 0
+          fi
+
+          # 2) 今天已有排队中/运行中的抓取（可能是 schedule 延迟后正在跑），别再叠一次
+          active=$(curl -s \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            "${api}/actions/workflows/daily-crawl.yml/runs?per_page=20" \
+            | jq --arg since "$since" \
+              '[.workflow_runs[] | select(.created_at >= $since)
+                 | select(.status == "queued" or .status == "in_progress")] | length')
+          if [ "${active:-0}" -gt 0 ]; then
+            echo "今天（${day}）已有 ${active} 个抓取任务在排队/运行，跳过"
+            exit 0
+          fi
+
+          # 3) 今天确实还没跑：补发一次（GITHUB_TOKEN 允许触发 workflow_dispatch）
+          echo "今天（${day}）还没有快照，补发 workflow_dispatch"
+          curl -fsS -X POST \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            "${api}/actions/workflows/daily-crawl.yml/dispatches" \
+            -d "{\"ref\":\"${GITHUB_REF_NAME:-master}\"}"
+          echo "已补发" >> "$GITHUB_STEP_SUMMARY"
