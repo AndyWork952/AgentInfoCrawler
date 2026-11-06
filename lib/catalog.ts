@@ -278,6 +278,65 @@ export const VENDORS: Record<VendorId, Vendor> = {
     tint: 'rgba(242,98,7,0.10)',
     homepage: 'https://docs.replit.com/updates',
   },
+  /* ─────────────── 财务 AI ─────────────── */
+
+  hose: {
+    id: 'hose',
+    name: '合思 HOSE-AI',
+    company: '合思',
+    color: '#1F9E8F',
+    tint: 'rgba(31,158,143,0.10)',
+    homepage: 'https://www.hosecloud.com/blog',
+  },
+  maycur: {
+    id: 'maycur',
+    name: '每刻',
+    company: '每刻科技',
+    color: '#4B5BD6',
+    tint: 'rgba(75,91,214,0.10)',
+    homepage: 'https://www.maycur.com/news',
+  },
+  ramp: {
+    id: 'ramp',
+    name: 'Ramp',
+    company: 'Ramp',
+    color: '#F4C95D',
+    tint: 'rgba(244,201,93,0.16)',
+    homepage: 'https://ramp.com/product-releases',
+  },
+  expensify: {
+    id: 'expensify',
+    name: 'Expensify',
+    company: 'Expensify',
+    color: '#0B7A5A',
+    tint: 'rgba(11,122,90,0.10)',
+    homepage: 'https://use.expensify.com/blog',
+  },
+  xero: {
+    id: 'xero',
+    name: 'Xero JAX',
+    company: 'Xero',
+    color: '#13B5EA',
+    tint: 'rgba(19,181,234,0.12)',
+    homepage: 'https://blog.xero.com/',
+  },
+  onestream: {
+    id: 'onestream',
+    name: 'OneStream',
+    company: 'OneStream',
+    color: '#5B2C83',
+    tint: 'rgba(91,44,131,0.10)',
+    homepage: 'https://www.onestream.com/blog/',
+  },
+  'ms-dynamics': {
+    id: 'ms-dynamics',
+    name: 'Dynamics 365',
+    company: 'Microsoft',
+    color: '#0078D4',
+    tint: 'rgba(0,120,212,0.10)',
+    homepage: 'https://www.microsoft.com/en-us/dynamics-365/blog/',
+  },
+
   /**
    * 发现型条目：GitHub 上当下涨得最快的开源项目。
    *
@@ -319,6 +378,29 @@ export const TOPICS: Topic[] = [
       'xiaomi-mimo',
       'baidu-kuku',
       'meta-muse',
+    ],
+    available: true,
+  },
+  {
+    /**
+     * 财务是「AI 工作台」里最垂直、也最值得单独看的一层：费控 / 报销 / 月结 / 合并报表
+     * 这类任务的自动化程度，和通用办公 Agent 不是一套评价标准。
+     * 边界：必须接账本 / 凭证 / 单据，Agent 能多步执行且有审计痕迹；
+     * 通用大模型、纯记账开票 SaaS（没有 Agent 执行）、单点 OCR、行情资讯都不进这里。
+     */
+    id: 'finance-ai',
+    name: '财务 AI',
+    description: '财务 / 费控 / 月结 / ERP 方向的 AI 工作台与 Agent',
+    // 这些厂商的更新节奏是周更甚至月更，24 小时窗口经常是空的
+    defaultWindow: '7d',
+    vendors: [
+      'hose',
+      'maycur',
+      'ramp',
+      'expensify',
+      'xero',
+      'onestream',
+      'ms-dynamics',
     ],
     available: true,
   },

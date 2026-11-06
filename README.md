@@ -2,13 +2,14 @@
 
 每天定时搜罗过去 24 小时内国内外 AI 产品的更新，按「**主题 → 厂商**」两级 Tab 分层浏览，用于竞品调研。
 
-- **四个主题**（主题行按此顺序）：
+- **五个主题**（主题行按此顺序）：
   - **AI 工作台** —— Agent 型产品（WorkBuddy / 豆包 / 扣子 Coze / QoderWake / 千问办公 / 妙想 Work / MiMo 桌面端 / 库库AI / Meta Muse 等）的功能更新与生态动作；基础模型公司不在此主题（见「大模型更新」）
+  - **财务 AI** —— 财务 / 费控 / 月结 / ERP 方向的 AI 工作台与 Agent（合思 / 每刻 / Ramp / Expensify / Xero / OneStream / Dynamics 365）。默认 7 天窗口（财务产品多为周更 / 月更）。边界：必须接账本 / 凭证 / 单据、Agent 能多步执行且有审计痕迹；通用大模型、纯记账开票 SaaS、单点 OCR 不进这里
   - **大模型更新** —— 国内外基础大模型的发版与迭代（含 Meta Muse Spark / World Labs 等），可按「大语言模型 / 多模态 / 世界模型」筛选
   - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…）的产品进展
-  - **AI 漫剧** —— 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向（含红果 / 抖音 / 快手的站内热度）。排在最后：它是「内容赛道」情报，与前三个「工具 / 模型」主题不是同一视角
-- **覆盖厂商**：共 32 家（详见「信源覆盖情况」）
-- **独立页**：`/reading`「WaytoAGI 精选」、`/trending`「GitHub 热榜」——两者都不是厂商、各有独立数据线，单独成页、不参与厂商 Tab 与「来源」筛选
+  - **AI 漫剧** —— 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向（含红果 / 抖音 / 快手的站内热度）。排在最后：它是「内容赛道」情报，与其他「工具 / 模型」主题不是同一视角
+- **覆盖厂商**：共 39 家（详见「信源覆盖情况」）
+- **独立页**：`/reading`「WaytoAGI 精选」、`/trending`「GitHub 热榜」——这两者的数据不来自厂商快照，各有独立数据线，单独成页、不参与厂商 Tab 与「来源」筛选
 - **部署**：Vercel；全流程无人值守——GitHub Actions 每天两轮抓取 → 快照提交回仓库 → Vercel 自动重新部署。唯一待办：中文对照与 AI 摘要需配置 `LLM_PROVIDER` 才生效（见「AI 摘要（可选）」）
 
 ## 架构：谁负责什么
@@ -120,7 +121,7 @@ WaytoAGI（通往 AGI 之路）的「近 7 日更新日志」把社区每天值�
 
 跨批次比对算「新上榜 / 连续在榜 N 天」（日期真的连续才累加，断一天重新计数，避免把「隔三周又上榜」标成连续）。中文描述需配 `LLM_PROVIDER`：逐句直译（不扩写不加评论）进 `descriptionZh`，页面「中文为主 + 英文小字」对照。
 
-### 三个扩展主题（AI 漫剧 / 大模型更新 / AI 编程）
+### 四个扩展主题（AI 漫剧 / 大模型更新 / AI 编程 / 财务 AI）
 
 **AI 漫剧**（平台榜单 / 爆款剧集 / 行业动向）
 
@@ -160,13 +161,29 @@ WaytoAGI（通往 AGI 之路）的「近 7 日更新日志」把社区每天值�
 
 > 主题归属由**信源自己声明**（`SourceDef.topicId`，可为数组），不由厂商反推——同一份 feed 抓一次、两个主题各出一份记录（`id` 带主题后缀，互不覆盖），避免写两套抓取逻辑。
 
+**财务 AI**（财务 / 费控 / 月结 / ERP）
+
+| 厂商 | 信源 | 抓取方式 |
+| --- | --- | --- |
+| 合思 HOSE-AI | `hosecloud.com/blog` | 列表卡片自带日期（形如「4 11 月, 2026」，需单独解析） |
+| 每刻 | `maycur.com/news` | 列表卡片自带日期 |
+| Ramp | `ramp.com/product-releases` | 产品更新按月发在博客，列表无日期 → 逐篇进详情页读 `datePublished` |
+| OneStream | `onestream.com/blog` | 同上（列表不写日期，详情页取） |
+| Expensify | `use.expensify.com/blog` | Squarespace 列表卡片自带 `<time datetime>` |
+| Xero | `xero.com/blog/feed/` | 官方博客 RSS（自带 `pubDate`）；changelog 页是前端渲染，抓不到 |
+| Dynamics 365 | `microsoft.com/en-us/dynamics-365/blog/feed/` | 官方博客 RSS，只留标题含 finance / ERP / Business Central 的条目（CRM 类不进本主题） |
+
+> 财务类官网普遍是营销页：列表卡片绝大多数**不写发布时间**，详情页又常由前端渲染。因此只建了两种抓法（`finance.ts`）：`list`（卡片自带日期）与 `detail`（进详情页读 `datePublished` / `og:published_time`）；**拿不到日期的一律丢弃**——宁可漏，也不把「不知道哪天发的」塞进时间流。Ramp / OneStream 按月发版，7 天窗口里经常为空，属正常。
+>
+> 金蝶 / 用友 / QuickBooks / FloQast 实测既无可靠日期、也没有可用 feed（QuickBooks 域名直接连接失败），**不接入**，否则只会多出几个永远空白的厂商 Tab。
+
 ### 补充来源（每家都挂）
 
 | 类型 | 覆盖厂商 | 说明 |
 | --- | --- | --- |
 | IT之家产品标签页 | 豆包、ChatGPT、Anthropic、Meta Muse | `ithome.com/tag/<slug>/`，列表本身就是「该产品的新闻流」，自带精确到秒的北京时间。只有一页约 20 条，适合日更窗口 |
 | 国内科技媒体聚合 | 豆包、WorkBuddy、扣子 Coze、通义千问、QoderWake、MiMo、腾讯混元、Muse Spark | 12 家媒体（爱范儿/IT之家/量子位/雷峰网/钛媒体/极客公园/InfoQ/新浪科技/少数派/开源中国/Readhub/36氪）按产品关键词过滤 |
-| 海外科技媒体聚合 | ChatGPT、Codex、Cursor、Claude、Gemini、Meta Muse | TechCrunch / The Verge / Ars Technica / Wired 的 AI 频道 RSS + TechRadar 综合源 |
+| 海外科技媒体聚合 | ChatGPT、Codex、Cursor、Claude、Gemini、Meta Muse、Xero、Dynamics 365 | TechCrunch / The Verge / Ars Technica / Wired 的 AI 频道 RSS + TechRadar 综合源 |
 | 36氪热榜（兜海外厂商） | ChatGPT、Codex、Claude、Gemini、Meta Muse | 海外厂商默认只扫英文源会整片漏掉中文报道，用 `only: ['36氪']` 单独接上 |
 
 > Readhub 无 RSS，走公开 JSON 接口；36氪官方 RSS 已全线撤下，改走官方网关 POST 接口取「24 小时热榜」（均无需签名，见 `media.ts`）。两者都是全站热点、非 AI 垂直，靠关键词过滤。

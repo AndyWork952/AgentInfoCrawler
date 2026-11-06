@@ -249,6 +249,53 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     url: 'https://docs.replit.com/updates',
     caveat: '官方产品更新日志',
   },
+  /* ─────────────── 财务 AI ───────────────
+   * 这一主题的官网普遍没有标准更新日志：要么是营销式资源中心，要么是前端渲染的 changelog。
+   * 能读 feed 的走 feed，其余用「链接 + 就近日期」的通用列表解析；
+   * 拿不到日期的卡片一律丢弃（财务站点大量营销卡没有日期，不能臆造发布时间）。
+   */
+  hose: {
+    status: 'active',
+    label: '官方博客',
+    url: 'https://www.hosecloud.com/blog',
+    caveat: '列表卡片自带日期（形如「4 11 月, 2026」，需单独解析），费控 / 报销类内容为主',
+  },
+  maycur: {
+    status: 'active',
+    label: '新闻资讯',
+    url: 'https://www.maycur.com/news',
+    caveat: '官网资讯列表按日期解析；以电子会计档案等场景文章为主',
+  },
+  ramp: {
+    status: 'active',
+    label: 'Product Releases',
+    url: 'https://ramp.com/product-releases',
+    caveat: '产品更新按月发在博客（new-on-ramp-*-edition），列表无日期，逐篇进详情页读 datePublished',
+  },
+  expensify: {
+    status: 'active',
+    label: '官方博客',
+    url: 'https://use.expensify.com/blog',
+    caveat: 'Squarespace 列表卡片自带 <time datetime>；含产品更新与场景文章两类',
+  },
+  xero: {
+    status: 'active',
+    label: '官方博客',
+    url: 'https://www.xero.com/blog/feed/',
+    caveat: 'RSS 自带发布时间；changelog 页仍是纯前端渲染（抓不到），产品更新改从官方博客拿',
+  },
+  onestream: {
+    status: 'active',
+    label: '官方博客',
+    url: 'https://www.onestream.com/blog/',
+    caveat: '博客列表不写日期，逐篇进详情页读 datePublished；偏 FP&A / 合并报表方法论',
+  },
+  'ms-dynamics': {
+    status: 'active',
+    label: '官方博客',
+    url: 'https://www.microsoft.com/en-us/dynamics-365/blog/feed/',
+    caveat: '官方博客 RSS 自带发布时间，只留标题含财务 / ERP / Business Central 的条目（CRM 类不进本主题）',
+  },
   /**
    * 已迁出主题体系：GitHub 热榜现在是一条独立数据线（页面 /trending，数据 data/trending/）。
    * 这条定义保留只为让历史快照里的旧条目仍能安全解析——它已不在任何主题的厂商列表里，
