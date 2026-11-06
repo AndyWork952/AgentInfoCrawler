@@ -28,6 +28,7 @@ import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHuny
 import { collectCursor, collectTrae, collectClaudeCode, collectCopilot, collectVscode, collectReplit, collectCodex } from './coding';
 import { collectMetaMuse, collectMetaMuseSpark, collectMetaMuseSparkMedia } from './meta';
 import { collectKukuRelease } from './kuku';
+import { collectFinanceDetail, collectFinanceList } from './finance';
 import type { CollectContext, RawItem, SourceDef } from './types';
 
 const SHORT = (s: string, n = 600) => (s.length > n ? `${s.slice(0, n)}…` : s);
@@ -215,6 +216,24 @@ const MEDIA_RULES: MediaRule[] = [
     matchIn: 'title',
     keywords: ['短剧', '漫剧', '红果'],
   },
+
+  /* 财务 AI：官网列表拿不到可靠日期（或直接 403 / 前端渲染）的几家，媒体侧是唯一能自动获取的路径。
+   * 金蝶 / 用友 在国内科技媒体上的报道密度尚可，是这两家的主力信源；
+   * 海外四家（FloQast / Xero / QuickBooks / Dynamics 365）报道稀疏，属「有备无患」。 */
+  { vendorId: 'kingdee', locale: 'zh', matchIn: 'title', topicId: 'finance-ai', keywords: ['金蝶'] },
+  { vendorId: 'yonyou', locale: 'zh', matchIn: 'title', topicId: 'finance-ai', keywords: ['用友'] },
+  { vendorId: 'floqast', locale: 'en', matchIn: 'title', topicId: 'finance-ai', keywords: ['FloQast'] },
+  { vendorId: 'xero', locale: 'en', matchIn: 'title', topicId: 'finance-ai', keywords: ['Xero'] },
+  {
+    vendorId: 'quickbooks',
+    locale: 'en',
+    matchIn: 'title',
+    topicId: 'finance-ai',
+    keywords: ['QuickBooks'],
+    // Intuit 是公司名，只在讲 QuickBooks 产品时才收
+    exclude: /TurboTax|Mailchimp/i,
+  },
+  { vendorId: 'ms-dynamics', locale: 'en', matchIn: 'title', topicId: 'finance-ai', keywords: ['Dynamics 365'] },
 ];
 
 const MEDIA_SOURCES: SourceDef[] = MEDIA_RULES.map((rule) => ({
@@ -833,6 +852,55 @@ export const SOURCES: SourceDef[] = [
     sourceType: 'changelog',
     topicId: 'ai-coding',
     collect: collectReplit,
+  },
+
+  /* ═══════════════ 财务 AI ═══════════════
+   *
+   * 这一主题的官网以营销页为主，实测绝大多数列表页**不写发布时间**，
+   * 因此分两种抓法（见 finance.ts）：
+   *   list    列表卡片自带日期（WordPress / Squarespace 博客）
+   *   detail  列表只有链接，进详情页读 datePublished / og:published_time
+   * 拿不到日期的一律丢弃——财务站点有大量没有日期的营销卡，不臆造发布时间。
+   * 2026-11 逐个实测：金蝶 / 用友 / FloQast / Xero / QuickBooks / Dynamics 365
+   * 的列表或详情都拿不到可靠日期（或直接 403 / 连接失败），这几家改由媒体关键词兜底。
+   */
+
+  {
+    vendorId: 'hose',
+    ...VENDOR_SOURCES.hose,
+    sourceType: 'official-blog',
+    topicId: 'finance-ai',
+    collect: collectFinanceList('hose', { url: VENDOR_SOURCES.hose.url, href: /\/blog\/\d+\.html/, limit: 30 }, 'zh'),
+  },
+  {
+    vendorId: 'maycur',
+    ...VENDOR_SOURCES.maycur,
+    sourceType: 'official-post',
+    topicId: 'finance-ai',
+    collect: collectFinanceList('maycur', { url: VENDOR_SOURCES.maycur.url, href: /news\/\d+/, limit: 30 }, 'zh'),
+  },
+  {
+    vendorId: 'ramp',
+    ...VENDOR_SOURCES.ramp,
+    sourceType: 'changelog',
+    topicId: 'finance-ai',
+    // 产品更新按「月度版本」发在博客里（new-on-ramp-*-edition-*），列表无日期，进详情页取
+    collect: collectFinanceDetail('ramp', { url: VENDOR_SOURCES.ramp.url, href: /\/blog\/new-on-ramp-/, limit: 12 }, 'en'),
+  },
+  {
+    vendorId: 'onestream',
+    ...VENDOR_SOURCES.onestream,
+    sourceType: 'official-blog',
+    topicId: 'finance-ai',
+    collect: collectFinanceDetail('onestream', { url: VENDOR_SOURCES.onestream.url, href: /^\/blog\/[a-z0-9-]+$/, limit: 12 }, 'en'),
+  },
+  {
+    vendorId: 'expensify',
+    ...VENDOR_SOURCES.expensify,
+    sourceType: 'official-blog',
+    topicId: 'finance-ai',
+    // Squarespace 列表卡片带 <time datetime>，不用进详情页
+    collect: collectFinanceList('expensify', { url: VENDOR_SOURCES.expensify.url, href: /^\/blog\/[a-z0-9-]+$/, limit: 30 }, 'en'),
   },
 
   // 发现型信源（Product Hunt 日榜）已下线：CI 的数据中心 IP 段被 Cloudflare 拦，

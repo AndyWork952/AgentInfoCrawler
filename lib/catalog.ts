@@ -278,6 +278,97 @@ export const VENDORS: Record<VendorId, Vendor> = {
     tint: 'rgba(242,98,7,0.10)',
     homepage: 'https://docs.replit.com/updates',
   },
+  /* ─────────────── 财务 AI ─────────────── */
+
+  yonyou: {
+    id: 'yonyou',
+    name: '用友 YonWork',
+    company: '用友',
+    color: '#C8102E',
+    tint: 'rgba(200,16,46,0.10)',
+    homepage: 'https://www.yonyou.com/',
+  },
+  kingdee: {
+    id: 'kingdee',
+    name: '金蝶 AI 星瀚',
+    company: '金蝶',
+    color: '#0B60D8',
+    tint: 'rgba(11,96,216,0.10)',
+    homepage: 'https://www.kingdee.com/resources',
+  },
+  hose: {
+    id: 'hose',
+    name: '合思 HOSE-AI',
+    company: '合思',
+    color: '#1F9E8F',
+    tint: 'rgba(31,158,143,0.10)',
+    homepage: 'https://www.hosecloud.com/blog',
+  },
+  maycur: {
+    id: 'maycur',
+    name: '每刻',
+    company: '每刻科技',
+    color: '#4B5BD6',
+    tint: 'rgba(75,91,214,0.10)',
+    homepage: 'https://www.maycur.com/news',
+  },
+  ramp: {
+    id: 'ramp',
+    name: 'Ramp',
+    company: 'Ramp',
+    color: '#F4C95D',
+    tint: 'rgba(244,201,93,0.16)',
+    homepage: 'https://ramp.com/product-releases',
+  },
+  expensify: {
+    id: 'expensify',
+    name: 'Expensify',
+    company: 'Expensify',
+    color: '#0B7A5A',
+    tint: 'rgba(11,122,90,0.10)',
+    homepage: 'https://use.expensify.com/blog',
+  },
+  xero: {
+    id: 'xero',
+    name: 'Xero JAX',
+    company: 'Xero',
+    color: '#13B5EA',
+    tint: 'rgba(19,181,234,0.12)',
+    homepage: 'https://innovations.xero.com/changelog',
+  },
+  quickbooks: {
+    id: 'quickbooks',
+    name: 'QuickBooks',
+    company: 'Intuit',
+    color: '#2CA01C',
+    tint: 'rgba(44,160,28,0.10)',
+    homepage: 'https://quickbooks.intuit.com/r/product-update/',
+  },
+  onestream: {
+    id: 'onestream',
+    name: 'OneStream',
+    company: 'OneStream',
+    color: '#5B2C83',
+    tint: 'rgba(91,44,131,0.10)',
+    homepage: 'https://www.onestream.com/blog/',
+  },
+  floqast: {
+    id: 'floqast',
+    name: 'FloQast',
+    company: 'FloQast',
+    color: '#E4572E',
+    tint: 'rgba(228,87,46,0.10)',
+    homepage: 'https://www.floqast.com/blog',
+  },
+  'ms-dynamics': {
+    id: 'ms-dynamics',
+    name: 'Dynamics 365',
+    company: 'Microsoft',
+    color: '#0078D4',
+    tint: 'rgba(0,120,212,0.10)',
+    homepage: 'https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/',
+  },
+
   /**
    * 发现型条目：GitHub 上当下涨得最快的开源项目。
    *
@@ -319,6 +410,33 @@ export const TOPICS: Topic[] = [
       'xiaomi-mimo',
       'baidu-kuku',
       'meta-muse',
+    ],
+    available: true,
+  },
+  {
+    /**
+     * 财务是「AI 工作台」里最垂直、也最值得单独看的一层：费控 / 报销 / 月结 / 合并报表
+     * 这类任务的自动化程度，和通用办公 Agent 不是一套评价标准。
+     * 边界：必须接账本 / 凭证 / 单据，Agent 能多步执行且有审计痕迹；
+     * 通用大模型、纯记账开票 SaaS（没有 Agent 执行）、单点 OCR、行情资讯都不进这里。
+     */
+    id: 'finance-ai',
+    name: '财务 AI',
+    description: '财务 / 费控 / 月结 / ERP 方向的 AI 工作台与 Agent',
+    // 这些厂商的更新节奏是周更甚至月更，24 小时窗口经常是空的
+    defaultWindow: '7d',
+    vendors: [
+      'yonyou',
+      'kingdee',
+      'hose',
+      'maycur',
+      'ramp',
+      'expensify',
+      'xero',
+      'quickbooks',
+      'onestream',
+      'floqast',
+      'ms-dynamics',
     ],
     available: true,
   },
