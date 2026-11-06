@@ -1,5 +1,5 @@
 /** 主题（一级 Tab）标识 */
-export type TopicId = 'super-agent' | 'ai-drama' | 'llm-update' | 'ai-coding' | 'finance-ai';
+export type TopicId = 'super-agent' | 'ai-drama' | 'llm-update' | 'ai-coding';
 
 /** 厂商（二级 Tab）标识 */
 export type VendorId =
@@ -42,18 +42,6 @@ export type VendorId =
   | 'github-copilot'
   | 'vscode'
   | 'replit'
-  /* 财务 AI */
-  | 'yonyou'
-  | 'kingdee'
-  | 'hose'
-  | 'maycur'
-  | 'ramp'
-  | 'expensify'
-  | 'xero'
-  | 'quickbooks'
-  | 'onestream'
-  | 'floqast'
-  | 'ms-dynamics'
   /** 发现型：GitHub Trending 上当下涨得最快的 AI 开源项目（榜单快照） */
   | 'github-trending';
 
