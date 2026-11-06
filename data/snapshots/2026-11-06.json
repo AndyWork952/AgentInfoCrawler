@@ -1,0 +1,918 @@
+{
+  "date": "2026-11-06",
+  "generatedAt": "2026-11-06T01:56:31.010Z",
+  "source": "live",
+  "items": [
+    {
+      "id": "meta-muse-eaffb9085698",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta 给 AI 装上“脸”和“嗓子”：Muse 现在能视频聊天了",
+      "titleZh": "Meta 给 AI 装上“脸”和“嗓子”：Muse 现在能视频聊天了",
+      "summary": "Meta 首席执行官马克 · 扎克伯格（Mark Zuckerberg）今天（11 月 6 日）在 Threads 社交平台上发布串文，宣布个人 AI 助手 Muse 正式上线实时语音对话与富有表现力的虚拟形象功能。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/069.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-06T09:35:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-534eb87e3205",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 推出 Claude 个人理财功能，支持消费分析和账单追踪",
+      "titleZh": "Anthropic 推出 Claude 个人理财功能，支持消费分析和账单追踪",
+      "summary": "该功能面向美国 Pro、Max、Ultra 订阅用户灰度开放，用户可只读绑定银行卡账户，用自然语言查余额、看交易记录、分析消费去向、发现重复扣费等异常账单，还能生成支出图表和待缴账单日历。#Claude# #个人理财#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/051.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-06T08:37:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-85f398082dad",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI is stepping back from NDAs for data center projects",
+      "titleZh": "OpenAI is stepping back from NDAs for data center projects",
+      "summary": "Following this week's midterms where voters resoundingly voiced their opposition to data center expansion, OpenAI today announced new commitments to communities where it is working on data center projects, including that it won't use non-disclosure agreements (NDAs) with public officials. Many data center projects have come under scrutiny for relying on NDAs to hide discussions [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-11-06T00:37:56.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-9f571b83b75d",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "'Families need reliable electricity': OpenAI pledges to try and provide 'a national effort to support affordable, reliable electricity for families and businesses' living near its data centers",
+      "titleZh": "'Families need reliable electricity': OpenAI pledges to try and provide 'a national effort to support affordable, reliable electricity for families and businesses' living near its data centers",
+      "summary": "OpenAI's Grid Protectors Program aims to ensure affordable and reliable electricity in communities around its data centers.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/families-need-reliable-electricity-openai-pledges-to-try-and-provide-a-national-effort-to-support-affordable-reliable-electricity-for-families-and-businesses-living-near-its-data-centers",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-06T00:20:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "baidu-kuku-d6557938ea31",
+      "topicId": "super-agent",
+      "vendorId": "baidu-kuku",
+      "title": "网页端 1.8.5 版本发布（构建于 11-05 23:15）",
+      "titleZh": "网页端 1.8.5 版本发布（构建于 11-05 23:15）",
+      "summary": "官网首页声明的当前 Web 版版本号为 1.8.5，构建时间 2026-11-05 23:15:56。官网不公布变更明细，这条只记发版节点，具体改了什么要看后续报道或官方公告。",
+      "summaryZh": "",
+      "url": "https://kukuai.cn/?v=1.8.5",
+      "sourceName": "官网版本",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-05T23:15:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-19753f0e9f16",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "被网站“断粮”，Anthropic 首次掏钱买新闻内容授权",
+      "titleZh": "被网站“断粮”，Anthropic 首次掏钱买新闻内容授权",
+      "summary": "双方未披露财务条款及期限，此前 Anthropic 坚称爬虫抓取属合理使用。如今 Claude 将能在选举夜实时展示美联社结果，时效性短板有望补齐。#Anthropic# #美联社#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/015.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T23:11:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-c6134d61030c",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Muse has a voice mode now",
+      "titleZh": "Muse has a voice mode now",
+      "summary": "Meta now lets you have voice conversations with your Muse AI agent in real time, CEO Mark Zuckerberg announced today. The feature has been rolled out to me, and I gave it a spin on the iOS app while writing this article. As you chat with your Muse agent, the avatar at the top of [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/tech/1028015/meta-muse-ai-voice-mode-expressive-avatar",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T22:45:04.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "google-8fdd6a5d2137",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Google: Schools can keep search while skipping Gemini, but AI search is non-negotiable",
+      "titleZh": "Google: Schools can keep search while skipping Gemini, but AI search is non-negotiable",
+      "summary": "Google is technically offering schools more choice but not the choices anyone wants.",
+      "summaryZh": "",
+      "url": "https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable/",
+      "sourceName": "Ars Technica",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T21:40:36.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-d7bd7c1e685c",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "Lawsuit: Man introduced his wife to ChatGPT. She used it to plan his murder.",
+      "titleZh": "Lawsuit: Man introduced his wife to ChatGPT. She used it to plan his murder.",
+      "summary": "Bitter energy drinks turned out to be ChatGPT-steered poisoning, lawsuit says.",
+      "summaryZh": "",
+      "url": "https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/",
+      "sourceName": "Ars Technica",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T21:39:40.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-d18cf221675a",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "苹果 iOS 27.3 代码暗示，HomeView 有望支持 ChatGPT、Claude 等第三方 AI 应用",
+      "titleZh": "苹果 iOS 27.3 代码暗示，HomeView 有望支持 ChatGPT、Claude 等第三方 AI 应用",
+      "summary": "爆料者 pdfu 称，iOS 27.3 测试版已出现 Conversational Apps 类别，意味着 ChatGPT、Claude 等 AI 应用有望接入 HomeView。苹果借类似 CarPlay 的标记机制管理第三方应用，HomeView 未来还可能兼作 HomeKit 安全摄像头。#苹果HomeView# #ChatGPT#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/022/984.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T21:11:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-9d6202c03434",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta says US users can now video chat with their Muse AI avatar",
+      "titleZh": "Meta says US users can now video chat with their Muse AI avatar",
+      "summary": "Meta's AI agent can now take calls as a customizable animated avatar, ahead of the launch of a Tamagotchi-like wearable designed to bring Muse to life.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T19:48:28.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-8f7798ef97e4",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI released a new cybersecurity model. Is that enough?",
+      "titleZh": "OpenAI released a new cybersecurity model. Is that enough?",
+      "summary": "OpenAI's newest cybersecurity model comes out as AI labs face scrutiny of their work to protect digital infrastructure.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T19:06:12.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-b1039a464e8e",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Give Your Muse a Voice",
+      "titleZh": "Give Your Muse a Voice",
+      "summary": "We’re rolling out voice and expressive avatars in the Muse app, giving you a new, natural way to interact with your Muse. The post Give Your Muse a Voice appeared first on Meta Newsroom .",
+      "summaryZh": "",
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/",
+      "sourceName": "Meta Newsroom",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-05T18:30:58.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-bf7e9a38adde",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI president Greg Brockman says company could be IPO ready in 2027",
+      "titleZh": "OpenAI president Greg Brockman says company could be IPO ready in 2027",
+      "summary": "Speaking at a Wall Street Journal tech conference on Wednesday, the executive touted how the company had been gaining ground in the enterprise market, where rival Anthropic had already successfully made inroads.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T18:02:27.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-b0e121b3a461",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude can now analyze your spending with its new Personal Finance tool",
+      "titleZh": "Claude can now analyze your spending with its new Personal Finance tool",
+      "summary": "With Personal Finance in Claude, users can connect their bank and card accounts through Plaid and ask questions about their finances.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/11/05/claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T18:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-f49d817c3fd3",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude AI can plug directly into your bank account",
+      "titleZh": "Claude AI can plug directly into your bank account",
+      "summary": "Anthropic has a new pitch for managing your personal finances: let Claude do it instead, with a new Personal Finance feature that connects it to your bank and card accounts via the Plaid bank bridging platform. You can ask the chatbot \"where did my money go this month,\" for example, and it'll create an overview [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T17:49:25.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-b529285c262b",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI says its new cybersecurity model is better at not hacking other companies",
+      "titleZh": "OpenAI says its new cybersecurity model is better at not hacking other companies",
+      "summary": "OpenAI is launching GPT-6 Cyber, the latest version of its cybersecurity AI model, which it says is better at finding vulnerabilities and less likely to go rogue and hack other platforms in the process. OpenAI says that during testing, GPT-6 Cyber went out of bounds less than 1 percent of the time, down from around [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T17:10:19.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "google-825a50d1c0ad",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "titleZh": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-11-05T17:05:16.000Z",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "google-63c3d56bc72b",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "titleZh": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "summary": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing.",
+      "summaryZh": "",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-11-05T17:00:00.000Z",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "openai-dcdfe1ce264d",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT Images 2.6 is here, and it can turn your photos into animated GIFs",
+      "titleZh": "ChatGPT Images 2.6 is here, and it can turn your photos into animated GIFs",
+      "summary": "ChatGPT is finally letting you create animated GIF images, so I tested it with a photo of my cat.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-images-2-6-is-here-and-it-can-turn-your-photos-into-animated-gifs-so-i-tried-it-on-my-cat",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T16:42:48.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-2d19e8679cd3",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI says its cyber model found and patched nearly 1000 Linux kernel security issues",
+      "titleZh": "OpenAI says its cyber model found and patched nearly 1000 Linux kernel security issues",
+      "summary": "The company is likely gearing up to announce a new cyber model.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/security/openai-says-its-cyber-model-found-and-patched-nearly-1000-linux-kernel-security-issues",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T15:15:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "google-90a261cdb14f",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Gemini 正在成为美国师生「不得不用」的 AI",
+      "titleZh": "Gemini 正在成为美国师生「不得不用」的 AI",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4056805917873029",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T13:16:59.877Z",
+      "lang": "zh"
+    },
+    {
+      "id": "codex-2c539e133b53",
+      "topicId": "ai-coding",
+      "vendorId": "codex",
+      "title": "OpenAI收购神秘团队，奥特曼要在Codex里再造一个GitHub",
+      "titleZh": "OpenAI收购神秘团队，奥特曼要在Codex里再造一个GitHub",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4056787186881670",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T12:30:16.571Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-c5dec403c22a",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "前 Anthropic Claude Code 产品负责人 Cat Wu 跳槽加入 OpenAI，负责核心产品管理",
+      "titleZh": "前 Anthropic Claude Code 产品负责人 Cat Wu 跳槽加入 OpenAI，负责核心产品管理",
+      "summary": "前 Anthropic Claude Code 产品负责人 Cat Wu 正式加入 OpenAI，担任核心产品管理负责人。她曾带领 Claude Code 年化收入突破 25 亿美元，将参与 OpenAI 智能体相关工作，被业内视为重大挖角事件。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/022/604.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T11:45:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-4727bae50ed4",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "混元 Hy4 实测：腾讯的产品基因，模型继承了几分？",
+      "titleZh": "混元 Hy4 实测：腾讯的产品基因，模型继承了几分？",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/C61Q16LQIDq45l0iCCzV?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T09:44:25.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "qoderwake-b6a55ed77159",
+      "topicId": "super-agent",
+      "vendorId": "qoderwake",
+      "title": "世界互联网大会领先科技奖背后，Qoder 凭什么拿下中国 AI 编程市场第一",
+      "titleZh": "世界互联网大会领先科技奖背后，Qoder 凭什么拿下中国 AI 编程市场第一",
+      "summary": "作者｜Cynthia 编辑｜郑玄 2026 年 11 月，每年乌镇世界互联网大会期间举办的领先科技奖，已经走到第十年。 作为面向全球征集互联网领域领先成果的国际性科技奖项，领先科技奖每年会选出涵盖基础研究、关键技术与工程研发约 15 至 20 项获奖项目。一定程度上，它的评选也预示了未来几年潮水的走向。 这一年，传统互联网的光环逐渐退去，AI 成了最大的关键词。其中，仅工程研发组的 8 项获奖成果，从 AMD 的 AI 处理器，到蚂蚁的大模型健康服务平台，再到地平线的整车智能体&hellip;&hellip;就有至少 5 项与 AI 有关。 而在通用 Agent 这一领域， 阿里旗下智能体平台 Qoder，成为了国内唯一获此殊荣的通用 Agent 产品。 至此，在领先科技奖诞生的第 10 个年头，命运形成了一个有趣的回环。 那时的领先科技奖，名字还叫世界互联网领先科技成果发布活动。而那一年…",
+      "summaryZh": "",
+      "url": "http://www.geekpark.net/news/373542",
+      "sourceName": "极客公园",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T09:19:17.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-53c56afbaf05",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
+      "titleZh": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
+      "summary": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
+      "summaryZh": "",
+      "url": "https://openai.com/index/introducing-gpt-6-cyber",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-11-05T09:00:00.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "ai-drama-insight-5a54d58f8244",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI短剧没有清宫戏？AI：臣妾做不到啊",
+      "titleZh": "AI短剧没有清宫戏？AI：臣妾做不到啊",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4056341584925576",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T08:24:03.936Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-3d1036e6adff",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "MIT神作被锤：Astra爆改Qwen权重？就吹吧！",
+      "titleZh": "MIT神作被锤：Astra爆改Qwen权重？就吹吧！",
+      "summary": "spaCy作者长文炮轰",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/507782.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T07:10:56.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-eb9effbc2db2",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "拼AI时代：腾讯围着WorkBuddy转，千问、豆包跟着阿里、字节跑？",
+      "titleZh": "拼AI时代：腾讯围着WorkBuddy转，千问、豆包跟着阿里、字节跑？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4055498420524934",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T04:41:25.828Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-eb9effbc2db2",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "拼AI时代：腾讯围着WorkBuddy转，千问、豆包跟着阿里、字节跑？",
+      "titleZh": "拼AI时代：腾讯围着WorkBuddy转，千问、豆包跟着阿里、字节跑？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4055498420524934",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T04:41:25.828Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-eb9effbc2db2",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "拼AI时代：腾讯围着WorkBuddy转，千问、豆包跟着阿里、字节跑？",
+      "titleZh": "拼AI时代：腾讯围着WorkBuddy转，千问、豆包跟着阿里、字节跑？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4055498420524934",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T04:41:25.828Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-5eb893542f55",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude Code承认Token浪费，每30秒重读整段对话，只为生成一行状态",
+      "titleZh": "Claude Code承认Token浪费，每30秒重读整段对话，只为生成一行状态",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4056255491183745",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-05T02:49:15.766Z",
+      "lang": "zh"
+    }
+  ],
+  "health": [
+    {
+      "id": "ai-drama-insight/DataEye",
+      "vendor": "行业情报",
+      "label": "DataEye",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ai-drama-insight/科技媒体",
+      "vendor": "行业情报",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "alibaba-qwen/模型上架",
+      "vendor": "通义千问",
+      "label": "模型上架",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "alibaba-qwen/科技媒体",
+      "vendor": "通义千问",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "anthropic/36氪",
+      "vendor": "Claude",
+      "label": "36氪",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "anthropic/IT之家",
+      "vendor": "Claude",
+      "label": "IT之家",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "id": "anthropic/Newsroom",
+      "vendor": "Claude",
+      "label": "Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "anthropic/海外媒体",
+      "vendor": "Claude",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "baidu-ernie/官方博客",
+      "vendor": "文心 ERNIE",
+      "label": "官方博客",
+      "ok": false,
+      "items": 0,
+      "error": "抓取失败 https://ernie.baidu.com/blog/index.xml — HTTP 404 Not Found"
+    },
+    {
+      "id": "baidu-kuku/官网版本",
+      "vendor": "库库AI",
+      "label": "官网版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "baidu-kuku/科技媒体",
+      "vendor": "库库AI",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-coze/更新动态",
+      "vendor": "扣子 Coze",
+      "label": "更新动态",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-coze/科技媒体",
+      "vendor": "扣子 Coze",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-doubao/IT之家",
+      "vendor": "豆包",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-doubao/科技媒体",
+      "vendor": "豆包",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "claude-code/更新日志",
+      "vendor": "Claude Code",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "codex/36氪",
+      "vendor": "Codex",
+      "label": "36氪",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "codex/更新日志",
+      "vendor": "Codex",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "codex/海外媒体",
+      "vendor": "Codex",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cursor/更新日志",
+      "vendor": "Cursor",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cursor/海外媒体",
+      "vendor": "Cursor",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek/更新日志",
+      "vendor": "DeepSeek",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek/科技媒体",
+      "vendor": "DeepSeek",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "eastmoney-miaoxiang/妙想官方号",
+      "vendor": "妙想 Work",
+      "label": "妙想官方号",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "github-copilot/官方 Changelog",
+      "vendor": "GitHub Copilot",
+      "label": "官方 Changelog",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google/36氪",
+      "vendor": "Gemini",
+      "label": "36氪",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "google/官方博客",
+      "vendor": "Gemini",
+      "label": "官方博客",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "google/海外媒体",
+      "vendor": "Gemini",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "line/reading",
+      "vendor": "AI 圈在读",
+      "label": "WaytoAGI 更新日志",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "id": "line/trending",
+      "vendor": "GitHub 热榜",
+      "label": "trending 页抓取",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "id": "meta-muse-spark/Meta Newsroom",
+      "vendor": "Meta 模型",
+      "label": "Meta Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse-spark/科技媒体",
+      "vendor": "Meta 模型",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/36氪",
+      "vendor": "Muse",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/IT之家",
+      "vendor": "Muse",
+      "label": "IT之家",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "meta-muse/Meta Newsroom",
+      "vendor": "Muse",
+      "label": "Meta Newsroom",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "meta-muse/海外媒体",
+      "vendor": "Muse",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "minimax/官方博客",
+      "vendor": "MiniMax",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "minimax/科技媒体",
+      "vendor": "MiniMax",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "moonshot-kimi/更新日志",
+      "vendor": "Kimi",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "moonshot-kimi/科技媒体",
+      "vendor": "Kimi",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/36氪",
+      "vendor": "ChatGPT",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/IT之家",
+      "vendor": "ChatGPT",
+      "label": "IT之家",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "openai/官方博客",
+      "vendor": "ChatGPT",
+      "label": "官方博客",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "openai/海外媒体",
+      "vendor": "ChatGPT",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "id": "qoderwake/Qoder 官方博客",
+      "vendor": "QoderWake",
+      "label": "Qoder 官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qoderwake/科技媒体",
+      "vendor": "QoderWake",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "qwen-office/IT之家",
+      "vendor": "千问办公",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/更新日志",
+      "vendor": "千问办公",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/科技媒体",
+      "vendor": "千问办公",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "replit/更新日志",
+      "vendor": "Replit",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-hunyuan/科技媒体",
+      "vendor": "腾讯混元",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "tencent-workbuddy/更新日志",
+      "vendor": "WorkBuddy",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-workbuddy/科技媒体",
+      "vendor": "WorkBuddy",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "trae/更新日志",
+      "vendor": "Trae",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "vscode/更新日志",
+      "vendor": "VS Code",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "worldlabs/官方博客",
+      "vendor": "World Labs",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xai-grok/API 更新日志",
+      "vendor": "Grok",
+      "label": "API 更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xai-grok/科技媒体",
+      "vendor": "Grok",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xiaomi-mimo/更新日志",
+      "vendor": "MiMo 桌面端",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xiaomi-mimo/科技媒体",
+      "vendor": "MiMo 桌面端",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "zhipu/发布记录",
+      "vendor": "智谱 GLM",
+      "label": "发布记录",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "zhipu/科技媒体",
+      "vendor": "智谱 GLM",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    }
+  ]
+}
