@@ -1,6 +1,6 @@
 {
   "date": "2026-11-06",
-  "generatedAt": "2026-11-06T03:52:54.937Z",
+  "generatedAt": "2026-11-06T04:28:58.382Z",
   "source": "live",
   "items": [
     {
@@ -649,6 +649,23 @@
       "lang": "zh"
     },
     {
+      "id": "baidu-ernie-1e8cf78c741f",
+      "topicId": "llm-update",
+      "vendorId": "baidu-ernie",
+      "title": "Introducing ERNIE 5.5 Flash Base",
+      "titleZh": "Introducing ERNIE 5.5 Flash Base",
+      "summary": "Explore the model and latest updates from ERNIE 5.5 Flash Base.",
+      "summaryZh": "",
+      "url": "https://ernie.baidu.com/release/ernie-5-5-flash-base/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-11-05",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "hose-1b801601e4ee",
       "topicId": "finance-ai",
       "vendorId": "hose",
@@ -934,9 +951,8 @@
       "id": "baidu-ernie/官方博客",
       "vendor": "文心 ERNIE",
       "label": "官方博客",
-      "ok": false,
-      "items": 0,
-      "error": "抓取失败 https://ernie.baidu.com/blog/index.xml — HTTP 404 Not Found"
+      "ok": true,
+      "items": 1
     },
     {
       "id": "baidu-kuku/官网版本",

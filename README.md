@@ -140,7 +140,7 @@ WaytoAGI（通往 AGI 之路）的「近 7 日更新日志」把社区每天值�
 | 智谱 GLM | `docs.bigmodel.cn/cn/update/new-releases` | `div.update[id=日期]` + `update-description` 取标题 |
 | MiniMax | `minimax.cn/blog` | 卡片自带 `h3` 标题与日期（官网 `/news` 是客户端渲染，抓不到） |
 | 腾讯混元 | 科技媒体关键词聚合 | 官方产品动态文档与 IT之家标签页均已失效，改按「混元 / Hunyuan」检索媒体 |
-| 文心 ERNIE | `ernie.baidu.com/blog/index.xml` | Hugo 标准 RSS |
+| 文心 ERNIE | `ernie.baidu.com/research/` | 列表卡片自带 `<time datetime>`（精选卡 + 文章卡同结构）；旧 Hugo RSS 已在 2026-11 改版后 404 |
 | World Labs | `worldlabs.ai/blog` | 列表 + 详情页取日期（多数文章不公开日期，条目偏少） |
 | Muse Spark | `about.fb.com/news/*/feed/` + `about.fb.com/sitemap.xml` | Newsroom 官方 RSS 按「Muse Spark」识别；RSS 只留最近 10 条，另用站点地图按 URL slug 回填历史，发布时间取详情页 `article:published_time` |
 | ChatGPT / Claude / Gemini | 同「AI 工作台」的官方 feed | 换挂到「模型公告」下，只留模型发版 |

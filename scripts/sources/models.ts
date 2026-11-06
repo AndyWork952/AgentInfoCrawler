@@ -13,7 +13,6 @@ import type { CheerioAPI } from 'cheerio';
 import type { VendorId } from '../../lib/types';
 import { fetchText } from '../lib/http';
 import { parseDate, partsToIso, parseFeedDate, beijingIso } from '../lib/dates';
-import { parseFeed } from './rss';
 import { collectFromMedia, type MediaRule } from './media';
 import { classifyModelType } from './model-type';
 import type { CollectContext, RawItem } from './types';
@@ -345,27 +344,39 @@ export async function collectHunyuan(ctx: CollectContext): Promise<RawItem[]> {
 /* ─────────────── 百度文心 ERNIE ─────────────── */
 
 /**
- * 官方博客（Hugo）。列表页把正文塞在客户端渲染的卡片里不好解析，
- * 但 Hugo 自带标准 RSS：`/blog/index.xml`（18 条，title/link/pubDate/description 齐全），
- * 直接吃 feed 最稳。注意 RSS 里的 link 是站内相对路径，要补成绝对地址。
+ * 官方博客：2026-11 官网改版后改用 `/research/` 列表页（服务端直出）。
+ * 精选卡与文章卡共用 `a.article-link`，日期在 `<time datetime>`、标题在 h2/h3；
+ * 站内相对链接补齐为绝对地址。
  */
 export async function collectErnie(ctx: CollectContext): Promise<RawItem[]> {
   const site = 'https://ernie.baidu.com';
-  const xml = await fetchText(`${site}/blog/index.xml`);
+  // 2026-11 官网改版：旧 Hugo RSS（/blog/index.xml）已 404。新站 /research/ 服务端直出，
+  // 卡片（精选 + 列表）都带 <time datetime>，标题在 h2/h3，正文摘要取自 p.description 或 data-text。
+  const $ = cheerio.load(await fetchText(`${site}/research/`));
   const out: RawItem[] = [];
-  for (const e of parseFeed(xml)) {
-    const iso = parseFeedDate(e.pubDate);
-    if (!inWindow(iso, ctx)) continue;
+  $('a.article-link').each((_, el) => {
+    const $a = $(el);
+    const href = ($a.attr('href') ?? '').trim();
+    const iso = ($a.find('time').attr('datetime') ?? '').trim();
+    if (!href || !inWindow(iso, ctx)) return;
+
+    const title = clean($a.find('h2, h3').first().text());
+    if (!title) return;
+    // 精选卡有 p.description；列表卡把全文塞在 data-text 属性里
+    const desc = clean(
+      $a.find('p.description').first().text() || $a.attr('data-text') || '',
+    );
+
     out.push({
       vendorId: 'baidu-ernie',
-      title: e.title,
-      url: e.link.startsWith('http') ? e.link : `${site}${e.link}`,
+      title,
+      url: href.startsWith('http') ? href : `${site}${href}`,
       publishedAt: iso,
-      summary: SHORT(e.description, 400),
+      summary: SHORT(desc, 400),
       lang: 'en',
-      tags: classifyModelType(e.title, e.description),
+      tags: classifyModelType(title, desc),
     });
-  }
+  });
   return out;
 }
 

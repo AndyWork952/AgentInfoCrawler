@@ -186,8 +186,8 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
   'baidu-ernie': {
     status: 'active',
     label: '官方博客',
-    url: 'https://ernie.baidu.com/blog/',
-    caveat: '文心大模型官方博客（Hugo 站，取 /blog/index.xml 标准 RSS），更新频率较低',
+    url: 'https://ernie.baidu.com/research/',
+    caveat: '文心官网 2026-11 改版：旧 Hugo RSS 已 404，改为解析 /research/ 列表页（卡片自带 time[datetime]）；更新频率较低',
   },
   'meta-muse-spark': {
     status: 'active',
