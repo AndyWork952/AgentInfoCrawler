@@ -1,8 +1,32 @@
 {
   "date": "2026-11-07",
-  "generatedAt": "2026-11-07T01:28:45.102Z",
+  "generatedAt": "2026-11-07T10:50:11.774Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-11-06",
+      "date": "2026-11-06",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "海外GEO白皮书.pdf",
+        "12 个超火的 DeepSeek Harness 插件，大肥鱼已经落后 N 个版本了。。。",
+        "多 Agent 上下文共享怎么做？关键不是同步聊天记录",
+        "贾栾：企业如何搭建一套自己的 AI 智能体工作台？",
+        "可以一句话生 GIF 的 GPT Image 2.6 来了，我比较关心它噪点问题解决了没",
+        "跑完520万字和50万次判断，我做了可能是全网最硬核的「去AI味」Skill。",
+        "REA 能逆向软件，Antigravity 能逆向视频：7 条抖音起号爆款提示词（附原片对比）"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/QG7mwXjChi3r4pk6pzCcUAPinfg?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Cm5IwqRfSiG0j4kzIomcXGOBnxg?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/ARsDwLLQviaMGHkzeNCchFzInpf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Vi68w8jrviKwXckVFDgcu6EWnQh?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/GKX3wmTiOi4SQLk04zTcuiyTnxd?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Z52LwugSWi6fqqkx6YHcuL54nod?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/PwtTw215wip3NIkgTF2ctpLKnqh?from=from_copylink"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-11-05",
       "date": "2026-11-05",

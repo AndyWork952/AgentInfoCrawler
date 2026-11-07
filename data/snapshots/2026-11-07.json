@@ -1,8 +1,221 @@
 {
   "date": "2026-11-07",
-  "generatedAt": "2026-11-07T01:28:45.102Z",
+  "generatedAt": "2026-11-07T10:50:11.774Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-f00aebf0875e",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 神秘模型“立功”，AI 帮助攻克量子计算领域重大难题",
+      "titleZh": "Anthropic 神秘模型“立功”，AI 帮助攻克量子计算领域重大难题",
+      "summary": "这项猜想自 2008 年提出以来一直未获证明，研究的是量子计算机在何种条件下能够获得远超传统计算机的运算速度。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/752.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-07T16:10:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-4445b6a3fdeb",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "曝 Anthropic 计划下周启动 IPO 路演，目标是在感恩节前完成上市",
+      "titleZh": "曝 Anthropic 计划下周启动 IPO 路演，目标是在感恩节前完成上市",
+      "summary": "据 The Information 报道，Anthropic 正推进 IPO，计划下周启动路演，11 月 16 日当周赴美挂牌。此前市场预计其估值 1.5 万亿美元、融资超 800 亿美元，受近期科技股波动影响，或需下调估值，部分投资者已嫌 1.5 万亿美元太贵。#Anthropic#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/672.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-07T13:17:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-6a131eea1d53",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "“史上最大 IPO”遇挑战：Anthropic 上市估值存分歧，1.5 万亿美元仍被嫌贵",
+      "titleZh": "“史上最大 IPO”遇挑战：Anthropic 上市估值存分歧，1.5 万亿美元仍被嫌贵",
+      "summary": "路透社昨日（11 月 6 日）发布博文，报道称 AI 公司 Anthropic 的首次公开募股（IPO）计划面临投资者估值质疑，部分投资者认为 1.5 万亿美元估值依然偏高。Anthropic 拒绝就相关疑虑置评。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/640.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-07T09:36:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-84dd9e9f957d",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT can now create interactive tools instead of just answering questions",
+      "titleZh": "ChatGPT can now create interactive tools instead of just answering questions",
+      "summary": "ChatGPT's new Intelligent UI can create interactive tools directly in your conversation. I tested six very different ideas to see how useful they really are.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-can-now-build-custom-apps-for-you-in-seconds-without-any-coding-i-tried-making-6-of-my-own-and-the-results-surprised-me",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-07T09:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "deepseek-b0680108bea9",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 网页 / API 服务恢复正常，今天下午一度中断 45 分钟",
+      "titleZh": "DeepSeek 网页 / API 服务恢复正常，今天下午一度中断 45 分钟",
+      "summary": "IT之家 11 月 7 日消息，今天（7 日）下午，多名IT之家网友反馈 DeepSeek 突发服务问题，对话提示“服务器暂时不可用”。 目前，DeepSeek 官方状态页显示，本次问题已解决，服务已恢复。此次网页 / API 部分中断的持续时间为 11 月 7 日 15:11~15:56 ，共 45 分钟。 相关阅读： 《 DeepSeek 网页 / API 服务突发部分中断，提示“服务器暂时不可用” 》",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/758.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-07T08:48:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-6a83a2ed9755",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI漫剧多赚钱？对话从业者揭内幕：播放1万挣5块，多数人是牛马",
+      "titleZh": "AI漫剧多赚钱？对话从业者揭内幕：播放1万挣5块，多数人是牛马",
+      "summary": "AI漫剧太卷了",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8196816.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-07T08:36:24.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-spark-0158091ea72f",
+      "topicId": "llm-update",
+      "vendorId": "meta-muse-spark",
+      "title": "Meta 推出基于 Muse Wonder 训练的现有模型专用版本，主动记忆与专注能力下放",
+      "titleZh": "Meta 推出基于 Muse Wonder 训练的现有模型专用版本，主动记忆与专注能力下放",
+      "summary": "IT之家 11 月 7 日消息，Meta 在上月发布了 Muse Wonder 系列模型。当地时间 11 月 6 日，Meta 宣布推出 基于 Muse Wonder 训练的现有模型专用版本 ，并全面推送给 Muse 与 Meta AI 用户。 在发布 Muse Wonder 时，Meta 首次推出了主动记忆（Active Memory）与主动专注（Active Focus）两项核心特性。如今这两项能力全面下放至 Muse 与 Meta AI 中的专用模型群。 官方表示，主动记忆让 Muse 和 Meta AI 能够精准记住关键信息，并在先前对话内容与当前场景相关时及时调取，从而更轻松地基于历史对话延展推进。 Muse 中升级后的模型，在遗忘达成目标所需关键信息的问题上降低了 2.4 倍。 IT之家获悉，主动专注能力则确保 Muse 即使遭遇突发挑战，也能坚定不移地推进目标。在 Muse …",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/744.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-07T07:40:53.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "deepseek-89599610b106",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 网页 / API 服务突发部分中断，提示“服务器暂时不可用”",
+      "titleZh": "DeepSeek 网页 / API 服务突发部分中断，提示“服务器暂时不可用”",
+      "summary": "IT之家 11 月 7 日消息，据多位IT之家网友反馈，DeepSeek 今日突发出现服务问题，对话提示“服务器暂时不可用”。 此外，DeepSeek 官方服务状态页面显示，DeepSeek 网页 / API 服务出现部分中断，官方正在排查问题，目前已中断超 3 分钟。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/697.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-07T07:18:03.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-61b3b7c2c572",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "抢跑DeepSeek！硅谷华人把下一代Agent Harness造出来了！？",
+      "titleZh": "抢跑DeepSeek！硅谷华人把下一代Agent Harness造出来了！？",
+      "summary": "苦单Session久矣，两大Agent玩家不谋而合。",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/508264.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-07T05:01:17.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-971c4d14dcda",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "周星驰厂牌“九五二七剧场”焕新，刚刚好影视主要负责厂牌运营",
+      "titleZh": "周星驰厂牌“九五二七剧场”焕新，刚刚好影视主要负责厂牌运营",
+      "summary": "DataEye研究院独家消息：由周星驰先生发起的短剧厂牌“九五二七剧场”运营主体发生重大变更。此次变更后，该厂牌背后的主体将与刚刚好影视共同设立合资公司，厂牌的日常经营则由刚刚好影视一方主要负责。 “九五二七剧场”是微短剧行业最老牌的精品微短剧剧场厂牌之一，由抖音官方与周星驰先生于2024年1月联合开发运营。在其之前虽也有不少厂牌建立，但大多数是由影视公司发起，由华语顶级电影人发起、官方平台联合运营的剧场厂牌，“九五二七剧场”尚属首例。同时，该剧场也是行业内为数不多的专注喜剧品类的类型剧场。 此次变化是该厂牌自2024年成立以来第一次在运营架构上做出重大调整，标志着该厂牌的运营将进入一个全新的阶段。 “九五二七剧场”的由来 2024…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34410344",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-07T03:54:16.707Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-f70e63270d20",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "YouTube微短剧半年播放量超65亿，电视端观看量同比增长超过90%",
+      "titleZh": "YouTube微短剧半年播放量超65亿，电视端观看量同比增长超过90%",
+      "summary": "当海外短剧平台还在通过独立App争夺用户时，YouTube也开始加速布局这一赛道。 近日，YouTube官方发布了一篇关于微短剧发展的官方文章，披露一系列最新数据：2026年上半年，平台微短剧播放量已经超过65亿次，观看时长同比增长超过50%。与此同时，亚太地区微短剧相关播放量同比增长超过70%。 流量增长之外，YouTube还宣布将通过Shorts Series、频道会员等功能，进一步完善短剧内容的组织和变现方式。 事实上，早在9月23日的Made on YouTube 2026活动上，YouTube就已经推出Shorts Series功能，允许创作者将短视频按照剧集和季度进行组织，并支持连续播放、自定义封面等功能。 从流量数据到…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34410074",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-07T03:53:54.238Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-7f63a12484b4",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "事关AI微短剧“融像”“融声”，重磅倡议发布：尊重人格权益、恪守法律底线！",
+      "titleZh": "事关AI微短剧“融像”“融声”，重磅倡议发布：尊重人格权益、恪守法律底线！",
+      "summary": "11月5日，由中国网络视听节目服务协会、中国版权协会共同起草制定的《关于加强AI微短剧“融像”“融声”场景人格权益保护的倡议书》（以下简称《倡议书》）在中国广播电视精品创作大会微短剧论坛上正式发布。 《倡议书》面向全行业提出“尊重人格权益，增强授权意识”“健全风控机制，强化技术支撑”“深化行业协同，提升合规能力”“科学核验侵权，秉持审慎包容”“倡导文明观赏，理性表达诉求”五项倡议，呼吁全行业积极响应、身体力行，尊重人格权益、恪守法律底线、坚持科技向善，共同营造公平、规范、健康的AI微短剧市场环境，推动网络视听行业在法治轨道上实现高质量发展。 广电总局网络视听司一级巡视员杨铮，中国网络视听协会副会长魏党军，中国版权协会副理事长兼秘书长…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34412992",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-07T03:53:07.468Z",
+      "lang": "zh"
+    },
+    {
+      "id": "hongguo-cf980b580d99",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "2026中国广播电视精品创作大会举行，一批微短剧获中宣部文艺局推优",
+      "titleZh": "2026中国广播电视精品创作大会举行，一批微短剧获中宣部文艺局推优",
+      "summary": "11月4日-5日，由国家广播电视总局、北京市人民政府主办，北京市委宣传部、北京市广电局、北京市朝阳区委区政府承办的2026中国广播电视精品创作大会在京举办。 11月5日举办的微短剧论坛中，公布了中宣部文艺局2026年微短剧创作推优入选作品。 入选作品包括《奇迹》（中央广播电视总台）、《马背摇篮》（北京市委宣传部 河北省委宣传部）、《墨韵新生》（红果短剧）、《大力村超人》（贵州省委宣传部）、《怒刺》（北京市委宣传部）、《贝家花园的秘密》（红果短剧）、《盛夏芬德拉》（浙江省委宣传部）、《冒姓琅琊》（江西省委宣传部）、《一品布衣》（中文在线）。 恭喜以上作品！👏👏👏 原标题：《一批微短剧获中宣部文艺局推优！恭喜红果、听花岛、马厩制片…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34413988",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-07T03:50:56.562Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-08ccfe539af8",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "博世用豆包工作：让工程师少搬信息，多解问题",
+      "titleZh": "博世用豆包工作：让工程师少搬信息，多解问题",
+      "summary": "头图来源：豆包工作 客户在群里抛出一个问题，到工程师真正坐下来分析故障，中间隔着多少工作？ 在博世的某研发事业部，答案曾经是：找齐散落在各个群和私聊里的消息，按多个维度整理成完整描述，凭经验判断该找谁，接着再开会，再把结论写成报告。 故障分析还没开始，大半天已经过去了。 如今，这中间的一大段路，工程师交给了豆包工作和豆包工作伙伴。 博世的尝试：让 AI 接手沟通之后的工作 汽车产业链企业的研发部门，经常会遇到这样的情况：一个工程师要当三个用：研发细节要盯，还有很多日常重复的活儿需要做。 博世某事业部的工程师，其所在的团队需要对接各家客户，为客户提供系统综合解决方案。面对同一家客户，不同项目会有不同的群，测试、路试、投产任何一个环节出了问题，消息一条条蹦出来：哪个项目、哪个软件、报了什么故障代码、出现什么报错。 他得把这些碎片按不同的数个维度整合起来，所属项目、软件版本、车辆配置、测试工况、…",
+      "summaryZh": "",
+      "url": "http://www.geekpark.net/news/373643",
+      "sourceName": "极客公园",
+      "sourceType": "media",
+      "publishedAt": "2026-11-07T03:35:36.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-953c40a1ea18",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek Harness 日活154万，官方开始给插件作者发Token：Agent 生态要靠开发者了",
+      "titleZh": "DeepSeek Harness 日活154万，官方开始给插件作者发Token：Agent 生态要靠开发者了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4057774236652417",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-07T00:46:54.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-6813d62fd925",
       "topicId": "llm-update",
@@ -273,6 +486,20 @@
       "lang": "zh"
     },
     {
+      "id": "moonshot-kimi-ac2288e27416",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi拿走61%，美国企业开源账单近九成给了中国模型",
+      "titleZh": "Kimi拿走61%，美国企业开源账单近九成给了中国模型",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4058059476440707",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-06T12:09:04.887Z",
+      "lang": "zh"
+    },
+    {
       "id": "ai-drama-insight-5df88b76734e",
       "topicId": "ai-drama",
       "vendorId": "ai-drama-insight",
@@ -464,14 +691,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 1
+      "items": 4
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 5
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -499,7 +726,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "id": "anthropic/Newsroom",
@@ -562,7 +789,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -618,7 +845,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 4
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
@@ -681,7 +908,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 95
+      "items": 94
     },
     {
       "id": "maycur/新闻资讯",
@@ -702,7 +929,7 @@
       "vendor": "Meta 模型",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse/36氪",
@@ -716,7 +943,7 @@
       "vendor": "Muse",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "meta-muse/Meta Newsroom",
@@ -793,7 +1020,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/官方博客",
@@ -807,7 +1034,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 5
+      "items": 6
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -842,7 +1069,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "ramp/Product Releases",
@@ -912,7 +1139,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "xero/官方博客",
