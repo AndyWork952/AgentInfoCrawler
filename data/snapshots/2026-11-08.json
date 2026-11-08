@@ -1,8 +1,50 @@
 {
   "date": "2026-11-08",
-  "generatedAt": "2026-11-08T00:59:03.310Z",
+  "generatedAt": "2026-11-08T10:57:06.164Z",
   "source": "live",
   "items": [
+    {
+      "id": "openai-95044960011d",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "曝 ChatGPT 突现封号风波，200 美元 Pro 用户也遭殃",
+      "titleZh": "曝 ChatGPT 突现封号风波，200 美元 Pro 用户也遭殃",
+      "summary": "据凤凰网科技消息，近期多名 ChatGPT 用户反映账号无预警被封，含 200 美元 / 月的 Pro 订阅用户，部分用户长期积累的聊天记录与工作资料无法访问。#ChatGPT# 官方尚未就此次集中封号事件给出统一解释，也未披露具体受影响人数。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/879.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-08T11:55:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "zhipu-9f62af7ba01d",
+      "topicId": "llm-update",
+      "vendorId": "zhipu",
+      "title": "中国移动云公司与智谱签署合作协议，围绕国产算力、大模型服务和 AI 商业化合作",
+      "titleZh": "中国移动云公司与智谱签署合作协议，围绕国产算力、大模型服务和 AI 商业化合作",
+      "summary": "IT之家 11 月 8 日消息，11 月 6 日，中国移动云公司与北京智谱华章科技股份有限公司正式签署合作协议，在 Token 技术创新、模型服务、产品打造、行业方案等领域深化战略合作。 移动云总经理孙少陵，智谱华章 CEO 张鹏现场见证签约。 据介绍，双方将聚焦 国产化算力适配与模型调优 ，共建 Token 联合发展中心，攻坚关键核心技术，持续提升 Token 生产效率。 此外， 智谱 GLM 系列模型将接入 MoMA 模型服务平台 （IT之家注：移动云 MaaS 平台），双方还将联合构建智能产品矩阵，共创 AI Coding 融合产品；深耕金融、政务等重点行业，构建“算力 + 模型 + 应用”一体化解决方案。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/937.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-08T09:53:08.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "zhipu-925f57a60a1d",
+      "topicId": "llm-update",
+      "vendorId": "zhipu",
+      "title": "中国移动与智谱（Z.ai）正式签署合作协议",
+      "titleZh": "中国移动与智谱（Z.ai）正式签署合作协议",
+      "summary": "智谱 GLM 系列模型将接入移动云 MaaS 平台，合作覆盖从底层算力供给、模型服务到商业化分发的完整产业链。",
+      "summaryZh": "",
+      "url": "https://api3.cls.cn/share/article/2528290?os=web&sv=8.4.6&app=CailianpressWeb",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-11-08T09:46:45.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-c2ce6e012a3d",
       "topicId": "llm-update",
@@ -15,6 +57,90 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-08T08:44:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-60aa36307f95",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "暴涨200亿！硬刚短剧的“综艺之神”，靠邪修挣回体面",
+      "titleZh": "暴涨200亿！硬刚短剧的“综艺之神”，靠邪修挣回体面",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4060836631991432",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-08T08:23:44.692Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-6544cb8445a4",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax怎样实现AGI？闫俊杰的办法是抄“后”路",
+      "titleZh": "MiniMax怎样实现AGI？闫俊杰的办法是抄“后”路",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4060696576038533",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-08T07:57:13.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-a4bbfd444306",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "九成代码AI写，谁来审？Claude Code亮出6道关卡！",
+      "titleZh": "九成代码AI写，谁来审？Claude Code亮出6道关卡！",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4060672855757954",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-08T07:20:37.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-c01a8d76b93b",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "Menlo Ventures 报告：中国 AI 模型占全球开源模型企业支出 89%，Kimi、DeepSeek、GLM 位列前三",
+      "titleZh": "Menlo Ventures 报告：中国 AI 模型占全球开源模型企业支出 89%，Kimi、DeepSeek、GLM 位列前三",
+      "summary": "IT之家 11 月 8 日消息，据《南华早报》前天报道，一项新研究显示，以月之暗面 Kimi 系列为代表的中国 AI 模型，在全球企业开源模型支出的占比为 89%，接近九成。 IT之家从原报道获悉，硅谷风投公司 Menlo Ventures 近期发布的报告指出上述观点。 其中月之暗面 Kimi 以 61% 份额 ， 在全球企业开源模型支出位居第一 ；深度求索 DeepSeek 以 15% 排名第二；智谱的 GLM 以 11% 位列第三。 相比之下，Meta Platforms 旗下的 Llama 系列是该领域市场份额最高的西方模型，但其在开源模型企业支出中的占比仅为 7%。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/885.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-08T05:21:12.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-c01a8d76b93b",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Menlo Ventures 报告：中国 AI 模型占全球开源模型企业支出 89%，Kimi、DeepSeek、GLM 位列前三",
+      "titleZh": "Menlo Ventures 报告：中国 AI 模型占全球开源模型企业支出 89%，Kimi、DeepSeek、GLM 位列前三",
+      "summary": "IT之家 11 月 8 日消息，据《南华早报》前天报道，一项新研究显示，以月之暗面 Kimi 系列为代表的中国 AI 模型，在全球企业开源模型支出的占比为 89%，接近九成。 IT之家从原报道获悉，硅谷风投公司 Menlo Ventures 近期发布的报告指出上述观点。 其中月之暗面 Kimi 以 61% 份额 ， 在全球企业开源模型支出位居第一 ；深度求索 DeepSeek 以 15% 排名第二；智谱的 GLM 以 11% 位列第三。 相比之下，Meta Platforms 旗下的 Llama 系列是该领域市场份额最高的西方模型，但其在开源模型企业支出中的占比仅为 7%。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/885.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-08T05:21:12.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "zhipu-c01a8d76b93b",
+      "topicId": "llm-update",
+      "vendorId": "zhipu",
+      "title": "Menlo Ventures 报告：中国 AI 模型占全球开源模型企业支出 89%，Kimi、DeepSeek、GLM 位列前三",
+      "titleZh": "Menlo Ventures 报告：中国 AI 模型占全球开源模型企业支出 89%，Kimi、DeepSeek、GLM 位列前三",
+      "summary": "IT之家 11 月 8 日消息，据《南华早报》前天报道，一项新研究显示，以月之暗面 Kimi 系列为代表的中国 AI 模型，在全球企业开源模型支出的占比为 89%，接近九成。 IT之家从原报道获悉，硅谷风投公司 Menlo Ventures 近期发布的报告指出上述观点。 其中月之暗面 Kimi 以 61% 份额 ， 在全球企业开源模型支出位居第一 ；深度求索 DeepSeek 以 15% 排名第二；智谱的 GLM 以 11% 位列第三。 相比之下，Meta Platforms 旗下的 Llama 系列是该领域市场份额最高的西方模型，但其在开源模型企业支出中的占比仅为 7%。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/023/885.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-08T05:21:12.000Z",
       "lang": "zh"
     },
     {
@@ -121,9 +247,8 @@
       "id": "ai-drama-insight/DataEye",
       "vendor": "行业情报",
       "label": "DataEye",
-      "ok": false,
-      "items": 0,
-      "error": "fetch failed (ETIMEDOUT)：https://api.thepaper.cn/comment/userComment/list/wap — fetch failed"
+      "ok": true,
+      "items": 0
     },
     {
       "id": "ai-drama-insight/科技媒体",
@@ -151,14 +276,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 5
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -277,7 +402,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
@@ -340,7 +465,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 94
+      "items": 93
     },
     {
       "id": "maycur/新闻资讯",
@@ -403,7 +528,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -417,7 +542,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -452,7 +577,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/官方博客",
@@ -466,7 +591,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -613,7 +738,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 3
     }
   ]
 }
