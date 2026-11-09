@@ -1,8 +1,412 @@
 {
   "date": "2026-11-09",
-  "generatedAt": "2026-11-09T01:20:07.587Z",
+  "generatedAt": "2026-11-09T12:24:23.556Z",
   "source": "live",
   "items": [
+    {
+      "id": "alibaba-qwen-c08177751978",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "千问“死磕”Personal Agent：为什么下限比上限更重要？",
+      "titleZh": "千问“死磕”Personal Agent：为什么下限比上限更重要？",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/1g0PWSVhNkb0sgud4heO?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T17:02:39.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-1a562f9bc78b",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "千问办公2.0发布，首个支持多人与Agent协作的Team Agent来了",
+      "titleZh": "千问办公2.0发布，首个支持多人与Agent协作的Team Agent来了",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/1Mz0ADa02PxcDsVfpVEb?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T16:26:51.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-45808e02e4c4",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "阿里千问办公 2.0 发布：支持多人与 Agent 协作，可把 Agent 带进工作群",
+      "titleZh": "阿里千问办公 2.0 发布：支持多人与 Agent 协作，可把 Agent 带进工作群",
+      "summary": "千问办公 2.0 今天正式发布，这是一个面向个人与组织协作的 Team Agent。2.0 版本推出首个支持多人与 Agent 协作的“协作”功能，数字员工可被带进工作群，实时关联钉钉群聊、文档等信息源，还上线“自动任务”“人机共创”“资料空间”等能力，让 Agent 从服务个人走向服务团队。目前所有功能已在千问办公客户端全量上线。#阿里千问办公 2.0 发布#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/024/350.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T16:15:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-2edddf42b625",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "马斯克回应 SpaceX 与 Anthropic 算力协议：合同是双向的，谁也别抱怨",
+      "titleZh": "马斯克回应 SpaceX 与 Anthropic 算力协议：合同是双向的，谁也别抱怨",
+      "summary": "马斯克回应外界对 SpaceX 与 Anthropic 算力合作的质疑，指出合同条款是双向的，双方均可提前 90 天终止协议。风投人士此前推测 SpaceX 或借此大幅提价。#马斯克# #SpaceX# #Anthropic#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/024/344.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T15:59:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "baidu-kuku-dc5d4b112a58",
+      "topicId": "super-agent",
+      "vendorId": "baidu-kuku",
+      "title": "网页端 1.10.0 版本发布（构建于 11-09 14:15）",
+      "titleZh": "网页端 1.10.0 版本发布（构建于 11-09 14:15）",
+      "summary": "官网首页声明的当前 Web 版版本号为 1.10.0，构建时间 2026-11-09 14:15:23。官网不公布变更明细，这条只记发版节点，具体改了什么要看后续报道或官方公告。",
+      "summaryZh": "",
+      "url": "https://kukuai.cn/?v=1.10.0",
+      "sourceName": "官网版本",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-09T14:15:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-6ef0b322a9fc",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "实测 Seedream5.5，豆包想把 AI 作图接进整条工作流",
+      "titleZh": "实测 Seedream5.5，豆包想把 AI 作图接进整条工作流",
+      "summary": "还有改图 100 轮都不糊 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1688447?utm_source=rss&utm_medium=rss&utm_campaign=",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T12:01:18.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-a1ae6a73b03f",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "印度自研模型社死，照搬千问，仅塞提示词硬充印度造",
+      "titleZh": "印度自研模型社死，照搬千问，仅塞提示词硬充印度造",
+      "summary": "印度科技，以换壳为本",
+      "summaryZh": "",
+      "url": "https://www.36kr.com/p/4062389213533056",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T11:51:25.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-0fbd237f9413",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 揭秘科学家用 Claude 都干啥：大多用来分析数据和写作",
+      "titleZh": "Anthropic 揭秘科学家用 Claude 都干啥：大多用来分析数据和写作",
+      "summary": "Anthropic 基于 20.7 万次科研会话及 528 名科学家调研发现，计算机、数学领域研究者使用频率更高，AI 在数据分析、写作的使用率远超人力占比，数据收集、假设生成使用较少。#Claude科研使用情况#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/024/111.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T11:41:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "eastmoney-miaoxiang-5a6ba62a229e",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "妙想Work移动端正式上线！把专业投研能力装进口袋",
+      "titleZh": "妙想Work移动端正式上线！把专业投研能力装进口袋",
+      "summary": "刚走出调研现场，想马上核对财报里的在建工程；去机场的车上，所覆盖的赛道突发重磅政策，群里急着要点评；财报季深夜，多份季报集中披露，人还在回家的地铁上，哪些公司增长改善、哪些指标值得警惕？ 研究任务不会等你回到工位。现在，妙想Work移动端正式上线！把专业金融数据与研究能力装进口袋。不在电脑前的关键时刻，按住语音就能交代任务，在手机上查看分析结果，也能接着电脑端已有的研究继续做。 装进口袋的妙想Wo...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20261109095614987322180",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-09T09:56:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-310163d711d9",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "字节跳动发布Seedream 5.5，上线豆包、豆包工作、即梦",
+      "titleZh": "字节跳动发布Seedream 5.5，上线豆包、豆包工作、即梦",
+      "summary": "11 月 9 日，字节跳动正式发布豆包图像创作模型 Seedream 5.5。相较上一代 Seedream 5.0 Pro，新模型的生成速度大幅提升，同时增强了多轮编辑稳定性，原生支持透明素材生成，并针对图像真实感和小字渲染方面做了重点优化，更好地满足了专业创作场景对质量、稳定性与效率的要求。 目前，豆包、豆包工作、即梦已同步接入Seedream 5.5，API 即将上线火山方舟。定价方面，Seedream 5.5 API 延续“输入图 + 输出图”两段计费结构，文本 Token 不产生费用。以2K方图编辑为例，单张成本在 0.28 元左右，不到 Seedream 5.0 Pro 一半。 在图像的多轮编辑方面，Seedream 5.5 的指令遵循能力更强，对非编辑区域实现了像素级的保持。在实测中，模型以每一轮的结果作为下一轮输入，连续完成上百轮修改后，指定编辑区域之外的主体特征、构图比例、…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/CoJod8Z9X1pDj1sv.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T09:41:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-d51ea73e96c2",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满",
+      "titleZh": "腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/507843.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T08:44:00.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "tencent-workbuddy-d51ea73e96c2",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满",
+      "titleZh": "腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/507843.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T08:44:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-9f03cf341cd9",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "千问办公2.0发布，首个支持多人与Agent协作的Team Agent来了",
+      "titleZh": "千问办公2.0发布，首个支持多人与Agent协作的Team Agent来了",
+      "summary": "11月9日，千问办公发布2.0版本",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/508694.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T08:34:03.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-31ea8688de6f",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT一秒画出个人秘密，全网疯转“空房间”测试",
+      "titleZh": "ChatGPT一秒画出个人秘密，全网疯转“空房间”测试",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4062226413081475",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T08:07:12.249Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-f240e8ff130b",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini",
+      "titleZh": "苹果罕见公布人形机器人进展，宇树 G1 背着一台跑千问的 Mac mini",
+      "summary": "终于不是后空翻、跳舞、跑步了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1688485?utm_source=rss&utm_medium=rss&utm_campaign=",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T07:56:58.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-88cdd5de26da",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "千问办公2.0发布，首个支持多人与Agent协作的Team Agent来了",
+      "titleZh": "千问办公2.0发布，首个支持多人与Agent协作的Team Agent来了",
+      "summary": "11月9日，千问办公发布2.0版本，这是其上线三个月以来最大的一次升级。该版本推出了行业首个支持多人与Agent协作的功能“协作”，同时上线“人机共创”、“资料空间”、“自动任务”和“三端互联”等核心能力，让Agent从服务个人走向服务团队和组织。目前，所有功能已在千问办公客户端全量上线。 千问办公在同日发布的官方博客《千问办公2.0：主动与协同，迈向Team Agent时代》中指出，主流办公Agent的产品形态仍以服务个人为主，团队的协作方式并未发生变化，下一代Agent需要进入团队协作的现场。 千问办公推出的“协作”功能率先把Agent带进工作群，用户可以组建一个团队和数字员工共同工作的协作空间。真实的工作通常发生在办公软件的群里，一个复杂项目的信息可能会分散在多个群聊和会议纪要中，成员只能手动搬运、汇总信息。现在，数字员工在协作空间内能实时关联多个钉钉群聊、文档、AI表格和AI听记等…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/D80ceE4xuglkLvIu.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T07:46:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-9849226f4117",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "短剧出海泰国，重走了一遍当年移动梦网的老路",
+      "titleZh": "短剧出海泰国，重走了一遍当年移动梦网的老路",
+      "summary": "短剧在泰国，绕不开的两大卡点：支付和买量",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8197795.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T07:35:05.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-941a27fba07e",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "10月真人短剧百强榜发布：现40亿播放总量爆款",
+      "titleZh": "10月真人短剧百强榜发布：现40亿播放总量爆款",
+      "summary": "今天，DataEye研究院正式发布2026年10月热力榜百强榜、抖音端原生百强榜与红果百强榜！ 10月热力榜百强榜 10月热力榜百强榜中，热力值总额达2.5亿，较上期增长了16%。10月，头部作品热力值并无明显增长，主要的增长量来自于中腰部短剧，热力值超200W的作品数量较9月提高了8部。 由快创发行、西安等闲制作的《将军将我贬妻为妾，圣旨赐下后他慌了》登顶，热力值达739.1W；潮汐制作的《阮小姐，进城复个婚》位列第二，热力值达636.7W；海鱼星空制作的《被讹后，全村的麦子烂在地里了》排名第三，热力值达618.1W。 从发行平台方来看，番茄、快创、潮汐、花生、欢聚、七猫表现活跃，六家平台霸榜10月热力榜百强榜。10月热力榜百强榜…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34436966",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-09T06:02:27.319Z",
+      "lang": "zh",
+      "metrics": [
+        {
+          "label": "《将军将我贬妻为妾，圣旨赐下后他慌了》",
+          "value": "热力值 739.1万"
+        },
+        {
+          "label": "《阮小姐，进城复个婚》",
+          "value": "热力值 636.7万"
+        },
+        {
+          "label": "《被讹后，全村的麦子烂在地里了》",
+          "value": "热力值 618.1万"
+        },
+        {
+          "label": "《离婚当天，董事长母亲找到我》",
+          "value": "热力值 587.1万"
+        },
+        {
+          "label": "《误入深山，我无处可逃》",
+          "value": "热力值 377.1万"
+        },
+        {
+          "label": "《离婚后，爸妈带我走上巅峰》",
+          "value": "播放量 12.4亿"
+        },
+        {
+          "label": "《二嫁有喜》",
+          "value": "峰值热度 7153万"
+        },
+        {
+          "label": "《王妈在顾家当保姆后全家只会搞笑了》",
+          "value": "峰值热度 6876万"
+        }
+      ]
+    },
+    {
+      "id": "ai-drama-insight-f971af646626",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "张艺谋：大量人看AI短视频短剧，还进电影院吗？将来电影可能不再是精英艺术",
+      "titleZh": "张艺谋：大量人看AI短视频短剧，还进电影院吗？将来电影可能不再是精英艺术",
+      "summary": "11月7日上午，金鸡·国际电影节展对话在厦门开讲，张艺谋以主嘉宾身份分享了自己对AI冲击电影行业的看法。 张艺谋表示，走过130余年的电影产业本质上属于虚拟影像产业。正因如此，AI的诞生虽然对演唱会、话剧等“物理性演出”影响有限，却正重塑着电影行业的创作门槛、观众市场与行业规则。 他坦言，自己一直关注着AI技术的发展，既觉得“它是非常好的工具”，又不得不承认“它让整个电影产业面临很大的压力”。 张艺谋称：“我经常在飞机场、火车站高铁站，看到很多人刷手机。留意一下，就会发现大部分人都在刷短剧、短视频，一直在看。AI做的短视频/短剧，在手机上，它不掏钱不说，它有时候还给你发钱红包，它还给你反馈。大量的人看，那还进电影院吗？” 张艺谋称：…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34437557",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-09T06:02:26.902Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-7d84abb45b37",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "TikTok短剧9月分成总额破3200万美元，加大漫剧扶持",
+      "titleZh": "TikTok短剧9月分成总额破3200万美元，加大漫剧扶持",
+      "summary": "2026年9月，TikTok短剧总分成金额突破3200万美元（折合人民币超2.1亿元），继续保持高增长。本土剧单月分成突破2500万美元，增长势头仍在延续，AI漫剧分成环比增长显著，平台通过提高系数和爆款激励扶持优质创作。 合作方收益方面，超过500家版权方9月收入环比增长超过100%。持续跟进市场变化、稳定投入优质内容的合作方，普遍获得了更可观的回报。 一、本土剧持续增长，AI漫剧增长表现亮眼 9月，本土剧分成突破2500万美元，已经连续数月保持增长，AI漫剧上调系数对齐仿真人，环比上月增长200%。截至9月底： 23部短剧累计分成突破30万美元 130部短剧累计分成突破10万美元 本土真人剧持续拉高上限，越来越多作品进入稳定变现…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34437219",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-09T06:02:26.478Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-d6ddd9f8c51a",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "厉娜，截胡了一部分红果流量",
+      "titleZh": "厉娜，截胡了一部分红果流量",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4059561426966409",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T05:29:43.465Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-56afc1482659",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "只让Claude改页码，芝大教授吃顿午饭，一年的讲义没了",
+      "titleZh": "只让Claude改页码，芝大教授吃顿午饭，一年的讲义没了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4061954166625157",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T04:35:35.267Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-f72c824b1789",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "抢跑DeepSeek，硅谷华人把下一代Agent Harness造出来了？",
+      "titleZh": "抢跑DeepSeek，硅谷华人把下一代Agent Harness造出来了？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4059203523761283",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-09T04:25:40.822Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xero-f4961a8ef16f",
+      "topicId": "finance-ai",
+      "vendorId": "xero",
+      "title": "International Accounting Day, 10 November",
+      "titleZh": "International Accounting Day, 10 November",
+      "summary": "Celebrating International Accounting Day 2026 with Xero: from Pacioli’s quill to AI, what hasn't changed about accounting. The post International Accounting Day, 10 November appeared first on Xero Blog .",
+      "summaryZh": "",
+      "url": "https://blog.xero.com/accountants-bookkeepers/international-accounting-day/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-11-09T03:00:13.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "qwen-office-ce1415af4970",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "2.0.0（2026-11-09）",
+      "titleZh": "2.0.0（2026-11-09）",
+      "summary": "基础体验 资料空间：资料空间集中收录千问办公生成的文件、你上传的文件，以及在千问办公里生成或使用过的钉钉文档、AI 表格和宜搭应用。你可以按类型或文件名找回成果、查看来源对话，把已有资料直接加入新任务继续处理。需要给同事查看时，普通文件通过资料空间设置分享，在线文档、表格和应用沿用各自的权限 移动端 APP 正式上线：你可以用手机远程控制指定电脑上的千问办公帮你处理工作，包括远程调用电脑本地的应用、使用电脑操作和浏览器操作等能力处理本地文件等。只要在目标电脑上开启远程控制，就能用登陆了同一账号组织的手机连接这台电脑。之后，用户可以远程发起新任务也能接续电脑上已有的任务，所有任务进展各端实时同步。同时，任务执行中的权限请求可以通过手机远程处理，产物也支持远程查看修改和下载 客户端支持发起云端任务：你可以用任意设备发起和接续云端任务，各端（网页端、移动端、PC钉内端、移动钉内端、客户端）任务进…",
+      "summaryZh": "",
+      "url": "https://docs.qwenwork.cn/release-notes/desktop#2026-11-09",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-09T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "baidu-ernie-504b493c9571",
+      "topicId": "llm-update",
+      "vendorId": "baidu-ernie",
+      "title": "ERNIE Evolve: Toward Automated Research for Real-World AI R&D",
+      "titleZh": "ERNIE Evolve: Toward Automated Research for Real-World AI R&D",
+      "summary": "ernie evolve: toward automated research for real-world ai r&d ernie evolve pursues explicit objectives under defined constraints, running experiments, validating results, and accumulating experience to bring automated research into real-world ai r&d.",
+      "summaryZh": "",
+      "url": "https://ernie.baidu.com/research/posts/ernie-evolve/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-11-09",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
     {
       "id": "anthropic-8e133fdd3a40",
       "topicId": "llm-update",
@@ -58,6 +462,20 @@
       "sourceType": "media",
       "publishedAt": "2026-11-08T17:05:00.000Z",
       "lang": "en"
+    },
+    {
+      "id": "tencent-workbuddy-182f5977c0cb",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "腾讯的 Agent 布局，不止 WorkBuddy",
+      "titleZh": "腾讯的 Agent 布局，不止 WorkBuddy",
+      "summary": "大家对腾讯Agent的认识，还不够完整。 作者丨 胡敏 编辑丨刘伟 今年上半年，但凡聊腾讯 AI，那必然会聊到 Workbuddy，这个产品在前三季度彻彻底底出圈了。它在某种程度上，也 改变了 市场对于腾讯 AI 的 看法 。 但如果只看到WorkBuddy，那么大家对于腾讯 Agent 的认识，可能还是不完整的。 腾讯集团高级执行副总裁、云与智慧产业事业群CEO汤道生在 刚过去的腾讯全球数字生态 大会上提到，企业落地Agent最大的难题，不是模型不够强，而是“断点太多”：AI能写方案、做分析，却接不上业务系统，也拿不到企业数据。Agent真正落地的关键，是把人、工具、系统和数据连接起来，让AI进入真实的工作流程。 围绕这些“断点”，腾讯提出打造“全场景、高效能、更放心”的Agent生产力系统 ，并且在 腾讯全球数字生态大会的AI产品发布台上，这一思路被进一步展开：两天里，4 0+ 场发布…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/oxR5pn9S7tI1IfF5.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-08T13:11:00.000Z",
+      "lang": "zh"
     },
     {
       "id": "minimax-aa276ff97d7f",
@@ -136,14 +554,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -157,7 +575,7 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "id": "anthropic/36氪",
@@ -171,7 +589,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -192,14 +610,14 @@
       "vendor": "文心 ERNIE",
       "label": "官方博客",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "baidu-kuku/官网版本",
       "vendor": "库库AI",
       "label": "官网版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "baidu-kuku/科技媒体",
@@ -234,7 +652,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "claude-code/更新日志",
@@ -297,7 +715,7 @@
       "vendor": "妙想 Work",
       "label": "妙想官方号",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "expensify/官方博客",
@@ -346,14 +764,14 @@
       "vendor": "AI 圈在读",
       "label": "WaytoAGI 更新日志",
       "ok": true,
-      "items": 9
+      "items": 8
     },
     {
       "id": "line/trending",
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 86
+      "items": 85
     },
     {
       "id": "maycur/新闻资讯",
@@ -416,7 +834,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -458,14 +876,14 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/官方博客",
@@ -500,21 +918,21 @@
       "vendor": "千问办公",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "qwen-office/更新日志",
       "vendor": "千问办公",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "qwen-office/科技媒体",
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "id": "ramp/Product Releases",
@@ -535,7 +953,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -549,7 +967,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "trae/更新日志",
@@ -591,7 +1009,7 @@
       "vendor": "Xero JAX",
       "label": "官方博客",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "xero/海外媒体",
