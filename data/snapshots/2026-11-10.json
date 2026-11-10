@@ -1,8 +1,78 @@
 {
   "date": "2026-11-10",
-  "generatedAt": "2026-11-10T03:54:17.307Z",
+  "generatedAt": "2026-11-10T11:59:03.632Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-6a8a19685e98",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "曝 Anthropic 拟通过 IPO 筹集最多 644 亿美元，上市推介启动在即",
+      "titleZh": "曝 Anthropic 拟通过 IPO 筹集最多 644 亿美元，上市推介启动在即",
+      "summary": "据路透社今天（10 日）晚间公布的最新招股说明书草案，Anthropic 计划通过首次公开募股（IPO）筹集最多 644 亿美元，并准备启动上市推介。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/025/127.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T19:40:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-e6febb52d20e",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包图片设计能力升级，官宣接入全新图像创作模型 Seedream 5.5",
+      "titleZh": "豆包图片设计能力升级，官宣接入全新图像创作模型 Seedream 5.5",
+      "summary": "豆包官方今日宣布，豆包图片设计能力升级，正式接入全新图像创作模型 Seedream 5.5。字节跳动 Seed 团队昨日正式发布了新一代图像创作模型 Seedream 5.5，重点带来三项核心能力升级：更稳定的多轮编辑、原生 RGBA 透明素材生成、质感更自然文字更清晰。#豆包# #Seedream5.5#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/024/896.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T17:02:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-1b3708c784d4",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 称定价细节不准确，撤回“拟 IPO 筹资 693 亿美元”文件",
+      "titleZh": "Anthropic 称定价细节不准确，撤回“拟 IPO 筹资 693 亿美元”文件",
+      "summary": "Alphabet 旗下 Google、英伟达、AMD、博通、美光、微软、台积电应该会以 IPO 价格参与 Anthropic 的 N 类普通股私募配售。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/024/849.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T15:37:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-3099c7a4ab82",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek Harness 日活154万，官方开始给插件作者发Token：Agent 生态要靠开发者了",
+      "titleZh": "DeepSeek Harness 日活154万，官方开始给插件作者发Token：Agent 生态要靠开发者了",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/Y7lTO7Q1M8oN5JhxhirK?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T15:20:56.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-f3bb2f2b53f2",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "千问办公 2.0 发布，Agent 的单机时代结束了",
+      "titleZh": "千问办公 2.0 发布，Agent 的单机时代结束了",
+      "summary": "脱胎于阿里的千问办公，自带服务企业的基因，从诞生之初一切都是围绕服务企业需求而设计的，这让千问办公在办公 AI 浪潮里最早推出了多人工作台，并将其放在了整个界面最显眼的地方 ... 为了更好的落地 Team Agent，助力高效协作帮助企业加速构建「企业上下文」，千问办公 2.0 将把更多第三方应用接入千问办公，还会帮企业把 Agent、会话和任务能力集成进企业已有的业务系统 ... 结合官方资料",
+      "summaryZh": "",
+      "url": "https://www.techsir.com/a/202611/94673.html",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T11:39:32.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-1322ad7a9283",
       "topicId": "llm-update",
@@ -15,6 +85,48 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-10T10:28:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "google-f0165a86e24d",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "I turned my messy handwritten notes into a polished PDF with Gemini",
+      "titleZh": "I turned my messy handwritten notes into a polished PDF with Gemini",
+      "summary": "I tested Gemini's new document editing feature by turning handwritten sandwich history notes into a polished PDF.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/i-tried-geminis-new-feature-that-turns-handwritten-notes-into-polished-pdfs-and-its-made-me-rethink-how-useful-ai-can-be-for-everyday-tasks",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T09:43:17.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "bytedance-doubao-05c72681329e",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包的馅儿，是抖音商城",
+      "titleZh": "豆包的馅儿，是抖音商城",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4063607098364802",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T08:17:10.908Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-0568e89c6ab3",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "《持械入宋》单部赚千万，手搓AI短剧为何难复制暴富神话",
+      "titleZh": "《持械入宋》单部赚千万，手搓AI短剧为何难复制暴富神话",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4063443959944326",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T07:49:51.589Z",
       "lang": "zh"
     },
     {
@@ -58,6 +170,124 @@
       "sourceType": "media",
       "publishedAt": "2026-11-10T06:58:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "google-c98e24de8e30",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "A New AI Tool From Google DeepMind Proved the Signal Protocol Is Secure",
+      "titleZh": "A New AI Tool From Google DeepMind Proved the Signal Protocol Is Secure",
+      "summary": "DeepMind researchers were able to formally verify that the widely used encryption protocol works as intended. Their stretch goal? Do the same for “all the software of the world.”",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/a-new-ai-tool-from-google-deepmind-formally-verified-the-signal-protocol/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T05:01:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "qwen-office-31f7dd6b41e5",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "千问办公押注 Team Agent，企业 AI 的流水线时刻真的来了",
+      "titleZh": "千问办公押注 Team Agent，企业 AI 的流水线时刻真的来了",
+      "summary": "作者｜Cynthia 编辑｜郑玄 传说，光明之神巴德尔梦见自己将死，于是，巴德尔的母亲弗丽嘉遍走世间，令万物立下了绝不伤害他的誓言。众神也因此放下心来，甚至还发明了一种新的消遣：轮番向巴德尔投掷武器和石块，看着他毫发无损，来确定他们已经战胜了预言。直到一小枝被遗漏的槲寄生投向巴德尔。光明之神轰然倒下，诸神的黄昏由此拉开序章。 这是北欧神话中巴德尔之死的故事。危险早已被预见，人们也采取了行动，却仍然自欺欺人，把一次次看似成功的演示，当成了问题已经解决的证明 。 2026 年上半年的企业级 Agent 市场，也曾有过这样的笃定。 每一场发布会上，AI 写方案、做表格、敲代码、生成海报的单任务能力都会轮番刷新上限。台上演示环节的百发百中，带动台下掌声雷动， 所有人都觉得&mdash;&mdash;企业级 AI 已经成熟了。 但年中效率复盘，所有人都尴尬地发现： 个人用 Agent 提效能翻三到十…",
+      "summaryZh": "",
+      "url": "http://www.geekpark.net/news/373760",
+      "sourceName": "极客公园",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T04:52:07.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "hongguo-9f955a99de03",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "又有13部微短剧获广电总局扶持：《家里家外3》《长安十二时辰》等入选",
+      "titleZh": "又有13部微短剧获广电总局扶持：《家里家外3》《长安十二时辰》等入选",
+      "summary": "11月9日，国家广播电视总局公布2026年“微短剧精品创作传播计划”第三批拟扶持项目。 公示表示，为持续引导微短剧精品创作，充分发挥精品示范引领作用，国家广播电视总局分三批征集“微短剧精品创作传播计划‘五个一批工程’”项目。近期，经各省级广播电视行政部门和中央直属单位推荐，广电总局组织专家对第三批申报项目进行评审，确定《军需处长的账本》《一棵苗》《家里家外3》《我的丈母娘是苏菲·玛索》《红色密码》《长安十二时辰》《飞流之上》《枣花想当丈母娘》《此处非明台》《破界者》《“铁”饭碗》《禾下开物志》《世界文学名著连环画系列微短剧第一季》共计13个项目作为第三批拟扶持项目。 其中，《长安十二时辰》为马伯庸所著的同名图书IP改编而来，该IP此…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34443754",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-10T04:36:52.874Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-9eaf43cbc294",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "10月海外短剧收入3.07亿美元，三款黑马APP跻身前十",
+      "titleZh": "10月海外短剧收入3.07亿美元，三款黑马APP跻身前十",
+      "summary": "一、10月海外短剧市场收入和下载量 （一）海外预估下载量和收入 2026年10月，海外微短剧APP双端预估总下载量约2.51亿次，环比增长3.6%；双端预估内购收入约3.07亿美元，环比增长7.6%。 10月海外微短剧APP下载量与收入同步回暖，主要由两大因素驱动：一是广告投放节奏提速，当月海外微短剧广告素材投放量较9月提升约14%；二是赛道新入局主体显著增多，本月在投APP及H5网页总量环比大涨约81%。其中，当月新增在投APP及H5网页达518款，相较9月增幅高达825%。新增供给以H5网页、中小APP为主，行业“单主体多端口批量铺量”的特征凸显：大量站点与中小应用由同一家厂商批量孵化上线。 （二）海外微短剧应用下载和收入榜TO…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34443614",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-10T04:36:52.805Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-bbc0f79e49cf",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "短剧千亿市场，做短剧的上市公司赚到钱了吗？",
+      "titleZh": "短剧千亿市场，做短剧的上市公司赚到钱了吗？",
+      "summary": "上市公司2026年三季报已基本披露完毕。 做短剧的上市公司赚到钱了吗？DataEye研究院通过梳理28家披露短剧业务的上市公司财报，尝试回答这个问题。 1.收入开始成规模，利润尚未普遍兑现 做短剧的上市公司，确实有赚到钱的。但更准确地说，短剧已经跑出规模化收入，利润兑现却高度分化；对不少公司而言，赚到的是流水，而不是利润。 据不完全统计，至少有28家上市公司在2026年半年报中披露自己的短剧业务情况。其中，13家进一步披露了短剧相关业务或子公司的营业收入。收入大致分为三种。 第一种，已经形成数亿元级短剧收入，部分公司该业务占营收比重甚至超过一半，成为收入支柱。 2026年上半年，昆仑万维AI短剧平台收入15.35亿元，同比增长163…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34443423",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-10T04:36:52.733Z",
+      "lang": "zh"
+    },
+    {
+      "id": "hongguo-f4e075a4a8c1",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "10月AI剧漫剧百强榜：《持械入宋》7部剧霸榜红果，市井生活题材崛起",
+      "titleZh": "10月AI剧漫剧百强榜：《持械入宋》7部剧霸榜红果，市井生活题材崛起",
+      "summary": "今天，DataEye研究院正式发布2026年10月抖音AI剧漫剧百强榜、10月红果AI剧漫剧百强榜！ 10月抖音AI剧漫剧百强榜 10月抖音端原生AI剧热播百强榜中，上榜作品单月播放增量共计达776.11亿，再次创下年内新高。但从增长速度来看，环比增长1.5%，较9月增速出现大幅回落。 AI仿真人剧《一屋烟火，两样人心》以21.84亿播放增量登顶，是10月唯一一部播放增量突破20亿的作品；3D漫《同事请客，刷的却是我的卡》以18.07亿播放增量位居第二；3D漫《东北后妈，整顿全家》以18.06亿紧随其后，榜二和榜三播放量仅相差约160万。 增量分布发生变化：增量红利正从头部爆款向中部作品扩散，尚未催生更高的天花板。从播放增量来看，1…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34442821",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-10T04:36:52.665Z",
+      "lang": "zh",
+      "metrics": [
+        {
+          "label": "《一屋烟火，两样人心》",
+          "value": "播放增量 21.84亿"
+        },
+        {
+          "label": "《同事请客，刷的却是我的卡》",
+          "value": "播放增量 18.07亿"
+        },
+        {
+          "label": "《重生暴雪前，舍了瓦房换铁堡》",
+          "value": "播放增量 11.75亿"
+        },
+        {
+          "label": "《咱家剑宗团宠小师妹第五季》",
+          "value": "峰值热度 5868万"
+        },
+        {
+          "label": "《万妖图录传第十三季》",
+          "value": "峰值热度 1.50亿"
+        },
+        {
+          "label": "《重生！丑小鸭逆袭成了万人迷第三季》",
+          "value": "热度 9896万"
+        },
+        {
+          "label": "《聚宝仙盆之杂灵根才是真BOSS第十三季》",
+          "value": "热度 9697万"
+        },
+        {
+          "label": "《大唐憨婿之我姐姐是太子妃第四季》",
+          "value": "热度 8038万"
+        }
+      ]
     },
     {
       "id": "ai-drama-insight-2ac14649bc0b",
@@ -116,6 +346,20 @@
       "lang": "zh"
     },
     {
+      "id": "ai-drama-insight-3f0cd5c65799",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "京东内测“京东追剧”，入局短剧带货赛道",
+      "titleZh": "京东内测“京东追剧”，入局短剧带货赛道",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4063266818660225",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T01:39:30.229Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-98071e4b97d9",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -128,6 +372,20 @@
       "sourceType": "media",
       "publishedAt": "2026-11-10T01:27:12.000Z",
       "lang": "en"
+    },
+    {
+      "id": "qwen-office-60076ff23d6c",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "千问办公2.0卷向Team Agent，我们用它跑了一遍编辑部日常",
+      "titleZh": "千问办公2.0卷向Team Agent，我们用它跑了一遍编辑部日常",
+      "summary": "办公AI结束单机模式",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/508798.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-10T01:27:09.000Z",
+      "lang": "zh"
     },
     {
       "id": "maycur-db4f23e03493",
@@ -184,6 +442,23 @@
       "sourceType": "official-post",
       "publishedAt": "2026-11-10T00:00:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "anthropic-85a32fe1244f",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "titleZh": "Anthropic launches roadshow for proposed initial public offering",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "sourceName": "Newsroom",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-10T00:00:00.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
     },
     {
       "id": "baidu-kuku-b0049beff21e",
@@ -652,7 +927,7 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "id": "ai-drama-insight/科技媒体",
@@ -673,28 +948,28 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "id": "anthropic/Newsroom",
       "vendor": "Claude",
       "label": "Newsroom",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/海外媒体",
@@ -736,14 +1011,14 @@
       "vendor": "扣子 Coze",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "bytedance-doubao/IT之家",
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "bytedance-doubao/科技媒体",
@@ -848,7 +1123,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "hose/官方博客",
@@ -869,7 +1144,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 85
+      "items": 86
     },
     {
       "id": "maycur/新闻资讯",
@@ -974,7 +1249,7 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/IT之家",
@@ -1016,7 +1291,7 @@
       "vendor": "千问办公",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qwen-office/更新日志",
@@ -1051,7 +1326,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -1065,7 +1340,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "trae/更新日志",
