@@ -2,20 +2,18 @@
  * 「AI 移动端」信源 —— App Store 版本更新。
  *
  * 移动端产品的「更新」不是新闻稿，而是版本号 + 发布说明；官网通常没有更新日志，
- * App Store 反而是最规整、最及时的一手源：
+ * App Store 反而是最规整、最及时的一手源。这里用两条路：
  *
- *   GET https://itunes.apple.com/lookup?id=<trackId>&country=cn
+ *  1) **详情页的版本历史（主路）** —— `https://apps.apple.com/cn/app/id<id>` 的
+ *     SSR 数据里带着最多 25 个历史版本（版本号 / 发布时间 / 每版发布说明）。
+ *     只抓一份 HTML 就能拿到整段发版轨迹，不用翻页、不用 token。
+ *  2) **lookup 接口（兜底）** —— 页面结构改版导致解析不出时，退回
+ *     `https://itunes.apple.com/lookup?id=<id>&country=cn`，至少拿得到当前版本。
  *
- * 返回 version / currentVersionReleaseDate / releaseNotes，免费、免鉴权、不封 IP，
- * 也不用解析 HTML——比大部分厂商官网的更新日志还好抓。
- *
- * 两个必须说清楚的局限：
- *   1) **只返回当前版本**，拿不到历史。某天 CI 没跑、而那期间又发了版，那个版本就永久丢了
- *      （官网更新日志可以通过宽窗口回补，这里不行）。
- *   2) 发布说明由开发者自己填，「修复了一些问题」「进行了一些体验优化」这类占位文案信息量为零。
- *      我们照实展示、不臆造内容——版本号本身至少能说明「今天发过版」。
+ * 说明文案本身仍由开发者填写：「修复了一些问题」「进行了一些体验优化」这类占位文案
+ * 信息量为零，我们照实展示、不臆造内容——版本号与发版频率本身也是信号。
  */
-import { fetchJson } from '../lib/http';
+import { fetchJson, fetchText } from '../lib/http';
 import type { VendorId } from '../../lib/types';
 import type { CollectContext, RawItem } from './types';
 
@@ -37,12 +35,20 @@ interface LookupResponse {
   }>;
 }
 
+/** 版本历史里的一条 */
+interface VersionEntry {
+  version: string;
+  /** 已归一化为 ISO */
+  publishedAt: string;
+  notes: string;
+}
+
 /**
  * 串行闸门。
  *
- * 抓取入口是并发跑所有信源的，而这里一家厂商一条请求、十几条全部打在
- * itunes.apple.com 上——实测并发时会随机有一两条被限流（同一 App 单独跑就正常）。
- * 所以这里把 App Store 的请求排成一条队、每次间隔 200ms，代价只有两秒左右，
+ * 抓取入口是并发跑所有信源的，而这里一家厂商一份页面、十几份全部打在
+ * apps.apple.com 上——实测并发时会随机有一两条被限流（同一 App 单独跑就正常）。
+ * 所以这里把 App Store 的请求排成一条队、每次间隔 200ms，代价只有几秒，
  * 换来的是「不会天天随机挂一个信源」。
  */
 let gate: Promise<void> = Promise.resolve();
@@ -73,7 +79,61 @@ function noteLines(raw: string): string[] {
     .filter(Boolean);
 }
 
-export async function collectAppStore(meta: AppMeta, ctx: CollectContext): Promise<RawItem[]> {
+/**
+ * 从 App Store 详情页的 SSR 数据里取出版本历史。
+ *
+ * 页面把每个历史版本都渲染成一个 `TitledParagraph` 对象（style=detail），
+ * 字段是 `primarySubtitle`（版本号）、`secondarySubtitle`（发布时间）、`text`（发布说明）。
+ * 它们嵌在整页 HTML 的一坨内联 JSON 里，没法整段 parse，只能按对象逐个切出来。
+ */
+function parseVersionHistory(html: string): VersionEntry[] {
+  const marker = '{"$kind":"TitledParagraph"';
+  const out: VersionEntry[] = [];
+  const seen = new Set<string>();
+  let i = 0;
+
+  while ((i = html.indexOf(marker, i)) !== -1) {
+    // 括号配平切出这一个对象：对象本身很小，扫到右括号就停，不会整页遍历
+    let depth = 0;
+    let end = -1;
+    for (let k = i; k < html.length; k++) {
+      const ch = html[k];
+      if (ch === '{') depth++;
+      else if (ch === '}') {
+        depth--;
+        if (depth === 0) {
+          end = k + 1;
+          break;
+        }
+      }
+    }
+    if (end < 0) break;
+    const raw = html.slice(i, end);
+    i = end;
+
+    let node: { style?: string; primarySubtitle?: string; secondarySubtitle?: string; text?: string };
+    try {
+      node = JSON.parse(raw);
+    } catch {
+      continue;
+    }
+    if (node.style !== 'detail' || !node.primarySubtitle || !node.secondarySubtitle) continue;
+    if (seen.has(node.primarySubtitle)) continue;
+
+    const ts = Date.parse(node.secondarySubtitle);
+    if (Number.isNaN(ts)) continue;
+    seen.add(node.primarySubtitle);
+    out.push({
+      version: node.primarySubtitle,
+      publishedAt: new Date(ts).toISOString(),
+      notes: node.text ?? '',
+    });
+  }
+  return out;
+}
+
+/** 兜底：页面解析不出时，用 lookup 接口拿当前版本（只有一条，无历史） */
+async function lookupCurrentVersion(meta: AppMeta): Promise<VersionEntry[]> {
   const data = await throughGate(() =>
     fetchJson<LookupResponse>(
       `https://itunes.apple.com/lookup?id=${meta.id}&country=${meta.country}`,
@@ -81,36 +141,52 @@ export async function collectAppStore(meta: AppMeta, ctx: CollectContext): Promi
   );
   const app = data.results?.[0];
   if (!app?.version || !app.currentVersionReleaseDate) return [];
+  return [
+    {
+      version: app.version,
+      publishedAt: new Date(app.currentVersionReleaseDate).toISOString(),
+      notes: app.releaseNotes ?? '',
+    },
+  ];
+}
 
-  const publishedAt = app.currentVersionReleaseDate;
-  const ts = Date.parse(publishedAt);
-  if (Number.isNaN(ts) || ts < ctx.sinceMs) return [];
-
-  const [lead, ...rest] = noteLines(app.releaseNotes ?? '');
+/** 一条版本记录 → 一条情报条目 */
+function toItem(meta: AppMeta, entry: VersionEntry): RawItem {
+  const [lead, ...rest] = noteLines(entry.notes);
   // 标题带上版本号：发布说明常常只有一句「体验优化」，光看它分不清是哪一版
   const title = lead
-    ? `v${app.version} · ${lead.length > 60 ? `${lead.slice(0, 60)}…` : lead}`
-    : `v${app.version} 版本更新`;
+    ? `v${entry.version} · ${lead.length > 60 ? `${lead.slice(0, 60)}…` : lead}`
+    : `v${entry.version} 版本更新`;
 
   // App Store 详情页对同一个 App 是固定地址，必须带上版本号——
   // 条目 id 由 url 哈希而来，不带版本号的话历次发版会被去重塌缩成一条。
-  // trackViewUrl 自带 ?uo=4，所以分隔符要看原地址有没有查询串。
-  const storeUrl = app.trackViewUrl ?? `https://apps.apple.com/${meta.country}/app/id${meta.id}`;
-  const versionParam = `${storeUrl.includes('?') ? '&' : '?'}v=${app.version}`;
+  return {
+    vendorId: meta.vendorId,
+    title,
+    url: `https://apps.apple.com/${meta.country}/app/id${meta.id}?v=${entry.version}`,
+    // 摘要只放「第一行之外」的内容：单行说明时标题已经含全部信息，
+    // 再原样写一遍就是白白占一行（实测一半以上的版本只有单行说明）
+    summary: rest.length > 0 ? rest.join(' · ') : lead ? '' : '开发者未填写本次更新的说明。',
+    publishedAt: entry.publishedAt,
+    lang: meta.country === 'cn' ? 'zh' : 'en',
+    sourceName: 'App Store 版本',
+  };
+}
 
-  return [
-    {
-      vendorId: meta.vendorId,
-      title,
-      url: `${storeUrl}${versionParam}`,
-      // 摘要只放「第一行之外」的内容：单行说明时标题已经含全部信息，
-      // 再原样写一遍就是白白占一行（实测 9 个 App 里 6 个是单行）
-      summary: rest.length > 0 ? rest.join(' · ') : lead ? '' : '开发者未填写本次更新的说明。',
-      publishedAt,
-      lang: meta.country === 'cn' ? 'zh' : 'en',
-      sourceName: 'App Store 版本',
-    },
-  ];
+export async function collectAppStore(meta: AppMeta, ctx: CollectContext): Promise<RawItem[]> {
+  const html = await throughGate(() =>
+    fetchText(`https://apps.apple.com/${meta.country}/app/id${meta.id}`),
+  );
+
+  let versions = parseVersionHistory(html);
+  if (versions.length === 0) versions = await lookupCurrentVersion(meta);
+
+  return versions
+    .filter((v) => {
+      const ts = Date.parse(v.publishedAt);
+      return !Number.isNaN(ts) && ts >= ctx.sinceMs;
+    })
+    .map((v) => toItem(meta, v));
 }
 
 /**
