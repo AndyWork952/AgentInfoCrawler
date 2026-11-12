@@ -1,6 +1,6 @@
 {
   "date": "2026-11-12",
-  "generatedAt": "2026-11-12T02:37:55.371Z",
+  "generatedAt": "2026-11-12T05:50:52.234Z",
   "source": "live",
   "items": [
     {
@@ -58,6 +58,48 @@
       "sourceType": "media",
       "publishedAt": "2026-11-12T02:00:00.000Z",
       "lang": "en"
+    },
+    {
+      "id": "minimax-80604a39a413",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "生图又快又便宜，MiniMax为什么还是没赢GPT？",
+      "titleZh": "生图又快又便宜，MiniMax为什么还是没赢GPT？",
+      "summary": "真拿来干活，差距就出来了。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8201577.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-12T01:15:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-1cf6586d0d35",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "千问办公换上Qwen4，WorkBuddy慌不慌？",
+      "titleZh": "千问办公换上Qwen4，WorkBuddy慌不慌？",
+      "summary": "千问办公升级了，干活还没WorkBuddy省心。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8201592.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-12T00:57:52.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-1cf6586d0d35",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "千问办公换上Qwen4，WorkBuddy慌不慌？",
+      "titleZh": "千问办公换上Qwen4，WorkBuddy慌不慌？",
+      "summary": "千问办公升级了，干活还没WorkBuddy省心。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8201592.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-12T00:57:52.000Z",
+      "lang": "zh"
     },
     {
       "id": "ai-drama-insight-3b6a8c7c1304",
@@ -436,6 +478,20 @@
       "lang": "en"
     },
     {
+      "id": "kling-55aa03c33066",
+      "topicId": "ai-mobile",
+      "vendorId": "kling",
+      "title": "v3.10.20 · 优化了一些细节,体验更流畅。",
+      "titleZh": "v3.10.20 · 优化了一些细节,体验更流畅。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E5%8F%AF%E7%81%B5ai-ai%E5%9B%BE%E7%89%87-%E8%A7%86%E9%A2%91%E5%88%9B%E4%BD%9C%E5%B7%A5%E5%85%B7/id6670396916?uo=4&v=3.10.20",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-11T13:02:40Z",
+      "lang": "zh"
+    },
+    {
       "id": "zhipu-6f19ac0940b1",
       "topicId": "llm-update",
       "vendorId": "zhipu",
@@ -447,6 +503,20 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-11-11T13:02:39.037Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qoder-app-1bca34098616",
+      "topicId": "ai-mobile",
+      "vendorId": "qoder-app",
+      "title": "v1.46.0 · 优化长会话恢复、流式回复和排队消息展示",
+      "titleZh": "v1.46.0 · 优化长会话恢复、流式回复和排队消息展示",
+      "summary": "修复重进会话后图片丢失、云端生图预览打不开的问题 · 兼容新版桌面提问，修复打开会话偶发闪退和侧滑误触 · 优化版本更新提示与首页奖励弹窗",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/qoder-cn/id6768317705?uo=4&v=1.46.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-11T12:42:09Z",
       "lang": "zh"
     },
     {
@@ -607,6 +677,20 @@
       "lang": "zh"
     },
     {
+      "id": "maoxiang-53589f19164a",
+      "topicId": "ai-mobile",
+      "vendorId": "maoxiang",
+      "title": "v2.34.0 · 优化产品体验，修复产品问题",
+      "titleZh": "v2.34.0 · 优化产品体验，修复产品问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E7%8C%AB%E7%AE%B1-%E5%92%8C%E5%BF%83%E5%8A%A8-ai-%E6%8E%A2%E7%B4%A2%E5%89%A7%E6%83%85%E5%AE%87%E5%AE%99/id6475000292?uo=4&v=2.34.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-11T03:50:12Z",
+      "lang": "zh"
+    },
+    {
       "id": "minimax-4b4c08645fd5",
       "topicId": "llm-update",
       "vendorId": "minimax",
@@ -633,16 +717,219 @@
       "sourceType": "media",
       "publishedAt": "2026-11-11T02:38:05.784Z",
       "lang": "zh"
+    },
+    {
+      "id": "quark-749e16633b78",
+      "topicId": "ai-mobile",
+      "vendorId": "quark",
+      "title": "v10.20.6.3256 · 进行了一些体验优化，使用更流畅",
+      "titleZh": "v10.20.6.3256 · 进行了一些体验优化，使用更流畅",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E5%A4%B8%E5%85%8B-ai%E6%97%97%E8%88%B0%E5%BA%94%E7%94%A8/id1160172628?uo=4&v=10.20.6.3256",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-11T02:29:14Z",
+      "lang": "zh"
+    },
+    {
+      "id": "doubao-study-ca39a37c0ee7",
+      "topicId": "ai-mobile",
+      "vendorId": "doubao-study",
+      "title": "v5.5.8 · 产品功能体验优化",
+      "titleZh": "v5.5.8 · 产品功能体验优化",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E8%B1%86%E5%8C%85%E7%88%B1%E5%AD%A6-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E6%97%97%E4%B8%8Bai%E5%AD%A6%E4%B9%A0%E5%8A%A9%E6%89%8B/id6469102455?uo=4&v=5.5.8",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-10T06:50:54Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xingye-f918fa3f040e",
+      "topicId": "ai-mobile",
+      "vendorId": "xingye",
+      "title": "v2.63.001 · 修复了一些问题",
+      "titleZh": "v2.63.001 · 修复了一些问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E6%98%9F%E9%87%8E-%E6%89%80%E5%BB%BA%E7%9A%86%E4%BD%A0%E6%89%80ai/id6463076337?uo=4&v=2.63.001",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-10T06:30:43Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-app-16b8b5a9b5d5",
+      "topicId": "ai-mobile",
+      "vendorId": "deepseek-app",
+      "title": "v2.7.5 · 修复部分已知问题",
+      "titleZh": "v2.7.5 · 修复部分已知问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/deepseek-ai-%E6%99%BA%E8%83%BD%E5%8A%A9%E6%89%8B/id6737597349?uo=4&v=2.7.5",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-09T12:28:32Z",
+      "lang": "zh"
+    },
+    {
+      "id": "doubao-app-cc05763013ae",
+      "topicId": "ai-mobile",
+      "vendorId": "doubao-app",
+      "title": "v15.7.0 · 上线工作任务模式，开启自动化高效办公",
+      "titleZh": "v15.7.0 · 上线工作任务模式，开启自动化高效办公",
+      "summary": "上线“买前问豆包”购物助手，体验 AI 全新购物方式",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E8%B1%86%E5%8C%85-%E7%94%9F%E6%B4%BB%E5%B7%A5%E4%BD%9C-ai-%E5%8A%A9%E6%89%8B/id6459478672?uo=4&v=15.7.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-09T07:20:36Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ima-a8d048c06964",
+      "topicId": "ai-mobile",
+      "vendorId": "ima",
+      "title": "v2.6.17 · 修复一些已知问题，体验更流畅。",
+      "titleZh": "v2.6.17 · 修复一些已知问题，体验更流畅。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/ima-%E8%85%BE%E8%AE%AFai%E7%9F%A5%E8%AF%86%E7%AE%A1%E5%AE%B6/id6737188438?uo=4&v=2.6.17",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-09T06:38:33Z",
+      "lang": "zh"
+    },
+    {
+      "id": "kimi-app-7fb69114230c",
+      "topicId": "ai-mobile",
+      "vendorId": "kimi-app",
+      "title": "v3.1.8 · 他们听见的是我。",
+      "titleZh": "v3.1.8 · 他们听见的是我。",
+      "summary": "修复了一些bug，优化了一些交互",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/kimi/id6474233312?uo=4&v=3.1.8",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-09T03:15:01Z",
+      "lang": "zh"
+    },
+    {
+      "id": "jimeng-000682e755a5",
+      "topicId": "ai-mobile",
+      "vendorId": "jimeng",
+      "title": "v2.4.1 · 全新 Seedance 2.5 模型上线，30秒超长视频直出。",
+      "titleZh": "v2.4.1 · 全新 Seedance 2.5 模型上线，30秒超长视频直出。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E5%8D%B3%E6%A2%A6ai-%E6%8A%96%E9%9F%B3%E6%97%97%E4%B8%8Bai%E5%9B%BE%E7%89%87%E5%92%8C%E8%A7%86%E9%A2%91%E5%B7%A5%E5%85%B7/id6503676563?uo=4&v=2.4.1",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-09T02:45:45Z",
+      "lang": "zh"
+    },
+    {
+      "id": "coze-app-35591ce64a58",
+      "topicId": "ai-mobile",
+      "vendorId": "coze-app",
+      "title": "v3.5.3 · 修复了一些已知问题",
+      "titleZh": "v3.5.3 · 修复了一些已知问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E6%89%A3%E5%AD%90-%E5%BC%80%E5%90%AF%E5%85%A8%E6%96%B0-agent-%E4%BD%93%E9%AA%8C/id6747420043?uo=4&v=3.5.3",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-08T11:31:43Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-app-035ec7a8285b",
+      "topicId": "ai-mobile",
+      "vendorId": "qwen-app",
+      "title": "v7.6.2 · 优化了一些体验问题",
+      "titleZh": "v7.6.2 · 优化了一些体验问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E5%8D%83%E9%97%AE-%E9%98%BF%E9%87%8Cai%E5%8A%A9%E6%89%8B/id6466733523?uo=4&v=7.6.2",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-07T15:38:55Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ernie-app-1bffb2f3279e",
+      "topicId": "ai-mobile",
+      "vendorId": "ernie-app",
+      "title": "v5.22.0 · 修复已知问题，提升用户体验。",
+      "titleZh": "v5.22.0 · 修复已知问题，提升用户体验。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E6%96%87%E5%BF%83-%E7%99%BE%E5%BA%A6%E6%97%97%E4%B8%8B%E5%85%A8%E8%83%BDai%E5%8A%A9%E6%89%8B/id6446882473?uo=4&v=5.22.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-07T14:02:26Z",
+      "lang": "zh"
+    },
+    {
+      "id": "perplexity-b0cc4554dd1d",
+      "topicId": "ai-mobile",
+      "vendorId": "perplexity",
+      "title": "v26.44.0 · Bug fixes and improvements.",
+      "titleZh": "v26.44.0 · Bug fixes and improvements.",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/us/app/perplexity-ai-agent-search/id1668000334?uo=4&v=26.44.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-06T07:38:04Z",
+      "lang": "en"
+    },
+    {
+      "id": "yuanbao-3deab64fa52b",
+      "topicId": "ai-mobile",
+      "vendorId": "yuanbao",
+      "title": "v2.92.0 · Hy4 模型上线，解锁更强生产力。全面提升长程任务表现，首次引入视觉理解",
+      "titleZh": "v2.92.0 · Hy4 模型上线，解锁更强生产力。全面提升长程任务表现，首次引入视觉理解",
+      "summary": "历史对话搜索升级，文件、链接、聊天记录都能搜",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E5%85%83%E5%AE%9D-%E8%85%BE%E8%AE%AF%E5%85%A8%E8%83%BDai%E5%8A%A9%E6%89%8B/id6480446430?uo=4&v=2.92.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-06T02:59:07Z",
+      "lang": "zh"
+    },
+    {
+      "id": "workbuddy-app-3147139050d5",
+      "topicId": "ai-mobile",
+      "vendorId": "workbuddy-app",
+      "title": "v2.8.0 · 会话缓存优化，提升性能体验",
+      "titleZh": "v2.8.0 · 会话缓存优化，提升性能体验",
+      "summary": "优化定时任务 · 稳定性和体验提升",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/workbuddy-ai-%E5%8A%9E%E5%85%AC%E6%88%91%E5%B8%AE%E4%BD%A0/id6761374913?uo=4&v=2.8.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-04T12:34:09Z",
+      "lang": "zh"
+    },
+    {
+      "id": "nami-ai-c7a098c68ce7",
+      "topicId": "ai-mobile",
+      "vendorId": "nami-ai",
+      "title": "v5.4.4 · 优化了多处细节，使用体验更顺畅",
+      "titleZh": "v5.4.4 · 优化了多处细节，使用体验更顺畅",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/%E7%BA%B3%E7%B1%B3ai-%E4%BD%A0%E7%9A%84%E4%B8%93%E5%B1%9E%E8%B6%85%E7%BA%A7%E6%99%BA%E8%83%BD%E4%BD%93/id6737763506?uo=4&v=5.4.4",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-02T02:09:39Z",
+      "lang": "zh"
     }
   ],
   "health": [
-    {
-      "id": "ai-drama-insight/DataEye",
-      "vendor": "行业情报",
-      "label": "DataEye",
-      "ok": true,
-      "items": 1
-    },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
@@ -651,11 +938,11 @@
       "items": 4
     },
     {
-      "id": "alibaba-qwen/模型上架",
-      "vendor": "通义千问",
-      "label": "模型上架",
+      "id": "ai-drama-insight/DataEye",
+      "vendor": "行业情报",
+      "label": "DataEye",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "alibaba-qwen/科技媒体",
@@ -665,11 +952,25 @@
       "items": 0
     },
     {
+      "id": "alibaba-qwen/模型上架",
+      "vendor": "通义千问",
+      "label": "模型上架",
+      "ok": true,
+      "items": 0
+    },
+    {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
       "items": 5
+    },
+    {
+      "id": "anthropic/海外媒体",
+      "vendor": "Claude",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 2
     },
     {
       "id": "anthropic/IT之家",
@@ -684,13 +985,6 @@
       "label": "Newsroom",
       "ok": true,
       "items": 0
-    },
-    {
-      "id": "anthropic/海外媒体",
-      "vendor": "Claude",
-      "label": "海外媒体",
-      "ok": true,
-      "items": 2
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -728,18 +1022,18 @@
       "items": 0
     },
     {
-      "id": "bytedance-doubao/IT之家",
-      "vendor": "豆包",
-      "label": "IT之家",
-      "ok": true,
-      "items": 0
-    },
-    {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
       "items": 2
+    },
+    {
+      "id": "bytedance-doubao/IT之家",
+      "vendor": "豆包",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -770,6 +1064,13 @@
       "items": 0
     },
     {
+      "id": "coze-app/App Store 版本",
+      "vendor": "扣子 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
       "id": "cursor/更新日志",
       "vendor": "Cursor",
       "label": "更新日志",
@@ -782,6 +1083,13 @@
       "label": "海外媒体",
       "ok": true,
       "items": 0
+    },
+    {
+      "id": "deepseek-app/App Store 版本",
+      "vendor": "DeepSeek App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
     },
     {
       "id": "deepseek/更新日志",
@@ -798,11 +1106,32 @@
       "items": 0
     },
     {
+      "id": "doubao-app/App Store 版本",
+      "vendor": "豆包 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "doubao-study/App Store 版本",
+      "vendor": "豆包爱学",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
       "id": "eastmoney-miaoxiang/妙想官方号",
       "vendor": "妙想 Work",
       "label": "妙想官方号",
       "ok": true,
       "items": 0
+    },
+    {
+      "id": "ernie-app/App Store 版本",
+      "vendor": "文心 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
     },
     {
       "id": "expensify/官方博客",
@@ -847,6 +1176,34 @@
       "items": 0
     },
     {
+      "id": "ima/App Store 版本",
+      "vendor": "ima",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "jimeng/App Store 版本",
+      "vendor": "即梦",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "kimi-app/App Store 版本",
+      "vendor": "Kimi App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "kling/App Store 版本",
+      "vendor": "可灵 AI",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
       "id": "line/reading",
       "vendor": "AI 圈在读",
       "label": "WaytoAGI 更新日志",
@@ -861,18 +1218,18 @@
       "items": 83
     },
     {
+      "id": "maoxiang/App Store 版本",
+      "vendor": "猫箱",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
       "id": "maycur/新闻资讯",
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
       "items": 4
-    },
-    {
-      "id": "meta-muse-spark/Meta Newsroom",
-      "vendor": "Meta 模型",
-      "label": "Meta Newsroom",
-      "ok": true,
-      "items": 0
     },
     {
       "id": "meta-muse-spark/科技媒体",
@@ -882,9 +1239,23 @@
       "items": 0
     },
     {
+      "id": "meta-muse-spark/Meta Newsroom",
+      "vendor": "Meta 模型",
+      "label": "Meta Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
       "id": "meta-muse/36氪",
       "vendor": "Muse",
       "label": "36氪",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "meta-muse/海外媒体",
+      "vendor": "Muse",
+      "label": "海外媒体",
       "ok": true,
       "items": 1
     },
@@ -903,11 +1274,11 @@
       "items": 0
     },
     {
-      "id": "meta-muse/海外媒体",
-      "vendor": "Muse",
-      "label": "海外媒体",
+      "id": "metaso/App Store 版本",
+      "vendor": "秘塔AI搜索",
+      "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "minimax/官方博客",
@@ -952,6 +1323,13 @@
       "items": 0
     },
     {
+      "id": "nami-ai/App Store 版本",
+      "vendor": "纳米AI",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
       "id": "onestream/官方博客",
       "vendor": "OneStream",
       "label": "官方博客",
@@ -964,13 +1342,6 @@
       "label": "36氪",
       "ok": true,
       "items": 0
-    },
-    {
-      "id": "openai/IT之家",
-      "vendor": "ChatGPT",
-      "label": "IT之家",
-      "ok": true,
-      "items": 1
     },
     {
       "id": "openai/官方博客",
@@ -987,11 +1358,25 @@
       "items": 4
     },
     {
-      "id": "qoderwake/Qoder 官方博客",
-      "vendor": "QoderWake",
-      "label": "Qoder 官方博客",
+      "id": "openai/IT之家",
+      "vendor": "ChatGPT",
+      "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
+    },
+    {
+      "id": "perplexity/App Store 版本",
+      "vendor": "Perplexity",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "qoder-app/App Store 版本",
+      "vendor": "Qoder App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
     },
     {
       "id": "qoderwake/科技媒体",
@@ -1001,11 +1386,25 @@
       "items": 0
     },
     {
-      "id": "qwen-office/IT之家",
-      "vendor": "千问办公",
-      "label": "IT之家",
+      "id": "qoderwake/Qoder 官方博客",
+      "vendor": "QoderWake",
+      "label": "Qoder 官方博客",
       "ok": true,
       "items": 0
+    },
+    {
+      "id": "quark/App Store 版本",
+      "vendor": "夸克",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "qwen-app/App Store 版本",
+      "vendor": "千问 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
     },
     {
       "id": "qwen-office/更新日志",
@@ -1018,6 +1417,13 @@
       "id": "qwen-office/科技媒体",
       "vendor": "千问办公",
       "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/IT之家",
+      "vendor": "千问办公",
+      "label": "IT之家",
       "ok": true,
       "items": 0
     },
@@ -1057,6 +1463,13 @@
       "items": 0
     },
     {
+      "id": "trae-app/App Store 版本",
+      "vendor": "TRAE App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
       "id": "trae/更新日志",
       "vendor": "Trae",
       "label": "更新日志",
@@ -1071,16 +1484,16 @@
       "items": 0
     },
     {
+      "id": "workbuddy-app/App Store 版本",
+      "vendor": "WorkBuddy App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
       "id": "worldlabs/官方博客",
       "vendor": "World Labs",
       "label": "官方博客",
-      "ok": true,
-      "items": 0
-    },
-    {
-      "id": "xai-grok/API 更新日志",
-      "vendor": "Grok",
-      "label": "API 更新日志",
       "ok": true,
       "items": 0
     },
@@ -1090,6 +1503,13 @@
       "label": "科技媒体",
       "ok": true,
       "items": 1
+    },
+    {
+      "id": "xai-grok/API 更新日志",
+      "vendor": "Grok",
+      "label": "API 更新日志",
+      "ok": true,
+      "items": 0
     },
     {
       "id": "xero/官方博客",
@@ -1118,6 +1538,20 @@
       "label": "科技媒体",
       "ok": true,
       "items": 0
+    },
+    {
+      "id": "xingye/App Store 版本",
+      "vendor": "星野",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "yuanbao/App Store 版本",
+      "vendor": "元宝",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
     },
     {
       "id": "zhipu/发布记录",
