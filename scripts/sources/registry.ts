@@ -29,6 +29,7 @@ import { collectCursor, collectTrae, collectClaudeCode, collectCopilot, collectV
 import { collectMetaMuse, collectMetaMuseSpark, collectMetaMuseSparkMedia } from './meta';
 import { collectKukuRelease } from './kuku';
 import { collectFinanceDetail, collectFinanceList } from './finance';
+import { collectAppStore, APPSTORE_APPS } from './appstore';
 import type { CollectContext, RawItem, SourceDef } from './types';
 
 const SHORT = (s: string, n = 600) => (s.length > n ? `${s.slice(0, n)}…` : s);
@@ -231,6 +232,21 @@ const MEDIA_SOURCES: SourceDef[] = MEDIA_RULES.map((rule) => ({
   url: (rule.locale === 'en' ? MEDIA_FEEDS_EN : MEDIA_FEEDS)[0].url,
   sourceType: 'media',
   collect: (ctx) => collectFromMedia(rule, ctx),
+}));
+
+/**
+ * 「AI 移动端」：每个 App 一条信源，全部走 App Store 公开的 lookup 接口。
+ * 一家厂商在这里只对应一个 App，所以不需要额外的补充媒体来源——
+ * 版本发版本身就是最硬的信号。
+ */
+const APPSTORE_SOURCES: SourceDef[] = APPSTORE_APPS.map((app) => ({
+  vendorId: app.vendorId,
+  status: 'active',
+  label: 'App Store 版本',
+  url: `https://apps.apple.com/${app.country}/app/id${app.id}`,
+  sourceType: 'release-note',
+  topicId: 'ai-mobile',
+  collect: (ctx) => collectAppStore(app, ctx),
 }));
 
 export const SOURCES: SourceDef[] = [
@@ -674,6 +690,9 @@ export const SOURCES: SourceDef[] = [
     sourceType: 'official-post',
     collect: collectMiaoxiang,
   },
+
+  /* ── AI 移动端：App Store 版本更新 ── */
+  ...APPSTORE_SOURCES,
 
   /* ── 补充来源 A：IT之家产品标签页 ── */
   ...ITHOME_TAG_SOURCES,

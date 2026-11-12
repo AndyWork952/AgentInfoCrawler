@@ -297,6 +297,131 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     caveat: '官方博客 RSS 自带发布时间，只留标题含财务 / ERP / Business Central 的条目（CRM 类不进本主题）',
   },
   /**
+   * AI 移动端：全部走 App Store 公开 lookup 接口（版本号 + 发布时间 + 发布说明）。
+   * 它只返回**当前版本**、拿不到历史——某轮没跑就永久丢掉那一次发版，
+   * 所以这类信源对「每天都要跑」最敏感。发布说明由开发者自填，可能只有一句「体验优化」。
+   */
+  quark: {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id1160172628',
+    caveat: 'App Store 只返回当前版本，没有历史版本；发布说明多为「体验优化」这类占位文案',
+  },
+  'nami-ai': {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6737763506',
+    caveat: 'App Store 只返回当前版本，没有历史版本',
+  },
+  metaso: {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6478196963',
+    caveat: 'App Store 只返回当前版本；秘塔近三个月未发版，长期空属正常',
+  },
+  perplexity: {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/us/app/id1668000334',
+    caveat: '取美区商店（国内未上架），发布说明为英文',
+  },
+  'doubao-app': {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6459478672',
+    caveat: '只看 App 版本迭代；产品动态与生态动作在「AI 工作台 · 豆包」下',
+  },
+  'qwen-app': {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6466733523',
+    caveat: '只看 App 版本迭代；模型发版在「大模型更新」下',
+  },
+  'ernie-app': {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6446882473',
+    caveat: '应用商店里已更名「文心」；模型发版在「大模型更新」下',
+  },
+  'kimi-app': {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6474233312',
+    caveat: '只看 App 版本迭代；模型发版在「大模型更新」下',
+  },
+  'deepseek-app': {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6737597349',
+    caveat: '只看 App 版本迭代；模型发版在「大模型更新」下',
+  },
+  'workbuddy-app': {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6761374913',
+    caveat: '只看 App 版本迭代；产品动态与生态动作在「AI 工作台 · WorkBuddy」下',
+  },
+  yuanbao: {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6480446430',
+    caveat: '腾讯元宝只有移动端主入口，发布说明通常较具体（模型上线 / 功能升级）',
+  },
+  ima: {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6737188438',
+    caveat: '发布说明多为「修复已知问题」，版本号本身是主要信号',
+  },
+  'qoder-app': {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6768317705',
+    caveat: 'Qoder 的移动端（iOS）版本；IDE 桌面端进展在「AI 编程」下',
+  },
+  'coze-app': {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6747420043',
+    caveat: '发布说明多为「修复了一些已知问题」，版本号本身是主要信号',
+  },
+  jimeng: {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6503676563',
+    caveat: '即梦（图片 / 视频生成），发布说明常带新模型名称',
+  },
+  'doubao-study': {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6469102455',
+    caveat: '字节的教育向 AI 助手，与「豆包」是两个独立 App',
+  },
+  maoxiang: {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6475000292',
+    caveat: '字节的 AI 角色扮演 / 剧情产品，发布说明较笼统',
+  },
+  'trae-app': {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6761400733',
+    caveat: '字节的 AI 编程 App（与桌面端 Trae 分开跟踪），发版节奏慢',
+  },
+  kling: {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6670396916',
+    caveat: '快手可灵，发布说明常带新模型 / 新模板能力',
+  },
+  xingye: {
+    status: 'active',
+    label: 'App Store 版本',
+    url: 'https://apps.apple.com/cn/app/id6463076337',
+    caveat: 'MiniMax 的 AI 角色互动产品，发版频繁、说明偏功能向',
+  },
+  /**
    * 已迁出主题体系：GitHub 热榜现在是一条独立数据线（页面 /trending，数据 data/trending/）。
    * 这条定义保留只为让历史快照里的旧条目仍能安全解析——它已不在任何主题的厂商列表里，
    * 因此不会出现在主页，也不参与信源覆盖率统计。

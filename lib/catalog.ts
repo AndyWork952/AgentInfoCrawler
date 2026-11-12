@@ -337,6 +337,169 @@ export const VENDORS: Record<VendorId, Vendor> = {
     homepage: 'https://www.microsoft.com/en-us/dynamics-365/blog/',
   },
 
+  /* ─────────────── AI 移动端（App Store 版本） ─────────────── */
+
+  quark: {
+    id: 'quark',
+    name: '夸克',
+    company: '阿里巴巴',
+    color: '#5A5AF5',
+    tint: 'rgba(90,90,245,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id1160172628',
+  },
+  'nami-ai': {
+    id: 'nami-ai',
+    name: '纳米AI',
+    company: '360',
+    color: '#22B573',
+    tint: 'rgba(34,181,115,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6737763506',
+  },
+  metaso: {
+    id: 'metaso',
+    name: '秘塔AI搜索',
+    company: '秘塔科技',
+    color: '#3D5AFE',
+    tint: 'rgba(61,90,254,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6478196963',
+  },
+  perplexity: {
+    id: 'perplexity',
+    name: 'Perplexity',
+    company: 'Perplexity',
+    color: '#20808D',
+    tint: 'rgba(32,128,141,0.12)',
+    homepage: 'https://apps.apple.com/us/app/id1668000334',
+  },
+  'doubao-app': {
+    id: 'doubao-app',
+    name: '豆包 App',
+    company: '字节跳动',
+    color: '#534AB7',
+    tint: 'rgba(83,74,183,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6459478672',
+  },
+  'qwen-app': {
+    id: 'qwen-app',
+    name: '千问 App',
+    company: '阿里巴巴',
+    color: '#BA7517',
+    tint: 'rgba(186,117,23,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6466733523',
+  },
+  'ernie-app': {
+    id: 'ernie-app',
+    name: '文心 App',
+    company: '百度',
+    color: '#2932E1',
+    tint: 'rgba(41,50,225,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6446882473',
+  },
+  'kimi-app': {
+    id: 'kimi-app',
+    name: 'Kimi App',
+    company: '月之暗面',
+    color: '#111827',
+    tint: 'rgba(17,24,39,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6474233312',
+  },
+  'deepseek-app': {
+    id: 'deepseek-app',
+    name: 'DeepSeek App',
+    company: '深度求索',
+    color: '#4D6BFE',
+    tint: 'rgba(77,107,254,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6737597349',
+  },
+  'workbuddy-app': {
+    id: 'workbuddy-app',
+    name: 'WorkBuddy App',
+    company: '腾讯',
+    color: '#185FA5',
+    tint: 'rgba(24,95,165,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6761374913',
+  },
+  yuanbao: {
+    id: 'yuanbao',
+    name: '元宝',
+    company: '腾讯',
+    color: '#2B5CE6',
+    tint: 'rgba(43,92,230,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6480446430',
+  },
+  ima: {
+    id: 'ima',
+    name: 'ima',
+    company: '腾讯',
+    color: '#00A4FF',
+    tint: 'rgba(0,164,255,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6737188438',
+  },
+  'qoder-app': {
+    id: 'qoder-app',
+    name: 'Qoder App',
+    company: '阿里巴巴',
+    color: '#6C4CF1',
+    tint: 'rgba(108,76,241,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6768317705',
+  },
+  'coze-app': {
+    id: 'coze-app',
+    name: '扣子 App',
+    company: '字节跳动',
+    color: '#4D53E0',
+    tint: 'rgba(77,83,224,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6747420043',
+  },
+  jimeng: {
+    id: 'jimeng',
+    name: '即梦',
+    company: '字节跳动',
+    color: '#00C2B2',
+    tint: 'rgba(0,194,178,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6503676563',
+  },
+  'doubao-study': {
+    id: 'doubao-study',
+    name: '豆包爱学',
+    company: '字节跳动',
+    color: '#FF7A45',
+    tint: 'rgba(255,122,69,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6469102455',
+  },
+  maoxiang: {
+    id: 'maoxiang',
+    name: '猫箱',
+    company: '字节跳动',
+    color: '#FF6B9A',
+    tint: 'rgba(255,107,154,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6475000292',
+  },
+  'trae-app': {
+    id: 'trae-app',
+    name: 'TRAE App',
+    company: '字节跳动',
+    color: '#D4380D',
+    tint: 'rgba(212,56,13,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6761400733',
+  },
+  kling: {
+    id: 'kling',
+    name: '可灵 AI',
+    company: '快手',
+    color: '#FF5000',
+    tint: 'rgba(255,80,0,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6670396916',
+  },
+  xingye: {
+    id: 'xingye',
+    name: '星野',
+    company: 'MiniMax',
+    color: '#EC5B4C',
+    tint: 'rgba(236,91,76,0.10)',
+    homepage: 'https://apps.apple.com/cn/app/id6463076337',
+  },
+
   /**
    * 发现型条目：GitHub 上当下涨得最快的开源项目。
    *
@@ -378,6 +541,47 @@ export const TOPICS: Topic[] = [
       'xiaomi-mimo',
       'baidu-kuku',
       'meta-muse',
+    ],
+    available: true,
+  },
+  {
+    /**
+     * 移动端不是「产品品类」而是「分发形态」，所以这里不重收 AI 工作台的厂商：
+     * 豆包 / 千问 / 文心 / Kimi / DeepSeek 一律以「App」后缀另立 id，
+     * 观察的是「App 版本怎么迭代」，与「AI 工作台」里的产品动态互不覆盖。
+     * 边界：只收 App Store 上有独立版本节奏的移动优先产品；
+     * 桌面 / Web 端的更新不进这里（那属于 AI 工作台）。
+     */
+    id: 'ai-mobile',
+    name: 'AI 移动端',
+    description: '移动端 AI 助手的 App 版本迭代与发布说明',
+    // App 发版是周更节奏，24 小时窗口多数时候只有一两条
+    defaultWindow: '7d',
+    vendors: [
+      // 阿里系
+      'quark',
+      'qwen-app',
+      'qoder-app',
+      // 字节系
+      'doubao-app',
+      'coze-app',
+      'jimeng',
+      'doubao-study',
+      'maoxiang',
+      'trae-app',
+      // 腾讯系
+      'yuanbao',
+      'workbuddy-app',
+      'ima',
+      // 其他
+      'ernie-app',
+      'kimi-app',
+      'deepseek-app',
+      'nami-ai',
+      'metaso',
+      'perplexity',
+      'kling',
+      'xingye',
     ],
     available: true,
   },

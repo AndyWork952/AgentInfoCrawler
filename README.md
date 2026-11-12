@@ -2,13 +2,14 @@
 
 每天定时搜罗过去 24 小时内国内外 AI 产品的更新，按「**主题 → 厂商**」两级 Tab 分层浏览，用于竞品调研。
 
-- **五个主题**（主题行按此顺序）：
+- **六个主题**（主题行按此顺序）：
   - **AI 工作台** —— Agent 型产品（WorkBuddy / 豆包 / 扣子 Coze / QoderWake / 千问办公 / 妙想 Work / MiMo 桌面端 / 库库AI / Meta Muse 等）的功能更新与生态动作；基础模型公司不在此主题（见「大模型更新」）
+  - **AI 移动端** —— 移动端 AI 助手的 **App 版本迭代**（阿里系：夸克 / 千问 App / Qoder App；字节系：豆包 App / 扣子 App / 即梦 / 豆包爱学 / 猫箱 / TRAE App；腾讯系：元宝 / WorkBuddy App / ima；另有文心 App / Kimi App / DeepSeek App / 纳米AI / 秘塔 / Perplexity / 可灵 AI / 星野）。信源是 App Store 公开接口，看的是版本号与发布说明；默认 7 天窗口。已有厂商一律带「App」后缀单列——移动端是分发形态而非产品品类，与 AI 工作台里同一厂商的产品动态互不覆盖
   - **财务 AI** —— 财务 / 费控 / 月结 / ERP 方向的 AI 工作台与 Agent（合思 / 每刻 / Ramp / Expensify / Xero / OneStream / Dynamics 365）。默认 7 天窗口（财务产品多为周更 / 月更）。边界：必须接账本 / 凭证 / 单据、Agent 能多步执行且有审计痕迹；通用大模型、纯记账开票 SaaS、单点 OCR 不进这里
   - **大模型更新** —— 国内外基础大模型的发版与迭代（含 Meta Muse Spark / World Labs 等），可按「大语言模型 / 多模态 / 世界模型」筛选
   - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…）的产品进展
   - **AI 漫剧** —— 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向（含红果 / 抖音 / 快手的站内热度）。排在最后：它是「内容赛道」情报，与其他「工具 / 模型」主题不是同一视角
-- **覆盖厂商**：共 39 家（详见「信源覆盖情况」）
+- **覆盖厂商**：共 59 家（详见「信源覆盖情况」）
 - **独立页**：`/reading`「WaytoAGI 精选」、`/trending`「GitHub 热榜」——这两者的数据不来自厂商快照，各有独立数据线，单独成页、不参与厂商 Tab 与「来源」筛选
 - **部署**：Vercel；全流程无人值守——GitHub Actions 每天两轮抓取 → 快照提交回仓库 → Vercel 自动重新部署。唯一待办：中文对照与 AI 摘要需配置 `LLM_PROVIDER` 才生效（见「AI 摘要（可选）」）
 
@@ -68,7 +69,7 @@ lib/                  types（数据模型）、catalog（主题与厂商字典�
 scripts/
   crawl.ts            抓取入口（厂商快照 + 在读 + 热榜 + star 台账）
   sources/registry.ts 全部信源注册表（一手官方 + 补充媒体）
-  sources/*.ts        各采集器：rss / media / ithome-tag / caifuhao / kuku / dataeye / models / meta / coding / reading / trending
+  sources/*.ts        各采集器：rss / media / ithome-tag / caifuhao / kuku / dataeye / models / meta / coding / reading / trending / finance / appstore
   lib/                http（UA / 超时 / 重试 / 代理）、dates、summarize、i18n、snapshot、reading-store、trending-store、star-ledger
   health-summary.mjs  CI 汇总：跨天比对 health，连续失败标红
   e2e-ui.mjs          前端交互回归（真实 Chrome + CDP，零依赖）
@@ -176,6 +177,24 @@ WaytoAGI（通往 AGI 之路）的「近 7 日更新日志」把社区每天值�
 > 财务类官网普遍是营销页：列表卡片绝大多数**不写发布时间**，详情页又常由前端渲染。因此只建了两种抓法（`finance.ts`）：`list`（卡片自带日期）与 `detail`（进详情页读 `datePublished` / `og:published_time`）；**拿不到日期的一律丢弃**——宁可漏，也不把「不知道哪天发的」塞进时间流。Ramp / OneStream 按月发版，7 天窗口里经常为空，属正常。
 >
 > 金蝶 / 用友 / QuickBooks / FloQast 实测既无可靠日期、也没有可用 feed（QuickBooks 域名直接连接失败），**不接入**，否则只会多出几个永远空白的厂商 Tab。
+
+**AI 移动端**（App 版本迭代）
+
+| 家族 | App（trackId） |
+| --- | --- |
+| 阿里 | 夸克 `1160172628` · 千问 App `6466733523` · Qoder App `6768317705` |
+| 字节 | 豆包 App `6459478672` · 扣子 App `6747420043` · 即梦 `6503676563` · 豆包爱学 `6469102455` · 猫箱 `6475000292` · TRAE App `6761400733` |
+| 腾讯 | 元宝 `6480446430` · WorkBuddy App `6761374913` · ima `6737188438` |
+| 其他 | 文心 App `6446882473` · Kimi App `6474233312` · DeepSeek App `6737597349` · 纳米AI `6737763506` · 秘塔AI搜索 `6478196963` · Perplexity `1668000334`（美区） · 可灵 AI `6670396916` · 星野 `6463076337` |
+
+> 已有厂商一律带「App」后缀单列：豆包（AI 工作台）与「豆包 App」（版本发版）是两个观察维度，共用一个 id 会让两个 Tab 内容混在一起。秘塔 2026-08 后未发版，长期空属正常。
+
+> 全部走 `https://itunes.apple.com/lookup?id=<trackId>&country=<cn|us>`（见 `appstore.ts`）：免费、免鉴权、不封 IP，直接返回 `version` / `currentVersionReleaseDate` / `releaseNotes`，不用解析 HTML。两个坑：
+>
+> 1. **只返回当前版本，没有历史**。某轮 CI 没跑、而那期间又发了版，那个版本就永久丢了（官网更新日志能靠宽窗口回补，这里不行）。
+> 2. **并发会被限流**。9 个 App 同时打 Apple 接口时，实测每轮会随机挂一两个（单独跑都正常），所以采集器里加了串行闸门，每次请求间隔 200ms。
+
+> 发布说明由开发者自填，「修复了一些问题」「进行了一些体验优化」这类占位文案信息量为零——照实展示、不臆造内容，版本号本身至少能说明「今天发过版」。
 
 ### 补充来源（每家都挂）
 

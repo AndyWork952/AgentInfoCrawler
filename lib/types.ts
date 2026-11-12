@@ -1,5 +1,11 @@
 /** 主题（一级 Tab）标识 */
-export type TopicId = 'super-agent' | 'ai-drama' | 'llm-update' | 'ai-coding' | 'finance-ai';
+export type TopicId =
+  | 'super-agent'
+  | 'ai-mobile'
+  | 'finance-ai'
+  | 'llm-update'
+  | 'ai-coding'
+  | 'ai-drama';
 
 /** 厂商（二级 Tab）标识 */
 export type VendorId =
@@ -50,6 +56,29 @@ export type VendorId =
   | 'xero'
   | 'onestream'
   | 'ms-dynamics'
+  /* AI 移动端 —— App Store 版本更新。
+   * 已有厂商用「App」后缀另立 id：豆包（产品动态）与「豆包 App」（版本发版）
+   * 是两个不同的观察维度，共用一个 id 会让两个 Tab 内容混在一起。 */
+  | 'quark'
+  | 'nami-ai'
+  | 'metaso'
+  | 'perplexity'
+  | 'doubao-app'
+  | 'qwen-app'
+  | 'ernie-app'
+  | 'kimi-app'
+  | 'deepseek-app'
+  | 'workbuddy-app'
+  | 'yuanbao'
+  | 'ima'
+  | 'qoder-app'
+  | 'coze-app'
+  | 'jimeng'
+  | 'doubao-study'
+  | 'maoxiang'
+  | 'trae-app'
+  | 'kling'
+  | 'xingye'
   /** 发现型：GitHub Trending 上当下涨得最快的 AI 开源项目（榜单快照） */
   | 'github-trending';
 

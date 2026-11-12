@@ -628,7 +628,7 @@ async function main() {
     if (latestSnap) {
       const snap = JSON.parse(readFileSync(`${snapDir}/${latestSnap}`, 'utf8'));
       const items = snap.items ?? [];
-      const LIVE_TOPICS = ['super-agent', 'finance-ai', 'llm-update', 'ai-coding', 'ai-drama'];
+      const LIVE_TOPICS = ['super-agent', 'ai-mobile', 'finance-ai', 'llm-update', 'ai-coding', 'ai-drama'];
       const expectedTopic = new Map();
       for (const [topicId, vendors] of Object.entries(TOPIC_OF_VENDOR)) {
         for (const v of vendors) expectedTopic.set(v, topicId);
