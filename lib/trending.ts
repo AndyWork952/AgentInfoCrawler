@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { readArchivedDays } from './archive';
 import { beijingDayKey } from './format';
 import type { TrendingFeed, TrendingIssue, TrendingRepoStat, TrendingSnapshot } from './types';
 
@@ -21,6 +22,11 @@ function readSnapshots(): TrendingSnapshot[] {
     } catch (err) {
       console.warn(`[trending] 跳过无法解析的快照 ${file}:`, err);
     }
+  }
+  // 90 天前的每日快照按月归档（见 scripts/prune-data.ts）。
+  // 归档仍保留每一期，所以「连续在榜」的日期连续性不受影响。
+  for (const archived of readArchivedDays<TrendingSnapshot>(TRENDING_DIR)) {
+    if (Array.isArray(archived.daily) || Array.isArray(archived.weekly)) snapshots.push(archived);
   }
   return snapshots.sort((a, b) => a.date.localeCompare(b.date));
 }

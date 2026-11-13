@@ -9,6 +9,7 @@
     "start": "next start",
     "crawl": "node --env-file-if-exists=.env --import tsx scripts/crawl.ts",
     "crawl:dry": "node --env-file-if-exists=.env --import tsx scripts/crawl.ts --dry-run",
+    "prune": "node --import tsx scripts/prune-data.ts",
     "typecheck": "tsc --noEmit",
     "e2e": "node scripts/e2e-ui.mjs"
   },

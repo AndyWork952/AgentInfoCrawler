@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { readArchivedDays } from './archive';
 import type { ReadingEntry, ReadingFeed, ReadingSnapshot } from './types';
 
 const READING_DIR = path.join(process.cwd(), 'data', 'reading');
@@ -19,6 +20,10 @@ function readSnapshots(): ReadingSnapshot[] {
     } catch (err) {
       console.warn(`[reading] 跳过无法解析的快照 ${file}:`, err);
     }
+  }
+  // 90 天前的每日快照按月归档（见 scripts/prune-data.ts）
+  for (const archived of readArchivedDays<ReadingSnapshot>(READING_DIR)) {
+    if (Array.isArray(archived.entries)) snapshots.push(archived);
   }
   return snapshots.sort((a, b) => a.date.localeCompare(b.date));
 }

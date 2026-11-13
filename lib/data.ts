@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { readArchivedDays } from './archive';
 import { ACTIVE_VENDOR_IDS, TOPICS } from './catalog';
 import type { Feed, NewsItem, Snapshot } from './types';
 
@@ -29,6 +30,10 @@ function readSnapshots(): Snapshot[] {
     } catch (err) {
       console.warn(`[data] 跳过无法解析的快照 ${file}:`, err);
     }
+  }
+  // 90 天前的每日快照会被按月归档（见 scripts/prune-data.ts），展开后与每日文件等价
+  for (const archived of readArchivedDays<Snapshot>(SNAPSHOT_DIR)) {
+    if (Array.isArray(archived.items)) snapshots.push(archived);
   }
   return snapshots.sort((a, b) => a.date.localeCompare(b.date));
 }

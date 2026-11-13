@@ -78,6 +78,13 @@ jobs:
             npm run crawl
           fi
 
+      - name: 归档旧快照（保留 90 天）
+        # 每日文件按月归档成 data/<线>/archive/YYYY-MM.json，条目一条不丢，
+        # 只是把「一年 1000+ 个文件」压成「每月一个」。
+        # 归档失败不能拖垮本轮抓取：数据照常提交，旧文件留到下次再收。
+        continue-on-error: true
+        run: npm run prune
+
       - name: 提交快照
         run: |
           git config user.name  "github-actions[bot]"

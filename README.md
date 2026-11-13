@@ -75,10 +75,17 @@ scripts/
   e2e-ui.mjs          前端交互回归（真实 Chrome + CDP，零依赖）
 data/
   snapshots/YYYY-MM-DD.json  每日厂商快照（提交进仓库即历史存档）
+  */archive/YYYY-MM.json     90 天前的每日快照按月归档：文件数封顶，条目一条不丢
   reading/  trending/        两条独立数据线，同样提交进仓库
   stars/ledger.json          star 台账：fullName → [{date, stars}]，跨天做差得实测增量
   i18n/zh.json               热榜译法词库（同仓只翻一次）
 ```
+
+**数据保留**：三条数据线每天各写一个文件，只增不删迟早把仓库塞满文件。CI 每轮抓完会跑
+`npm run prune`（`scripts/prune-data.ts`），把早于 90 天的每日文件合并成 `archive/YYYY-MM.json`，
+读取侧展开 `days` 即可，页面「全部时间」照旧能回看。两个边界：归档只压文件数、**不减小 `.git`**
+（每天的提交里都有一份完整快照 blob，真要瘦身得重写历史）；健康度只统计最近 7 天，归档里的
+`health` 不再参与。本地调试：`npm run prune -- --dry-run --keep-days=30`。
 
 ## 信源覆盖情况
 
