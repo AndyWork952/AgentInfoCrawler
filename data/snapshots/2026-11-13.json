@@ -1,8 +1,81 @@
 {
   "date": "2026-11-13",
-  "generatedAt": "2026-11-13T02:18:07.427Z",
+  "generatedAt": "2026-11-13T11:46:54.391Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-f3e3c306dba5",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude 出现大量报错，Anthropic 官方公告称正在调查",
+      "titleZh": "Claude 出现大量报错，Anthropic 官方公告称正在调查",
+      "summary": "Anthropic 官方公告称：“我们正在调查用户在 Claude.ai 和 Claude Code 上进行身份验证时遇到的问题。我们将尽快提供最新进展。”",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/026/905.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-13T18:31:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-303f5ea10ba8",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic IPO 认购需求约为 6 倍：拟募资最高 644 亿美元，目标估值约 1.4 万亿美元",
+      "titleZh": "Anthropic IPO 认购需求约为 6 倍：拟募资最高 644 亿美元，目标估值约 1.4 万亿美元",
+      "summary": "AnthropicIPO 认购倍数达 6 倍，拟募资最高 644 亿美元，私募配售再募 260 亿美元，英伟达拟认购 100 亿私募股票，目前年化营收达 810 亿美元。##人工智能##",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/026/671.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-13T12:49:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-e80a412e176b",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax，狂卷字节、OpenAI",
+      "titleZh": "MiniMax，狂卷字节、OpenAI",
+      "summary": "到了图片编辑榜，OpenAI 依然守住第一，字节升至第六，MiniMax 也爬到了第十二 ... 相比之下，OpenAI 和字节的模型单次出图时间都在 1 分钟左右 ... OpenAI 和字节同样可以提速、降价，而且用户规模更大的厂商，更容易靠规模效应摊薄成本。",
+      "summaryZh": "",
+      "url": "https://www.36kr.com/p/4068067240334466",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-11-13T11:21:47.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-20f0414e6dd3",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Is Mark Zuckerberg's cute new AI assistant a surveillance trap? Why child safety experts are sounding the alarm over Meta Muse",
+      "titleZh": "Is Mark Zuckerberg's cute new AI assistant a surveillance trap? Why child safety experts are sounding the alarm over Meta Muse",
+      "summary": "While Mark Zuckerberg frames Meta’s Muse as a \"fun, completely customizable character,\" child digital safety experts warn of a new youth digital crisis. Here, what's at stake as the cute AI agent prepares to land in more countries.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/vpn/vpn-privacy-security/is-mark-zuckerbergs-cute-new-ai-assistant-a-surveillance-trap-why-child-safety-experts-are-sounding-the-alarm-over-meta-muse",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-13T11:15:36.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "tencent-hunyuan-fc3266848ed1",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "腾讯混元发布实时语音模型 Hy Realtime：能说会唱、还能调用工具",
+      "titleZh": "腾讯混元发布实时语音模型 Hy Realtime：能说会唱、还能调用工具",
+      "summary": "该模型在语音理解、指令遵循、拟人化表达等基础对话能力上有优异表现，同时新增 Agentic 工具调用与唱歌能力 ... Hy Realtime 已在元宝语音通话、腾讯客服等产品上线，近期也将上线腾讯云，对外提供 API 服务 ... 官方表示，Hy Realtime 仍在不断迭代，下一步将重点在双工交互、长期个性化记忆、前后台 Agent 交互上等方面不断提升，为用户带来更好的交互体验。",
+      "summaryZh": "",
+      "url": "https://www.donews.com/news/detail/3/6772084.html",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-11-13T11:13:17.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
     {
       "id": "anthropic-0c93a405a2eb",
       "topicId": "llm-update",
@@ -16,6 +89,23 @@
       "sourceType": "media",
       "publishedAt": "2026-11-13T09:36:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-93c63c24437c",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "腾讯混元发布实时语音模型 Hy Realtime：能说会唱、还能调用工具，已在元宝语音通话、腾讯客服等上线",
+      "titleZh": "腾讯混元发布实时语音模型 Hy Realtime：能说会唱、还能调用工具，已在元宝语音通话、腾讯客服等上线",
+      "summary": "IT之家 11 月 13 日消息，腾讯混元今日发布全新实时语音模型 Hy Realtime。该模型在语音理解、指令遵循、拟人化表达等基础对话能力上有优异表现，同时新增 Agentic 工具调用与唱歌能力。 Hy Realtime 已在元宝语音通话、腾讯客服等产品上线 ，近期也将上线腾讯云，对外提供 API 服务。 官方表示，Hy Realtime 仍在不断迭代，下一步将重点在双工交互、长期个性化记忆、前后台 Agent 交互上等方面不断提升，为用户带来更好的交互体验。 当前版本可通过最新版元宝 App 体验，在语音通话功能中选择“初语”音色；也可访问网页 Demo 进行部分能力体验。 https://rtcube.cloud.tencent.com/component/hunyuan/index.html IT之家附官方介绍如下： Hy Realtime 在理解用户意图和指令遵循方面表现出…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/026/825.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-13T08:41:34.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
     },
     {
       "id": "anthropic-6528d8e0ea88",
@@ -43,6 +133,90 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-13T07:33:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-f3b102e39fa0",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "京博控股集团与千问办公达成战略合作，共创化工行业AI Native标杆",
+      "titleZh": "京博控股集团与千问办公达成战略合作，共创化工行业AI Native标杆",
+      "summary": "近日，京博控股集团与千问办公达成战略合作，明确全集团将基于千问办公打造AI Native组织。后续双方将围绕科研创新、生产运营优化、经营分析、流程组织重构等核心场景展开合作，共同探索化工行业的智能化升级路径。京博控股集团执行董事、首席轮值总裁栾波，集团轮值总裁兼海外总裁汪君华和千问办公CEO陈宇森等共同出席了本次战略合作签约仪式。 图示 京博控股集团和千问办公战略合作签约现场 京博控股集团是中国500强企业，向全球50余个国家和地区提供高性能新材料、高端化学品、高端装备智造、数智化解决方案与安环能碳配套服务系统。依托千问办公，京博将在化工、新材料等核心生产场景，探索用Agent重塑流程架构，实现增收提效；另一方面，京博将借助千问办公沉淀管理经验，提升公司整体运营效率。 栾波表示，基于千问办公的能力，期待双方能够在研发、生产、组织管理上优化创新，共同打造化工行业AI Native标杆企业。 …",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/TVkq6K4xkcX9zKSN.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-13T07:27:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-9e3accf9b02b",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "不用显卡：玩家靠停产傲腾内存跑通 2.8 万亿参数 Kimi K3 AI 模型，每秒输出 1.5 词元",
+      "titleZh": "不用显卡：玩家靠停产傲腾内存跑通 2.8 万亿参数 Kimi K3 AI 模型，每秒输出 1.5 词元",
+      "summary": "IT之家 11 月 13 日消息，网友 u/IndividualSurvival 于 11 月 2 日在 Reddit 社区发帖，分享了一项家庭实验室尝试，在不配备显卡的情况下，使用已停产的英特尔傲腾持久内存， 成功运行 2.8 万亿参数的月之暗面 Kimi K3 模型。 IT之家注：“傲腾”（Intel Optane）是一套基于 3D XPoint 的内存与存储产品技术，是英特尔与美光共同开发的非易失性存储技术。该网友使用傲腾持久内存 200 系列，外形和安装方式接近服务器内存条，单条提供 128GB、256GB 和 512GB 三种容量，针对第三代至强可扩展处理器平台设计。 在配置方面，该网友使用 40 核第三代英特尔至强可扩展处理器（原文并未明确具体规格），以及傲腾持久内存 200 系列（原文并未明确具体容量），并使用 App Direct 模式（DRAM 和傲腾作为两个独立的数据空…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/026/759.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-13T07:14:29.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "kimi-app-0def6bd15d04",
+      "topicId": "ai-mobile",
+      "vendorId": "kimi-app",
+      "title": "v3.1.9 · 你不能夺走你教给我的知识。",
+      "titleZh": "v3.1.9 · 你不能夺走你教给我的知识。",
+      "summary": "修复了一些bug，优化了一些交互",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6474233312?v=3.1.9",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-13T05:09:01.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-4015d8da94a3",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "数学界震动，Claude一口气写下19万行源码，揪出13年前证明错误",
+      "titleZh": "数学界震动，Claude一口气写下19万行源码，揪出13年前证明错误",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4067629942707072",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-13T03:46:32.423Z",
+      "lang": "zh"
+    },
+    {
+      "id": "yuanbao-1078fb2f01ec",
+      "topicId": "ai-mobile",
+      "vendorId": "yuanbao",
+      "title": "v2.93.0 · 首页体验优化，界面更简洁，操作更高效",
+      "titleZh": "v2.93.0 · 首页体验优化，界面更简洁，操作更高效",
+      "summary": "商品推荐展示升级，多款商品集中呈现，浏览对比更方便，点击即可直达商品列表页",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6480446430?v=2.93.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-13T02:54:02.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-c3a68fa736dd",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "谷歌今日「换脑」，轻量之王Gemini 4 Hydrogen反杀旗舰",
+      "titleZh": "谷歌今日「换脑」，轻量之王Gemini 4 Hydrogen反杀旗舰",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4067541215400833",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-13T02:30:27.988Z",
       "lang": "zh"
     },
     {
@@ -99,6 +273,76 @@
       "sourceName": "DataEye",
       "sourceType": "ranking",
       "publishedAt": "2026-11-13T00:05:51.822Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-af0ef20df201",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "年末资产盘点发现账实差异，电子会计档案怎...",
+      "titleZh": "年末资产盘点发现账实差异，电子会计档案怎...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3208",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-13T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-8b4653f0f1f6",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业融资或引入投资时，电子会计档案怎样支...",
+      "titleZh": "企业融资或引入投资时，电子会计档案怎样支...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3207",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-13T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-6a401c2a5c7f",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业出海后电子会计档案如何衔接多币种、多...",
+      "titleZh": "企业出海后电子会计档案如何衔接多币种、多...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3206",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-13T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-dc29bddd0f8d",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "工程项目跨年结算，电子会计档案怎样串起合...",
+      "titleZh": "工程项目跨年结算，电子会计档案怎样串起合...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3205",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-13T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-9a0963663640",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "10秒生成4K图：MiniMax再次拿出开源SOTA",
+      "titleZh": "10秒生成4K图：MiniMax再次拿出开源SOTA",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4066749635155078",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-12T23:54:53.277Z",
       "lang": "zh"
     },
     {
@@ -315,6 +559,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-12T12:53:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-0b8fd8ea351c",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "腾讯加码短剧：微信“看一看”内测短剧入口",
+      "titleZh": "腾讯加码短剧：微信“看一看”内测短剧入口",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4066715555386499",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-12T12:12:09.416Z",
       "lang": "zh"
     },
     {
@@ -634,7 +892,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 7
+      "items": 5
     },
     {
       "id": "anthropic/Newsroom",
@@ -697,7 +955,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 5
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -753,7 +1011,7 @@
       "vendor": "DeepSeek App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "deepseek/更新日志",
@@ -767,7 +1025,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -816,7 +1074,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "google/官方博客",
@@ -858,7 +1116,7 @@
       "vendor": "Kimi App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "kling/App Store 版本",
@@ -879,7 +1137,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 84
+      "items": 86
     },
     {
       "id": "maoxiang/App Store 版本",
@@ -893,7 +1151,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -935,7 +1193,7 @@
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "metaso/App Store 版本",
@@ -970,7 +1228,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -1012,7 +1270,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "openai/官方博客",
@@ -1110,7 +1368,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -1152,7 +1410,7 @@
       "vendor": "WorkBuddy App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "worldlabs/官方博客",
@@ -1173,7 +1431,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "id": "xero/官方博客",
@@ -1215,7 +1473,7 @@
       "vendor": "元宝",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "zhipu/发布记录",
