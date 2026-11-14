@@ -1,8 +1,32 @@
 {
   "date": "2026-11-14",
-  "generatedAt": "2026-11-14T01:55:03.356Z",
+  "generatedAt": "2026-11-14T11:07:53.283Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-11-13",
+      "date": "2026-11-13",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "第七期 AI 硬件训练营结营战报：从第一次上手到真正创造",
+        "Next Token 的 30 条 AI 领域的核心认知",
+        "全球第二的视频模型来了！我一口气实测了13条片子",
+        "惊人的一致性！Seedream 5.5实测！",
+        "开源/10秒出4K/超长文本/... 我实测出了MiniMax H3-Image擅长的四类新玩法",
+        "用豆包工作，构建你的第一个产品",
+        "如何给 AI 短剧拆分镜：60 个镜头是怎么来的，附我在用的分镜技能"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/RWVFw10qxiYv75kpoBccWkRTnR5?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/UohZwna8mi6ljYk64tBcKRmunhe?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/CeIgwWickirFupkJg1qcBst5nwh?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/GtDNwx9kki4jxikVmlpc9jrmnhe?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/SF9awy5rbiSPFskoquwcBkPDn4c?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/CrfNwRWgwitb7xkkloYcCn8pn3c?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/OMj0wuzXWih77nkgLq6cbhZ8n2w?from=from_copylink"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-11-12",
       "date": "2026-11-12",
