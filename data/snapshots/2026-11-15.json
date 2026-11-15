@@ -1,8 +1,106 @@
 {
   "date": "2026-11-15",
-  "generatedAt": "2026-11-15T01:27:04.291Z",
+  "generatedAt": "2026-11-15T11:41:57.719Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-e0b36594be60",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "澳大利亚央行研究：AI 最先冲击年轻劳动者，尤其是软件、客服岗位",
+      "titleZh": "澳大利亚央行研究：AI 最先冲击年轻劳动者，尤其是软件、客服岗位",
+      "summary": "澳大利亚储备银行研究显示，自 ChatGPT 推出以来，AI 高影响职业招聘岗位降幅最大，15 至 24 岁年轻人和应届生就业率更低、失业率更高。但研究尚未证明直接因果关系，宏观经济因素同样关键。#AI就业冲击# #年轻人求职#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/027/432.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-15T19:03:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-e0b36594be60",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "澳大利亚央行研究：AI 最先冲击年轻劳动者，尤其是软件、客服岗位",
+      "titleZh": "澳大利亚央行研究：AI 最先冲击年轻劳动者，尤其是软件、客服岗位",
+      "summary": "澳大利亚储备银行研究显示，自 ChatGPT 推出以来，AI 高影响职业招聘岗位降幅最大，15 至 24 岁年轻人和应届生就业率更低、失业率更高。但研究尚未证明直接因果关系，宏观经济因素同样关键。#AI就业冲击# #年轻人求职#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/027/432.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-15T19:03:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-1aae5214b40b",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "开发者借助 Claude 开发出体积仅 97KB 水下探索模拟项目 Abyssal Garden",
+      "titleZh": "开发者借助 Claude 开发出体积仅 97KB 水下探索模拟项目 Abyssal Garden",
+      "summary": "开发者借助 Claude 仅用 97KB 代码实现完整水下探索场景，所有视觉元素均由代码实时生成，从初始提示词到逐步迭代功能，AI 全程自主编写并检查代码。#AI编程#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/027/406.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-15T16:58:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-2636c8d15020",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "买了跑步机却还得付钱看视频？国外老哥一怒之下决定用Claude破解",
+      "titleZh": "买了跑步机却还得付钱看视频？国外老哥一怒之下决定用Claude破解",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4069713201386369",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-15T09:00:42.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-9bfcd451fa15",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "当Gemini被戏称为“美国豆包”，张一鸣也活成了“中国布林”",
+      "titleZh": "当Gemini被戏称为“美国豆包”，张一鸣也活成了“中国布林”",
+      "summary": "在太平洋两岸的科技版图上，一种奇妙的镜像正在发生。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8205798.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-15T08:06:47.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-8a97c0024ed2",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi估值500亿美元，月之暗面为什么急着拆掉海外架构？",
+      "titleZh": "Kimi估值500亿美元，月之暗面为什么急着拆掉海外架构？",
+      "summary": "只看估值，月之暗面的故事已经足够耀眼。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8205584.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-15T02:30:39.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-4a3bca0d648c",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "5.11.3 版本发布 🚀（2026-11-15）",
+      "titleZh": "5.11.3 版本发布 🚀（2026-11-15）",
+      "summary": "新增会话流快速问答入口，可在对话中快速发起推荐问答或切回 Agent 模式修复定时任务云端任务混入「这台电脑」本地列表的问题修复任务运行会话顶栏编辑时，分组下拉缺少新建分组与选择本地文件夹选项的问题修复置顶任务通过右键菜单移入分组时与拖拽行为不一致，取消置顶后未直接落到目标分组的问题偶现修复拖拽任务时侧栏出现空白置顶区的问题修复定时任务侧栏入口与聚合页未读红点点击后未及时消失的问题修复本地历史会话在特定情况下从侧栏任务列表中丢失的问题修复设置独立窗口在浅色模式下错误显示为深色的问题，以及无外观权限账号被云端外观配置强制切换至深色的问题修复运行期间切换至新上架皮肤后主窗口回退为浅色的问题修复企业版账号未折叠限频付费线路的问题修复 CE 会话缺少项目资源注册导致项目相关 MCP 工具和技能目录不可用的问题修复 Buddy 应用请求未走正确域名端点的问题",
+      "summaryZh": "",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-11-3-版本发布-🚀-2026-11-15",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-15T00:00:00+08:00",
+      "lang": "zh"
+    },
     {
       "id": "meta-muse-035b1ff05d5a",
       "topicId": "super-agent",
@@ -157,7 +255,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "anthropic/Newsroom",
@@ -171,7 +269,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -220,7 +318,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -290,7 +388,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -388,7 +486,7 @@
       "vendor": "可灵 AI",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "line/reading",
@@ -493,7 +591,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -535,7 +633,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/官方博客",
@@ -640,7 +738,7 @@
       "vendor": "WorkBuddy",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/科技媒体",
@@ -675,7 +773,7 @@
       "vendor": "WorkBuddy App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "worldlabs/官方博客",
