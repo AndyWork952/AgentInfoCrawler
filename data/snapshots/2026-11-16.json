@@ -1,8 +1,123 @@
 {
   "date": "2026-11-16",
-  "generatedAt": "2026-11-16T01:30:21.809Z",
+  "generatedAt": "2026-11-16T12:19:56.659Z",
   "source": "live",
   "items": [
+    {
+      "id": "deepseek-d337ac2a039d",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek又来掀桌子了！官方App全套能力开放API，联网搜索价格不到OpenAI、Claude的8%",
+      "titleZh": "DeepSeek又来掀桌子了！官方App全套能力开放API，联网搜索价格不到OpenAI、Claude的8%",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/NWmk4epBL0jPAUtpKSKb?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T14:38:24.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-3a8813f132e1",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "腾讯混元发布Hy4 flash，单任务成本仅为 Hy4 的 5%",
+      "titleZh": "腾讯混元发布Hy4 flash，单任务成本仅为 Hy4 的 5%",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/ejVJGwMvIIvplY8yio5r?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T14:23:27.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "deepseek-af3589fb3bbd",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek「限额」？多名网友反馈收到提示：使用额度已达上限",
+      "titleZh": "DeepSeek「限额」？多名网友反馈收到提示：使用额度已达上限",
+      "summary": "从社交平台上公开的用户反馈来看，相关限制标准似乎并不一致，变化主要来自三大方面：多名用户收到提示称，由于「算力不足」，「不再支持超过 7 天不活跃的长对话」... 另有用户表示，在连续使用 DeepSeek 不到 2 小时后，就收到了「因服务器繁忙，使用额度已达上限」的提示 ... 当天傍晚，根据 DeepSeek 状态页显示，大约 16 时 58 分，DeepSeek 网页/API 部分中断，受",
+      "summaryZh": "",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34490312",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T12:05:37.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-58fa7b11fa06",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "实测千问办公电商版：3小时做完开店筹备，却栽在“生图幻觉”上",
+      "titleZh": "实测千问办公电商版：3小时做完开店筹备，却栽在“生图幻觉”上",
+      "summary": "用AI开店，3小时省下几千块？",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8195721.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T10:16:52.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-b4964d95b05a",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包和WorkBuddy，决战“上班时间”",
+      "titleZh": "豆包和WorkBuddy，决战“上班时间”",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4072234384741253",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T09:57:56.749Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-b4964d95b05a",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "豆包和WorkBuddy，决战“上班时间”",
+      "titleZh": "豆包和WorkBuddy，决战“上班时间”",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4072234384741253",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T09:57:56.749Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-fa20630341c0",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic CEO 阿莫迪：算力是最深层的商业难题",
+      "titleZh": "Anthropic CEO 阿莫迪：算力是最深层的商业难题",
+      "summary": "近日 Anthropic CEO 阿莫迪与摩根大通戴蒙对谈时，称算力是公司面临的最深层商业难题，公司上市正是为了储备现金应对算力需求的不确定性，还谈及了 Anthropic 高达 9000 亿美元的算力相关承诺。##Anthropic##",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/027/505.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T09:52:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-563f0021b40d",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "“第二代豆包手机”努比亚 NaviX Ultra 星空典藏版全平台开售，6,999 元",
+      "titleZh": "“第二代豆包手机”努比亚 NaviX Ultra 星空典藏版全平台开售，6,999 元",
+      "summary": "IT之家 11 月 16 日消息，努比亚手机官方今日宣布， 努比亚 NaviX Ultra 星空典藏版全平台开售。该机延续经典星空设计，并采用微纳米浮雕工艺打造。IT之家查询获悉， 新品售价 6,999 元 ，仅提供 16GB+512GB 一个版本。 京东 努比亚（nubia）NaviX Ultra 星空典藏版 6999 元 直达链接 IT之家注意到，被称为“第二代豆包手机”的努比亚 NaviX Ultra 于 9 月 16 日发布，号称“全球首款 AI 智能体手机”，由中兴通讯努比亚全链路主导打造，实现一句话让 AI 跨应用执行复杂任务，豆包手机助手主导 AI 助手体验，售价 5,999 元起。 努比亚 NaviX Ultra 搭载行业首个集成指纹识别的独立 AI 按键，支持方言识别能力、语音唤醒能力，并内置 Seed 最新全双工语音大模型，按键位置也进行了优化，更方便操作。 硬件配置上…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/027/836.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T09:07:19.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-320f042aa1d7",
       "topicId": "llm-update",
@@ -15,6 +130,273 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-16T09:01:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-57546c4df8e7",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包工作独家上线“工作台”功能，首批覆盖金融、医疗、教育等21个专业场景",
+      "titleZh": "豆包工作独家上线“工作台”功能，首批覆盖金融、医疗、教育等21个专业场景",
+      "summary": "近日，豆包工作独家上线“工作台”功能，首批覆盖金融、医疗、教育、创意设计等21个专业场景，让AI办公进一步走向职业化。据悉，这也是业内首个面向多个专业场景、不同职业人群定制的AI工作台功能。 工作台页面 据豆包工作官方介绍，“工作台”是为用户的专业工作场景提供的专属AI工作空间。金融、医疗、教育、创意设计等21个场景所需要的技能、工具，都预先配置在这个空间里，用户不必再逐项挑选。这大幅降低了专业工作场景的AI使用门槛，也提升了工作效率。用户打开豆包工作，进入“工作台”页面，选择相关专业工作台后即可直接使用。 以金融投研工作台为例，其首页提供了公告解读、业绩分析、市场简报、公司研究等常用任务入口，并连接了万得、同花顺、国泰海通等专业数据服务插件，用户授权相关金融数据终端的账号权限后，可调用相关专业金融数据辅助工作。 医生工作台致力于帮助医生解决办公与科研场景下重复性工作问题，并为专业判断提供…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/hnSL5YwUtQjerTRK.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T08:59:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-2d208b6cb468",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek开始限额使用",
+      "titleZh": "DeepSeek开始限额使用",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4072120205595527",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T07:52:21.761Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-93489cde676a",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里正式发布Qwen4，智能体及编程能力进阶，迈向真实全场景",
+      "titleZh": "阿里正式发布Qwen4，智能体及编程能力进阶，迈向真实全场景",
+      "summary": "11月16日，阿里巴巴发布全新一代基座大模型Qwen4-Max",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/510486.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T07:51:57.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "doubao-app-53117f8022ed",
+      "topicId": "ai-mobile",
+      "vendorId": "doubao-app",
+      "title": "v15.8.0 · 上线工作任务模式，开启自动化高效办公",
+      "titleZh": "v15.8.0 · 上线工作任务模式，开启自动化高效办公",
+      "summary": "上线“买前问豆包”购物助手，体验 AI 全新购物方式",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6459478672?v=15.8.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-16T07:51:13.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ima-7b6a6250f01e",
+      "topicId": "ai-mobile",
+      "vendorId": "ima",
+      "title": "v2.6.19 · 修复一些已知问题，体验更流畅。",
+      "titleZh": "v2.6.19 · 修复一些已知问题，体验更流畅。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6737188438?v=2.6.19",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-16T07:06:45.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "hongguo-0d5a025c2b5a",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "《持械入宋》被 “搬运” 出海，单素材32万曝光，一个H5网站在投！或侵权！",
+      "titleZh": "《持械入宋》被 “搬运” 出海，单素材32万曝光，一个H5网站在投！或侵权！",
+      "summary": "DataEye ADX海外行业版数据显示，海外已有《持械入宋》广告素材在投放。 单素材最高32.5万曝光，已投放28天。投放的市场包括：新加坡、澳大利亚、罗马尼亚、泰国、印度尼西亚、菲律宾、中国香港、巴西、中国台湾、马来西亚、越南、沙特、美国、日本等共14个市场。 这家投放的平台，是一个名为Finedrama的H5网站。 DataEye研究院在该H5网站上发现，虽然广告素材写着《持械入宋》，但网站上该剧剧名为《穿越宋朝：持械而来》，目前已更新两季。点开该剧，内容就是《持械入宋》。 这部在红果上线两个月、全网播放破120亿、十季1000集的AI短剧，目前正被人挂在境外网站上，按季拆开、改名上架、会员收费。 DataEye研究院认为，这…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34488977",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-16T04:11:17.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-a4cb94617cd6",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "印度“巨星”阿米尔·汗入局微短剧",
+      "titleZh": "印度“巨星”阿米尔·汗入局微短剧",
+      "summary": "印度微短剧市场，又迎来两位重量级玩家。 11月12日，据《好莱坞报道者》等多家媒体报道，印度知名演员阿米尔·汗（Aamir Khan）旗下的Aamir Khan Productions，将与印度影视制作公司Excel Entertainment联手推出一个全新的微短剧平台。 据报道，该项目已经筹备一段时间，计划打造一个以移动端为核心的短剧内容平台，整合双方现有的影视IP、专门为微短剧开发的原创内容，以及来自数字创作者的合作作品。 值得注意的是，这一项目还引入了一家大型电信运营商作为分发合作伙伴，并正在与多位知名YouTube达人及数字内容创作者洽谈独家内容合作。 目前，平台名称、具体上线时间、合作电信运营商身份，以及内容和商业化模式…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34489291",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-16T04:11:16.180Z",
+      "lang": "zh"
+    },
+    {
+      "id": "hongguo-b895077355d4",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "“强国剧场短剧风向榜”发布：《二万五千里》系列等10部微短剧入选",
+      "titleZh": "“强国剧场短剧风向榜”发布：《二万五千里》系列等10部微短剧入选",
+      "summary": "今日，学习强国“强国剧场”联合DataEye剧查查、短剧新势力发布“强国剧场短剧风向榜”，数据统计周期为2026年8月-10月，数据底座来自“学习强国”学习平台舆情监测系统。 本期共10部作品入选，分别为《二万五千里》系列、《磐石计划：南天门》、《中国发明之天工任务》、《爱在风起燕舞时》、《打猪草》、《永恒：辛追的一生》、《开标之战》、《重案六组之消失的警号》、《不服就摔》、《好雨知时节》。 其中，本期榜首为《二万五千里》系列短剧。该系列短剧9月28日在学习强国平台首播，为七槿文化出品，影响力指数为95.8。 长征、科幻类题材AI漫剧《磐石计划：南天门》位列榜二，影响力指数达90.1，同为七槿文化出品。 聚焦传统文化、古代科技的《中…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34489137",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-16T04:11:15.960Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-58b32dfac771",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "模型选择自由！千问办公上线Qwen4、Kimi-K3.1、GLM-5.3等10款模型",
+      "titleZh": "模型选择自由！千问办公上线Qwen4、Kimi-K3.1、GLM-5.3等10款模型",
+      "summary": "11月16日，千问办公一口气上线10款模型，包括刚刚发布的Qwen4-Max，以及Kimi、GLM、DeepSeek、MiniMax、Step等多款三方大模型。目前，千问办公的模型列表已向用户开放选择，个人版和企业标准版用户可结合自身使用场景自由选择模型。 此前，千问办公在模型供给上为用户提供了标准、高级和Qwen3.8-Max三档模型选择，可满足绝大多数日常办公任务的需求。但随着用户使用Agent的场景不断深入，用户对Agent背后的模型需求也越来越个性化。核心原因是，不同模型在不同复杂度的任务上，效果、响应速度和成本都有明显差异。为此，千问办公在原有三档模型的基础上提供更丰富的模型选择，用户可以自由选择最贴近不同任务需求的模型，用更低的Token成本高效完成任务。 例如，在需要多步复杂推理的任务中，用户可以选择Qwen4-Max。据介绍，该模型是阿里全新一代基座大模型，在模型内实现了持…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/tDhzNl3D84AjopSh.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T04:08:00.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "qwen-office-58b32dfac771",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "模型选择自由！千问办公上线Qwen4、Kimi-K3.1、GLM-5.3等10款模型",
+      "titleZh": "模型选择自由！千问办公上线Qwen4、Kimi-K3.1、GLM-5.3等10款模型",
+      "summary": "11月16日，千问办公一口气上线10款模型，包括刚刚发布的Qwen4-Max，以及Kimi、GLM、DeepSeek、MiniMax、Step等多款三方大模型。目前，千问办公的模型列表已向用户开放选择，个人版和企业标准版用户可结合自身使用场景自由选择模型。 此前，千问办公在模型供给上为用户提供了标准、高级和Qwen3.8-Max三档模型选择，可满足绝大多数日常办公任务的需求。但随着用户使用Agent的场景不断深入，用户对Agent背后的模型需求也越来越个性化。核心原因是，不同模型在不同复杂度的任务上，效果、响应速度和成本都有明显差异。为此，千问办公在原有三档模型的基础上提供更丰富的模型选择，用户可以自由选择最贴近不同任务需求的模型，用更低的Token成本高效完成任务。 例如，在需要多步复杂推理的任务中，用户可以选择Qwen4-Max。据介绍，该模型是阿里全新一代基座大模型，在模型内实现了持…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/tDhzNl3D84AjopSh.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T04:08:00.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "zhipu-58b32dfac771",
+      "topicId": "llm-update",
+      "vendorId": "zhipu",
+      "title": "模型选择自由！千问办公上线Qwen4、Kimi-K3.1、GLM-5.3等10款模型",
+      "titleZh": "模型选择自由！千问办公上线Qwen4、Kimi-K3.1、GLM-5.3等10款模型",
+      "summary": "11月16日，千问办公一口气上线10款模型，包括刚刚发布的Qwen4-Max，以及Kimi、GLM、DeepSeek、MiniMax、Step等多款三方大模型。目前，千问办公的模型列表已向用户开放选择，个人版和企业标准版用户可结合自身使用场景自由选择模型。 此前，千问办公在模型供给上为用户提供了标准、高级和Qwen3.8-Max三档模型选择，可满足绝大多数日常办公任务的需求。但随着用户使用Agent的场景不断深入，用户对Agent背后的模型需求也越来越个性化。核心原因是，不同模型在不同复杂度的任务上，效果、响应速度和成本都有明显差异。为此，千问办公在原有三档模型的基础上提供更丰富的模型选择，用户可以自由选择最贴近不同任务需求的模型，用更低的Token成本高效完成任务。 例如，在需要多步复杂推理的任务中，用户可以选择Qwen4-Max。据介绍，该模型是阿里全新一代基座大模型，在模型内实现了持…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/tDhzNl3D84AjopSh.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T04:08:00.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "doubao-study-4b4558f6da7d",
+      "topicId": "ai-mobile",
+      "vendorId": "doubao-study",
+      "title": "v5.5.9 · 产品功能体验优化",
+      "titleZh": "v5.5.9 · 产品功能体验优化",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6469102455?v=5.5.9",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-16T03:52:22.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-258f215b8f15",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里正式发布Qwen4，智能体及编程能力进阶，迈向真实全场景",
+      "titleZh": "阿里正式发布Qwen4，智能体及编程能力进阶，迈向真实全场景",
+      "summary": "11月16日，阿里巴巴发布全新一代基座大模型Qwen4-Max，总参数2.4T，具备原生视觉能力，支持百万上下文。基于创新的模型架构和训练优化，Qwen4-Max以更少的Token消耗实现了更高的性能，在智能体和编程等关键能力项上持续进化：在权威的全球前端编程盲测CodeArena中，Qwen4位居第六；在Agents' Last Exam（ALE）、Vals Index等智能体能力及专业任务三方评测中，Qwen4均处于领先梯队。Qwen4面向全领域的真实任务深度优化，可更好地调用专业工具处理长周期任务，推进AI在汽车制造、游戏开发、金融投研及科学研究等专业领域的深入落地。 Qwen4-Max现已上线千问AI平台对外提供API服务，缓存命中每百万Tokens低至0.5元，完成单任务的平均费用较上代模型大降6成；用户也可通过阿里Token Plan调用新模型，或在千问办公、Qoder、千问A…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/TRw4D5Bw5HsTmC1G.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T03:33:00.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "ai-drama-insight-b1b51a1555a0",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "劝爸妈别刷AI短剧，我太难了",
+      "titleZh": "劝爸妈别刷AI短剧，我太难了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4068972151608195",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T02:33:55.880Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-app-3f1694b45c2e",
+      "topicId": "ai-mobile",
+      "vendorId": "qwen-app",
+      "title": "v7.6.7 · 优化了一些体验问题",
+      "titleZh": "v7.6.7 · 优化了一些体验问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6466733523?v=7.6.7",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-16T02:17:02.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-b4ee51e117bf",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "沃顿教授一句「打磨」，Claude反手给自己写了8.7万词规章",
+      "titleZh": "沃顿教授一句「打磨」，Claude反手给自己写了8.7万词规章",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4071784242598793",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T02:06:11.813Z",
+      "lang": "zh"
+    },
+    {
+      "id": "jimeng-223c0423b58d",
+      "topicId": "ai-mobile",
+      "vendorId": "jimeng",
+      "title": "v2.4.2 · 全新 Seedance 2.5 模型上线，30秒超长视频直出。",
+      "titleZh": "v2.4.2 · 全新 Seedance 2.5 模型上线，30秒超长视频直出。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6503676563?v=2.4.2",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-16T02:03:02.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-814f10a1ccd2",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "26岁，短剧创业8个月烧光60万，她去北京打工还债了",
+      "titleZh": "26岁，短剧创业8个月烧光60万，她去北京打工还债了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4071776372512388",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-16T01:59:03.032Z",
       "lang": "zh"
     },
     {
@@ -74,6 +456,62 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-11-16T00:21:25.371Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-35fd90ff366b",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "财务共享中心如何用好电子会计档案？从凭证...",
+      "titleZh": "财务共享中心如何用好电子会计档案？从凭证...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3216",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-16T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-cb377c073927",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "IT负责人如何规划电子会计档案与ERP的...",
+      "titleZh": "IT负责人如何规划电子会计档案与ERP的...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3215",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-16T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-b3ce54b90203",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "电子发票归档只保存预览文件够吗？从原始文...",
+      "titleZh": "电子发票归档只保存预览文件够吗？从原始文...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3214",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-16T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-a2dd5bf5b365",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "集团电子会计档案系统怎么选？从多组织管理...",
+      "titleZh": "集团电子会计档案系统怎么选？从多组织管理...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3213",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-16T00:00:00+08:00",
       "lang": "zh"
     },
     {
@@ -181,14 +619,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 1
+      "items": 4
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -202,7 +640,7 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "anthropic/36氪",
@@ -216,7 +654,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -279,7 +717,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "claude-code/更新日志",
@@ -349,21 +787,21 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "id": "doubao-app/App Store 版本",
       "vendor": "豆包 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "doubao-study/App Store 版本",
       "vendor": "豆包爱学",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
@@ -426,14 +864,14 @@
       "vendor": "ima",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "jimeng/App Store 版本",
       "vendor": "即梦",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "kimi-app/App Store 版本",
@@ -475,7 +913,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -552,7 +990,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -594,7 +1032,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/官方博客",
@@ -650,7 +1088,7 @@
       "vendor": "千问 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "qwen-office/IT之家",
@@ -671,7 +1109,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "ramp/Product Releases",
@@ -692,7 +1130,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -811,7 +1249,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     }
   ]
 }
