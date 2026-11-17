@@ -298,7 +298,7 @@ async function main() {
     );
 
     await clickTopic('大模型更新');
-    // 切到「大模型更新」时默认窗口应为 7 天：模型发布低频，24 小时窗口经常空着
+    // 所有主题切过去都统一回到 24 小时：低频主题靠「没有内容时一键放宽」兜底
     await settle(); await sleep(400);
     const defaultWin = await evalJs(`(() => {
       const group = document.querySelector('.window-switch[aria-label="时间范围"]');
@@ -325,7 +325,7 @@ async function main() {
     results.push(['模型公司不再出现在 AI 工作台', crossTopicVendors.length === 0]);
     results.push(['四家模型公司都在大模型更新下', modelVendorsHere.length === 4]);
     results.push(['Meta 模型 / Meta Muse 归位到对应主题', museTab === true && sparkTab === true]);
-    results.push(['大模型更新默认窗口为 7 天', defaultWin === '7 天']);
+    results.push(['所有主题默认窗口统一为 24 小时', defaultWin === '24 小时']);
     results.push(['Grok 已接入大模型更新且未串到 AI 工作台', grokTab === true && grokInAgent === false]);
 
     // ⑩ 已下线的模块不能回来：Product Hunt「新品雷达」整块移除（CI 的 IP 段被 Cloudflare 拦，

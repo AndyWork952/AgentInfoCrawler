@@ -4,8 +4,8 @@
 
 - **六个主题**（主题行按此顺序）：
   - **AI 工作台** —— Agent 型产品（WorkBuddy / 豆包 / 扣子 Coze / QoderWake / 千问办公 / 妙想 Work / MiMo 桌面端 / 库库AI / Meta Muse 等）的功能更新与生态动作；基础模型公司不在此主题（见「大模型更新」）
-  - **AI 移动端** —— 移动端 AI 助手的 **App 版本迭代**（阿里系：夸克 / 千问 App / Qoder App；字节系：豆包 App / 扣子 App / 即梦 / 豆包爱学 / 猫箱 / TRAE App；腾讯系：元宝 / WorkBuddy App / ima；另有文心 App / Kimi App / DeepSeek App / 纳米AI / 秘塔 / Perplexity / 可灵 AI / 星野）。信源是 App Store 公开接口，看的是版本号与发布说明；默认 7 天窗口。已有厂商一律带「App」后缀单列——移动端是分发形态而非产品品类，与 AI 工作台里同一厂商的产品动态互不覆盖
-  - **财务 AI** —— 财务 / 费控 / 月结 / ERP 方向的 AI 工作台与 Agent（合思 / 每刻 / Ramp / Expensify / Xero / OneStream / Dynamics 365）。默认 7 天窗口（财务产品多为周更 / 月更）。边界：必须接账本 / 凭证 / 单据、Agent 能多步执行且有审计痕迹；通用大模型、纯记账开票 SaaS、单点 OCR 不进这里
+  - **AI 移动端** —— 移动端 AI 助手的 **App 版本迭代**（阿里系：夸克 / 千问 App / Qoder App；字节系：豆包 App / 扣子 App / 即梦 / 豆包爱学 / 猫箱 / TRAE App；腾讯系：元宝 / WorkBuddy App / ima；另有文心 App / Kimi App / DeepSeek App / 纳米AI / 秘塔 / Perplexity / 可灵 AI / 星野）。信源是 App Store 公开接口，看的是版本号与发布说明。已有厂商一律带「App」后缀单列——移动端是分发形态而非产品品类，与 AI 工作台里同一厂商的产品动态互不覆盖
+  - **财务 AI** —— 财务 / 费控 / 月结 / ERP 方向的 AI 工作台与 Agent（合思 / 每刻 / Ramp / Expensify / Xero / OneStream / Dynamics 365）。边界：必须接账本 / 凭证 / 单据、Agent 能多步执行且有审计痕迹；通用大模型、纯记账开票 SaaS、单点 OCR 不进这里
   - **大模型更新** —— 国内外基础大模型的发版与迭代（含 Meta Muse Spark / World Labs 等），可按「大语言模型 / 多模态 / 世界模型」筛选
   - **AI 编程** —— AI 编程助手与代码 Agent（Cursor / Trae / Codex / Claude Code / GitHub Copilot / VS Code / Replit…）的产品进展
   - **AI 漫剧** —— 漫剧 / 短剧赛道的平台榜单、爆款剧集与行业动向（含红果 / 抖音 / 快手的站内热度）。排在最后：它是「内容赛道」情报，与其他「工具 / 模型」主题不是同一视角
@@ -181,7 +181,7 @@ WaytoAGI（通往 AGI 之路）的「近 7 日更新日志」把社区每天值�
 | Xero | `xero.com/blog/feed/` | 官方博客 RSS（自带 `pubDate`）；changelog 页是前端渲染，抓不到 |
 | Dynamics 365 | `microsoft.com/en-us/dynamics-365/blog/feed/` | 官方博客 RSS，只留标题含 finance / ERP / Business Central 的条目（CRM 类不进本主题） |
 
-> 财务类官网普遍是营销页：列表卡片绝大多数**不写发布时间**，详情页又常由前端渲染。因此只建了两种抓法（`finance.ts`）：`list`（卡片自带日期）与 `detail`（进详情页读 `datePublished` / `og:published_time`）；**拿不到日期的一律丢弃**——宁可漏，也不把「不知道哪天发的」塞进时间流。Ramp / OneStream 按月发版，7 天窗口里经常为空，属正常。
+> 财务类官网普遍是营销页：列表卡片绝大多数**不写发布时间**，详情页又常由前端渲染。因此只建了两种抓法（`finance.ts`）：`list`（卡片自带日期）与 `detail`（进详情页读 `datePublished` / `og:published_time`）；**拿不到日期的一律丢弃**——宁可漏，也不把「不知道哪天发的」塞进时间流。Ramp / OneStream 按月发版，24 小时窗口里经常为空，点「放宽到 7 天」即可。
 >
 > 金蝶 / 用友 / QuickBooks / FloQast 实测既无可靠日期、也没有可用 feed（QuickBooks 域名直接连接失败），**不接入**，否则只会多出几个永远空白的厂商 Tab。
 

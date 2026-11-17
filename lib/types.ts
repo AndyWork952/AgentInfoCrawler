@@ -125,12 +125,6 @@ export interface Topic {
   vendors: VendorId[];
   /** 是否已上线。false 时页面只显示「筹备中」 */
   available: boolean;
-  /**
-   * 切到该主题时的默认时间窗口。
-   * 模型发布天然低频（一家厂商一个月一两版），24 小时窗口经常是空的，
-   * 所以「大模型更新」默认放 7 天；其余主题仍按 24 小时。
-   */
-  defaultWindow?: '24h' | '3d' | '7d' | 'all';
 }
 
 export interface NewsItem {

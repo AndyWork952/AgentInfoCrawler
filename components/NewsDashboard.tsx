@@ -342,10 +342,9 @@ export default function NewsDashboard({ feed, health }: { feed: Feed; health: He
     setVendorFilter('all');
     setSourceFilter('all');
     setModelTypeFilter('all');
-    // 切主题时带上该主题的默认窗口：大模型更新低频，默认 7 天（见 catalog.Topic.defaultWindow）
-    const next = TOPICS.find((t) => t.id === id);
-    if (next?.defaultWindow) setWindowKey(next.defaultWindow);
-    else setWindowKey('24h');
+    // 所有主题统一回到 24 小时：各主题的低频差异由「没有内容时一键放宽」兜底，
+    // 不再让不同主题带着不同的默认窗口
+    setWindowKey('24h');
   }
 
   return (

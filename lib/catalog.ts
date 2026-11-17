@@ -555,8 +555,6 @@ export const TOPICS: Topic[] = [
     id: 'ai-mobile',
     name: 'AI 移动端',
     description: '移动端 AI 助手的 App 版本迭代与发布说明',
-    // App 发版是周更节奏，24 小时窗口多数时候只有一两条
-    defaultWindow: '7d',
     vendors: [
       // 阿里系
       'quark',
@@ -595,8 +593,6 @@ export const TOPICS: Topic[] = [
     id: 'finance-ai',
     name: '财务 AI',
     description: '财务 / 费控 / 月结 / ERP 方向的 AI 工作台与 Agent',
-    // 这些厂商的更新节奏是周更甚至月更，24 小时窗口经常是空的
-    defaultWindow: '7d',
     vendors: [
       'hose',
       'maycur',
@@ -612,8 +608,6 @@ export const TOPICS: Topic[] = [
     id: 'llm-update',
     name: '大模型更新',
     description: '模型厂商的版本发布与能力迭代',
-    // 模型发布低频：默认看 7 天，否则新版本隔天就滚出窗口、看着像「没数据」
-    defaultWindow: '7d',
     vendors: [
       'deepseek',
       'alibaba-qwen',
