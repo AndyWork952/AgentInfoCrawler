@@ -1,8 +1,78 @@
 {
   "date": "2026-11-17",
-  "generatedAt": "2026-11-17T04:16:17.837Z",
+  "generatedAt": "2026-11-17T12:40:23.004Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-b1df1835b3fe",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "谷歌 DeepMind 核心高管再出走，首席战略官跳槽 Anthropic",
+      "titleZh": "谷歌 DeepMind 核心高管再出走，首席战略官跳槽 Anthropic",
+      "summary": "谷歌 DeepMind 首席战略官贾斯吉特 · 塞孔在任职约 8 个月后确认加入 Anthropic，将负责支持 Claude 的事实基础建设。近一年来 DeepMind 已有 25% 离职员工流向 Anthropic，人才竞争日趋白热化。#AI人才争夺战#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/028/360.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T16:31:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-d0b7b64a2a8a",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "澳大利亚最大养老金基金高管质疑 Anthropic 1.4 万亿美元 IPO 估值，称市场存非理性行为",
+      "titleZh": "澳大利亚最大养老金基金高管质疑 Anthropic 1.4 万亿美元 IPO 估值，称市场存非理性行为",
+      "summary": "澳大利亚超级养老金基金首席投资官马纽埃尔直言，为这一估值找依据时，很容易联想到互联网泡沫时期，并警告 AI 热潮中已出现非理性行为迹象。Anthropic 计划通过 IPO 及私募融资合计筹集最多 904 亿美元。#Anthropic IPO# #AI 估值泡沫#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/028/250.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T14:45:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-df1b796ae7f9",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "AI 找漏洞太快：Anthropic 收紧披露规则，高危漏洞缓冲期从 90 天变 30 天",
+      "titleZh": "AI 找漏洞太快：Anthropic 收紧披露规则，高危漏洞缓冲期从 90 天变 30 天",
+      "summary": "Anthropic 昨日（11 月 16 日）发布公告，宣布自 2027 年 1 月 1 日开始，大幅收紧其“协调漏洞披露”政策，对“高危”（high）以及“关键”（critical）级别漏洞披露期限从 90 天调整到 30 天，而其它级别漏洞收窄到 45 天。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/028/236.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T14:12:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "google-d339b8edea80",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "I tried Gemini's new Memory summary feature",
+      "titleZh": "I tried Gemini's new Memory summary feature",
+      "summary": "I tested Gemini's new Memory summary feature and uncovered just how much the AI can learn about users",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/i-checked-geminis-new-memory-summary-and-its-surprising-how-much-ai-can-remember-about-you",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T11:43:12.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "maoxiang-384805e93fc7",
+      "topicId": "ai-mobile",
+      "vendorId": "maoxiang",
+      "title": "v2.35.0 · 优化产品体验，修复产品问题",
+      "titleZh": "v2.35.0 · 优化产品体验，修复产品问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6475000292?v=2.35.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-17T11:20:22.000Z",
+      "lang": "zh"
+    },
     {
       "id": "alibaba-qwen-77dc53b1a582",
       "topicId": "llm-update",
@@ -32,6 +102,34 @@
       "lang": "zh"
     },
     {
+      "id": "deepseek-76a5f013df64",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek限额，C端付费的前奏？",
+      "titleZh": "DeepSeek限额，C端付费的前奏？",
+      "summary": "DeepSeek的AGI之路",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8207729.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T09:21:49.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-b03fc2b5c175",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 不限额的用法，都在这里了 &#124;  附指南",
+      "titleZh": "DeepSeek 不限额的用法，都在这里了 &#124;  附指南",
+      "summary": "花钱接 API，导入历史记录 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1689869?utm_source=rss&utm_medium=rss&utm_campaign=",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T08:51:24.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-6f4834a30ecc",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -43,6 +141,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-17T08:20:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "google-7219ab3f0fe1",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Gemini新模型箭在弦上，网友：遍历元素周期表？",
+      "titleZh": "Gemini新模型箭在弦上，网友：遍历元素周期表？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4073503122740105",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T07:34:25.884Z",
       "lang": "zh"
     },
     {
@@ -74,6 +186,48 @@
       "lang": "zh"
     },
     {
+      "id": "alibaba-qwen-aca0d6df1fde",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "全村希望，千问 4 Max 正式发布，2.4 万亿参数模型「进厂打工」",
+      "titleZh": "全村希望，千问 4 Max 正式发布，2.4 万亿参数模型「进厂打工」",
+      "summary": "作者｜桦林舞王 编辑｜靖宇 底座架构重写，单任务成本暴降近六成，阿里把旗舰模型拉进了真实排班表。 终于，一款国产旗舰模型现身了。 11 月 16 日，阿里千问正式发布新一代旗舰模型 Qwen4-Max。就在五天前，它的预览版 qwen4-max-preview 刚在 Token Plan 里低调露过面，今天正式版直接亮出了完整底牌。 新模型依然维持着 2.4 万亿（2.4T）的主干总参数规模，原生支持文本、图像和视频输入，上下文窗口拉到了 100 万 Token。不过比参数表更显眼的，是官方同时给出的一笔账单：在模拟真实工作场景的评测里，千问 4 Max 跑完单个任务的平均费用， 从上一代的 26.58 元降到了 11.16 元，直接砍掉 58% 。 千问团队这次释放的信号很明确，旗舰大模型单纯拼纸面考分的阶段翻篇了，现在的目标是把模型塞进真实工作流，当一个能扛长活、也算得过账的「新同事」…",
+      "summaryZh": "",
+      "url": "http://www.geekpark.net/news/374079",
+      "sourceName": "极客公园",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T06:41:48.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-c99cc67b0ed1",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI漫剧下一战：从抢流量到抢付费",
+      "titleZh": "AI漫剧下一战：从抢流量到抢付费",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4072436842419328",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T04:02:31.703Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-2ba98621ba24",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "千万token下，比DeepSeek式稀疏注意力再快22倍",
+      "titleZh": "千万token下，比DeepSeek式稀疏注意力再快22倍",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4073305619190657",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T03:48:25.194Z",
+      "lang": "zh"
+    },
+    {
       "id": "ai-drama-insight-39df8c2f635a",
       "topicId": "ai-drama",
       "vendorId": "ai-drama-insight",
@@ -102,6 +256,20 @@
       "lang": "zh"
     },
     {
+      "id": "deepseek-ca8555dda548",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek开始限额了，这里是一份最全“搬家”手册",
+      "titleZh": "DeepSeek开始限额了，这里是一份最全“搬家”手册",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4073271553102724",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T03:30:37.342Z",
+      "lang": "zh"
+    },
+    {
       "id": "xingye-395ecf4d67b6",
       "topicId": "ai-mobile",
       "vendorId": "xingye",
@@ -113,6 +281,20 @@
       "sourceName": "App Store 版本",
       "sourceType": "release-note",
       "publishedAt": "2026-11-17T03:06:40.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-2765ecf09b21",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里、腾讯新模型齐登场：Qwen4-Max单任务成本降58%，Hy4 flash降至竞品1/8",
+      "titleZh": "阿里、腾讯新模型齐登场：Qwen4-Max单任务成本降58%，Hy4 flash降至竞品1/8",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4073192898794631",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-17T02:22:32.981Z",
       "lang": "zh"
     },
     {
@@ -522,21 +704,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 5
     },
     {
       "id": "anthropic/Newsroom",
@@ -599,7 +781,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -669,14 +851,14 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "id": "doubao-app/App Store 版本",
       "vendor": "豆包 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-study/App Store 版本",
@@ -718,7 +900,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "google/官方博客",
@@ -746,7 +928,7 @@
       "vendor": "ima",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "jimeng/App Store 版本",
@@ -788,7 +970,7 @@
       "vendor": "猫箱",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "maycur/新闻资讯",
@@ -921,14 +1103,14 @@
       "vendor": "ChatGPT",
       "label": "官方博客",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "openai/海外媒体",
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 6
+      "items": 5
     },
     {
       "id": "perplexity/App Store 版本",
@@ -1012,7 +1194,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -1026,7 +1208,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "trae-app/App Store 版本",
