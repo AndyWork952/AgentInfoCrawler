@@ -1,8 +1,78 @@
 {
   "date": "2026-11-18",
-  "generatedAt": "2026-11-18T03:15:52.911Z",
+  "generatedAt": "2026-11-18T12:32:22.179Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-915517065386",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "华尔街为 Anthropic“史上最大 IPO”造势，散户争抢热情或超 SpaceX",
+      "titleZh": "华尔街为 Anthropic“史上最大 IPO”造势，散户争抢热情或超 SpaceX",
+      "summary": "如果 Anthropic 成功上市，也可能重新提振整个 AI 板块的投资信心。此前，多家大型科技公司推动股市屡创新高，但近来市场开始质疑 AI 行业究竟能否转化出实实在在的利润，相关股票因此出现剧烈波动。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/029/015.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-18T18:45:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-a7780b3c96be",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "孙正义坦言未投资 Anthropic 是个“错误”，软银对此深感遗憾",
+      "titleZh": "孙正义坦言未投资 Anthropic 是个“错误”，软银对此深感遗憾",
+      "summary": "孙正义周三表示，早年错过投资 Anthropic 的机会是他所犯的“错误”之一，并对自己在追逐人工智能雄心时选择押注竞争对手 OpenAI 的决定表示遗憾。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/028/905.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-18T16:25:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "google-d8320685145c",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "I lied to ChatGPT and Gemini and pretended to be an expert",
+      "titleZh": "I lied to ChatGPT and Gemini and pretended to be an expert",
+      "summary": "Some AI models are better at pushing back against factually inaccurate claims, and others just really want to be your friend.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/i-tried-arguing-with-ai-about-climate-change-to-test-one-of-its-biggest-flaws-trying-to-be-your-friend-and-i-was-very-surprised-by-the-results",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-18T11:50:01.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-d8320685145c",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "I lied to ChatGPT and Gemini and pretended to be an expert",
+      "titleZh": "I lied to ChatGPT and Gemini and pretended to be an expert",
+      "summary": "Some AI models are better at pushing back against factually inaccurate claims, and others just really want to be your friend.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/i-tried-arguing-with-ai-about-climate-change-to-test-one-of-its-biggest-flaws-trying-to-be-your-friend-and-i-was-very-surprised-by-the-results",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-18T11:50:01.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "tencent-workbuddy-4ddf0728b930",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "腾讯 WorkBuddy 日活跃用户数超 1000 万，成为中国大语言模型日均 Token 用量最高 AI 产品",
+      "titleZh": "腾讯 WorkBuddy 日活跃用户数超 1000 万，成为中国大语言模型日均 Token 用量最高 AI 产品",
+      "summary": "IT之家 11 月 18 日消息，腾讯今日发布 2026 年第三季度财报，截至 11 月初， WorkBuddy 日活跃用户数超过 1000 万，日均 Token 调用量超过 100 万亿 ，成为中国大语言模型日均 Token 用量最高的 AI 产品。 官方表示，自今年 3 月发布以来， WorkBuddy 已完成 100 多个大版本更新 。开放平台上线两个月以来，Buddy 应用已覆盖 55 个专业场景、超 30 个垂直领域，包括金融、法律、医疗、教育、公益、设计、SaaS 等。 IT之家获悉，目前 WorkBuddy 企业版已落地 50 多个行业， 覆盖中国企业 500 强中的 50% 。 模型方面，Hy4 flash 上线首日 Token 调用量已突破 50 万亿， 创混元系列模型首日调用量新高 ，并登顶 OpenRouter LLM 日排行榜，成为全球开发者高频调用的首选轻量模型之…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/028/914.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-18T08:52:45.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-15bb4911f168",
       "topicId": "llm-update",
@@ -18,6 +88,62 @@
       "lang": "zh"
     },
     {
+      "id": "bytedance-doubao-6cf84d636b4f",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包工作、WorkBuddy、千问办公同题竞争：模型隐入后台，入口走向前台",
+      "titleZh": "豆包工作、WorkBuddy、千问办公同题竞争：模型隐入后台，入口走向前台",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4074578110699144",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-18T03:38:37.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-6cf84d636b4f",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "豆包工作、WorkBuddy、千问办公同题竞争：模型隐入后台，入口走向前台",
+      "titleZh": "豆包工作、WorkBuddy、千问办公同题竞争：模型隐入后台，入口走向前台",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4074578110699144",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-18T03:38:37.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-6cf84d636b4f",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "豆包工作、WorkBuddy、千问办公同题竞争：模型隐入后台，入口走向前台",
+      "titleZh": "豆包工作、WorkBuddy、千问办公同题竞争：模型隐入后台，入口走向前台",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4074578110699144",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-18T03:38:37.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-d601bb5a7283",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "千问办公电商版推出“品牌知识库”，让Agent先懂品牌，再干活",
+      "titleZh": "千问办公电商版推出“品牌知识库”，让Agent先懂品牌，再干活",
+      "summary": "11月18日，千问办公电商版推出全新“品牌知识库”功能。商家在千问办公网页端切换至“电商经营”模式，上传网店链接、过往图片和设计规范等品牌资料后，千问办公就能理解品牌风格，在生成图片、视频和文案时统一品牌调性，用得越多越懂品牌。此前，千问办公电商版面向部分商家邀测，目前已向所有电商商家开放。 目前，不少商家已经习惯用Agent生成商品图、短视频和各类文案。但通用Agent缺少对品牌的长期理解，生成内容时风格容易跑偏，商家往往需要反复调整提示词，效率低且效果不稳定。此次推出的“品牌知识库”包含品牌档案、品牌参考集和品牌记忆三大核心能力，让千问办公先懂品牌，再干活。 品牌档案记录品牌是谁、什么风格、卖给谁。品牌参考集用于固定视觉风格，商家可直接添加官方预设风格，也可上传过往优质图片、视频和设计规范，由千问办公提炼为专属创作规范。品牌记忆则会把档案和参考集中的信息自动整理为品牌背景，在之后的每次…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/DEwlGyHOnFTL6jRy.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-18T03:26:00.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "tencent-workbuddy-167570edf5f9",
       "topicId": "super-agent",
       "vendorId": "tencent-workbuddy",
@@ -29,6 +155,20 @@
       "sourceName": "Readhub",
       "sourceType": "media",
       "publishedAt": "2026-11-18T02:41:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-f16fd74676ec",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "抖音生服换帅：字节为什么派“红果掌门”去打美团？",
+      "titleZh": "抖音生服换帅：字节为什么派“红果掌门”去打美团？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4074576624997509",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-18T02:18:36.000Z",
       "lang": "zh"
     },
     {
@@ -47,6 +187,76 @@
       "tags": [
         "llm"
       ]
+    },
+    {
+      "id": "maycur-3334218b357e",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "审计抽凭能否一次找齐？企业电子会计档案批...",
+      "titleZh": "审计抽凭能否一次找齐？企业电子会计档案批...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3259",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-18T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-a3d9225d56c8",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "年终电子账簿怎么归档验收？从总账、明细账...",
+      "titleZh": "年终电子账簿怎么归档验收？从总账、明细账...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3258",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-18T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-e8baecc1c3d6",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业电子会计档案何时可以实行单套制？停印...",
+      "titleZh": "企业电子会计档案何时可以实行单套制？停印...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3257",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-18T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-836ae402507b",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业电子会计档案系统怎么选？从归档责任比...",
+      "titleZh": "企业电子会计档案系统怎么选？从归档责任比...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3256",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-18T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "vscode-e92e341cf7f4",
+      "topicId": "ai-coding",
+      "vendorId": "vscode",
+      "title": "Visual Studio Code 1.147",
+      "titleZh": "Visual Studio Code 1.147",
+      "summary": "Release highlights Have a task in mind but not ready to send it? This week, save requests as drafts or schedule them for later. When you're ready, let a model router match the task to your preferred model. And when a result is easier to show than explain, ask for a chart or mockup. Send later (Experimental): Schedule local agent requests and follow-ups for later in the Agents window. Browser integ…",
+      "summaryZh": "",
+      "url": "https://code.visualstudio.com/updates",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-18T00:00:00+08:00",
+      "lang": "en"
     },
     {
       "id": "meta-muse-58579721ec90",
@@ -595,7 +805,7 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "anthropic/36氪",
@@ -609,7 +819,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "anthropic/Newsroom",
@@ -672,7 +882,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -742,7 +952,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 5
+      "items": 1
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -762,9 +972,8 @@
       "id": "eastmoney-miaoxiang/妙想官方号",
       "vendor": "妙想 Work",
       "label": "妙想官方号",
-      "ok": false,
-      "items": 0,
-      "error": "取 JSON 失败（已重试 2 次）：https://caifuhao.eastmoney.com/gbapi/AuthorCFHList?listName=web&ps=30&p=1&uid=3786016976785808 — 抓取失败"
+      "ok": true,
+      "items": 0
     },
     {
       "id": "ernie-app/App Store 版本",
@@ -792,7 +1001,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "google/官方博客",
@@ -806,7 +1015,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "id": "hose/官方博客",
@@ -848,28 +1057,28 @@
       "vendor": "AI 圈在读",
       "label": "WaytoAGI 更新日志",
       "ok": true,
-      "items": 8
+      "items": 9
     },
     {
       "id": "line/trending",
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 89
+      "items": 96
     },
     {
       "id": "maoxiang/App Store 版本",
       "vendor": "猫箱",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "maycur/新闻资讯",
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -932,7 +1141,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -995,14 +1204,14 @@
       "vendor": "ChatGPT",
       "label": "官方博客",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "openai/海外媒体",
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "perplexity/App Store 版本",
@@ -1065,7 +1274,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "ramp/Product Releases",
@@ -1100,7 +1309,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "trae-app/App Store 版本",
@@ -1121,7 +1330,7 @@
       "vendor": "VS Code",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "workbuddy-app/App Store 版本",
