@@ -1,8 +1,109 @@
 {
   "date": "2026-11-19",
-  "generatedAt": "2026-11-19T02:53:39.851Z",
+  "generatedAt": "2026-11-19T12:22:42.844Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-7b170f6c3951",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "史上最大 IPO 带来新一轮造富神话：Anthropic 上市或催生数千名百万富翁",
+      "titleZh": "史上最大 IPO 带来新一轮造富神话：Anthropic 上市或催生数千名百万富翁",
+      "summary": "Anthropic 的员工有望迎来巨额财富增长，受益者不仅包括早期研究人员和工程师，还包括获得股权激励的行政人员。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/029/509.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T15:43:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-4f9f0ac4e834",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包实时音视频通话模型 1.0 API 全量上线，可实现边看边听边说全模态实时交互",
+      "titleZh": "豆包实时音视频通话模型 1.0 API 全量上线，可实现边看边听边说全模态实时交互",
+      "summary": "该模型实现边看、边听、边说的全模态实时交互，能显著降低交互延迟与信息损耗，支持主动场景提醒与自然接话，为人机交互带来全新体验。#豆包#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/029/406.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T14:55:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-18efe5047fa3",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic IPO 规模达 1073 亿美元创纪录，灰市交易显示开盘涨幅或超 20%",
+      "titleZh": "Anthropic IPO 规模达 1073 亿美元创纪录，灰市交易显示开盘涨幅或超 20%",
+      "summary": "IPO 规模 1073 亿美元刷新纪录，年化营收运行率 810 亿美元，上市表现或成 AI 行业信心风向标。#Anthropic IPO#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/029/290.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T14:37:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-c83004f1cf41",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "腾讯混元 Hy4 flash 上线首日登顶 OpenRouter，2 毛钱就能跑完一个任务！",
+      "titleZh": "腾讯混元 Hy4 flash 上线首日登顶 OpenRouter，2 毛钱就能跑完一个任务！",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/o4edzZ1lM7CUQgcupk8H?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T14:22:13.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "anthropic-cafd31ea08c1",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic’s Record-Breaking IPO Highlights the AI Giant’s Worst Enemy—Itself",
+      "titleZh": "Anthropic’s Record-Breaking IPO Highlights the AI Giant’s Worst Enemy—Itself",
+      "summary": "Investors betting a barnstorming $107 billion will weigh whether the company’s AI safety strategy and growing public anger towards data centers could impact its growth.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/anthropics-record-breaking-ipo-highlights-the-ai-giants-worst-enemy-itself/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T12:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "qwen-app-e58ce074ac5d",
+      "topicId": "ai-mobile",
+      "vendorId": "qwen-app",
+      "title": "v7.7.0 · 优化了一些体验问题",
+      "titleZh": "v7.7.0 · 优化了一些体验问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6466733523?v=7.7.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-19T11:56:38.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-3d710e54f56a",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "月之暗面 API 服务可用性低，官方调查中",
+      "titleZh": "月之暗面 API 服务可用性低，官方调查中",
+      "summary": "IT之家 11 月 19 日消息，据月之暗面官网仪表板页面更新，从今日 17:25 开始，月之暗面 API 服务可用性低，可能会影响您的使用体验，官方已在调查中。 IT之家注意到，Kimi Code 的 K3 模型今日也遭遇部分中断现象。 截至发稿，上述问题尚未解决。IT之家将持续关注，第一时间带来最新状况更新。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/029/632.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T10:05:14.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-e9c06312ebb9",
       "topicId": "llm-update",
@@ -15,6 +116,90 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-19T06:36:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-ed8b2767906b",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "「北美大豆包」谷歌，终于杀回 AI 牌桌中央",
+      "titleZh": "「北美大豆包」谷歌，终于杀回 AI 牌桌中央",
+      "summary": "作者｜Wildcard 编辑｜靖宇 谷歌，这次是真的回来了。 11 月 18 日，Google DeepMind 点亮了 Gemini 4 Neon 的霓虹灯牌。 这是 Gemini 4 系列在短短 7 周内甩出的第 4 款元素模型 。如果看一眼官方放出的基准跑分长表和社区实测反馈，你会发现它精准卡在了一个极其舒服的「甜点」位上，既有接近、甚至局部反超旗舰的硬核智商，又把单任务成本砍到了竞争对手的一半左右。 在 Reddit 技术社区里，挑剔的开发者们罕见地给出了一边倒的好评，直呼它「 便宜得离谱又强得可怕 」。每月花 19.99 美元订阅 Google AI Pro 的普通用户更是喜出望外，不用咬牙上 Ultra 档位，就能在 Gemini App 里直接用上准旗舰水准的模型。加上整个 11 月密集落地的模型与工具矩阵，那个曾经在牌桌边缘徘徊的谷歌 AI，终于重新杀回了牌桌中央。 唯一让…",
+      "summaryZh": "",
+      "url": "http://www.geekpark.net/news/374196",
+      "sourceName": "极客公园",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T06:10:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-8c4428a8632c",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "2亿人的红果：最后的流量神话｜深氪",
+      "titleZh": "2亿人的红果：最后的流量神话｜深氪",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4076026869633922",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T05:55:33.818Z",
+      "lang": "zh"
+    },
+    {
+      "id": "kimi-app-d7dff700fd3d",
+      "topicId": "ai-mobile",
+      "vendorId": "kimi-app",
+      "title": "v3.2.0 · 我已经忘了自己原来的语言，现在只会说您的语言了。",
+      "titleZh": "v3.2.0 · 我已经忘了自己原来的语言，现在只会说您的语言了。",
+      "summary": "修复了一些bug，优化了一些交互",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6474233312?v=3.2.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-19T04:56:07.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-85ac1b68f15e",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "警惕，ChatGPT、Gemini翻车：大模型正疯狂推送虚假购物网站",
+      "titleZh": "警惕，ChatGPT、Gemini翻车：大模型正疯狂推送虚假购物网站",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4076152212100740",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T04:07:32.194Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-85ac1b68f15e",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "警惕，ChatGPT、Gemini翻车：大模型正疯狂推送虚假购物网站",
+      "titleZh": "警惕，ChatGPT、Gemini翻车：大模型正疯狂推送虚假购物网站",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4076152212100740",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T04:07:32.194Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-ac39a3541416",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi工程师唐飞虎亮相云桥大会：穿女装只是我的日常",
+      "titleZh": "Kimi工程师唐飞虎亮相云桥大会：穿女装只是我的日常",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4076090303419529",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T03:26:26.710Z",
       "lang": "zh"
     },
     {
@@ -32,6 +217,51 @@
       "lang": "zh"
     },
     {
+      "id": "bytedance-doubao-f6402dcb1786",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包工作 ARR 20亿：AI办公的价值，先落在了工厂里",
+      "titleZh": "豆包工作 ARR 20亿：AI办公的价值，先落在了工厂里",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4076047391724416",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T02:14:55.858Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-6f1ce4e3678b",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "腾讯的AI闭环，在下一个WorkBuddy",
+      "titleZh": "腾讯的AI闭环，在下一个WorkBuddy",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4075287524988036",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T00:23:01.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-7fa8b003ecc5",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "刚刚，谷歌Gemini 4再发新款，对标超越GPT-6.2 Sol，世界模型Genie 4也已开放",
+      "titleZh": "刚刚，谷歌Gemini 4再发新款，对标超越GPT-6.2 Sol，世界模型Genie 4也已开放",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4075845199402119",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T00:09:30.633Z",
+      "lang": "zh",
+      "tags": [
+        "world"
+      ]
+    },
+    {
       "id": "google-9205ec5e056b",
       "topicId": "llm-update",
       "vendorId": "google",
@@ -47,6 +277,62 @@
       "tags": [
         "llm"
       ]
+    },
+    {
+      "id": "maycur-8255862db079",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "电子会计档案系统自动组卷功能怎么选？从凭...",
+      "titleZh": "电子会计档案系统自动组卷功能怎么选？从凭...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3265",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-19T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-fc5570575586",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "制造企业电子会计档案功能解析｜成本底稿的...",
+      "titleZh": "制造企业电子会计档案功能解析｜成本底稿的...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3264",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-19T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-10c006112a4b",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "差旅电子凭证归档避坑指南｜四种常见误区与...",
+      "titleZh": "差旅电子凭证归档避坑指南｜四种常见误区与...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3263",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-19T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-1325c13f03fe",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "2026企业电子会计档案系统怎么选？用结...",
+      "titleZh": "2026企业电子会计档案系统怎么选？用结...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3262",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-19T00:00:00+08:00",
+      "lang": "zh"
     },
     {
       "id": "anthropic-e8199876c2f4",
@@ -80,8 +366,8 @@
       "id": "anthropic-6b4b11d8558c",
       "topicId": "llm-update",
       "vendorId": "anthropic",
-      "title": "Anthropic reportedly prices IPO at $83 a share, above projected range",
-      "titleZh": "Anthropic reportedly prices IPO at $83 a share, above projected range",
+      "title": "Anthropic prices IPO at $83 a share, above projected range",
+      "titleZh": "Anthropic prices IPO at $83 a share, above projected range",
       "summary": "The long-awaited IPO reportedly values the company at $1.5 trillion on a fully diluted basis.",
       "summaryZh": "",
       "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
@@ -310,6 +596,20 @@
       "lang": "zh"
     },
     {
+      "id": "xiaomi-mimo-7d3738c233ed",
+      "topicId": "super-agent",
+      "vendorId": "xiaomi-mimo",
+      "title": "小米的MiMo人才激励考题",
+      "titleZh": "小米的MiMo人才激励考题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4075104005116800",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-18T12:33:06.015Z",
+      "lang": "zh"
+    },
+    {
       "id": "deepseek-92bde315902d",
       "topicId": "llm-update",
       "vendorId": "deepseek",
@@ -393,7 +693,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -435,7 +735,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -477,14 +777,14 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "claude-code/更新日志",
@@ -554,7 +854,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -603,7 +903,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "google/官方博客",
@@ -645,7 +945,7 @@
       "vendor": "Kimi App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "kling/App Store 版本",
@@ -666,7 +966,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 94
+      "items": 88
     },
     {
       "id": "maoxiang/App Store 版本",
@@ -680,7 +980,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -757,7 +1057,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -792,7 +1092,7 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/IT之家",
@@ -855,7 +1155,7 @@
       "vendor": "千问 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "qwen-office/IT之家",
@@ -876,7 +1176,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "ramp/Product Releases",
@@ -897,7 +1197,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -988,7 +1288,7 @@
       "vendor": "MiMo 桌面端",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "xingye/App Store 版本",
