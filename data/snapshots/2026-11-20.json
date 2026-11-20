@@ -1,8 +1,204 @@
 {
   "date": "2026-11-20",
-  "generatedAt": "2026-11-20T02:46:03.150Z",
+  "generatedAt": "2026-11-20T12:23:06.568Z",
   "source": "live",
   "items": [
+    {
+      "id": "bytedance-doubao-f0296748c963",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "“美国大豆包”又发新模型，Neon 接入 Antigravity 后编程解题率升至三倍多",
+      "titleZh": "“美国大豆包”又发新模型，Neon 接入 Antigravity 后编程解题率升至三倍多",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/tDxNggErsJNeb53ZkYeF?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T18:41:34.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-ddf551ce1898",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI 漫剧不缺作品，缺什么？｜QLab直播",
+      "titleZh": "AI 漫剧不缺作品，缺什么？｜QLab直播",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/27xI2tBkStO5qz52VBPw?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T17:14:29.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-8e957a73e24f",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 上市当天，离职研究员考克森在其总部外呼吁禁止 AI 递归自我改进",
+      "titleZh": "Anthropic 上市当天，离职研究员考克森在其总部外呼吁禁止 AI 递归自我改进",
+      "summary": "这次，他在接受采访时强调：“他们买不买股票根本不重要。我们必须阻止递归自我改进。”",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/030/127.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T17:06:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "baidu-kuku-30e2878f0983",
+      "topicId": "super-agent",
+      "vendorId": "baidu-kuku",
+      "title": "网页端 1.14.0 版本发布（构建于 11-20 16:37）",
+      "titleZh": "网页端 1.14.0 版本发布（构建于 11-20 16:37）",
+      "summary": "官网首页声明的当前 Web 版版本号为 1.14.0，构建时间 2026-11-20 16:37:55。官网不公布变更明细，这条只记发版节点，具体改了什么要看后续报道或官方公告。",
+      "summaryZh": "",
+      "url": "https://kukuai.cn/?v=1.14.0",
+      "sourceName": "官网版本",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-20T16:37:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-eb9d9e27b77c",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "消息称英伟达将豪掷逾 5 亿美元，收购“比 ChatGPT 更快的 AI”公司 Inception",
+      "titleZh": "消息称英伟达将豪掷逾 5 亿美元，收购“比 ChatGPT 更快的 AI”公司 Inception",
+      "summary": "科技媒体 The Information 今天（11 月 20 日）发布博文，报道称英伟达计划收购 AI 初创公司 Inception，目前双方已深入谈判，交易估值至少超过 5 亿美元（IT之家注：现汇率约合 33.46 亿元人民币），并可能附加与业绩挂钩的额外奖励。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/029/886.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T14:15:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-a64a68044c39",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Muse Is Unleashing a World of Pettiness on Instagram",
+      "titleZh": "Muse Is Unleashing a World of Pettiness on Instagram",
+      "summary": "Meta’s AI assistant can track and unfollow Instagram users who don’t follow you back—and some people are taking full advantage.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/muse-is-unleashing-a-world-of-pettiness-on-instagram/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T12:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "tencent-workbuddy-89a58728447f",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "腾讯 WorkBuddy 上线电脑操控能力：能识别当前页面，进行点击、输入、滚动等操作",
+      "titleZh": "腾讯 WorkBuddy 上线电脑操控能力：能识别当前页面，进行点击、输入、滚动等操作",
+      "summary": "IT之家 11 月 20 日消息，腾讯 WorkBuddy 今日宣布， WorkBuddy 上线电脑操控（Computer Use）能力。 能识别当前页面，看懂客户端界面，进行点击、输入、滚动等操作，不需要目标软件开放接口，就能在后台操作。 IT之家获悉，电脑操控目前处于公测体验阶段，支持 macOS 和 Windows， 需更新客户端至 5.11.0 及以上版本 ，并开启功能、完成相关授权。界面识别效果会因软件而异。 据介绍，用户可直接在对话框里描述任务，Buddy 会根据任务意图调用电脑操作。用户可在侧边小窗查看进度，官方建议涉及 登录、授权、支付、提交、删除 等敏感操作时，保持在场，实时监控。任务完成后，Buddy 会汇报执行结果。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/030/222.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T11:25:49.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-f741bcbee744",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "影石 Mic Pro、Wave 两款麦克风获升级，可原生接入腾讯 WorkBuddy",
+      "titleZh": "影石 Mic Pro、Wave 两款麦克风获升级，可原生接入腾讯 WorkBuddy",
+      "summary": "IT之家 11 月 20 日消息，影石官方宣布，即日起，影石 Insta360 旗下旗舰级无线麦克风 Mic Pro 与 AI 录音全向麦克风 Wave 完成免费固件升级，原生接入腾讯 WorkBuddy。 升级后，Mic Pro 的录音可 直接进入 AI 工作流 ，影石的音频产品也从「记录工具」延伸为 AI 办公的语音入口。 影石方面称，Mic Pro 和 Wave 凭借专业拾音与 AI 降噪能力，帮助用户清晰捕捉真实工作场景中的声音。WorkBuddy 则 进一步理解录音内容，调用 AI Agent 完成信息整理与任务处理 。AI 不再局限于电脑中的文字输入，更能自然地参与现实世界的沟通与协作。 Mic Pro 定位为随身 AI 录音笔。用户长按录音键 2 秒即可唤起录音，无需提前开机；录音完成后，文件自动传输至 WorkBuddy 资料库，支持边录边传或先录后传。内置 32G 存储可…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/030/221.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T11:19:32.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-c067c4ac538f",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 新一轮千亿级融资落地，梁文锋保留绝对控制权",
+      "titleZh": "DeepSeek 新一轮千亿级融资落地，梁文锋保留绝对控制权",
+      "summary": "IT之家 11 月 20 日消息，工商信息显示，DeepSeek 运营主体杭州深度求索人工智能基础技术研究有限公司近日完成工商变更，新增股东杭州程砚企业管理咨询合伙企业（有限合伙）。 IT之家查询国家企业信用信息公示系统获悉，杭州深度求索注册资本由 1644.7496 万元增至 1991.8707 万元，增加 347.1211 万元，增幅约 21.1%。 据证券时报援引知情交易人士消息， DeepSeek 本轮融资募资规模区间在 1000 亿元至 1055 亿元 ，投后估值约 6155 亿元。叠加 2026 年 6 月首轮约 510 亿元融资，市场测算其短时间内两轮累计吸纳资金将超 1500 亿元。 据测算， 梁文锋直接及间接持股比例合计约 67.42% ，千亿资本入场并未改变控制权归属 。 作为新增股东的持股平台，杭州程砚也同步完成工商变更，登记出资额增至 343897.9 万元， 同时…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/030/199.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T10:47:45.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-f9b96e91a0e6",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "托举WorkBuddy登顶，腾讯AI高光藏软肋",
+      "titleZh": "托举WorkBuddy登顶，腾讯AI高光藏软肋",
+      "summary": "WorkBuddy已登顶，腾讯AI待翻身。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8212605.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T10:31:14.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-e8882d8cff46",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "“DeepSeek们”都在退场：限额并非免费AI的终结？",
+      "titleZh": "“DeepSeek们”都在退场：限额并非免费AI的终结？",
+      "summary": "无限量免费AI撑不住了。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8212818.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T10:23:37.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xiaomi-mimo-0830ef22d3a1",
+      "topicId": "super-agent",
+      "vendorId": "xiaomi-mimo",
+      "title": "小米 MiMo：Token Plan 的 Pro / Max 套餐限时支持 UltraSpeed 超高速推理模型",
+      "titleZh": "小米 MiMo：Token Plan 的 Pro / Max 套餐限时支持 UltraSpeed 超高速推理模型",
+      "summary": "IT之家 11 月 20 日消息，小米 MiMo 官方文档显示，11 月 19 日起， Token Plan 限时支持 UltraSpeed 超高速旗舰推理模型 。 Token Plan 的 Pro / Max 套餐现已限时开放和支持 MiMo-V2.6-Pro-UltraSpeed 超高速推理模型，兼具旗舰级智能与更快的响应速度，模型调用更高效、交互体验更流畅。 据介绍，MiMo-V2.6-Pro-UltraSpeed 兼顾 V2.6-Pro 性能， 提供最高 20 倍输出速度 ；适合量化交易、实时风控、科学研究、实时编程辅助等场景。 IT之家附小米 MiMo Token Plan 个人版价格如下： 相关阅读： 《 小米 MiMo-V2.6 发布 》",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/030/193.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T10:11:05.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xero-abdbafaa21b2",
+      "topicId": "finance-ai",
+      "vendorId": "xero",
+      "title": "Making Tax Digital for IT: Tax return now live for beta customers",
+      "titleZh": "Making Tax Digital for IT: Tax return now live for beta customers",
+      "summary": "Making Tax Digital for Income Tax has been live for over seven months and with two quarterly updates behind us, there is a lot to reflect on. Plus, there is more on the horizon.... The post Making Tax Digital for IT: Tax return now live for beta customers appeared first on Xero Blog .",
+      "summaryZh": "",
+      "url": "https://blog.xero.com/product-updates/mtd-for-it-final-tax-return-live-beta-customers/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-11-20T10:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "trae-app-7841eecfabe2",
+      "topicId": "ai-mobile",
+      "vendorId": "trae-app",
+      "title": "v0.0.26 · TRAE 是专业 AI 开发平台，支持通过手机语音或文本下发任务，由电脑或云端 AI 自动执行。你可以在手机端实时追踪进…",
+      "titleZh": "v0.0.26 · TRAE 是专业 AI 开发平台，支持通过手机语音或文本下发任务，由电脑或云端 AI 自动执行。你可以在手机端实时追踪进…",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6761400733?v=0.0.26",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-20T09:30:49.000Z",
+      "lang": "zh"
+    },
     {
       "id": "openai-ca4d81beed11",
       "topicId": "llm-update",
@@ -16,6 +212,44 @@
       "sourceType": "media",
       "publishedAt": "2026-11-20T09:20:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "maoxiang-2e89eb53860b",
+      "topicId": "ai-mobile",
+      "vendorId": "maoxiang",
+      "title": "v2.36.0 · 优化产品体验，修复产品问题",
+      "titleZh": "v2.36.0 · 优化产品体验，修复产品问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6475000292?v=2.36.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-20T08:35:13.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-ec3c9f8608f8",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "10月真人短剧：市场热度小幅回暖，系列剧热度下降",
+      "titleZh": "10月真人短剧：市场热度小幅回暖，系列剧热度下降",
+      "summary": "2026年10月，投放端热力值迎来回暖，抖音原生端新剧供给回升，存量老剧持续托底流量，红果端则高度依赖新剧拉动热度，各端口流量结构差异凸显，精品小体量的变现潜力持续释放。 投放端：热力值第三度回暖 （1）热力值大盘 2026年10月，微短剧热力值达4.46亿，较9月有小幅上涨。这是今年以来，热力值第3次呈现上升趋势。 （2）热投题材 10月共有6类题材关联热力值破亿，现代、都市日常与大男主题材霸榜TOP3，逆袭题材热度回温。题材方面，现代题材第一，凭借716部短剧共计关联3.49亿热力值；都市日常题材稳居榜二，关联短剧数达450部，关联热力值达2.16亿；大男主题材位列第三，关联短剧数为287部，关联热力值达1.32亿。 10月TO…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34517733",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-20T07:59:06.214Z",
+      "lang": "zh",
+      "metrics": [
+        {
+          "label": "《二嫁有喜》",
+          "value": "峰值热度 7153万"
+        },
+        {
+          "label": "《离婚当天，董事长母亲找到我》",
+          "value": "热力值 587.1万"
+        }
+      ]
     },
     {
       "id": "anthropic-21adddeb42c5",
@@ -57,6 +291,20 @@
       "sourceName": "钛媒体",
       "sourceType": "media",
       "publishedAt": "2026-11-20T01:20:43.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-69478f25e8cb",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi的当务之急是赶紧推广自家AI姬",
+      "titleZh": "Kimi的当务之急是赶紧推广自家AI姬",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4077377994086278",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T01:09:28.000Z",
       "lang": "zh"
     },
     {
@@ -144,6 +392,20 @@
       "lang": "zh"
     },
     {
+      "id": "maycur-2b9d08d5224d",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "一人垫付、两个部门分摊，每刻报销如何算清...",
+      "titleZh": "一人垫付、两个部门分摊，每刻报销如何算清...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3285",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-20T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-29ebb15defbb",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -183,6 +445,62 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-11-19T23:38:57.422Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-621761a73a8f",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "北大校友一道题考倒了 GPT 和 Gemini，只有 Claude 答上来了",
+      "titleZh": "北大校友一道题考倒了 GPT 和 Gemini，只有 Claude 答上来了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4077268783846273",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T23:34:14.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-621761a73a8f",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "北大校友一道题考倒了 GPT 和 Gemini，只有 Claude 答上来了",
+      "titleZh": "北大校友一道题考倒了 GPT 和 Gemini，只有 Claude 答上来了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4077268783846273",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T23:34:14.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-67fa601ae161",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek1050亿元融资落定，梁文锋“挑”投资人：腾讯、宁德时代挤进第一梯队，有人拿着钱被拒之门外，有人却主动放弃",
+      "titleZh": "DeepSeek1050亿元融资落定，梁文锋“挑”投资人：腾讯、宁德时代挤进第一梯队，有人拿着钱被拒之门外，有人却主动放弃",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4077269019759488",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T23:32:51.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-16bb6650d919",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "没收过钱的DeepSeek，限个流就成罪人了？",
+      "titleZh": "没收过钱的DeepSeek，限个流就成罪人了？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4077281732220034",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-19T23:29:47.293Z",
       "lang": "zh"
     },
     {
@@ -690,16 +1008,15 @@
       "id": "ai-drama-insight/DataEye",
       "vendor": "行业情报",
       "label": "DataEye",
-      "ok": false,
-      "items": 0,
-      "error": "fetch failed (ETIMEDOUT)：https://api.thepaper.cn/comment/userComment/list/wap — fetch failed"
+      "ok": true,
+      "items": 1
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -720,14 +1037,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "anthropic/Newsroom",
@@ -741,7 +1058,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 7
+      "items": 6
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -755,7 +1072,7 @@
       "vendor": "库库AI",
       "label": "官网版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "baidu-kuku/科技媒体",
@@ -783,14 +1100,14 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -860,7 +1177,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 5
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -951,7 +1268,7 @@
       "vendor": "Kimi App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "kling/App Store 版本",
@@ -979,14 +1296,14 @@
       "vendor": "猫箱",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "maycur/新闻资讯",
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -1028,7 +1345,7 @@
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "id": "metaso/App Store 版本",
@@ -1098,14 +1415,14 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "openai/官方博客",
@@ -1161,7 +1478,7 @@
       "vendor": "千问 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qwen-office/IT之家",
@@ -1203,7 +1520,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -1217,14 +1534,14 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "trae-app/App Store 版本",
       "vendor": "TRAE App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "trae/更新日志",
@@ -1273,7 +1590,7 @@
       "vendor": "Xero JAX",
       "label": "官方博客",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "xero/海外媒体",
@@ -1294,7 +1611,7 @@
       "vendor": "MiMo 桌面端",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "xingye/App Store 版本",
