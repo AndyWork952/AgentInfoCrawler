@@ -1,8 +1,64 @@
 {
   "date": "2026-11-21",
-  "generatedAt": "2026-11-21T02:56:21.528Z",
+  "generatedAt": "2026-11-21T11:56:36.993Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-19e670afe3c0",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "达里奥 2010 年曾拒绝马斯克招揽，2016 年加入 OpenAI 后又出走创立 Anthropic",
+      "titleZh": "达里奥 2010 年曾拒绝马斯克招揽，2016 年加入 OpenAI 后又出走创立 Anthropic",
+      "summary": "达里奥早年婉拒马斯克 SpaceX 的工作邀请，兄妹二人后来因理念分歧离开 OpenAI 创立 Anthropic，还承诺捐出 80% 创始股权做慈善。#Anthropic创始人达里奥#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/030/350.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-21T13:33:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-e1b62801aa03",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "黄仁勋没有的“护身符”：Anthropic 创始人手握 50.1% 投票权建立“反夺权”机制",
+      "titleZh": "黄仁勋没有的“护身符”：Anthropic 创始人手握 50.1% 投票权建立“反夺权”机制",
+      "summary": "科技媒体 Business Insider 昨日（11 月 20 日）报道，AI 公司 Anthropic 在上市后通过特殊股权设计，让包括 CEO 达里奥 · 阿莫代伊（Dario Amodei）在内的 7 位联合创始人共同掌握 50.1% 的股东投票权。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/030/348.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-21T13:14:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "ernie-app-3f58472d09a7",
+      "topicId": "ai-mobile",
+      "vendorId": "ernie-app",
+      "title": "v5.23.0 · 修复已知问题，提升用户体验。",
+      "titleZh": "v5.23.0 · 修复已知问题，提升用户体验。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6446882473?v=5.23.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-21T10:42:48.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-app-0893e4d9e97a",
+      "topicId": "ai-mobile",
+      "vendorId": "deepseek-app",
+      "title": "v2.9.0 · 修复部分已知问题",
+      "titleZh": "v2.9.0 · 修复部分已知问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6737597349?v=2.9.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-21T09:33:17.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-5b22035fe412",
       "topicId": "llm-update",
@@ -15,6 +71,135 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-21T08:53:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "coze-app-50e729a2fbc1",
+      "topicId": "ai-mobile",
+      "vendorId": "coze-app",
+      "title": "v3.5.4 · 修复了一些已知问题",
+      "titleZh": "v3.5.4 · 修复了一些已知问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6747420043?v=3.5.4",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-21T07:55:04.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-4cb075a5562c",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
+      "titleZh": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
+      "summary": "专为本地部署而生",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/511570.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-21T06:32:31.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-d989f1069121",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "姚顺雨和混元团队上Reddit答网友，Hy小模型已进路线图",
+      "titleZh": "姚顺雨和混元团队上Reddit答网友，Hy小模型已进路线图",
+      "summary": "还透露了不少训练背后的秘诀",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/511757.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-21T06:30:55.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "minimax-87f298c3d8c8",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "Anthropic万亿IPO冲击波：智谱、MiniMax大跌，市场或重估大模型定价逻辑",
+      "titleZh": "Anthropic万亿IPO冲击波：智谱、MiniMax大跌，市场或重估大模型定价逻辑",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4079074198705280",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-21T06:16:36.759Z",
+      "lang": "zh"
+    },
+    {
+      "id": "zhipu-87f298c3d8c8",
+      "topicId": "llm-update",
+      "vendorId": "zhipu",
+      "title": "Anthropic万亿IPO冲击波：智谱、MiniMax大跌，市场或重估大模型定价逻辑",
+      "titleZh": "Anthropic万亿IPO冲击波：智谱、MiniMax大跌，市场或重估大模型定价逻辑",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4079074198705280",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-21T06:16:36.759Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-a8aa16f79eaa",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "Seedance、MiniMax和Qwen image修改能力测试：3轮连改，谁更好用？",
+      "titleZh": "Seedance、MiniMax和Qwen image修改能力测试：3轮连改，谁更好用？",
+      "summary": "看看谁更听指挥",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8213159.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-21T05:05:03.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-a8aa16f79eaa",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "Seedance、MiniMax和Qwen image修改能力测试：3轮连改，谁更好用？",
+      "titleZh": "Seedance、MiniMax和Qwen image修改能力测试：3轮连改，谁更好用？",
+      "summary": "看看谁更听指挥",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8213159.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-21T05:05:03.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-d72694a9db65",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "谷歌重磅论文：内部已实现RSI，Opus经验喂给Gemini，AI拥有进化记忆",
+      "titleZh": "谷歌重磅论文：内部已实现RSI，Opus经验喂给Gemini，AI拥有进化记忆",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4078984519750789",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-21T04:06:39.949Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-app-9b0ad86b1fa6",
+      "topicId": "ai-mobile",
+      "vendorId": "qwen-app",
+      "title": "v7.7.2 · 优化了一些体验问题",
+      "titleZh": "v7.7.2 · 优化了一些体验问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6466733523?v=7.7.2",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-21T03:58:43.000Z",
       "lang": "zh"
     },
     {
@@ -259,6 +444,20 @@
       "lang": "zh"
     },
     {
+      "id": "minimax-cf24727037c8",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "美国AI音乐巨头进军视频生成，底层模型来自中国MiniMax",
+      "titleZh": "美国AI音乐巨头进军视频生成，底层模型来自中国MiniMax",
+      "summary": "美国AI音乐平台Suno宣布推出视觉创作工具Visuals",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/511722.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-20T12:18:01.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "meta-muse-a64a68044c39",
       "topicId": "super-agent",
       "vendorId": "meta-muse",
@@ -401,14 +600,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -422,7 +621,7 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
@@ -436,7 +635,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "id": "anthropic/Newsroom",
@@ -464,7 +663,7 @@
       "vendor": "库库AI",
       "label": "官网版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "baidu-kuku/科技媒体",
@@ -534,7 +733,7 @@
       "vendor": "扣子 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "cursor/更新日志",
@@ -555,7 +754,7 @@
       "vendor": "DeepSeek App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "deepseek/更新日志",
@@ -597,7 +796,7 @@
       "vendor": "文心 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "expensify/官方博客",
@@ -632,7 +831,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "hose/官方博客",
@@ -688,7 +887,7 @@
       "vendor": "猫箱",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "maycur/新闻资讯",
@@ -758,7 +957,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -814,7 +1013,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/官方博客",
@@ -870,7 +1069,7 @@
       "vendor": "千问 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "qwen-office/IT之家",
@@ -926,14 +1125,14 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "trae-app/App Store 版本",
       "vendor": "TRAE App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "trae/更新日志",
@@ -982,7 +1181,7 @@
       "vendor": "Xero JAX",
       "label": "官方博客",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "xero/海外媒体",
@@ -1031,7 +1230,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     }
   ]
 }
