@@ -1,8 +1,67 @@
 {
   "date": "2026-11-22",
-  "generatedAt": "2026-11-22T01:50:16.698Z",
+  "generatedAt": "2026-11-22T12:11:00.182Z",
   "source": "live",
   "items": [
+    {
+      "id": "yuanbao-5193ba99c75e",
+      "topicId": "ai-mobile",
+      "vendorId": "yuanbao",
+      "title": "v2.94.0 · 人像编辑功能上线，多种风格模板任选，轻松修出精致人像",
+      "titleZh": "v2.94.0 · 人像编辑功能上线，多种风格模板任选，轻松修出精致人像",
+      "summary": "录音笔播放与提问体验升级，进度可精细拖拽，录音内容支持随时提问",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6480446430?v=2.94.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-22T11:05:20.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-cb1c33c89907",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 数学家 AI 攻克黎曼猜想？Lean 社区通过核验，数十人报告代码库编译正确",
+      "titleZh": "Anthropic 数学家 AI 攻克黎曼猜想？Lean 社区通过核验，数十人报告代码库编译正确",
+      "summary": "阿尔波格以 1700 万行 Lean 代码形式提交证明，经 Lean 官方内核等多套独立工具交叉验证，确认陈述与证明均正确。##黎曼猜想##AI数学##Lean#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/030/547.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-22T10:31:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-cf886751792a",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "刚刚，Claude黎曼猜想证明通过验证！菲尔兹奖得主回应“数学研究不存在了？”",
+      "titleZh": "刚刚，Claude黎曼猜想证明通过验证！菲尔兹奖得主回应“数学研究不存在了？”",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4080372197282948",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-22T05:12:53.058Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-a01a58cea434",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "关于混元 4 模型、算力、刷榜与 RSI，姚顺雨回应一切",
+      "titleZh": "关于混元 4 模型、算力、刷榜与 RSI，姚顺雨回应一切",
+      "summary": "头图来源：ChatGPT 生成 11 月 21 日凌晨，腾讯首席 AI 科学家、混元大模型负责人姚顺雨和混元团队的研究员现身 Reddit LocalLLaMA 社区，开启了混元团队史上第一场面向全球开发者的公开 AMA。 图片来源：x 两小时内，姚顺雨和混元团队解答了 300 余条开发者提问，从底层架构取舍到长期路线规划，从量化落地经验到开源生态适配，几乎覆盖了当前开源大模型领域所有核心争议与关切。 过去不到一个月，混元刚刚完成一轮高密度产品发布&mdash;&mdash;11 月 4 日推出的 Hy4 首次跻身全球最强开源模型之列，拿下 Agent Arena 开源模型榜首、Artificial Analysis 中国模型第二的成绩；一周后，定位「极致性价比」的 Hy4 flash 快速跟进，单任务成本仅为 Hy4 的二十分之一，上线首日 Token 调用量便突破 50 万亿。 如果把…",
+      "summaryZh": "",
+      "url": "http://www.geekpark.net/news/374301",
+      "sourceName": "极客公园",
+      "sourceType": "media",
+      "publishedAt": "2026-11-22T01:56:28.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
     {
       "id": "openai-cccd77559de7",
       "topicId": "llm-update",
@@ -223,14 +282,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "anthropic/Newsroom",
@@ -328,7 +387,7 @@
       "vendor": "扣子 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "cursor/更新日志",
@@ -349,7 +408,7 @@
       "vendor": "DeepSeek App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "deepseek/更新日志",
@@ -363,7 +422,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -391,7 +450,7 @@
       "vendor": "文心 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "expensify/官方博客",
@@ -412,7 +471,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "google/官方博客",
@@ -552,7 +611,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -664,7 +723,7 @@
       "vendor": "千问 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qwen-office/IT之家",
@@ -811,7 +870,7 @@
       "vendor": "元宝",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "zhipu/发布记录",
@@ -825,7 +884,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ]
 }
