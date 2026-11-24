@@ -1,6 +1,6 @@
 {
   "date": "2026-11-24",
-  "generatedAt": "2026-11-24T05:42:00.792Z",
+  "generatedAt": "2026-11-24T14:27:59.258Z",
   "source": "live",
   "items": [
     {
@@ -18,6 +18,104 @@
       "lang": "en"
     },
     {
+      "id": "anthropic-9677fce6a4a0",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "暴涨之后迅速反转，Anthropic 盘前跌破 83 美元 IPO 发行价",
+      "titleZh": "暴涨之后迅速反转，Anthropic 盘前跌破 83 美元 IPO 发行价",
+      "summary": "Claude 开发商 Anthropic 上市仅 5 天跌破 83 美元发行价，CEO 减持 2.8 亿美元，叠加 AI 板块估值偏高、利率走高引发市场担忧。#Anthropic破发#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/031/823.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-24T20:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-fc964f108ac5",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic CEO 阿莫迪十年前想法曝光：电子游戏或许能解决 AI 失业问题",
+      "titleZh": "Anthropic CEO 阿莫迪十年前想法曝光：电子游戏或许能解决 AI 失业问题",
+      "summary": "报道称，达里奥 · 阿莫迪在 OpenAI 时期曾向员工提出，沉浸式游戏或能缓解 AI 取代初级白领岗位后的社会反弹与政治纷争。#Anthropic# #AI失业#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/031/512.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-24T15:16:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "baidu-kuku-ea40eb507133",
+      "topicId": "super-agent",
+      "vendorId": "baidu-kuku",
+      "title": "网页端 1.15.0 版本发布（构建于 11-24 14:22）",
+      "titleZh": "网页端 1.15.0 版本发布（构建于 11-24 14:22）",
+      "summary": "官网首页声明的当前 Web 版版本号为 1.15.0，构建时间 2026-11-24 14:22:03。官网不公布变更明细，这条只记发版节点，具体改了什么要看后续报道或官方公告。",
+      "summaryZh": "",
+      "url": "https://kukuai.cn/?v=1.15.0",
+      "sourceName": "官网版本",
+      "sourceType": "changelog",
+      "publishedAt": "2026-11-24T14:22:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-bf034d80b928",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Good news for AI coders — Anthropic's Claude Ship is now able to review pull requests and even ship code fixes all on its own",
+      "titleZh": "Good news for AI coders — Anthropic's Claude Ship is now able to review pull requests and even ship code fixes all on its own",
+      "summary": "Anthropic already has code generation and review tools, but it wants to automate more of that to tackle the human bottleneck.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/good-news-for-ai-coders-anthropics-claude-ship-is-now-able-to-review-pull-requests-and-even-ship-code-fixes-all-on-its-own",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-24T14:05:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-71887052b0f1",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 数学家澄清 Claude 证明黎曼猜想争议：“25 万页”的说法只是开玩笑，没想到大家都当真了",
+      "titleZh": "Anthropic 数学家澄清 Claude 证明黎曼猜想争议：“25 万页”的说法只是开玩笑，没想到大家都当真了",
+      "summary": "参与用 Claude 研究黎曼猜想的数学家 Levent Alpöge 发文澄清，此前引发热议的“25 万页证明”只是玩笑，同时承认公开的 Lean 代码质量不佳。#AI大模型#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/031/476.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-24T13:55:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-4f28cf73bdb4",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta Muse releases in the UK under the watchful eye of the ICO and CMA",
+      "titleZh": "Meta Muse releases in the UK under the watchful eye of the ICO and CMA",
+      "summary": "Meta's Muse has launched in the UK, but is facing scrutiny and oversight from UK data watchdogs.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/privacy-must-be-built-into-consumer-facing-agentic-products-meta-muse-ai-has-officially-launched-in-the-uk-but-british-data-watchdogs-are-keeping-a-close-eye-on-where-your-data-goes",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-24T13:42:27.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-b3378047a2d5",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT-5.6 fans mourn model’s demise as OpenAI confirms retirement date",
+      "titleZh": "ChatGPT-5.6 fans mourn model’s demise as OpenAI confirms retirement date",
+      "summary": "OpenAI’s decision to retire GPT-5.6 has not gone down well, with fans saying the replacement GPT-6.2 model is inferior.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-5-6-fans-mourn-models-demise-as-openai-confirms-retirement-date-but-its-gpt-6-2-replacement-is-already-rolling-out",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-24T12:58:59.000Z",
+      "lang": "en"
+    },
+    {
       "id": "bytedance-doubao-e923545a10ab",
       "topicId": "super-agent",
       "vendorId": "bytedance-doubao",
@@ -29,6 +127,34 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-24T12:36:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "google-df6b97db00ac",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "谷歌Gemini 4破解量子计算“天书”，核聚变进度条拉满了",
+      "titleZh": "谷歌Gemini 4破解量子计算“天书”，核聚变进度条拉满了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4083605815044489",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-24T11:11:16.920Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-f298374e82d6",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek限额，腾讯社交帝国松口气",
+      "titleZh": "DeepSeek限额，腾讯社交帝国松口气",
+      "summary": "AI免费时代的成本与社交变局。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8209876.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-24T11:11:06.000Z",
       "lang": "zh"
     },
     {
@@ -57,6 +183,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-24T08:49:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-493418e0ff03",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "华金证券接入千问办公，73个技能重塑投研风控全流程",
+      "titleZh": "华金证券接入千问办公，73个技能重塑投研风控全流程",
+      "summary": "近日，华金证券股份有限公司（以下简称\"华金证券\"）正式接入千问办公，围绕权益投资的事前研究、事中管理、事后监控三大核心环节，打造\"投研、投管、投监\"三位一体AI工作台。该工作台已沉淀73个成熟的专业AI技能，将盘前研究准备时间从2小时压缩至10分钟以内，推动证券自营业务从\"人工搬数据\"迈向\"AI驱动判断\"的新阶段。 华金证券是珠海华发集团重要成员企业，总部位于上海自贸区，拥有全牌照业务资格。证券自营业务对数据时效性、口径一致性和合规留痕要求极高，研究员与风控岗的大量时间长期消耗在多系统对接数据和手工计算上，专业经验散落在个人Excel与制度附件中，难以复核和传承。 华金证券使用千问办公搭建三位一体AI工作台 依托千问办公，华金证券团队构建了三套AI工具，分别对应投资全流程的投前、投中、投后三个阶段。在投前研究环节，过去研究员需多窗口人工拼接行情、资讯和研报，两个多小时才能开始研究。如今，用…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/ubwFeDsrkrcQf1BB.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-11-24T08:01:00.000Z",
       "lang": "zh"
     },
     {
@@ -102,6 +242,48 @@
       "lang": "zh"
     },
     {
+      "id": "meta-muse-b6d232fb2fed",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+      "titleZh": "Introducing Muse in the UK: A Personal AI Agent You Control",
+      "summary": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared first on Meta Newsroom .",
+      "summaryZh": "",
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "sourceName": "Meta Newsroom",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-24T06:00:40.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-ab631f8c46ba",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+      "titleZh": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+      "summary": "Muse, Meta&#8217;s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to the retailer apps you shop on. Handing tasks to an AI agent is new for mos…",
+      "summaryZh": "",
+      "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+      "sourceName": "Meta Newsroom",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-24T06:00:04.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "ai-drama-insight-9b3b38daad55",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "《丑狐》爆火出圈，中式志怪成AI短剧新流量密码？",
+      "titleZh": "《丑狐》爆火出圈，中式志怪成AI短剧新流量密码？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4083167484614533",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-24T04:47:11.385Z",
+      "lang": "zh"
+    },
+    {
       "id": "moonshot-kimi-1274901113d3",
       "topicId": "llm-update",
       "vendorId": "moonshot-kimi",
@@ -141,6 +323,20 @@
       "sourceName": "钛媒体",
       "sourceType": "media",
       "publishedAt": "2026-11-24T04:23:59.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-d59dbdb78936",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI还没顶上，游戏扛着网易跑，丁磊把锅甩给短剧？",
+      "titleZh": "AI还没顶上，游戏扛着网易跑，丁磊把锅甩给短剧？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4083216326907525",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-24T03:53:17.193Z",
       "lang": "zh"
     },
     {
@@ -567,7 +763,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 6
     },
     {
       "id": "anthropic/Newsroom",
@@ -581,7 +777,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -595,7 +791,7 @@
       "vendor": "库库AI",
       "label": "官网版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "baidu-kuku/科技媒体",
@@ -630,7 +826,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -707,7 +903,7 @@
       "vendor": "豆包 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-study/App Store 版本",
@@ -749,7 +945,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "google/官方博客",
@@ -777,7 +973,7 @@
       "vendor": "ima",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "jimeng/App Store 版本",
@@ -861,14 +1057,14 @@
       "vendor": "Muse",
       "label": "Meta Newsroom",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "meta-muse/海外媒体",
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "metaso/App Store 版本",
@@ -903,7 +1099,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -959,7 +1155,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "perplexity/App Store 版本",
@@ -973,7 +1169,7 @@
       "vendor": "Qoder App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -1022,7 +1218,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ramp/Product Releases",
@@ -1106,7 +1302,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "xero/官方博客",
@@ -1162,7 +1358,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ]
 }
