@@ -1,6 +1,6 @@
 {
   "date": "2026-11-26",
-  "generatedAt": "2026-11-26T03:52:02.840Z",
+  "generatedAt": "2026-11-26T13:25:46.183Z",
   "source": "live",
   "items": [
     {
@@ -16,6 +16,51 @@
       "sourceType": "changelog",
       "publishedAt": "2026-11-30T00:00:00+08:00",
       "lang": "en"
+    },
+    {
+      "id": "openai-acf55b7315a2",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "德国一消费者保护中心起诉 OpenAI，称 ChatGPT 订阅容易取消难",
+      "titleZh": "德国一消费者保护中心起诉 OpenAI，称 ChatGPT 订阅容易取消难",
+      "summary": "德国勃兰登堡消费者保护中心指出，用户开通 ChatGPT 订阅只需点几下按钮，取消却必须回到原订阅平台操作，透明度不足。该机构还对 OpenAI 合同中“可单方面调整订阅价格”的条款提出质疑。 #OpenAI# #ChatGPT#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/032/888.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-26T15:56:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-81b7fb6884c6",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Epic CEO 斯威尼怒喷 Claude 是垃圾：误判正常研究为模型蒸馏",
+      "titleZh": "Epic CEO 斯威尼怒喷 Claude 是垃圾：误判正常研究为模型蒸馏",
+      "summary": "斯威尼称 Claude 中断其集合论研究会话并指控他做“蒸馏”，认为 Anthropic 的检测系统过于激进，已开始误判正常技术研究。作为力推 AI 接入虚幻引擎的 CEO，他的公开吐槽暴露了 AI 安全机制的误伤问题。#EpicGames# #Claude#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/032/822.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-26T15:21:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-4036cb1a950a",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI admits it made a mistake when launching GPT-6.2",
+      "titleZh": "OpenAI admits it made a mistake when launching GPT-6.2",
+      "summary": "OpenAI has admitted to making a billing mistake that means paying ChatGPT customers will now burn through their usage limits up to 40% faster",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/weve-fixed-this-now-so-the-same-work-will-use-more-of-your-plans-usage-allowance-openai-admits-it-made-a-mistake-when-launching-gpt-6-2-and-now-paying-chatgpt-users-could-hit-their-usage-limits-up-to-40-percent-faster",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-11-26T11:50:59.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
     },
     {
       "id": "anthropic-ddd7e7148a5b",
@@ -46,6 +91,34 @@
       "lang": "zh"
     },
     {
+      "id": "meta-muse-40603fc3c1ac",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
+      "titleZh": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
+      "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-11-26T10:51:27.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "ai-drama-insight-595a62160ade",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "短剧成了大厂三季报下滑的“救命稻草”",
+      "titleZh": "短剧成了大厂三季报下滑的“救命稻草”",
+      "summary": "短剧是个框，出事往里装。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8217388.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-26T10:34:29.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "openai-5bdf5bcbea51",
       "topicId": "llm-update",
       "vendorId": "openai",
@@ -60,6 +133,34 @@
       "lang": "zh"
     },
     {
+      "id": "xero-b5c921478de6",
+      "topicId": "finance-ai",
+      "vendorId": "xero",
+      "title": "You keep small businesses going. Now we have the data to back it",
+      "titleZh": "You keep small businesses going. Now we have the data to back it",
+      "summary": "It hasn’t been an easy year. Accountants and bookkeepers have guided small businesses through National Insurance rises, frozen tax thresholds, business rates changes and another Budget. You’ve helped sole traders and landlords take their... The post You keep small businesses going. Now we have the data to back it appeared first on Xero Blog .",
+      "summaryZh": "",
+      "url": "https://blog.xero.com/data-insights/stronger-together-report-small-businesses/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-11-26T09:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "bytedance-doubao-4272b70e99a4",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "腾讯想对豆包，再来一次“偷袭珍珠港”",
+      "titleZh": "腾讯想对豆包，再来一次“偷袭珍珠港”",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4086109887883905",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-26T08:16:19.192Z",
+      "lang": "zh"
+    },
+    {
       "id": "openai-cc76d19e7163",
       "topicId": "llm-update",
       "vendorId": "openai",
@@ -71,6 +172,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-26T07:45:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "hongguo-1091f8585d7e",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "短剧行业开启人才抢位战：多家企业开始抢编剧人才了？",
+      "titleZh": "短剧行业开启人才抢位战：多家企业开始抢编剧人才了？",
+      "summary": "11月7日，温州网络文学村正式启动“中中青年文学计划”。该计划由浙江省网络作家协会、温州市委宣传部、瑞安市委宣传部等指导和支持，计划每年培养150名以上优秀创作人才，孵化开发200部以上优秀文学、影视作品，授课内容涵盖短剧创作、AI剧创作、中长剧创作、电影创作、海外剧创作等。与常见的培训项目不同，这一计划对入选创作者不设经济负担——由温州网络文学村提供住宿、餐食和培训，稿件合格后获得稿酬。业内顶尖编剧、导演、制片人、平台编审等将参与授课，课程覆盖全品类剧作方向。 一、产能狂飙，爆款率走低 国内微短剧供给体量在本年度进入新一轮扩张周期，前八个月上新总量达到43万部，相当于2025年全年产出规模的13倍，AI生成剧集在新增供给中占据九成…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34562340",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-11-26T07:19:35.308Z",
       "lang": "zh"
     },
     {
@@ -155,6 +270,20 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-11-26T01:46:17.647Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-6d1cd8264aee",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "红果上的AI演员，批量成为“偶像练习生”",
+      "titleZh": "红果上的AI演员，批量成为“偶像练习生”",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4085262890833540",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-26T01:45:10.558Z",
       "lang": "zh"
     },
     {
@@ -465,7 +594,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -486,14 +615,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "anthropic/Newsroom",
@@ -626,7 +755,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -871,7 +1000,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "openai/官方博客",
@@ -885,7 +1014,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "perplexity/App Store 版本",
@@ -948,7 +1077,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "ramp/Product Releases",
@@ -1011,7 +1140,7 @@
       "vendor": "WorkBuddy App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "worldlabs/官方博客",
@@ -1039,7 +1168,7 @@
       "vendor": "Xero JAX",
       "label": "官方博客",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "xero/海外媒体",
@@ -1088,7 +1217,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ]
 }
