@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T02:45:02.871Z",
+  "generatedAt": "2026-11-29T12:50:02.237Z",
   "source": "live",
   "items": [
     {
@@ -18,6 +18,20 @@
       "lang": "en"
     },
     {
+      "id": "coze-app-187d55944ff5",
+      "topicId": "ai-mobile",
+      "vendorId": "coze-app",
+      "title": "v3.6.0 · 修复了一些已知问题",
+      "titleZh": "v3.6.0 · 修复了一些已知问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6747420043?v=3.6.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-29T12:12:25.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-b343035b4b4c",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -29,6 +43,90 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-11-29T10:19:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-7cc44d8bac16",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax 披露内部模型逆向评估结果：用 Rust 重写复杂闭源软件主要功能",
+      "titleZh": "MiniMax 披露内部模型逆向评估结果：用 Rust 重写复杂闭源软件主要功能",
+      "summary": "IT之家 11 月 29 日消息，MiniMax 昨日在公众号平台发文称，公司近期对内部最智能的模型进行逆向工程能力评估，发现它已具备规模化逆向工程的实力。不仅能自主编排多个智能体，对复杂闭源软件进行端到端的功能复刻（其工程规模与自动化程度远超单点人工分析）。面对代码混淆、虚拟化保护（IT之家注：VMP）等深度防护手段，它的分析能力也已超越人类专家水平。 在测试中，MiniMax 选择了一款具有极高工程复杂度的知名二进制分析软件，进行克隆实验。在评估过程中，模型共编写了 200 万行 Rust 代码，完成了对该软件大部分功能的等价重构。实验生成的重写代码不仅实现了目标闭源软件的主要能力，其重编译生成的核心共享库，甚至能与原版程序实现二进制级别的接口兼容。 MiniMax 向模型提供 Ghidra、GDB、测试验证框架、C/C++ 与 Rust 编译器，以及多智能体编排脚手架。模型累计调度 …",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/034/158.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-29T08:47:22.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-523cfbce2395",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek成了知乎的答案",
+      "titleZh": "DeepSeek成了知乎的答案",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4090360491244169",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-29T08:30:59.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-fa41266e12b8",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "字节三个男人，盘出两张豆包脸",
+      "titleZh": "字节三个男人，盘出两张豆包脸",
+      "summary": "既要严肃，又要活泼",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8221798.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-29T08:08:43.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-19c704a6ffe2",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错",
+      "titleZh": "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4090268849682819",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-29T07:30:56.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-25cd82e65ef5",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "titleZh": "腾讯AI赛马：WorkBuddy已立",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-11-29T06:48:54.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-4b01f01763f2",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
+      "titleZh": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
+      "summary": "阿里计划在北美吸纳数百名AI研究员。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8220872.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-29T04:09:19.000Z",
       "lang": "zh"
     },
     {
@@ -199,7 +297,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -213,21 +311,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "anthropic/Newsroom",
@@ -255,7 +353,7 @@
       "vendor": "库库AI",
       "label": "官网版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "baidu-kuku/科技媒体",
@@ -283,14 +381,14 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -325,7 +423,7 @@
       "vendor": "扣子 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "cursor/更新日志",
@@ -360,7 +458,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -549,7 +647,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -717,14 +815,14 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "trae-app/App Store 版本",
       "vendor": "TRAE App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "trae/更新日志",
