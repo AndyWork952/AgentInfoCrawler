@@ -1,8 +1,190 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T03:03:41.356Z",
+  "generatedAt": "2026-11-30T14:45:39.383Z",
   "source": "live",
   "items": [
+    {
+      "id": "openai-41fbea6949b8",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 在印度打官司：在海外训练 AI 模型，是否侵犯印度版权法？",
+      "titleZh": "OpenAI 在印度打官司：在海外训练 AI 模型，是否侵犯印度版权法？",
+      "summary": "OpenAI 已向德里高等法院提交文件，辩称仅访问印度内容不构成侵权，训练活动发生在海外服务器上，印度版权法不应适用。此案源于印度新闻机构 ANI 今年 4 月的起诉，其认为 ChatGPT 未经授权使用了自家新闻内容。若 OpenAI 胜诉，印度出版商可能失去在本国法院质疑 AI 训练的途径。#OpenAI版权诉讼#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/034/651.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T18:21:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-b2d82cecd4e8",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "韩国“亚洲最大”GW 级数据中心动工，消息称 Anthropic 有意租赁",
+      "titleZh": "韩国“亚洲最大”GW 级数据中心动工，消息称 Anthropic 有意租赁",
+      "summary": "该数据中心园区位于江原道东海市，设计容量 1.2GW，预计 2029 年全部竣工。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/034/465.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T15:40:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-eaa5641d53af",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "titleZh": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "summaryZh": "",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "sourceName": "Ars Technica",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T14:40:03.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "bytedance-doubao-4ca6d6e6c945",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
+      "titleZh": "腾讯想对豆包，再来一次「偷袭珍珠港」",
+      "summary": "头图来源： AI 生成 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。 据 QuestMobile 今年 9 月的数据，仅独立豆包 App 的月活就已达 4.19 亿，是第二名千问的 2.65 倍，第四名腾讯元宝的月活仅 3733 万，与豆包已不在同一量级。 在大众用户中，「有问题先问豆包」的行为惯性已经形成。靠同款产品正面追赶的窗口，基本关闭了。 但腾讯显然没打算认输。它只是换了一套打法，把突破口放在了元宝搜索上。 图片来源：元宝搜索 过去一个月，这条线的动作密度远超外界预期：先是 10 月下旬通过腾讯云对外开放 API，把搜索能力输出给全行业开发者；紧接着 11 月 11 日元宝搜索网页版上线，直接面向普通用户开放。而在微信生态内部，AI 搜索的渗透更早：读公众号长文时 @元宝就能生成结构化摘要，刷视频号可以一键唤起 AI 提炼核心信息…",
+      "summaryZh": "",
+      "url": "http://www.geekpark.net/news/374702",
+      "sourceName": "极客公园",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T14:14:42.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "zhipu-fa820df05f41",
+      "topicId": "llm-update",
+      "vendorId": "zhipu",
+      "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
+      "titleZh": "GLM-5.4 实测：Loop 给大模型带来了什么",
+      "summary": "头图来源：智谱 近日，智谱发布了新一代旗舰大模型 GLM-5.4。这一次，模型迭代的逻辑和过去有所不同。 前两年，每一代新模型发布，讲的大多是一个关于模型能力的故事：更大的参数、更高的跑分，以及新的能力边界。而 GLM-5.4 的核心变化却是在底层架构&mdash;&mdash;智谱首次在 750B 级旗舰基座上落地 Loop Transformer 架构，试图通过重复利用网络层提升计算深度，在不堆参数的情况下提升模型表现。 这也符合当下主流大模型的发展趋势：随着 AI 从聊天工具走向能够执行复杂任务的 Agent，算力消耗和使用成本快速增长，如何更经济、更高效地实现能力提升，正在成为行业的重要课题。 今年以来，凭借 GLM 系列模型在 Coding、Agent 工具调用等场景中的表现，智谱在全球开发者群体中获得了不少关注。而这些场景，恰恰对模型的能力、效率和成本都提出了更高的要求。 那么…",
+      "summaryZh": "",
+      "url": "http://www.geekpark.net/news/374703",
+      "sourceName": "极客公园",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T14:10:44.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "eastmoney-miaoxiang-82eeded6859d",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "妙想Work，AI赋能金融一站式服务新范式",
+      "titleZh": "妙想Work，AI赋能金融一站式服务新范式",
+      "summary": "11月28日下午，由东方财富信息股份有限公司主办的“数智向新价值致远——中国资产管理论坛·2026东方财富风云际会”在福州举行。东方财富人工智能事业部AI产品总监蒋春雷发表题为《妙想Work，AI赋能金融一站式服务新范式》的主题演讲，分享AI赋能金融投研的实践与探索。他指出，AI赋能金融的价值不应止步于提升个人工作效率，更在于将个人能力沉淀为组织资产，持续放大机构整体能力。妙想Work致力于打造真...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20261130140557293491720",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-11-30T14:05:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "doubao-study-6501942786db",
+      "topicId": "ai-mobile",
+      "vendorId": "doubao-study",
+      "title": "v5.6.0 · 产品功能体验优化",
+      "titleZh": "v5.6.0 · 产品功能体验优化",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6469102455?v=5.6.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-11-30T12:55:33.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-372b8172f31f",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "美团与字节豆包必有一战",
+      "titleZh": "美团与字节豆包必有一战",
+      "summary": "外卖战之后，在AI对话框里重开一局。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8222323.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T12:27:46.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-a9dfc66a47e3",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态",
+      "titleZh": "牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态",
+      "summary": "AI 新故事，得借 DeepSeek 来圆。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8222638.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T12:27:42.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-9eaa584cf5c8",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 招聘新岗位，加码 AI 智能体开发",
+      "titleZh": "DeepSeek 招聘新岗位，加码 AI 智能体开发",
+      "summary": "IT之家 11 月 30 日消息，DeepSeek 官网招聘信息显示，该公司正在为办公 Agent 和 Computer Use Agent 团队招聘实习 / 全职员工，工作地点位于浙江杭州或北京。 IT之家查询 DeepSeek 官网获悉，该岗位的工作职责包括识别 Agent 能力短板、构建多维度评测体系，以及建设高质量数据等。 通用要求方面， 两个岗位均要求应聘者拥有主流 Agent 产品的深度使用经验 ，对模型产出有清晰的判断标准与内在追求，对“好”有明确的界定能力。 同时，这些岗位要求应聘者理解模型训练与优化的基本原理、 精通 Prompt Engineering （提示词工程）和 Vibe Coding（氛围编程） ，对 AI Agent 领域有真实的热情，持续关注前沿进展。 细分要求方面，办公 Agent 岗位需要对工作任务中的知识创造、信息表达与设计美学有深入理解和独到追求，…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/034/703.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T11:49:01.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-85f1574fe7ad",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude连生图模型都没有，为什么能做出史上最牛PPT",
+      "titleZh": "Claude连生图模型都没有，为什么能做出史上最牛PPT",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4092158962008584",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T11:39:54.816Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-103f809be912",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "价格不变速度更快：阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s",
+      "titleZh": "价格不变速度更快：阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s",
+      "summary": "IT之家 11 月 30 日消息，阿里千问大模型今日宣布，Qwen4-Max API 输出速度已提升至 100+ tokens/s ， 价格不变 。 IT之家附 Qwen4-Max API 价格： 输入（缓存命中）：0.5 元 / 百万 Tokens 输入：10 元 / 百万 Tokens 输出：30 元 / 百万 Tokens 据介绍，Qwen4-Max 采用全新的 MoE（混合专家）架构，主干参数规模达到 2.4 万亿，原生支持视觉理解，并提供 100 万 Token 上下文窗口。 相关阅读： 《 2.4 万亿参数阿里通义千问 Qwen4-Max 正式上线：任务成本降低超 60%，后续将开源小尺寸模型 》",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/034/656.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T10:43:17.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-4d4e59eaaff4",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "用AI短剧做投教，国金证券们忙着“打捞海水过滤器”",
+      "titleZh": "用AI短剧做投教，国金证券们忙着“打捞海水过滤器”",
+      "summary": "比研报更有效。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8223090.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T10:12:59.000Z",
+      "lang": "zh"
+    },
     {
       "id": "eastmoney-miaoxiang-2d49a351b470",
       "topicId": "super-agent",
@@ -18,6 +200,135 @@
       "lang": "zh"
     },
     {
+      "id": "tencent-hunyuan-bf56d7af4566",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "摩尔线程完成腾讯混元 Hy4 模型训练适配",
+      "titleZh": "摩尔线程完成腾讯混元 Hy4 模型训练适配",
+      "summary": "IT之家 11 月 30 日消息，摩尔线程今天宣布，公司旗舰级 AI 训推一体智算卡 MTT S5000 与 MUSA 软件栈，现已完成腾讯混元 Hy4 模型训练适配。 据介绍，该适配方案构建了基于 FSDP2（IT之家注：全分片数据并行）/HSDP（混合数据并行）的图文联合训练路径，打通了从模型加载、分片调度到梯度同步的完整训练链路。 在实际验证环节， 技术团队完成了 6 层 、 64 专家裁剪配置与完整视觉塔的双机 16 卡联合训练测试 ，系统连续稳定运行 400 步，训练损失曲线平稳下降，验证集 Token NLL 降至 4.3981，验证了方案在多卡协同场景下的可用性与稳定性。 据了解，Hy4 是腾讯混元新一代 MoE 混合专家多模态模型，模型主干总参数量 770B，每 Token 激活约 49B 参数，支持最长 100 万 Token 上下文窗口。摩尔线程在适配工作中以 Hy4 …",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/034/582.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T09:21:25.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "anthropic-416e9626755a",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "马斯克围观“Claude攻破RSA”，反转了",
+      "titleZh": "马斯克围观“Claude攻破RSA”，反转了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4091800191105673",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T07:44:21.376Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-cdd2481d5c9c",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "李开复：黄仁勋曾登门请教DeepSeek团队",
+      "titleZh": "李开复：黄仁勋曾登门请教DeepSeek团队",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4091868685007238",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T07:29:16.450Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-0aca5def4f4f",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi 给科学家提供最高 2 万美元 API 额度",
+      "titleZh": "Kimi 给科学家提供最高 2 万美元 API 额度",
+      "summary": "月之暗面发起了「Kimi for Science」项目，入选的研究者最高能拿到 2 万美元的 Kimi API 额度，约合 70 亿 token。申请通道已经开放，首批截止 12 月 8 日。 公告的开篇有一段话，把动机讲得挺清楚： \"一个有价值的科学假设，往往需要经过大量的文献调研、数据分析和反复验证。而一次意料之外的发现，也可能成为下一项重...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/503921/kimi-for-science-program",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T07:17:09.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-264ba1802df8",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」",
+      "titleZh": "豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」",
+      "summary": "AI 创作的下个阶段，不只是要更快的生成 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1696167?utm_source=rss&utm_medium=rss&utm_campaign",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T06:25:24.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-7ae4e3600f75",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态",
+      "titleZh": "牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4091712106363524",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T03:58:24.927Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-7a3b08a5b585",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
+      "titleZh": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4091649763383170",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T02:57:41.305Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-9c39bc3ee6cb",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "谷歌连发“王炸”模型，DeepMind新帅揭秘",
+      "titleZh": "谷歌连发“王炸”模型，DeepMind新帅揭秘",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4091651191224962",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T02:53:30.912Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-251bdad8e186",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI短剧，正把游戏踹下吸金王座",
+      "titleZh": "AI短剧，正把游戏踹下吸金王座",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4088007390345860",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T02:43:28.015Z",
+      "lang": "zh"
+    },
+    {
       "id": "deepseek-cf9c5c71801e",
       "topicId": "llm-update",
       "vendorId": "deepseek",
@@ -29,6 +340,20 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-11-30T02:19:36.320Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-bb0f698630b6",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT广告年化10亿，字节为何急喊“合作被夸大”？",
+      "titleZh": "ChatGPT广告年化10亿，字节为何急喊“合作被夸大”？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4091598175983494",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-11-30T02:19:10.322Z",
       "lang": "zh"
     },
     {
@@ -325,7 +650,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -339,21 +664,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/Newsroom",
@@ -367,7 +692,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -416,7 +741,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 5
     },
     {
       "id": "claude-code/更新日志",
@@ -451,7 +776,7 @@
       "vendor": "扣子 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "cursor/更新日志",
@@ -486,7 +811,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 5
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -500,14 +825,14 @@
       "vendor": "豆包爱学",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "eastmoney-miaoxiang/妙想官方号",
       "vendor": "妙想 Work",
       "label": "妙想官方号",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "ernie-app/App Store 版本",
@@ -535,7 +860,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "google/官方博客",
@@ -689,7 +1014,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -724,14 +1049,14 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/官方博客",
@@ -745,7 +1070,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "perplexity/App Store 版本",
@@ -829,7 +1154,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -843,7 +1168,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "trae-app/App Store 版本",
@@ -948,7 +1273,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     }
   ]
 }
