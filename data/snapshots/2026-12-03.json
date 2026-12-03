@@ -1,8 +1,249 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-02T17:09:23.327Z",
+  "generatedAt": "2026-12-03T03:21:21.748Z",
   "source": "live",
   "items": [
+    {
+      "id": "cursor-c3f4a4d6dd26",
+      "topicId": "ai-coding",
+      "vendorId": "cursor",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "titleZh": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T02:10:36.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-c3f4a4d6dd26",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "titleZh": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T02:10:36.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-3a60f52add66",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "I tried ChatGPT’s new live events search to find a show in New York City",
+      "titleZh": "I tried ChatGPT’s new live events search to find a show in New York City",
+      "summary": "I tested ChatGPT's new live events search to find and book a show, and it might change the way I book tickets.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/i-tried-chatgpts-new-live-events-search-to-find-a-show-in-new-york-city-and-it-might-change-how-i-buy-tickets",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T02:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "qoder-app-1fdc3f44b34e",
+      "topicId": "ai-mobile",
+      "vendorId": "qoder-app",
+      "title": "v2.0.2 · 修复部分已知问题，优化使用体验",
+      "titleZh": "v2.0.2 · 修复部分已知问题，优化使用体验",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6768317705?v=2.0.2",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-03T01:55:36.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-d08ecd1a4de6",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "千问办公，超过WorkBuddy了？",
+      "titleZh": "千问办公，超过WorkBuddy了？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4095809976910600",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T01:35:58.417Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-d08ecd1a4de6",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "千问办公，超过WorkBuddy了？",
+      "titleZh": "千问办公，超过WorkBuddy了？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4095809976910600",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T01:35:58.417Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-7c6da2666f47",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "「豆包版 Vision Pro」发布，能超越苹果吗？",
+      "titleZh": "「豆包版 Vision Pro」发布，能超越苹果吗？",
+      "summary": "戴字节眼镜，看 Seedance 短剧 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1697756?utm_source=rss&utm_medium=rss&utm_campaign",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T01:00:50.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-b0a716cc5761",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "OpenAI 与 SpaceX 达成协议，前者 AI 模型将接入 Grok Build",
+      "titleZh": "OpenAI 与 SpaceX 达成协议，前者 AI 模型将接入 Grok Build",
+      "summary": "IT之家 12 月 3 日消息，OpenAI 当地时间 12 月 2 日发布消息称，OpenAI 和 SpaceX 达成了一项新协议，将包括 Astra 在内的 OpenAI 模型引入 Grok Build（前身为 Cursor）中。 今年 8 月，OpenAI 表示其计划停止向这家如今由埃隆 · 马斯克的 SpaceX 控股的编程工具公司提供 AI 模型。 当地时间 11 月 30 日，Cursor 正式宣布更名为 Grok Build，Cursor 品牌并入 Grok Build 桌面应用，原 Grok Build TUI 则成为其配套终端产品，IDE、智能体会话及第三方模型等核心体验保持不变。 Cursor 于 2026 年 8 月 14 日正式被 SpaceX 以 600 亿美元 （IT之家注：现汇率约合 4,005 亿元人民币） 收购，是科技行业史上规模最大的收购之一，Space…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/036/081.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T00:20:11.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "ai-drama-insight-1738e10ec07b",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "增资落地！商汤注册资本增至210.5亿元，增幅近19%！",
+      "titleZh": "增资落地！商汤注册资本增至210.5亿元，增幅近19%！",
+      "summary": "天眼查显示，近日，上海商汤智能科技有限公司完成工商变更，注册资本由177.5亿元增至210.5亿元，增幅约18.59%。 来源：天眼查 公开信息显示，上海商汤智能科技有限公司设立于2017年12月15日，法定代表人为杨帆，经营范围含在国家允许外商投资的领域依法开展投资等。股权层面，该公司由商汤集团有限公司全资持有。 来源：天眼查 截至发稿，商汤-W总市值约437.71亿港元，股价报1.035港元，年内累计跌幅已超50%。 来源：雪球 商汤年内跌超50%并非孤例，今年以来港股互联网、大模型标的普遍承压，年初上市的智谱、MiniMax两只大模型新股，自股价高点也出现大幅回撤。 从股权穿透来看，本次增资属于集团内部资本调配，没有引入外部新…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34607878",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-03T00:09:11.488Z",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-e19fdbcaae01",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "299美元，Meta发布Muse Charm：这小玩意是AI硬件的第二条命？",
+      "titleZh": "299美元，Meta发布Muse Charm：这小玩意是AI硬件的第二条命？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4095215006750341",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T00:00:50.813Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-eb9d25746fdc",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "电子会计档案四性检测是什么？从文件接收、...",
+      "titleZh": "电子会计档案四性检测是什么？从文件接收、...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3453",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-03T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-8e90ac6bb7f9",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "从CFO视角看电子会计档案：企业如何建立...",
+      "titleZh": "从CFO视角看电子会计档案：企业如何建立...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3452",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-03T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-77a097c22b53",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业费控系统如何贯通预算与报销？从费用申...",
+      "titleZh": "企业费控系统如何贯通预算与报销？从费用申...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3451",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-03T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-849259286909",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业应收应付如何协同管理？从往来账款到收...",
+      "titleZh": "企业应收应付如何协同管理？从往来账款到收...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3450",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-03T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-a5fd687388c6",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "titleZh": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-14ea9ce652bd",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "刚刚，Claude 又解决了一个世纪数学难题，发现希尔伯特空间不变子空间问题反例",
+      "titleZh": "刚刚，Claude 又解决了一个世纪数学难题，发现希尔伯特空间不变子空间问题反例",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4095633587290886",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-02T23:59:33.840Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-8ac51dbfdd21",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "AI改写数学史，Claude再破世纪难题，证伪不变子空间问题",
+      "titleZh": "AI改写数学史，Claude再破世纪难题，证伪不变子空间问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4095684059431424",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-02T23:59:14.696Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-a90865dbb574",
       "topicId": "llm-update",
@@ -58,6 +299,76 @@
       "sourceType": "media",
       "publishedAt": "2026-12-02T22:24:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "google-291160505e8d",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "titleZh": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "summaryZh": "",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "sourceName": "Ars Technica",
+      "sourceType": "media",
+      "publishedAt": "2026-12-02T19:21:36.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "google-1386aadd75d8",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "titleZh": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-02T19:01:43.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-5e53e110c596",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "titleZh": "Anthropic seemed poised to end privacy — then its research dropped",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-02T18:55:08.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-a151408e03c5",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI wants you to stuff some OpenAI Gift Cards in everyone's stockings — if you dare",
+      "titleZh": "OpenAI wants you to stuff some OpenAI Gift Cards in everyone's stockings — if you dare",
+      "summary": "Ready to give the gift of AI? OpenAI has launched gift cards that can be used to redeem ChatGPT services. Here's how it works.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/openai/a-chipotle-gift-card-is-so-2025-openai-wants-you-to-stuff-some-openai-gift-cards-in-everyones-stockings-but-you-should-ask-these-questions-first",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-02T18:45:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-9f2cf589cda5",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "Why you might need to clean up your ChatGPT Library",
+      "titleZh": "Why you might need to clean up your ChatGPT Library",
+      "summary": "ChatGPT's automatic file storage system is leaving some users facing unexpected storage restrictions.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt-users-are-discovering-an-unwelcome-side-effect-of-its-new-file-storage-system-and-you-might-need-to-do-some-housekeeping",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-02T17:27:54.000Z",
+      "lang": "en"
     },
     {
       "id": "openai-b1451ef0c3ea",
@@ -121,7 +432,7 @@
       "vendorId": "openai",
       "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
       "titleZh": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
       "summaryZh": "",
       "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
       "sourceName": "TechCrunch",
@@ -163,7 +474,7 @@
       "vendorId": "anthropic",
       "title": "AWS is making Anthropic Claude available on-premises for the first time",
       "titleZh": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
       "summaryZh": "",
       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "sourceName": "TechCrunch",
@@ -273,18 +584,18 @@
       "lang": "zh"
     },
     {
-      "id": "anthropic-5e53e110c596",
+      "id": "deepseek-0fac48bd9c81",
       "topicId": "llm-update",
-      "vendorId": "anthropic",
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "titleZh": "Anthropic seemed poised to end privacy — then its research dropped",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [&#8230;]",
+      "vendorId": "deepseek",
+      "title": "AWS造“新云”，还发了“美版DeepSeek”",
+      "titleZh": "AWS造“新云”，还发了“美版DeepSeek”",
+      "summary": "",
       "summaryZh": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "sourceName": "The Verge",
+      "url": "https://36kr.com/p/4094427536065029",
+      "sourceName": "36氪",
       "sourceType": "media",
-      "publishedAt": "2026-12-02T04:58:28.000Z",
-      "lang": "en"
+      "publishedAt": "2026-12-02T03:56:14.779Z",
+      "lang": "zh"
     },
     {
       "id": "openai-fca84ddb7416",
@@ -534,7 +845,7 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "ai-drama-insight/科技媒体",
@@ -562,14 +873,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 5
+      "items": 3
     },
     {
       "id": "anthropic/Newsroom",
@@ -583,7 +894,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 2
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -681,7 +992,7 @@
       "vendor": "Cursor",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "deepseek-app/App Store 版本",
@@ -765,7 +1076,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "hose/官方博客",
@@ -828,7 +1139,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -849,7 +1160,7 @@
       "vendor": "Muse",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse/IT之家",
@@ -870,7 +1181,7 @@
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "metaso/App Store 版本",
@@ -891,7 +1202,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -940,7 +1251,7 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "openai/IT之家",
@@ -954,14 +1265,14 @@
       "vendor": "ChatGPT",
       "label": "官方博客",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/海外媒体",
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 5
+      "items": 9
     },
     {
       "id": "perplexity/App Store 版本",
@@ -975,7 +1286,7 @@
       "vendor": "Qoder App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -1024,7 +1335,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ramp/Product Releases",
@@ -1059,7 +1370,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "trae-app/App Store 版本",
@@ -1108,14 +1419,14 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "xero/官方博客",
       "vendor": "Xero JAX",
       "label": "官方博客",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "xero/海外媒体",
