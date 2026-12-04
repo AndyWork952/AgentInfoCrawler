@@ -1,8 +1,50 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T04:55:13.762Z",
+  "generatedAt": "2026-12-04T10:52:55.947Z",
   "source": "live",
   "items": [
+    {
+      "id": "moonshot-kimi-9adf98d69358",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "titleZh": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T18:11:03.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-coze-fe53e9e1ed61",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-coze",
+      "title": "字节“扣子”品牌 12 月 11 日起将升级为 TRAE 轻量版，纳入 TRAE 产品与生态体系",
+      "titleZh": "字节“扣子”品牌 12 月 11 日起将升级为 TRAE 轻量版，纳入 TRAE 产品与生态体系",
+      "summary": "IT之家 12 月 4 日消息，字节旗下扣子宣布，12 月 11 日起， 扣子将正式升级为 TRAE 轻量版 ，网页、客户端和 App 将同步启用全新名称与品牌标识。 官方表示，此次品牌焕新， 扣子将纳入 TRAE 的产品与生态体系 ，打通更强大的 AI 能力与技术资源。用户原有的产品功能、已获权益、工作区数据不变，无需重新适应。 品牌升级期间，官方准备了以下专属福利，IT之家附相关服务与规则说明如下： 一、登录积分限时翻倍 为了回馈新老用户，每日登录积分限时翻倍。 2026 年 12 月 4 日 14:00 至 12 月 15 日 24:00（北京时间），包括免费版在内的个人版用户每天登录可领取 120 积分。每个账号每天限领 1 次。 二、会员套餐两端通用 为与 TRAE 体系的会员及积分标准保持一致，我们将同步进行以下调整： 套餐名称更新。新售套餐名为会员 Lite、Pro、Pro+…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/209.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T10:15:17.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-316d983d2d7c",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "镇江这部微短剧，即将亮相江苏卫视",
+      "titleZh": "镇江这部微短剧，即将亮相江苏卫视",
+      "summary": "该剧根据全国劳动模范、扬中市新坝镇联合村原党支部书记、扬中市纪委原副书记郭克生同志真实事迹改编，从郭克生女儿郭桂香翻开父亲遗留的账本开篇，通过跨越近半个世纪的时空闪回，讲述这位基层党员干部一生「只记别人难处，不写自家得失」的感人故事 ... 今年 10 月 2 日，已在红果、抖音平台上线，红果热度值最高达 2200 万，收获广泛共鸣。",
+      "summaryZh": "",
+      "url": "https://finance.sina.com.cn/wm/2026-12-04/doc-inkayizh9598081.shtml",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T10:10:56.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-51207239956b",
       "topicId": "llm-update",
@@ -15,6 +57,34 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-04T09:35:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-7b0ffb91c69b",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子",
+      "titleZh": "魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子",
+      "summary": "IT之家 12 月 4 日消息，魅族今日宣布 Flyme AI 助手全新升级，新增工作模式，接入千问办公、WorkBuddy 及百度搭子三大 AI 智能体，共同打造开放协同的系统级移动 AI 办公入口。 IT之家附 AI 助手版本 v13.2.0 更新日志： 新增工作模式 ，支持将对话智能体切换为千问办公、WorkBuddy 及百度搭子，畅享移动办公新体验。 新增录音转写功能 ，识别多角色声音，快速完成多人语音转文本和谈话内容摘要。 新增支持以网页形式分享对话内容 ，更直观的查看与 AI 助手的对话过程与产物效果。 完善多项手机状态控制能力 ，如关机 / 重启、调节屏幕亮度、设备音量等。 完善通知播报功能 ，可指定蓝牙设备播报通知内容。 完善车钥匙控制能力说明 ，适配车型一目了然。 更新全局语音气泡 UI 样式 。 修复多项用户反馈问题 ，提升产品稳定性。 Flyme 12.7 版本用户可…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/120.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T09:16:44.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-7b0ffb91c69b",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子",
+      "titleZh": "魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子",
+      "summary": "IT之家 12 月 4 日消息，魅族今日宣布 Flyme AI 助手全新升级，新增工作模式，接入千问办公、WorkBuddy 及百度搭子三大 AI 智能体，共同打造开放协同的系统级移动 AI 办公入口。 IT之家附 AI 助手版本 v13.2.0 更新日志： 新增工作模式 ，支持将对话智能体切换为千问办公、WorkBuddy 及百度搭子，畅享移动办公新体验。 新增录音转写功能 ，识别多角色声音，快速完成多人语音转文本和谈话内容摘要。 新增支持以网页形式分享对话内容 ，更直观的查看与 AI 助手的对话过程与产物效果。 完善多项手机状态控制能力 ，如关机 / 重启、调节屏幕亮度、设备音量等。 完善通知播报功能 ，可指定蓝牙设备播报通知内容。 完善车钥匙控制能力说明 ，适配车型一目了然。 更新全局语音气泡 UI 样式 。 修复多项用户反馈问题 ，提升产品稳定性。 Flyme 12.7 版本用户可…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/120.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T09:16:44.000Z",
       "lang": "zh"
     },
     {
@@ -32,6 +102,34 @@
       "lang": "zh"
     },
     {
+      "id": "minimax-b76856441d21",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax M4模型上架百度词元所",
+      "titleZh": "MiniMax M4模型上架百度词元所",
+      "summary": "12月4日，MiniMax新模型M4已正式上线百度词元所模型市场。据了解，百度词元所已与MiniMax开展深度合作，开发者在词元所上接入原厂供应资源，享受可信、可靠的模型服务。 据MiniMax官方介绍，M4是一个拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型。其在包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4 都站在了国内模型和开源模型的智能前沿。",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T07:57:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-app-3d5056bf3bee",
+      "topicId": "ai-mobile",
+      "vendorId": "deepseek-app",
+      "title": "v2.10.1 · 修复部分已知问题",
+      "titleZh": "v2.10.1 · 修复部分已知问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6737597349?v=2.10.1",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-04T07:50:03.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-fa13cea8fba8",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -43,6 +141,130 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-04T07:47:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-520a950a4b60",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "titleZh": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/12/515018.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T06:37:47.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "bytedance-doubao-4e882dc0d985",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "titleZh": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "summary": "全组共用一个AI同事，超丝滑！",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T06:30:35.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-0e0c681d1a8e",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "Qwen4-35B-A3B 开源发布：持百万上下文、可自托管部署",
+      "titleZh": "Qwen4-35B-A3B 开源发布：持百万上下文、可自托管部署",
+      "summary": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，但它额...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/504062",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T06:23:02.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "deepseek-7553ae3bb32f",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 发布开源 AI 风险管控文件",
+      "titleZh": "DeepSeek 发布开源 AI 风险管控文件",
+      "summary": "DeepSeek 在官网发布了一份《Deepseek AI 系统性风险管理政策摘要》。这份文件不长，但有一处内容值得关注：当模型能力达到或超过全球前沿水平时，除非能证明剩余风险与安全红线之间有充分的安全裕度，否则不得公开模型权重。 DeepSeek 一直是开源阵营里最激进的那一家——MIT 协议、全套权重、连推理工具代码都放出来。...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/504061",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T06:11:38.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-c61c091456fd",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "11月真人短剧百强榜发布：热力值总额较上月降低一成",
+      "titleZh": "11月真人短剧百强榜发布：热力值总额较上月降低一成",
+      "summary": "今天，DataEye研究院正式发布2026年11月热力榜百强榜、抖音端原生百强榜与红果百强榜！ 11月热力榜百强榜 11月热力榜百强榜中，热力值总额达2.24亿，较上期降低了10%。11月，中腰部作品热力值量级较10月有所下降，但头部作品热力值有所上涨。 由快创发行、绘声绘影作的《做兄弟，在心中》登顶，热力值达818.1W；杭州刚刚好影视制作的《不婚女孩儿不是软柿子》位列第二，热力值达661.4W；西安文无制作的《逆势登阶》排名第三，热力值达634.9W。 从发行平台方来看，番茄、快创、欢聚、诸云、潮汐、掌阅表现活跃，六家平台霸榜11月热力榜百强榜。11月热力榜百强榜中，番茄占76席，斩获1.5亿热力值；快创占22席，斩获6851.…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34622268",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-04T06:05:08.413Z",
+      "lang": "zh",
+      "metrics": [
+        {
+          "label": "《做兄弟，在心中》",
+          "value": "热力值 818.1万"
+        },
+        {
+          "label": "《不婚女孩儿不是软柿子》",
+          "value": "热力值 661.4万"
+        },
+        {
+          "label": "《逆势登阶》",
+          "value": "热力值 634.9万"
+        },
+        {
+          "label": "《重生后我当场撕下闺蜜伪装》",
+          "value": "热力值 383.8万"
+        },
+        {
+          "label": "《彪悍人生：从制霸高原开始》",
+          "value": "播放增量 2.31亿"
+        },
+        {
+          "label": "《十八岁太奶奶驾到，重整家族荣耀第五部》",
+          "value": "峰值热度 1.06亿"
+        },
+        {
+          "label": "《少夫人来自东北3》",
+          "value": "峰值热度 8752万"
+        },
+        {
+          "label": "《小镇是非多之同床异梦》",
+          "value": "峰值热度 6742万"
+        }
+      ]
+    },
+    {
+      "id": "douyin-drama-303015118b4a",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "AI短剧开始拼精品产能：补贴开始买持续产出，流程工具补中间地带",
+      "titleZh": "AI短剧开始拼精品产能：补贴开始买持续产出，流程工具补中间地带",
+      "summary": "2026年下半年，AI短剧迎来一轮政策激励。即梦单部最高激励20万元；快手将激励纳入分账结构，品类与系列剧加权最高可叠至1.5倍；书旗宣布2027年投入3亿元、单部最高6000元保底。几家平台的补贴逻辑不同，但方向一致：资源更倾向于能稳定持续产出的团队，而非只奖励单部爆款。 海外短剧此前也出现过类似信号：收入仍在增长，但份额明显向头部集中，平台开始从拼产能转向拼题材判断和验证速度。简单说，规模扩张不等于机会均分，“能不能持续选中”正在变得比“能不能多做几部”更重要。 供给端仍在快速扩张。DataEye数据显示，2026年10月抖音端原生短剧供给破5.68万部，破亿率仅0.95%。差距不只在创意数量，也在精品产能：一部剧做精要数周，铺…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34602806",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-04T06:05:08.148Z",
       "lang": "zh"
     },
     {
@@ -88,6 +310,34 @@
       "lang": "zh"
     },
     {
+      "id": "anthropic-2817c77e3a23",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic甩出重磅报告，用了Claude半年，有人觉得自己变傻了？",
+      "titleZh": "Anthropic甩出重磅报告，用了Claude半年，有人觉得自己变傻了？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4097344692798722",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T03:50:12.407Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-19b9811a19a9",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude开始克隆大脑了：三夜造出「数字鼠」，黑客帝国既视感",
+      "titleZh": "Claude开始克隆大脑了：三夜造出「数字鼠」，黑客帝国既视感",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4097348985668867",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T03:48:59.417Z",
+      "lang": "zh"
+    },
+    {
       "id": "minimax-dee04fa1e742",
       "topicId": "llm-update",
       "vendorId": "minimax",
@@ -119,6 +369,20 @@
       ]
     },
     {
+      "id": "deepseek-6f764477fbe8",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？",
+      "titleZh": "梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4097153439269892",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T02:43:34.194Z",
+      "lang": "zh"
+    },
+    {
       "id": "deepseek-f736fc7010ba",
       "topicId": "llm-update",
       "vendorId": "deepseek",
@@ -148,6 +412,20 @@
       "tags": [
         "multimodal"
       ]
+    },
+    {
+      "id": "ai-drama-insight-535cbc97698d",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI短剧收紧风暴：带出一场产业链的压力测试",
+      "titleZh": "AI短剧收紧风暴：带出一场产业链的压力测试",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4096513321124869",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T00:55:49.000Z",
+      "lang": "zh"
     },
     {
       "id": "ima-f96ef0300fd5",
@@ -216,6 +494,20 @@
       "url": "https://www.maycur.com/news/3469",
       "sourceName": "新闻资讯",
       "sourceType": "official-post",
+      "publishedAt": "2026-12-04T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-2e7c8fd26d94",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "5.12.3 版本发布 🚀（2026-12-04）",
+      "titleZh": "5.12.3 版本发布 🚀（2026-12-04）",
+      "summary": "修复升级后首次点击桌面快捷方式反复弹出「无法安全启动」、需多次重试才能打开的问题修复 macOS 更新重启后仍停留在旧版本、任务进行中升级后重启失败，以及未安装在「应用程序」目录时升级失败的问题修复将数据目录迁移到其他磁盘或 iCloud 后，资料库提示网络异常、无法正常打开的问题修复离线或网络异常时发送消息提示「请求参数无效」、无法继续对话的问题修复部分历史会话发送消息失败、提示「服务出错了，请稍后重试」且任务中断的问题修复重新打开含专家团的历史会话时任务意外中断、提示需恢复会话的问题修复单条消息包含多张图片或内容较长时任务意外提前结束的问题修复任务异常中止或历史会话恢复失败时误显示「用户已取消」、看不到真实失败原因的问题修复生成文件后首轮回复不显示产物卡片、需再次追问或预览才能看到文件的问题修复部分插件工具调用失败、依赖插件的任务无法继续，以及企业微信插件关闭「自动触发」后在会话中引用不可用的问题修复 MCP 应用发送带文件链接的消息失败、历史消息无法回放的问题修复命令确认弹窗不显示将要执行的命令、确认后才出现在对话中的问题修复后台任务运行期间切换权限模式后，下一轮任务无法继续的问题",
+      "summaryZh": "",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-12-3-版本发布-🚀-2026-12-04",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
       "publishedAt": "2026-12-04T00:00:00+08:00",
       "lang": "zh"
     },
@@ -885,14 +1177,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -913,14 +1205,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 5
+      "items": 3
     },
     {
       "id": "anthropic/Newsroom",
@@ -969,7 +1261,7 @@
       "vendor": "扣子 Coze",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "bytedance-doubao/IT之家",
@@ -983,7 +1275,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -1039,7 +1331,7 @@
       "vendor": "DeepSeek App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "deepseek/更新日志",
@@ -1053,7 +1345,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -1116,7 +1408,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "hose/官方博客",
@@ -1256,7 +1548,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -1298,7 +1590,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/官方博客",
@@ -1375,7 +1667,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ramp/Product Releases",
@@ -1403,7 +1695,7 @@
       "vendor": "WorkBuddy",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/科技媒体",
