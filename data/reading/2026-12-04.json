@@ -1,8 +1,32 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T21:17:02.136Z",
+  "generatedAt": "2026-12-04T04:55:13.762Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-12-03",
+      "date": "2026-12-03",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "MiniMax M4: 算力约束下的智能前沿",
+        "当智能越来越便宜，企业手里什么东西会越来越值钱？从行业经验到商业定价权【AIE观察07】",
+        "如何把 AI Agent用到出神入化的地步（Claude、Grok Bot、Gemini 等）",
+        "常驻 Agent 系统架构分析：深度解读 Anthropic《Building always-on agents》",
+        "万字长文，Orca保姆级从 0 到 1 教程",
+        "为什么在终端敲下 claude 这 6 个字母，就能直接和模型对话？",
+        "MiniMax M4！国模新一哥诞生！"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/YcTSwJiGMiTGK6kyUCTcWaULnDm?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/OKphwmVpBiA4nokRmO5cmvO4nfc?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/UPi0wYrLWicx8xkqyS9cRdAonth?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/PrzJwGk0DifDIjk7TCocmyvsnsg?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Xc3HwGIHOidhJtkNKnMc5CSDnhc?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/YGJkwVp7Wikjf3k96QQcaRJMn4e?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Y3x6wGM5giye3nkLbqacJID4nRe?from=from_copylink"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-12-02",
       "date": "2026-12-02",

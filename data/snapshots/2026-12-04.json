@@ -1,8 +1,266 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T21:17:02.136Z",
+  "generatedAt": "2026-12-04T04:55:13.762Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-51207239956b",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 将于 12 月 21 日纳入纳斯达克 100 指数",
+      "titleZh": "Anthropic 将于 12 月 21 日纳入纳斯达克 100 指数",
+      "summary": "此次纳入依据纳斯达克 100 指数编制规则中的快速纳入机制，适用于符合相关资格要求的新上市公司。按照既定实施安排，Anthropic 将与 12 月年度成分股调整同步纳入指数。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/036/735.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T09:35:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-1cee6a0f26b8",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "“Facebook 手机”折戟 13 年后，Meta 考虑开发手机形态 Muse AI 硬件",
+      "titleZh": "“Facebook 手机”折戟 13 年后，Meta 考虑开发手机形态 Muse AI 硬件",
+      "summary": "Meta CTO 博斯沃思向彭博社记者马克 · 古尔曼解释说：“Muse 是整个生态的核心，用户应该以自己觉得方便的方式与 Muse 互动。未来不会再局限于一种设备，因为每个人都不一样，需求也各不相同。”",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/036/721.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T09:15:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-fa13cea8fba8",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 上市为加州带来 10 亿美元税收收入，相当于该州下一财年预算赤字一半",
+      "titleZh": "Anthropic 上市为加州带来 10 亿美元税收收入，相当于该州下一财年预算赤字一半",
+      "summary": "当地时间 3 日，加州立法分析办公室（LAO）发布报告称，这笔收入来自 Anthropic 上个月创下历史纪录的 IPO 所产生的个人所得税。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/036/699.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T07:47:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-a62562e8bed7",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "《丑狐》爆火背后：AI短剧的OPC现象观察",
+      "titleZh": "《丑狐》爆火背后：AI短剧的OPC现象观察",
+      "summary": "从《丑狐》到 OPC：一个人做剧这件事，正在被重新组织。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8227226.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T04:41:52.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "kimi-app-6d869612465a",
+      "topicId": "ai-mobile",
+      "vendorId": "kimi-app",
+      "title": "v3.2.2 · 关注是最罕见、最纯粹的慷慨形式。",
+      "titleZh": "v3.2.2 · 关注是最罕见、最纯粹的慷慨形式。",
+      "summary": "修复了一些bug，优化了一些交互",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6474233312?v=3.2.2",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-04T04:12:41.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "yuanbao-837fd3aaca1c",
+      "topicId": "ai-mobile",
+      "vendorId": "yuanbao",
+      "title": "v2.96.0 · 优化了若干使用体验",
+      "titleZh": "v2.96.0 · 优化了若干使用体验",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6480446430?v=2.96.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-04T04:11:19.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-dee04fa1e742",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "算力围城里的极限工程：MiniMax把2.74万亿参数搬上了昇腾",
+      "titleZh": "算力围城里的极限工程：MiniMax把2.74万亿参数搬上了昇腾",
+      "summary": "股价一周区间涨幅超过55%。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8228490.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T03:21:43.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-7279323f59f6",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax M4 发布，2.74 万亿参数的原生多模态模型",
+      "titleZh": "MiniMax M4 发布，2.74 万亿参数的原生多模态模型",
+      "summary": "MiniMax 宣布推出最新多模态模型 M4：2.74 万亿参数、单 Token 激活 660 亿、百万 Token 上下文，原生多模态，并表示这是他们迄今训练过的最智能的模型。在大部分能观测的任务上，包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4 都站在了国内模型和开源模型的...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/504057/minimax-m4",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T02:55:33.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "deepseek-f736fc7010ba",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？",
+      "titleZh": "梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？",
+      "summary": "开源与否不再是一个简单的商业决策。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8228197.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T02:40:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-eb138bba1e4c",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash",
+      "titleZh": "阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash",
+      "summary": "IT之家 12 月 4 日消息，阿里千问大模型今天（4 日）上午宣布正式开源 Qwen4-35B-A3B 。其采用 Qwen4 新一代架构，原生多模态，支持百万上下文。 新模型性能增强，推理速度更快，每次推理仅激活 3B，部分能力即可媲美千亿参数的 Qwen3.8-Flash，并在大多数评测中超过了海外同等参数规模的 Inkling2 Mini 和稠密模型 Qwen3.8-27B 等热门中小尺寸模型。 根据介绍，Qwen4-35B-A3B 拥有更强的智能体能力，擅长处理各类专业知识领域工作，在长文档分析、实时高并发线上服务、企业知识库、端侧部署应用等诸多实用场景，均可胜任，量化版本新模型甚至可直接跑在单张显卡上。 Qwen4-35B-A3B 的模型权重已在魔搭社区和 Hugging Face 开源，IT之家附上相关链接如下： 魔搭社区： https://modelscope.cn/mode…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/036/777.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-04T02:22:49.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "ima-f96ef0300fd5",
+      "topicId": "ai-mobile",
+      "vendorId": "ima",
+      "title": "v2.6.21 · 修复一些已知问题，体验更流畅。",
+      "titleZh": "v2.6.21 · 修复一些已知问题，体验更流畅。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6737188438?v=2.6.21",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-04T00:39:09.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-6428327a465a",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "审计调阅为何反复补资料？每刻档案如何连接...",
+      "titleZh": "审计调阅为何反复补资料？每刻档案如何连接...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3472",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-04T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-79a3bc822b76",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业电子会计档案系统哪家好？从四类建设路...",
+      "titleZh": "企业电子会计档案系统哪家好？从四类建设路...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3471",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-04T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-6a9dfd1cb757",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "出海企业报销系统怎么选？从海外员工体验到...",
+      "titleZh": "出海企业报销系统怎么选？从海外员工体验到...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3470",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-04T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-9e6675ba93a6",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业应收应付系统怎么选？从客户回款与供应...",
+      "titleZh": "企业应收应付系统怎么选？从客户回款与供应...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3469",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-04T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-f6b1f358b9c4",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "新王 MiniMax M4 突袭，3T，谁说国模掉队了？",
+      "titleZh": "新王 MiniMax M4 突袭，3T，谁说国模掉队了？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4097110350267394",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T23:51:24.483Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-82229efe50d8",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek改写规则，不是所有模型都能开源",
+      "titleZh": "DeepSeek改写规则，不是所有模型都能开源",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4097103784330247",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T23:51:12.818Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-aec70f28fca9",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Quote of the day by Anthropic CEO Dario Amodei: \"Intelligence may be very powerful, but it isn't magic fairy dust\"",
+      "titleZh": "Quote of the day by Anthropic CEO Dario Amodei: \"Intelligence may be very powerful, but it isn't magic fairy dust\"",
+      "summary": "Although AI is impressive, there are limitations to what it can achieve – and you don't need to look far to find them",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/quote-of-the-day-by-anthropic-ceo-dario-amodei-intelligence-may-be-very-powerful-but-it-isnt-magic-fairy-dust-a-grounded-reminder-that-even-superintelligent-ai-cannot-bypass-physical-world-bottlenecks",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T23:00:00.000Z",
+      "lang": "en"
+    },
     {
       "id": "anthropic-caecf7ea0749",
       "topicId": "llm-update",
@@ -16,6 +274,48 @@
       "sourceType": "media",
       "publishedAt": "2026-12-03T20:50:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "anthropic-73df32e1d004",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "titleZh": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T20:36:15.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-73df32e1d004",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "titleZh": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T20:36:15.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-868471174bd5",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "titleZh": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T20:22:46.000Z",
+      "lang": "en"
     },
     {
       "id": "google-cc1f9018dde7",
@@ -47,6 +347,23 @@
       "sourceType": "media",
       "publishedAt": "2026-12-03T17:15:45.000Z",
       "lang": "en"
+    },
+    {
+      "id": "google-37e2b0d2c2bf",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "The latest AI news we announced in November 2026",
+      "titleZh": "The latest AI news we announced in November 2026",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "summaryZh": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
     },
     {
       "id": "workbuddy-app-1292ab105b54",
@@ -251,6 +568,20 @@
       "lang": "zh"
     },
     {
+      "id": "google-af7489bea2ef",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "亏贼，Gemini Neon“破解”英伟达闭源驱动，9年老卡V100带宽多榨26%",
+      "titleZh": "亏贼，Gemini Neon“破解”英伟达闭源驱动，9年老卡V100带宽多榨26%",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4096329092350724",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-03T11:35:25.732Z",
+      "lang": "zh"
+    },
+    {
       "id": "bytedance-doubao-57372affce3e",
       "topicId": "super-agent",
       "vendorId": "bytedance-doubao",
@@ -263,34 +594,6 @@
       "sourceType": "media",
       "publishedAt": "2026-12-03T10:48:35.000Z",
       "lang": "zh"
-    },
-    {
-      "id": "anthropic-73df32e1d004",
-      "topicId": "llm-update",
-      "vendorId": "anthropic",
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "titleZh": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [&#8230;]",
-      "summaryZh": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "sourceName": "The Verge",
-      "sourceType": "media",
-      "publishedAt": "2026-12-03T10:28:30.000Z",
-      "lang": "en"
-    },
-    {
-      "id": "openai-73df32e1d004",
-      "topicId": "llm-update",
-      "vendorId": "openai",
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "titleZh": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [&#8230;]",
-      "summaryZh": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "sourceName": "The Verge",
-      "sourceType": "media",
-      "publishedAt": "2026-12-03T10:28:30.000Z",
-      "lang": "en"
     },
     {
       "id": "xai-grok-f8bc55cce53a",
@@ -582,14 +885,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -603,21 +906,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 5
     },
     {
       "id": "anthropic/Newsroom",
@@ -631,7 +934,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -673,14 +976,14 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -729,7 +1032,7 @@
       "vendor": "Cursor",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "deepseek-app/App Store 版本",
@@ -750,7 +1053,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -806,7 +1109,7 @@
       "vendor": "Gemini",
       "label": "官方博客",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "google/海外媒体",
@@ -827,7 +1130,7 @@
       "vendor": "ima",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "jimeng/App Store 版本",
@@ -841,7 +1144,7 @@
       "vendor": "Kimi App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "kling/App Store 版本",
@@ -876,7 +1179,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -897,14 +1200,14 @@
       "vendor": "Muse",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "meta-muse/IT之家",
       "vendor": "Muse",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse/Meta Newsroom",
@@ -939,7 +1242,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 4
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -988,7 +1291,7 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/IT之家",
@@ -1009,7 +1312,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 5
+      "items": 3
     },
     {
       "id": "perplexity/App Store 版本",
@@ -1023,7 +1326,7 @@
       "vendor": "Qoder App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -1051,7 +1354,7 @@
       "vendor": "千问 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qwen-office/IT之家",
@@ -1072,7 +1375,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "ramp/Product Releases",
@@ -1107,7 +1410,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "trae-app/App Store 版本",
@@ -1198,7 +1501,7 @@
       "vendor": "元宝",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "zhipu/发布记录",
@@ -1212,7 +1515,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ]
 }
