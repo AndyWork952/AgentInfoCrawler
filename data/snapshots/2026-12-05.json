@@ -1,8 +1,92 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T03:14:59.258Z",
+  "generatedAt": "2026-12-05T12:50:17.557Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-f0274265a0a8",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
+      "titleZh": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
+      "summary": "Anthropic 联合创始人 Sam McCandlish 表示今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升更依赖算法改进而非单纯堆算力，公司已建议下调监管门槛至 10²⁵ FLOPs。#AI监管#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/448.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-05T15:16:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-0f0c9579d452",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务",
+      "titleZh": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务",
+      "summary": "“法问”智能体依托千问大模型打造，分公众、企业、法律服务人员、政府部门四端口提供定制化法律服务，到 2028 年将具备资深法律人研判水平。##人工智能法律服务##",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/444.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-05T15:10:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-f553bf5152df",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
+      "titleZh": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
+      "summary": "IT之家 12 月 5 日消息，以破解初代 iPhone 闻名的传奇黑客乔治 · 霍兹（George Hotz，网名 geohot）公开承认，人工智能在多个编程领域已经超过自己。 当地时间 11 月 30 日，他在个人博客发表了题为《AI is smarter than me now》（AI 现在比我更聪明了）的文章，列举了多个 AI 模型在写代码、GPU 内核开发和服务器构建方面超越自己的案例。他预计一两年内将出现一个“明显比自己聪明”的本地模型。 今年 5 月 24 日，霍兹还曾发表长文，认为让智能体进入软件开发是行业史上代价最惨重的失误之一，并断言“智能体不会编程”。不过，这一次他承认，AI 已经在自己擅长的领域超越自己。 在最新文章中，霍兹点名三款模型，分别在不同环节表现超过了他。在小规模代码编写方面，霍兹点名了 OpenAI 的 GPT-6.2 Astra。他称，这是自己首次遇到…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/528.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-05T11:46:55.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-4ea5ff07fc29",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
+      "titleZh": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
+      "summary": "IT之家 12 月 5 日消息，千问 AI 眼镜官方微博 12 月 5 日宣布，千问 AI 眼镜 N1 系列开始推送 OTA 1.8.0 版本，官方称本次升级带来四大核心体验进阶，千问 AI 穿戴 App 同步更新至 1.15.0。 IT之家注意到，影像能力是本次升级的重点之一，具体变化如下： 视频超级夜景 ：联合高通定制超级夜景算法，视频录制时智能抑制夜景噪点，画面更干净、细节更清晰。官方注：AI 画质支持 1080p@30fps、16:9 和 9:16 两个画幅，其他模式组合暂不支持； 瞬间抓拍 ：拍摄响应速度提升 28%，快门按下即完成记录。 个性体验方面，AI 灵感画集升级为可随时生成，美好时光即刻生成； N1 新增 AI 疗愈 ，疗愈前后自动记录健康数据，身体状态随时掌握。 办公场景新增两项能力：一是在千问 AI 穿戴 App 一键开启通话 / 媒体录音， 线上会议、电话沟通可随…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/503.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-05T09:51:17.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-41fc9f5eef6a",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "titleZh": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "summary": "循环放进编码器，真的更有用吗？",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-12-05T09:22:59.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-13deec531164",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+      "titleZh": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+      "summary": "作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。 这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团队智能体。 和今年流行的各类个人助理类 Agent、bot 不同，这次上线的 AI 同事，是一个有自己工牌、部门和直属上级的独立员工，入职需要企业管理员审批。在国内企业办公协作里，AI Agent 第一次有了自己的独立身份。 为什么要费这么大周折，在公司里给 Agent 办一张「员工工牌」？ 过去两年，几乎所有用上 AI 的团队都卡在了类似的环节：给员工配上了各类个人 AI 工具（Codex、Workbuddy 等），…",
+      "summaryZh": "",
+      "url": "http://www.geekpark.net/news/374935",
+      "sourceName": "极客公园",
+      "sourceType": "media",
+      "publishedAt": "2026-12-05T08:38:28.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-dd32877fbc44",
       "topicId": "llm-update",
@@ -15,6 +99,34 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-05T08:31:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-032f9a7cc5ff",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包开始卖AI同事：字节想让AI真正进入企业",
+      "titleZh": "豆包开始卖AI同事：字节想让AI真正进入企业",
+      "summary": "豆包开始卖AI同事：字节想让AI真正进入企业",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8229788.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-05T08:16:45.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-b27f72f68e7c",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "2026年AI短剧：狂欢、清场与还债",
+      "titleZh": "2026年AI短剧：狂欢、清场与还债",
+      "summary": "进入强监管时代。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8229709.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-05T08:16:37.000Z",
       "lang": "zh"
     },
     {
@@ -43,6 +155,34 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-05T07:41:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-9bb268b5606e",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax M4 获 Artificial Analysis 47 分，下一代 M4.1 模型已在开发中并承诺继续缩小与 Opus 5.5 的差距",
+      "titleZh": "MiniMax M4 获 Artificial Analysis 47 分，下一代 M4.1 模型已在开发中并承诺继续缩小与 Opus 5.5 的差距",
+      "summary": "IT之家 12 月 5 日消息，稀宇科技（MiniMax）开发者关系负责人 Ryan Lee 今日表示，新一代大模型 M4.1 已在研发中，公司已经找到进一步扩大强化学习（RL）规模的技术路径。 他称，MiniMax M4 只是一个开始，虽然不会承诺 M4.1 的表现能够超越 Claude Opus 5.5，但与后者的性能差距将继续缩小。 今日早些时候，Artificial Analysis 公布了 MiniMax M4 的最新评测结果。评测显示，MiniMax M4 在 Artificial Analysis Intelligence Index 中获得 47 分，与 Kimi K3.1 Pro（最高推理强度）持平，较 MiniMax M3 的 19 分提高 28 分。 作为对比，MiniMax M4 在 Terminal-Bench 4.1 中得分为 56%，较上一代 M3 的 2% …",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/451.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-05T07:28:58.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-3e05837cd14d",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "别再把AI当外星生物：DeepMind新论文反击末日论",
+      "titleZh": "别再把AI当外星生物：DeepMind新论文反击末日论",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4098763243603205",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-05T07:00:26.000Z",
       "lang": "zh"
     },
     {
@@ -417,14 +557,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -445,14 +585,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "anthropic/Newsroom",
@@ -515,7 +655,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "claude-code/更新日志",
@@ -571,7 +711,7 @@
       "vendor": "DeepSeek App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "deepseek/更新日志",
@@ -585,7 +725,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -634,7 +774,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "google/官方博客",
@@ -676,7 +816,7 @@
       "vendor": "Kimi App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "kling/App Store 版本",
@@ -697,7 +837,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 85
+      "items": 87
     },
     {
       "id": "maoxiang/App Store 版本",
@@ -844,7 +984,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "perplexity/App Store 版本",
@@ -893,7 +1033,7 @@
       "vendor": "千问办公",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "qwen-office/更新日志",
@@ -907,7 +1047,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ramp/Product Releases",
@@ -991,7 +1131,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "xero/官方博客",
@@ -1033,7 +1173,7 @@
       "vendor": "元宝",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "zhipu/发布记录",
