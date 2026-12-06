@@ -1,8 +1,64 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T02:54:34.293Z",
+  "generatedAt": "2026-12-06T12:47:44.850Z",
   "source": "live",
   "items": [
+    {
+      "id": "minimax-700ba84bfaa8",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+      "titleZh": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+      "summary": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8230850.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T11:55:03.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "coze-app-b4ca73ad8ee3",
+      "topicId": "ai-mobile",
+      "vendorId": "coze-app",
+      "title": "v3.6.1 · 修复了一些已知问题",
+      "titleZh": "v3.6.1 · 修复了一些已知问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6747420043?v=3.6.1",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-06T11:12:27.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-59d7a7c591ba",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "不声不响，大厂又为短剧打起来了",
+      "titleZh": "不声不响，大厂又为短剧打起来了",
+      "summary": "短剧才是当代魅魔。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8230507.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T10:29:28.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-a2f51f0b0a2d",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "闫俊杰：MiniMax 发明了稀疏注意力机制 MSA",
+      "titleZh": "闫俊杰：MiniMax 发明了稀疏注意力机制 MSA",
+      "summary": "IT之家 12 月 6 日消息，据《科创板日报》报道，MiniMax 伙伴日今天在沪举行，MiniMax 创始人闫俊杰表示，新发布的 M4 大模型应该是现在国内最好的模型。但公司内部的评分只做到了 50 分，还有提升空间。 闫俊杰认为，MiniMax 过去一年投入了大量精力，构建 AI 原生基建，包括集群、沙盒系统、存储系统等，以支撑大模型研发和业务应用，在国内有限的算力条件下，训练最大量级的模型。 他还透露，目前国内非常缺乏 HBM（IT之家注：高带宽内存），希望系统设计尽可能少依赖 HBM，为 此 MiniMax 发明了稀疏注意力机制 MSA ， 并把 KV（键值缓存）的计算放到了 SSD 里 。此外，MiniMax 很早就跑通了异构算力，不同的专家模型可以跑在不同的算力上，在强化学习方面几乎不会受到算力的困扰。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/750.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T10:16:56.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-94381c6e1645",
       "topicId": "llm-update",
@@ -18,6 +74,51 @@
       "lang": "zh"
     },
     {
+      "id": "minimax-8db2438efb31",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax 创始人闫俊杰：下一代视频模型，是智能的视觉表达层",
+      "titleZh": "MiniMax 创始人闫俊杰：下一代视频模型，是智能的视觉表达层",
+      "summary": "IT之家 12 月 6 日消息，据证券时报今日报道，MiniMax 伙伴日 12 月 6 日在沪举行。MiniMax 创始人闫俊杰表示，公司的开源视频模型 H3 开放权重仅 4 个月，累计下载量已突破 2 亿次。 下一代视频模型，是智能的视觉表达层 。 他认为，可以将 DiT（Diffusion Transformer）架构想象成一种可视化工具， 能够与语言模型交互 。模型生成能力会越来越强，生成将变得实时、可交互，并对文化娱乐产业产生巨大影响。 IT之家注意到，闫俊杰此前透露，H3 在过去两个月内下载量呈爆发式增长。近 30 天内， 该模型平均下载速度高达约 26 次 / 秒 。在生态建设方面，H3 已衍生出 1893 个衍生仓库，并被全球超过 100 家高校和实验室采纳，作为底层基础进行前沿科研与运营创新。 今年 8 月，MiniMax 正式开源新一代 通用视频模型 MiniMax H…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/719.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T09:37:08.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-56d491ee4267",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "腾讯云：12 月 8 日 0 点对混元 3D 3.6&Texture 积分档位调整，标准、高清、8K 超清三档计费",
+      "titleZh": "腾讯云：12 月 8 日 0 点对混元 3D 3.6&Texture 积分档位调整，标准、高清、8K 超清三档计费",
+      "summary": "IT之家 12 月 6 日消息，12 月 6 日，腾讯云宣布，将在 2026 年 12 月 8 日 0 点对混元 3D 3.6（Hy3D 3.6）及混元 3D Texture（Hy3D Texture 3.6）相关接口的积分计费方式进行了梳理与优化。 IT之家从公告获悉，优化后，接口将支持按 标准、高清、8K 超清 三档分辨率分别计费，用户可根据业务场景按需选择。计费按用户所选档位执行，用量与档位一一对应。同时，腾讯云对各档位的积分档位做了动态的调整，标准与高清档位所需积分相应优化，整体更贴合实际用量。 本次调整仅涉及积分档位划分，不涉及积分单价，用户已享有的折扣与所购资源均按原规则继续生效，现有权益不受影响。 型 功能 版本（具体参数对应） 调整前扣减积分 调整后积分 Hy3D 3.6 单图生几何（image_base64/image_url） generate_type=Geometr…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/707.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T08:27:35.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "minimax-06be5e2313e6",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax 创始人闫俊杰：H3 开源四个月下载量破 2 亿，近 30 天约 26 次 / 秒",
+      "titleZh": "MiniMax 创始人闫俊杰：H3 开源四个月下载量破 2 亿，近 30 天约 26 次 / 秒",
+      "summary": "IT之家 12 月 6 日消息，据新浪科技报道，今日举办的 MiniMax 伙伴日活动上，MiniMax 公布了其开源视频模型 H3 的最新生态成绩单。数据显示，H3 开放权重仅 4 个月， 累计下载量已强势突破 2.05 亿次 ，成为当前最活跃的开源视频生态。 据 MiniMax 创始人、CEO 闫俊杰介绍，H3 在过去两个月内下载量呈爆发式增长。近 30 天内，该模型平均下载速度高达 约 26 次 / 秒 。在生态建设方面，H3 已衍生出 1893 个衍生仓库，并被全球超过 100 家高校和实验室采纳，作为底层基础进行前沿科研与运营创新。 IT之家注意到，MiniMax 今年 8 月正式开源新一代通用视频模型 MiniMax H3。 据介绍，MiniMax H3 是一个通用型全模态生成系统。它能够统一理解由文本、图像、视频和音频构成的多模态上下文，并可生成最高 2K 分辨率、最长 15…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/699.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T08:00:03.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-6329b68fd23c",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -29,6 +130,34 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-06T06:48:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-d1206a12caa8",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax 闫俊杰：M4 重回前沿是因为意识到“我们首先是一家大模型公司”",
+      "titleZh": "MiniMax 闫俊杰：M4 重回前沿是因为意识到“我们首先是一家大模型公司”",
+      "summary": "IT之家 12 月 6 日消息，MiniMax 今日举办 2026 伙伴日活动。 据界面新闻报道，MiniMax 创始人兼 CEO 闫俊杰在现场表示，近期发布的 M4 可能是目前“国内最好的模型”。 他复盘称，此前 M3 模型做得“非常不好”， M4 能够重新做到国内开源模型智能前沿，主要原因在于意识到“我们首先是一家大模型公司” ，而此前仅有一个部门在做相关工作，“ 我们应该整个公司来做大语言模型 ”，随后公司针对性重构了组织、技术、Infra (基础设施) 等。 据IT之家此前报道， MiniMax M4 于 12 月 3 日发布 ，首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重；该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持百万 Token 上下文。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/674.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T06:31:44.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-e1cee2acb2ea",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "红果短剧撤下“重生”“穿越”等入口",
+      "titleZh": "红果短剧撤下“重生”“穿越”等入口",
+      "summary": "IT之家 12 月 6 日消息，据北京日报今日报道，红果短剧 App 搜索导航中 已不再显示“重生”“穿越”等此前长期存在的题材标签 。 在搜索框输入相关关键词，虽仍能返回部分剧集结果，但以题材为单位的分类入口已被撤下。 报道称，这一变化发生在 国家广播电视总局 12 月 1 日召开微短剧专项治理推进会 之后，被业内视为平台对监管要求的直接响应。 据IT之家此前报道，12 月 1 日，广电总局在微短剧专项治理推进会上明确要求，坚决纠治同质化问题， 大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比 ，不得扎堆推荐套路雷同作品，严控同质化题材在榜数量，推荐算法不得优先推送、加权加热，搜索算法不得刻意优先展示，不得在导航页和分类中设置同质化关键词。 北京日报表示，12 月 5 日的“红果热播榜”搜索导航页面中， “重生”“穿越”“战神归来”“虐恋”“现言甜宠”“无敌神医”等标签已悉数移…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/668.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T06:10:59.000Z",
       "lang": "zh"
     },
     {
@@ -230,7 +359,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -258,7 +387,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -321,7 +450,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -356,7 +485,7 @@
       "vendor": "扣子 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "cursor/更新日志",
@@ -391,7 +520,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -440,7 +569,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "google/官方博客",
@@ -503,7 +632,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 87
+      "items": 86
     },
     {
       "id": "maoxiang/App Store 版本",
@@ -580,7 +709,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 5
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -699,7 +828,7 @@
       "vendor": "千问办公",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qwen-office/更新日志",
@@ -734,7 +863,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -797,7 +926,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "xero/官方博客",

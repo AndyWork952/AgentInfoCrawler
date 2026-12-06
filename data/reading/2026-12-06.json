@@ -1,8 +1,24 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T02:54:34.293Z",
+  "generatedAt": "2026-12-06T12:47:44.850Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-12-04",
+      "date": "2026-12-04",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "阿里开源Qwen4-35B-A3B",
+        "一篇非常好的文章：《垃圾内容制造机也可以是绝佳的文字编辑》",
+        "Zoooo-WM用代码编排3D白模加视频渲染，改写AI陪伴和互动影游"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/Vo6YwVkpsifyGsk7FBac0liMnLh?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/SSgZwvOg4icCZfkVIqIcqhucnOg?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Dzh4wKz8uiD3MckBgV9cbixInuc?from=from_copylink"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-12-03",
       "date": "2026-12-03",
