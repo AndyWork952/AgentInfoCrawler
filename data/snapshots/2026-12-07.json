@@ -1,0 +1,888 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T02:57:13.977Z",
+  "source": "live",
+  "items": [
+    {
+      "id": "anthropic-8fca671d3ba4",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "titleZh": "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "summary": "路透社称 NSA 正考虑要求 AI 研究人员从事敏感密码学工作须持有安全许可，AI 驱动的重大密码破解发现还须先交 NSA 审阅。谷歌、OpenAI、Anthropic 已先后暂停相关研究，专家质疑此举难阻海外同行。#AI安全##密码学##NSA#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/798.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-07T06:56:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "xingye-94a826345471",
+      "topicId": "ai-mobile",
+      "vendorId": "xingye",
+      "title": "v2.65.001 · 修复了一些问题",
+      "titleZh": "v2.65.001 · 修复了一些问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6463076337?v=2.65.001",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-07T02:32:38.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-9a2377a91887",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "哈佛权威认证，Claude审稿完胜人类，高薪专家被虐惨了",
+      "titleZh": "哈佛权威认证，Claude审稿完胜人类，高薪专家被虐惨了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4101478648890368",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-07T01:31:52.334Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-0a0026895d56",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "从M3到M4，MiniMax如何重构自身",
+      "titleZh": "从M3到M4，MiniMax如何重构自身",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4100965048698121",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-07T01:00:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-1b004eaecf16",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "电子会计档案如何服务财务复核？从凭证穿透...",
+      "titleZh": "电子会计档案如何服务财务复核？从凭证穿透...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3490",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-07T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-d45a21ad1c13",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业电子会计档案系统哪家好？从集团系统环...",
+      "titleZh": "企业电子会计档案系统哪家好？从集团系统环...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3489",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-07T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-1b6143a43a0f",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "出海企业报销系统怎么选？总部管理与海外员...",
+      "titleZh": "出海企业报销系统怎么选？总部管理与海外员...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3488",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-07T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-bad968e08f35",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业应收应付系统怎么选？从订单、发票到收...",
+      "titleZh": "企业应收应付系统怎么选？从订单、发票到收...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3487",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-07T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "cursor-be75c40092e5",
+      "topicId": "ai-coding",
+      "vendorId": "cursor",
+      "title": "多人协作智能体：无论你在哪里工作",
+      "titleZh": "多人协作智能体：无论你在哪里工作",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "google-8a7bf254c042",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证",
+      "titleZh": "谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4099030874768647",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T23:59:31.192Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-5271a6c4d6a7",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "马斯克罕见急租GPU，坐拥大集群，Grok却要找外援",
+      "titleZh": "马斯克罕见急租GPU，坐拥大集群，Grok却要找外援",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4100645168448514",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T23:46:16.702Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "anthropic-1762402e94e8",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "'A model that cheats on low-stakes tasks points to larger problems in settings where the stakes are higher': Report claims OpenAI and Anthropic's newest models are far less likely to cheat while carrying out complex tasks",
+      "titleZh": "'A model that cheats on low-stakes tasks points to larger problems in settings where the stakes are higher': Report claims OpenAI and Anthropic's newest models are far less likely to cheat while carrying out complex tasks",
+      "summary": "New tests have established that the latest AI models from OpenAI and Anthropic are less likely to cheat in complex tasks, with a reduction in what is called “reward hacking“",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/security/a-model-that-cheats-on-low-stakes-tasks-points-to-larger-problems-in-settings-where-the-stakes-are-higher-report-claims-openai-and-anthropics-newest-models-are-far-less-likely-to-cheat-while-carrying-out-complex-tasks",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T16:05:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-1762402e94e8",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "'A model that cheats on low-stakes tasks points to larger problems in settings where the stakes are higher': Report claims OpenAI and Anthropic's newest models are far less likely to cheat while carrying out complex tasks",
+      "titleZh": "'A model that cheats on low-stakes tasks points to larger problems in settings where the stakes are higher': Report claims OpenAI and Anthropic's newest models are far less likely to cheat while carrying out complex tasks",
+      "summary": "New tests have established that the latest AI models from OpenAI and Anthropic are less likely to cheat in complex tasks, with a reduction in what is called “reward hacking“",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/security/a-model-that-cheats-on-low-stakes-tasks-points-to-larger-problems-in-settings-where-the-stakes-are-higher-report-claims-openai-and-anthropics-newest-models-are-far-less-likely-to-cheat-while-carrying-out-complex-tasks",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T16:05:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "xero-cac2af0c9313",
+      "topicId": "finance-ai",
+      "vendorId": "xero",
+      "title": "Xerox forced to fix printer QR code after it sends UK users to adult websites",
+      "titleZh": "Xerox forced to fix printer QR code after it sends UK users to adult websites",
+      "summary": "Xerox is replacing printer labels after QR codes linked to an expired domain began directing users to Chinese adult content.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/xerox-forced-to-fix-printer-qr-code-after-it-sends-uk-users-to-adult-websites",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "minimax-700ba84bfaa8",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+      "titleZh": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+      "summary": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8230850.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T11:55:03.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "coze-app-b4ca73ad8ee3",
+      "topicId": "ai-mobile",
+      "vendorId": "coze-app",
+      "title": "v3.6.1 · 修复了一些已知问题",
+      "titleZh": "v3.6.1 · 修复了一些已知问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6747420043?v=3.6.1",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-06T11:12:27.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-59d7a7c591ba",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "不声不响，大厂又为短剧打起来了",
+      "titleZh": "不声不响，大厂又为短剧打起来了",
+      "summary": "短剧才是当代魅魔。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8230507.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-06T10:29:28.000Z",
+      "lang": "zh"
+    }
+  ],
+  "health": [
+    {
+      "id": "ai-drama-insight/DataEye",
+      "vendor": "行业情报",
+      "label": "DataEye",
+      "ok": false,
+      "items": 0,
+      "error": "fetch failed (ETIMEDOUT)：https://api.thepaper.cn/comment/userComment/list/wap — fetch failed"
+    },
+    {
+      "id": "ai-drama-insight/科技媒体",
+      "vendor": "行业情报",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "alibaba-qwen/模型上架",
+      "vendor": "通义千问",
+      "label": "模型上架",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "alibaba-qwen/科技媒体",
+      "vendor": "通义千问",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "anthropic/36氪",
+      "vendor": "Claude",
+      "label": "36氪",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "anthropic/IT之家",
+      "vendor": "Claude",
+      "label": "IT之家",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "anthropic/Newsroom",
+      "vendor": "Claude",
+      "label": "Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "anthropic/海外媒体",
+      "vendor": "Claude",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "baidu-ernie/官方博客",
+      "vendor": "文心 ERNIE",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "baidu-kuku/官网版本",
+      "vendor": "库库AI",
+      "label": "官网版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "baidu-kuku/科技媒体",
+      "vendor": "库库AI",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-coze/更新动态",
+      "vendor": "扣子 Coze",
+      "label": "更新动态",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-coze/科技媒体",
+      "vendor": "扣子 Coze",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-doubao/IT之家",
+      "vendor": "豆包",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-doubao/科技媒体",
+      "vendor": "豆包",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "claude-code/更新日志",
+      "vendor": "Claude Code",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "codex/36氪",
+      "vendor": "Codex",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "codex/更新日志",
+      "vendor": "Codex",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "codex/海外媒体",
+      "vendor": "Codex",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "coze-app/App Store 版本",
+      "vendor": "扣子 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "cursor/更新日志",
+      "vendor": "Cursor",
+      "label": "更新日志",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "cursor/海外媒体",
+      "vendor": "Cursor",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek-app/App Store 版本",
+      "vendor": "DeepSeek App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek/更新日志",
+      "vendor": "DeepSeek",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek/科技媒体",
+      "vendor": "DeepSeek",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "doubao-app/App Store 版本",
+      "vendor": "豆包 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "doubao-study/App Store 版本",
+      "vendor": "豆包爱学",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "eastmoney-miaoxiang/妙想官方号",
+      "vendor": "妙想 Work",
+      "label": "妙想官方号",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ernie-app/App Store 版本",
+      "vendor": "文心 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "expensify/官方博客",
+      "vendor": "Expensify",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "github-copilot/官方 Changelog",
+      "vendor": "GitHub Copilot",
+      "label": "官方 Changelog",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google/36氪",
+      "vendor": "Gemini",
+      "label": "36氪",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "google/官方博客",
+      "vendor": "Gemini",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google/海外媒体",
+      "vendor": "Gemini",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "hose/官方博客",
+      "vendor": "合思 HOSE-AI",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ima/App Store 版本",
+      "vendor": "ima",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "jimeng/App Store 版本",
+      "vendor": "即梦",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "kimi-app/App Store 版本",
+      "vendor": "Kimi App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "kling/App Store 版本",
+      "vendor": "可灵 AI",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "line/reading",
+      "vendor": "AI 圈在读",
+      "label": "WaytoAGI 更新日志",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "id": "line/trending",
+      "vendor": "GitHub 热榜",
+      "label": "trending 页抓取",
+      "ok": true,
+      "items": 87
+    },
+    {
+      "id": "maoxiang/App Store 版本",
+      "vendor": "猫箱",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "maycur/新闻资讯",
+      "vendor": "每刻",
+      "label": "新闻资讯",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "id": "meta-muse-spark/Meta Newsroom",
+      "vendor": "Meta 模型",
+      "label": "Meta Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse-spark/科技媒体",
+      "vendor": "Meta 模型",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/36氪",
+      "vendor": "Muse",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/IT之家",
+      "vendor": "Muse",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/Meta Newsroom",
+      "vendor": "Muse",
+      "label": "Meta Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/海外媒体",
+      "vendor": "Muse",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "metaso/App Store 版本",
+      "vendor": "秘塔AI搜索",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "minimax/官方博客",
+      "vendor": "MiniMax",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "minimax/科技媒体",
+      "vendor": "MiniMax",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "moonshot-kimi/更新日志",
+      "vendor": "Kimi",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "moonshot-kimi/科技媒体",
+      "vendor": "Kimi",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ms-dynamics/官方博客",
+      "vendor": "Dynamics 365",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ms-dynamics/海外媒体",
+      "vendor": "Dynamics 365",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "nami-ai/App Store 版本",
+      "vendor": "纳米AI",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "onestream/官方博客",
+      "vendor": "OneStream",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/36氪",
+      "vendor": "ChatGPT",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/IT之家",
+      "vendor": "ChatGPT",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/官方博客",
+      "vendor": "ChatGPT",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/海外媒体",
+      "vendor": "ChatGPT",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "perplexity/App Store 版本",
+      "vendor": "Perplexity",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qoder-app/App Store 版本",
+      "vendor": "Qoder App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qoderwake/Qoder 官方博客",
+      "vendor": "QoderWake",
+      "label": "Qoder 官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qoderwake/科技媒体",
+      "vendor": "QoderWake",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "quark/App Store 版本",
+      "vendor": "夸克",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-app/App Store 版本",
+      "vendor": "千问 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/IT之家",
+      "vendor": "千问办公",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/更新日志",
+      "vendor": "千问办公",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/科技媒体",
+      "vendor": "千问办公",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ramp/Product Releases",
+      "vendor": "Ramp",
+      "label": "Product Releases",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "replit/更新日志",
+      "vendor": "Replit",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-hunyuan/科技媒体",
+      "vendor": "腾讯混元",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-workbuddy/更新日志",
+      "vendor": "WorkBuddy",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-workbuddy/科技媒体",
+      "vendor": "WorkBuddy",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "trae-app/App Store 版本",
+      "vendor": "TRAE App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "trae/更新日志",
+      "vendor": "Trae",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "vscode/更新日志",
+      "vendor": "VS Code",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "workbuddy-app/App Store 版本",
+      "vendor": "WorkBuddy App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "worldlabs/官方博客",
+      "vendor": "World Labs",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xai-grok/API 更新日志",
+      "vendor": "Grok",
+      "label": "API 更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xai-grok/科技媒体",
+      "vendor": "Grok",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "xero/官方博客",
+      "vendor": "Xero JAX",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xero/海外媒体",
+      "vendor": "Xero JAX",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "xiaomi-mimo/更新日志",
+      "vendor": "MiMo 桌面端",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xiaomi-mimo/科技媒体",
+      "vendor": "MiMo 桌面端",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xingye/App Store 版本",
+      "vendor": "星野",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "yuanbao/App Store 版本",
+      "vendor": "元宝",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "zhipu/发布记录",
+      "vendor": "智谱 GLM",
+      "label": "发布记录",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "zhipu/科技媒体",
+      "vendor": "智谱 GLM",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    }
+  ]
+}
