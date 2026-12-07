@@ -1,8 +1,185 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T02:57:13.977Z",
+  "generatedAt": "2026-12-07T14:31:37.935Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-89561064722e",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic CEO 阿莫迪：将积极推动建立严格的 AI 监管护栏",
+      "titleZh": "Anthropic CEO 阿莫迪：将积极推动建立严格的 AI 监管护栏",
+      "summary": "达里奥 · 阿莫迪在 X 平台表态，自己会深度参与推动州与联邦层面的 AI 监管护栏建设。他认为与美国国会沟通 AI 发展时，非正式监管框架或许更有效，Anthropic 也将出台融入其前沿节奏理念的框架。##Anthropic##",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/992.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-07T14:45:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-8591967bb565",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "titleZh": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list &#8211; Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU. It’s simple to use. Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, …",
+      "summaryZh": "",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "sourceName": "Meta Newsroom",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-07T14:00:55.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-spark-8591967bb565",
+      "topicId": "llm-update",
+      "vendorId": "meta-muse-spark",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "titleZh": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list &#8211; Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU. It’s simple to use. Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, …",
+      "summaryZh": "",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "sourceName": "Meta Newsroom",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-07T14:00:55.000Z",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "openai-a03c1b736427",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "5 tips for ChatGPT's mobile makeover",
+      "titleZh": "5 tips for ChatGPT's mobile makeover",
+      "summary": "5 tips for getting the most out of ChatGPT's redesigned mobile app.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt-just-redesigned-its-mobile-app-here-are-5-tips-to-help-you-get-the-most-out-of-it",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-07T13:42:17.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-0714bb0fac6e",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 下周在韩国开设其首家快闪店，推广 AI 智能体 Dots",
+      "titleZh": "OpenAI 下周在韩国开设其首家快闪店，推广 AI 智能体 Dots",
+      "summary": "OpenAI 将于 12 月 17 日起在韩国开设为期四天的首家快闪店，参观者可现场体验 AI 智能体 Dots 的日程规划、兴趣培养等功能。OpenAI 已与 Musinsa、G-Market 等八家韩国企业达成合作，将 Dots 接入其服务。#OpenAI# #AI智能体#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/037/929.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-07T12:23:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-3296c1088e8d",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
+      "titleZh": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/geGEpCAjKxRhcAyANPhu?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-12-07T12:01:07.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "moonshot-kimi-b8cea75806d2",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi Code 桌面端官宣支持 Remote SSH，像操作本地电脑一样操作服务器",
+      "titleZh": "Kimi Code 桌面端官宣支持 Remote SSH，像操作本地电脑一样操作服务器",
+      "summary": "IT之家 12 月 7 日消息，Kimi 官方今日宣布，Kimi Code 桌面端现已支持 Remote SSH。 通过 Kimi Code 桌面端，用户可以像操作本地项目一样操作远程项目。 代码和 Agent 仍在远程开发机上运行 ，而下达任务、管理会话、编辑文件、查看代码变更等操作，都可以在 Kimi Code 桌面端完成。 官方表示，这次更新优化了远程主机的配置流程： 支持自动识别本机已配置的 SSH 主机、 一键导入 已有的模型配置，减少重复操作。 IT之家附配置教程如下： 在远程开发机上安装 Kimi Code CLI 首先需要在远程开发机上安装 Kimi Code CLI，相当于给 Kimi Agent 在这台机器上安个家。这样，Kimi Code 就可以直接在远程机器上读写文件、运行命令和执行任务。推荐使用官方脚本进行安装。 macOS/Linux curl -fsSL ht…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/038/244.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-07T10:53:23.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-48f919fe8ee5",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax不是慕容复",
+      "titleZh": "MiniMax不是慕容复",
+      "summary": "俊杰心事当拏云，谁念幽寒坐呜呃。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8231542.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-07T10:43:41.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-coze-3045983088b3",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-coze",
+      "title": "扣子官宣品牌升级为“TRAE轻量版”",
+      "titleZh": "扣子官宣品牌升级为“TRAE轻量版”",
+      "summary": "据扣子官方公告，12 月 11 日起，扣子将更名为“TRAE 轻量版”，网页、客户端和 App 将同步启用新名称和品牌标识。更名后，扣子将纳入 TRAE 产品体系，用户原有的产品功能、已获得的权益和工作区数据保持不变。 新的官网域名将于 12 月 11 日同步启用，原扣子官网将迁至 lite.trae.cn，扣子编程将迁至 code-lite.trae.cn。此次域名调整不影响已部署服务和现有 API 调用地址。 此次升级也将打通两端的积分和会员权益。个人版用户可自行选择是否绑定 TRAE 账号；绑定后，订阅积分、增购积分和奖励积分将合并，免费用户也可跨端使用积分。会员套餐将在两端同时生效；如果用户在两端都持有套餐，两个套餐均会保留，有档位要求的功能按较高档位开放。新售会员套餐将更名为 Lite、Pro、Pro+ 和 Ultra，分别对应原个人进阶版、高阶版、旗舰版和尊享版。 此外，扣子在…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-12-07T10:22:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-cbf4bdbb65f6",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "独家丨Adobe Zhoutong Zhang将加入腾讯混元",
+      "titleZh": "独家丨Adobe Zhoutong Zhang将加入腾讯混元",
+      "summary": "雷峰网从多方获悉，Adobe研究科学家Zhoutong Zhang加入腾讯混元。据知情人士透露，他将从事 VAE 相关研发。 Zhoutong Zhang本科毕业于清华大学电子工程系，2022年获麻省理工学院博士学位，师从计算机视觉学者William T. Freeman。读博期间，他曾在Facebook AI Research和Google Research实习，毕业后加入Adobe。在Adobe，他参与开发了iPhone相机应用Project Indigo。雷峰网作者长期追踪大模型人才流动，欢迎添加微信 mindy1857 交流",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/ai/5SwhwqeMS1Ateu51.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-12-07T10:12:00.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "jimeng-5933a5c16059",
+      "topicId": "ai-mobile",
+      "vendorId": "jimeng",
+      "title": "v2.4.5 · 全新 Seedance 2.5 模型上线，30秒超长视频直出。",
+      "titleZh": "v2.4.5 · 全新 Seedance 2.5 模型上线，30秒超长视频直出。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6503676563?v=2.4.5",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-07T08:34:50.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "doubao-app-fcce0e295b7e",
+      "topicId": "ai-mobile",
+      "vendorId": "doubao-app",
+      "title": "v16.1.0 · 上线工作任务模式，开启自动化高效办公",
+      "titleZh": "v16.1.0 · 上线工作任务模式，开启自动化高效办公",
+      "summary": "上线“买前问豆包”购物助手，体验 AI 全新购物方式",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6459478672?v=16.1.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-07T08:22:16.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-8fca671d3ba4",
       "topicId": "llm-update",
@@ -15,6 +192,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-07T06:56:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "ima-75f77da7b128",
+      "topicId": "ai-mobile",
+      "vendorId": "ima",
+      "title": "v2.6.22 · 修复一些已知问题，体验更流畅。",
+      "titleZh": "v2.6.22 · 修复一些已知问题，体验更流畅。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6737188438?v=2.6.22",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-07T06:42:50.000Z",
       "lang": "zh"
     },
     {
@@ -43,6 +234,20 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-12-07T01:31:52.334Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-d0f9f4273474",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "2026年10月TikTok短剧总分成金额突破3500万美元，持续稳步增长",
+      "titleZh": "2026年10月TikTok短剧总分成金额突破3500万美元，持续稳步增长",
+      "summary": "2026年10月，TikTok短剧总分成金额突破3500万美元（折合人民币超2.3亿元），持续稳步增长。 相比总分成规模，本月还有几个值得关注的信息： 3500万总分成金额仅含自然流量产生的收益，不含投流分成。好内容靠自然流也能拥有高收入 付费消费显著提升，分成金额超200万美元。本月新增付费短剧爆款激励，加大扶持力度 扶持与治理并行。本月新增优质短剧激励，奖励金达100万美元，同时针对洗稿抄袭等问题内容加强打击力度 一、本土剧持续增长，经典题材仍有消费需求 10月，本土剧分成突破2800万美元，已经连续数月保持增长。截至10月，已有25部短剧累计分成突破30万美元 ，133部短剧累计分成突破10万美元 。 其中本土真人剧保持稳定表…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34624874",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-07T01:08:20.059Z",
       "lang": "zh"
     },
     {
@@ -250,16 +455,15 @@
       "id": "ai-drama-insight/DataEye",
       "vendor": "行业情报",
       "label": "DataEye",
-      "ok": false,
-      "items": 0,
-      "error": "fetch failed (ETIMEDOUT)：https://api.thepaper.cn/comment/userComment/list/wap — fetch failed"
+      "ok": true,
+      "items": 1
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -287,7 +491,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -336,7 +540,7 @@
       "vendor": "扣子 Coze",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "bytedance-doubao/IT之家",
@@ -385,7 +589,7 @@
       "vendor": "扣子 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "cursor/更新日志",
@@ -427,7 +631,7 @@
       "vendor": "豆包 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "doubao-study/App Store 版本",
@@ -497,14 +701,14 @@
       "vendor": "ima",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "jimeng/App Store 版本",
       "vendor": "即梦",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "kimi-app/App Store 版本",
@@ -532,7 +736,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 87
+      "items": 90
     },
     {
       "id": "maoxiang/App Store 版本",
@@ -553,7 +757,7 @@
       "vendor": "Meta 模型",
       "label": "Meta Newsroom",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse-spark/科技媒体",
@@ -581,7 +785,7 @@
       "vendor": "Muse",
       "label": "Meta Newsroom",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse/海外媒体",
@@ -623,7 +827,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -665,7 +869,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/官方博客",
@@ -679,7 +883,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "perplexity/App Store 版本",
@@ -763,7 +967,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -826,7 +1030,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "xero/官方博客",
