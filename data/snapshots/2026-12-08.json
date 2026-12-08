@@ -1,8 +1,84 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T07:22:05.338Z",
+  "generatedAt": "2026-12-08T15:04:08.246Z",
   "source": "live",
   "items": [
+    {
+      "id": "openai-61d608c40a3c",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 承认矫枉过正，修复 ChatGPT 不愿主动称呼用户姓名的问题",
+      "titleZh": "OpenAI 承认矫枉过正，修复 ChatGPT 不愿主动称呼用户姓名的问题",
+      "summary": "此前 OpenAI 因 ChatGPT 过度使用用户姓名调整策略，却矫枉过正导致其完全不愿主动称呼用户。官方今日宣布已推出修复，将恢复自然使用用户姓名的能力。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/038/863.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T19:43:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-eaba99d7ac8e",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "调查发现：质询英伟达黄仁勋的 23 名美国参议员中，有 19 人曾接受 Anthropic 政治捐款",
+      "titleZh": "调查发现：质询英伟达黄仁勋的 23 名美国参议员中，有 19 人曾接受 Anthropic 政治捐款",
+      "summary": "美国参议院就 AI 芯片出口管制举行听证会，黄仁勋接受质询，23 名参与质询的参议员中有 19 人曾接受 Anthropic 相关政治捐款，合计约 120 万美元，二人在 AI 政策上存在明显分歧。##AI芯片出口管制听证会#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/038/714.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T16:40:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-20385c352f11",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+      "titleZh": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T15:37:47.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-735d35294e09",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "titleZh": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T15:01:22.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-f5057674b758",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "titleZh": "New York Times sues SpaceX over Grok copyright infringement",
+      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T13:09:28.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
     {
       "id": "meta-muse-6b2a9a077370",
       "topicId": "super-agent",
@@ -15,6 +91,118 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-08T11:16:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-21c324720312",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "titleZh": "千问创作上线HappyWan，首次生成限时免费",
+      "summary": "12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。 此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还原真实世界，皮肤、材质、微表情皆可见可感；覆盖数十种语言与方言，支持时间戳精准编辑。 在千问创作，用户单次可生成的视频从过去的最长30秒升级到了45秒，创作意图能够表达更完整、画面更连贯。借助HappyWan的精准编辑能力，用户可指定时间戳修改人物、物品、动作、台词和语言等，效果稳定准确。同时，全能参考能力也全面升级，支持最多70个输入；线稿、故事板、白模视频等多种参考素材，也能被HappyWan精准理解，转化为高质量成片。 目前，Happ…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T10:52:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-2e9df7833c30",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude一口气连破8大世纪猜想，横扫数论界",
+      "titleZh": "Claude一口气连破8大世纪猜想，横扫数论界",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4103385586845190",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T10:34:11.868Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-e02d2c787c48",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "短剧出海：在没有字节跳动的世界｜深氪",
+      "titleZh": "短剧出海：在没有字节跳动的世界｜深氪",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4103402185246208",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T10:01:59.445Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-01591ac87ace",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "国内首家：腾讯 WorkBuddy 宣布接入苹果 Keynote 讲演、Pages 文稿与 Numbers 表格",
+      "titleZh": "国内首家：腾讯 WorkBuddy 宣布接入苹果 Keynote 讲演、Pages 文稿与 Numbers 表格",
+      "summary": "IT之家 12 月 8 日消息，腾讯 WorkBuddy 团队今日发文，宣布接入苹果 Keynote 讲演、Pages 文稿和 Numbers 表格三款办公应用，并称是国内首个接入这三款应用的办公智能体。 根据官方介绍，WorkBuddy 在 Mac 上通过苹果提供的 MCP（IT之家注：Model Context Protocol，即模型上下文协议，用于让 AI 模型与外部应用和数据源交互）连接这三款应用，可以读取和编辑已在应用中打开的文件。用户在对话中说明修改内容后，改动会直接显示在原应用窗口中。 连接后，WorkBuddy 可以找到用户已在应用中打开的文件。同时打开多份文件时，用户需要说明文件名，并指定要处理的页面、段落或单元格。用户也可以先让它只读取内容、列出修改建议，确认后再修改。 在 Keynote 讲演中，WorkBuddy 可以逐页提炼要点、列出各页标题，找出过长的标题，或…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/038/783.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T09:57:37.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-4856d05f7e53",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "M4给MiniMax续命",
+      "titleZh": "M4给MiniMax续命",
+      "summary": "M4带回来的究竟是一次情绪修复，还是这家公司真正走出了困局？",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8232812.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T09:45:32.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ernie-app-c2f9b4a23306",
+      "topicId": "ai-mobile",
+      "vendorId": "ernie-app",
+      "title": "v5.24.0 · 修复已知问题，提升用户体验。",
+      "titleZh": "v5.24.0 · 修复已知问题，提升用户体验。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6446882473?v=5.24.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-08T09:44:32.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-0d67eb0e556c",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "titleZh": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T08:53:06.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-20528e3ac834",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude 用户投奔谷歌，反重力再烂都挡不住",
+      "titleZh": "Claude 用户投奔谷歌，反重力再烂都挡不住",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4103219210753671",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T07:57:06.213Z",
       "lang": "zh"
     },
     {
@@ -242,6 +430,20 @@
       "sourceName": "量子位",
       "sourceType": "media",
       "publishedAt": "2026-12-08T00:50:07.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-63a0d1876d98",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "长短剧要在客厅“开战”",
+      "titleZh": "长短剧要在客厅“开战”",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4102267760674567",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-08T00:12:03.000Z",
       "lang": "zh"
     },
     {
@@ -564,7 +766,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -578,21 +780,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "anthropic/Newsroom",
@@ -606,7 +808,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -641,7 +843,7 @@
       "vendor": "扣子 Coze",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "bytedance-doubao/IT之家",
@@ -655,7 +857,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -732,7 +934,7 @@
       "vendor": "豆包 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "doubao-study/App Store 版本",
@@ -753,7 +955,7 @@
       "vendor": "文心 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "expensify/官方博客",
@@ -809,7 +1011,7 @@
       "vendor": "即梦",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "kimi-app/App Store 版本",
@@ -837,7 +1039,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 90
+      "items": 96
     },
     {
       "id": "maoxiang/App Store 版本",
@@ -858,7 +1060,7 @@
       "vendor": "Meta 模型",
       "label": "Meta Newsroom",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "meta-muse-spark/科技媒体",
@@ -886,7 +1088,7 @@
       "vendor": "Muse",
       "label": "Meta Newsroom",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "meta-muse/海外媒体",
@@ -914,7 +1116,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -928,7 +1130,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -984,7 +1186,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 5
+      "items": 4
     },
     {
       "id": "perplexity/App Store 版本",
@@ -1068,7 +1270,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -1082,7 +1284,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "trae-app/App Store 版本",
@@ -1131,7 +1333,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "xero/官方博客",
@@ -1187,7 +1389,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ]
 }
