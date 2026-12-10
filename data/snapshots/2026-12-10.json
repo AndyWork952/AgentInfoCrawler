@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-09T17:32:37.360Z",
+  "generatedAt": "2026-12-10T10:05:09.035Z",
   "source": "live",
   "items": [
     {
@@ -18,6 +18,415 @@
       "lang": "en"
     },
     {
+      "id": "meta-muse-a2bf78ad20a6",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta 旗下 AI 智能体 Muse 登陆香港市场，首批合作伙伴包括 Keeta、Klook 等",
+      "titleZh": "Meta 旗下 AI 智能体 Muse 登陆香港市场，首批合作伙伴包括 Keeta、Klook 等",
+      "summary": "Muse 可协助用户完成餐饮、订座、行程规划、外卖、旅游等日常事务，香港资讯科技商会相关人士指出，其落地是本地 AI 应用发展的重要一步，未来需在便利与隐私之间取得平衡。#AI智能体#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/039/921.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T16:34:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-bf94745c3ebd",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "音乐出版商提交补充诉状，指控 Anthropic CEO 阿莫迪亲自批准下载盗版书籍用于 AI 训练",
+      "titleZh": "音乐出版商提交补充诉状，指控 Anthropic CEO 阿莫迪亲自批准下载盗版书籍用于 AI 训练",
+      "summary": "Concord 等出版商在诉状中指控，阿莫迪亲自决定通过 LibGen 下载盗版书籍，Claude 模型还涉嫌输出受版权保护的歌词，索赔范围涵盖直接侵权、协助侵权等多个维度。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/039/781.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T14:34:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-2d96bf4d3657",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 联手 OpenAI 编写 WAG 标准，为 AI 智能体配“专属工作证”",
+      "titleZh": "Anthropic 联手 OpenAI 编写 WAG 标准，为 AI 智能体配“专属工作证”",
+      "summary": "Anthropic 昨日（12 月 9 日）发布博文，宣布联合 OpenAI、Okta 等共同制定“工作负载授权授予”（WAG）标准。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/039/665.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T10:53:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-c54d1c658839",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "AI 帮你预约餐厅等：OpenAI 正测试让 ChatGPT dots 替你开口打电话",
+      "titleZh": "AI 帮你预约餐厅等：OpenAI 正测试让 ChatGPT dots 替你开口打电话",
+      "summary": "彭博社今天（12 月 10 日）发布博文，报道称 OpenAI 正测试一项新功能，计划让 AI 智能体 Dots 代表用户拨打外呼电话。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/039/661.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T10:37:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-1364b64bb1e6",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "一集短剧 38 种语言批量译制，短剧出海进入多语种同步发行新阶段丨新经济观察",
+      "titleZh": "一集短剧 38 种语言批量译制，短剧出海进入多语种同步发行新阶段丨新经济观察",
+      "summary": "过去，一部短剧要面向多个海外市场，往往要拆分翻译、配音、校对、混音等多个环节，周期长、成本高，还容易出现角色声线前后不一致、配乐环境音被破坏等问题，影响海外观众的留存率 ... 昆仑万维旗下 SkyProduction 天工工作台正式上线配音台，成为行业首家打通「38 种语言译制→智能配音→试听校对→成片交付」全流程的一站式工作台 ... 配音效率提升只是基础，后续本地化的台词润色、情绪适配、文化",
+      "summaryZh": "",
+      "url": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcrwsk6430663.shtml",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T09:47:03.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-c90dc3e44fa1",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "一键二创：Anthropic 推出 Explore 页面，别人做好的 AI 工具直接拿来改",
+      "titleZh": "一键二创：Anthropic 推出 Explore 页面，别人做好的 AI 工具直接拿来改",
+      "summary": "Anthropic 今天（12 月 10 日）宣布推出 Explore 页面，用户可以发现他人借助 Claude 创作的工具，并能在此基础上二创，进一步制作符合自身需求的版本。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/039/621.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T09:45:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "workbuddy-app-81b55b8934ed",
+      "topicId": "ai-mobile",
+      "vendorId": "workbuddy-app",
+      "title": "v2.13.0 · 支持语音输入，实时显示转写",
+      "titleZh": "v2.13.0 · 支持语音输入，实时显示转写",
+      "summary": "支持云端记忆开关与重置 · 资料库支持以文件形式分享 · 体验和稳定性优化",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6761374913?v=2.13.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-10T09:37:54.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-7ffefe2e36a1",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "红果短剧：从严整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等违规内容",
+      "titleZh": "红果短剧：从严整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等违规内容",
+      "summary": "IT之家 12 月 10 日消息，红果短剧今日发布关于持续打击违规微短剧的公告，根据国家广播电视总局和北京市广播电视局的部署要求，红果短剧持续深化微短剧内容治理，积极响应专项治理行动， 从严整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等违规内容 ，重点整治刻意制造噱头、博眼球的剧名，同步加强低俗同质化内容、侵权违规内容整治，加大巡查处置力度，优化平台推荐分发机制。 一、 低质 内容治理 伴随平台内容标准优化和专项治理动作，2026 年 11 月以来，平台累计审核拦截《狗 *** 谜》《风 ** 亲》《不 ***** 她》等 2.7 万部违规微短剧（未予上线播出）；回扫下架涉低俗有害、同质化等问题的违规微短剧 5.8 万部。 此外，平台持续完善儿童类微短剧审核标准，强化涉未成年人内容安全保障，坚决遏制微短剧将儿童“成人化”“工具化”“娱乐化”的倾向。重点管控情形包括但不限于： 儿童形象演绎“心…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/040/025.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T09:37:30.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xiaomi-mimo-8d0471e71cb4",
+      "topicId": "super-agent",
+      "vendorId": "xiaomi-mimo",
+      "title": "MiMo 负责人罗福莉公布团队研究成果：循环语言模型架构“MiMiMo”",
+      "titleZh": "MiMo 负责人罗福莉公布团队研究成果：循环语言模型架构“MiMiMo”",
+      "summary": "Looped Transformer 不算新概念，但过去几年的受控实验，最多做到几十亿参数，而且大多是重新从零训练的。到更大的量级上还成不成立，一直没答案。 小米 MiMo 团队把它推到了 700B，论文叫《Scaling Looped Language Models: Regularization and Efficiency in Depth》，12 月 8 日发布到 arXiv。罗福莉是通讯作者，她 ...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/504197",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T08:51:19.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-fed0c0dfe15d",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic自曝上千Claude失控，人类喊停都没用",
+      "titleZh": "Anthropic自曝上千Claude失控，人类喊停都没用",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4106121178679049",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T08:14:14.458Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-76d40d845ce4",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "英伟达信贷支持迟迟未落实，Nscale 暂停为 Anthropic 建设大型数据中心",
+      "titleZh": "英伟达信贷支持迟迟未落实，Nscale 暂停为 Anthropic 建设大型数据中心",
+      "summary": "据彭博社报道，Nscale 因与英伟达的信贷支持安排未落实陷入资金困境，暂停 Monarch 算力园区施工，该园区原计划支撑 Anthropic 六年 450 亿美元算力采购，预计 2027 年 Q1 完成融资后重启建设。#AI算力基建#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/039/593.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T08:08:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-72bfc8582dfd",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "11月海外短剧收入2.98亿美元，小程序激增4倍",
+      "titleZh": "11月海外短剧收入2.98亿美元，小程序激增4倍",
+      "summary": "一、11月海外短剧市场收入和下载量 （一）海外预估下载量和收入 2026年11月，海外微短剧APP双端预估总下载量约2.13亿次，环比下滑15.2%；双端预估内购收入约2.98亿美元，环比下滑3%。 11月海外微短剧APP下载量、收入均出现下滑，主要受两方面因素影响：一是受H5短剧、TikTok小程序等轻量化形态快速兴起，分流用户；二是&nbsp;“黑五” 大促电商营销集中投放，抢占流量预算与用户注意力。 （二）海外微短剧应用下载和收入榜TOP20 2026年11月海外微短剧APP下载量TOP20榜单中，枫叶互动旗下的ReelShort蝉联榜首，下载量超2300万次，环比下滑2%；DramaBox位列第二，下载量超1600万次，环比…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34667053",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-10T07:37:58.968Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-81339136878c",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "苹果发布 2026 年美国区 App Store 年度榜单：ChatGPT 连续两年登顶免费 iPhone 应用榜",
+      "titleZh": "苹果发布 2026 年美国区 App Store 年度榜单：ChatGPT 连续两年登顶免费 iPhone 应用榜",
+      "summary": "苹果发布 2026 年美国区 iPhone 及 iPad 应用下载量年度榜单，AI 类应用占据 Top10 中的两席，Shadowrocket、Minecraft 分别蝉联付费应用和付费游戏榜首，你常用的应用上榜了吗？#苹果2026应用榜单#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/039/587.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T07:31:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-48608a42c746",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 在 ChatGPT 中上线新的干预机制，可自动发出警告并终止有害对话",
+      "titleZh": "OpenAI 在 ChatGPT 中上线新的干预机制，可自动发出警告并终止有害对话",
+      "summary": "OpenAI 在 ChatGPT 中上线新干预机制，可自动警告、终止对话、限制账户访问，更快速阻断潜在有害互动。该机制是与公共安全机构 Moonshot 联合开发的，恰逢 ChatGPT 被曝为枪手生成暴力场景的法庭文件曝光后一天。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/039/581.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T07:09:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-a877abc3b171",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 公布 ChatGPT 单次查询能耗数据：耗电中位数约 0.33 瓦时",
+      "titleZh": "OpenAI 公布 ChatGPT 单次查询能耗数据：耗电中位数约 0.33 瓦时",
+      "summary": "OpenAI 首次同时报告数据中心现场耗水量及发电间接耗水量，中位数查询耗电 0.33 瓦时、耗水 0.002 毫升。平均值因复杂任务拉高至 2.9 瓦时和 0.97 毫升。#ChatGPT能耗##OpenAI发布环保报告#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/039/579.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T07:01:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "xiaomi-mimo-92f229acd4a3",
+      "topicId": "super-agent",
+      "vendorId": "xiaomi-mimo",
+      "title": "罗福莉开始为MiMo-V3亮底牌",
+      "titleZh": "罗福莉开始为MiMo-V3亮底牌",
+      "summary": "年终大考，轮到小米交成绩了。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8235612.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T06:54:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-app-c3f04266c4f0",
+      "topicId": "ai-mobile",
+      "vendorId": "qwen-app",
+      "title": "v7.8.5 · 优化了一些体验问题",
+      "titleZh": "v7.8.5 · 优化了一些体验问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6466733523?v=7.8.5",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-10T04:23:49.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-ff3c01cd09af",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "China’s Kimi K3.1 Pro matches Claude Mythos 5 in cyber tests, UK researchers find — and anyone can download it",
+      "titleZh": "China’s Kimi K3.1 Pro matches Claude Mythos 5 in cyber tests, UK researchers find — and anyone can download it",
+      "summary": "The AI Security Institute has established that Chinese open weight AI Kimi K3.1 Pro is a match for Anthropic’s Claude Mythos 5 in testing, marking a new milestone for open-weight AI, and representing significant implications for cybersecurity",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/chinas-kimi-k3-1-pro-matches-claude-mythos-5-in-cyber-tests-and-anyone-can-download-it",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T03:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "minimax-fb4ff4080a5b",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+      "titleZh": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+      "summary": "大家好，才是真的好 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T02:28:26.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-925133b5a9c2",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "千问与阿里健康达成战略合作，探索AI购药、健康设备、健康管家等场景合作",
+      "titleZh": "千问与阿里健康达成战略合作，探索AI购药、健康设备、健康管家等场景合作",
+      "summary": "12月10日，千问宣布与阿里健康达成战略合作，在医药供给、AI健康管家、健康设备生态等方面加深协同。据介绍，阿里健康自营供应链及履约能力将率先接入千问，支持药械选购服务，让用户在对话中即可选购阿里健康大药房的药品、保健品和医疗器械，并通过千问的人群分层与记忆机制，实现针对性的药品推荐和购买体验。",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/FJy1pGOFXEd9UMku.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T02:14:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maoxiang-f6cc853a5045",
+      "topicId": "ai-mobile",
+      "vendorId": "maoxiang",
+      "title": "v2.38.0 · 优化产品体验，修复产品问题",
+      "titleZh": "v2.38.0 · 优化产品体验，修复产品问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6475000292?v=2.38.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-10T00:57:36.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-6fc5c4fbe829",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "史上首次，谷歌全面放开企业级Agent，把 OpenAI 和 Claude 变成插件",
+      "titleZh": "史上首次，谷歌全面放开企业级Agent，把 OpenAI 和 Claude 变成插件",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4105323706451462",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T00:12:15.649Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-f42dff353bee",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude版应用商店发布：大批SaaS创业项目，危",
+      "titleZh": "Claude版应用商店发布：大批SaaS创业项目，危",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4105644756141826",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-10T00:10:05.425Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-6c56d120d817",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "连锁企业门店费用资料如何归档？从多店业务...",
+      "titleZh": "连锁企业门店费用资料如何归档？从多店业务...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3547",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-10T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-1c8d5b63620a",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "AI费控如何让报销提单更高效？从语音输入...",
+      "titleZh": "AI费控如何让报销提单更高效？从语音输入...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3546",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-10T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-d30d6e7b1c30",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "出海企业报销系统怎么选？从多语言协同看全...",
+      "titleZh": "出海企业报销系统怎么选？从多语言协同看全...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3545",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-10T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-68251e172e2d",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业应收应付管理系统怎么选？从订单到结算...",
+      "titleZh": "企业应收应付管理系统怎么选？从订单到结算...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3544",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-10T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-ec8b3cc9d965",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "titleZh": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-09T23:19:04.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "google-ede7fc8631d5",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "titleZh": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "summaryZh": "",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "anthropic-eabdd71afc0c",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -32,6 +441,34 @@
       "lang": "zh"
     },
     {
+      "id": "openai-c29e0437a52c",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "titleZh": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-12-09T21:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-827b8056b75b",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
+      "titleZh": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
+      "summary": "Anthropic is also releasing a curated page of public artifacts.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-09T19:00:00.000Z",
+      "lang": "en"
+    },
+    {
       "id": "openai-0450fd2af7c3",
       "topicId": "llm-update",
       "vendorId": "openai",
@@ -44,6 +481,20 @@
       "sourceType": "media",
       "publishedAt": "2026-12-09T18:45:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "openai-6567bd8cced0",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT is once again Apple&#8217;s most downloaded free iPhone app in the US",
+      "titleZh": "ChatGPT is once again Apple&#8217;s most downloaded free iPhone app in the US",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-09T17:47:47.000Z",
+      "lang": "en"
     },
     {
       "id": "google-3c6f4e392762",
@@ -506,7 +957,7 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 4
+      "items": 1
     },
     {
       "id": "ai-drama-insight/科技媒体",
@@ -534,14 +985,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 7
+      "items": 5
     },
     {
       "id": "anthropic/Newsroom",
@@ -555,7 +1006,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -674,7 +1125,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -730,14 +1181,14 @@
       "vendor": "Gemini",
       "label": "官方博客",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "google/海外媒体",
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "hose/官方博客",
@@ -772,7 +1223,7 @@
       "vendor": "可灵 AI",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "line/reading",
@@ -786,21 +1237,21 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 91
+      "items": 90
     },
     {
       "id": "maoxiang/App Store 版本",
       "vendor": "猫箱",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "maycur/新闻资讯",
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -828,7 +1279,7 @@
       "vendor": "Muse",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse/Meta Newsroom",
@@ -863,7 +1314,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -919,7 +1370,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 5
     },
     {
       "id": "openai/官方博客",
@@ -933,7 +1384,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "perplexity/App Store 版本",
@@ -975,14 +1426,14 @@
       "vendor": "千问 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "qwen-office/IT之家",
       "vendor": "千问办公",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qwen-office/更新日志",
@@ -1059,7 +1510,7 @@
       "vendor": "WorkBuddy App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "worldlabs/官方博客",
@@ -1080,7 +1531,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "xero/官方博客",
@@ -1108,7 +1559,7 @@
       "vendor": "MiMo 桌面端",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "xingye/App Store 版本",
