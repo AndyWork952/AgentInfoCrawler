@@ -1,8 +1,30 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-10T19:06:30.320Z",
+  "generatedAt": "2026-12-11T11:17:12.473Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-12-10",
+      "date": "2026-12-10",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "毫无保留开源我的4个导演skill，只能说写提示语硬抽已经落后N个版本了",
+        "当 AI 降级，你的能力也会降级吗？",
+        "我的自媒体自动化工作流——Antigravity+ChatCut一人成军",
+        "从零设计一个 Agent Sandbox：沙箱背后的 Linux 底层知识",
+        "保姆级教程：7 款谷歌生态配套工具接入 Antigravity，把 Google AI 隐藏权益榨干",
+        "HappyWan带来惊喜，聊聊它的能力以及潜力。"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/MljAwj1wmi8rnBk7CkzcNzKKnpc?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/NQHaw3KjDiAg9aksXDWclXTHnRg",
+        "https://waytoagi.feishu.cn/wiki/Jzn8w6PjCiBkDykZEJcc6Pk7nG5?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/JYYcwGiXWi0yGKkACNUchgY2nGf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/WBxRwW6zLiVFaNk3ChicYDMkndf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/SxcAwHgVPigBTFkNd9ZcAIgcnfe?from=from_copylink"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-12-09",
       "date": "2026-12-09",
