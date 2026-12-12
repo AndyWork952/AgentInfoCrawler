@@ -1,8 +1,34 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-11T20:20:59.315Z",
+  "generatedAt": "2026-12-12T11:39:19.847Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-12-11",
+      "date": "2026-12-11",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "GPT-6.3 Astra：发布、参数、价格与 X 实测（2026-12-12 整理）",
+        "如何用 AI 做好真正的像素风游戏",
+        "AI 工具站上线冷启动：给几百个免费外链目录提交，怎么省时间又不踩坑？",
+        "外星人科普视频带货实操教程：一个外星人陪你唠科普，唠着唠着把牙膏卖了",
+        "零网格 3D 像素游戏：SDF 与 3D Gaussian Splatting 建模、渲染管线及数学原理，所有代码全平台开源。",
+        "Agent Context Engineering",
+        "老金开源个桌宠，配合限免的MOSS-Live实时对讲，夯爆了！贾维斯·雏形诞生了！",
+        "Midjourney的牌桌上没啥对手，因为审美无法被考核。"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/ISwlwy8I3izQesk9mz3cPCKSnac?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/SEmQwI4CSiVenPkLNQfcEz7lnVJ?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/GMQHwSqXpi6ibOkTYgZcha9HnDb?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/WuNAwojIXimJHqkcSWscAP8Sndf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/EQ5Sw4EDOi5X7XkPYVGcbO5tnLc?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/VsSuwtkUSiR5krkPjZ6cy76Kngg?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/OI29w0AaXixCDEkvo3FcHzhfnqg?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/AltVw55hXilyJikGblFcBatxnFb?from=from_copylink"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-12-10",
       "date": "2026-12-10",
