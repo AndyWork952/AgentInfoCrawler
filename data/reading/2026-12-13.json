@@ -1,8 +1,30 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-12T19:10:30.277Z",
+  "generatedAt": "2026-12-13T09:23:07.315Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-12-12",
+      "date": "2026-12-12",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "卡尔：公开1个用GPT 6.3 Astra跑高精度3D的新技巧",
+        "完全小白｜怎么靠蒸馏土豆姐走捷径成为 Vibe Coding 大师",
+        "Claude Code 防失忆完整指南：关掉 400K 偷压缩 + 清退假连接 MCP（保姆级教程）",
+        "AI 视频的下一个竞争壁垒是审美：13 种顶级画风，附完整提示词",
+        "GPT-6.3 Astra变得更强，御三家视觉创作能力对比！",
+        "GPT-6.3 Astra：我留了两段提示词，一段干活，一段查旧规则"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/HNCywRlIViB91wkUl1Jcgl3Antd?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/DBo5w2zUpi9Sc3k9C0BccGJGnsf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/JHFXweupciNc0bkf1UAcVVyynph?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Jp8Gwc2jkiMMOEkBJDSc7hpvnyc?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/O6yFwPdwii2LWQkIA5bcXYsUneb?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/NfX1wybvmirTO6kFRZdccY3onGb?from=from_copylink"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-12-11",
       "date": "2026-12-11",
