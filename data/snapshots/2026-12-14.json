@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-13T18:43:21.399Z",
+  "generatedAt": "2026-12-14T09:47:09.568Z",
   "source": "live",
   "items": [
     {
@@ -15,6 +15,426 @@
       "sourceName": "更新日志",
       "sourceType": "changelog",
       "publishedAt": "2026-12-17T00:00:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "bytedance-doubao-8cf366c5eb4a",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包手机系统级智能体服务今晚下线，消息称努比亚 M153 及 NaviX Ultra 用户可获补偿",
+      "titleZh": "豆包手机系统级智能体服务今晚下线，消息称努比亚 M153 及 NaviX Ultra 用户可获补偿",
+      "summary": "12 月 14 日，豆包团队宣布当晚 22 点将下线努比亚 M153、NaviX Ultra 的系统级智能体服务，用户可选手机、平板或会员补偿，补偿方案引发网友热议。#豆包# #努比亚#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/041/493.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T14:28:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-fd74b80849de",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包系统级智能体服务下线，消息称 GUI Agent 有机会打复活赛",
+      "titleZh": "豆包系统级智能体服务下线，消息称 GUI Agent 有机会打复活赛",
+      "summary": "豆包手机助手团队今天在社区发布公告，称因功能调整，将于今晚 22 点下线系统级智能体服务。博主 @白徵明 今日发文，分享了豆包系统级智能体服务下线的补偿方案。该博主提到，经多方打探，豆包手机助手的 GUI Agent 还有机会去打复活赛。他还透露，这次的事情不是商业因素导致的。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/041/491.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T14:20:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-0bd790af74a0",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic CEO 阿莫迪：研发 AI 模型时，我们并不清楚它们的运行机理",
+      "titleZh": "Anthropic CEO 阿莫迪：研发 AI 模型时，我们并不清楚它们的运行机理",
+      "summary": "Anthropic CEO 达里奥・阿莫迪在《60 分钟》专访中提出，AI 研发更像制药而非造芯片，应设置安全刹车把控发展节奏，拒绝将核心决策权交给 AI，同时看好 AI 在罕见病研发领域的潜力。#AI安全#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/041/338.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T09:23:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-e6b26f80e915",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "从腾讯到吉利，估值剑指50亿美元，千问前核心人物林俊旸押注AI下一站",
+      "titleZh": "从腾讯到吉利，估值剑指50亿美元，千问前核心人物林俊旸押注AI下一站",
+      "summary": "估值三个月增长150%，产业资本接连入场",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8239621.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T08:26:43.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-09f2b73ed73f",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
+      "titleZh": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
+      "summary": "IT之家 12 月 14 日消息，Arena（ arena.ai ）平台第 50 周（2026 年 12 月 7 日 ~12 月 13 日）大模型榜单已更新。 本周最大看点集中在前端开发与智能体两个高权重维度：OpenAI 最新旗舰 GPT-6.3 Astra (Max) 于 12 月 13 日发布，首秀即以 1951 分空降前端开发榜榜首，同时以 1385.0 的成绩位列智能体榜第 2 名；国产阵营中，MiniMax 12 月 4 日发布的 MiniMax M4 前端开发榜首秀 1733 分、直接杀入第 13 名，成为本期国产模型中最亮眼的新面孔。 IT之家注 ：本榜单基于 Arena（ arena.ai ）平台匿名盲测投票，通过 ELO（智能体榜为百分比信号）计算排名，反映用户主观偏好而非绝对能力测试；不同分榜相互独立，不宜跨榜比较，分差在误差范围内均视为并列，新模型也需积累一定投票量…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/041/580.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T08:03:55.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-0ad5a6f5e667",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "对齐原厂，阿里云百炼平台将调整 DeepSeek 模型闲时策略",
+      "titleZh": "对齐原厂，阿里云百炼平台将调整 DeepSeek 模型闲时策略",
+      "summary": "IT之家 12 月 14 日消息，阿里云今日发布公告，大模型服务平台百炼将于北京时间 2026 年 12 月 18 日 00:00:00 起（以实际变更时间为准）对 DeepSeek 系列模型的闲忙时计费时段进行调整，扩大空闲时段（闲时）优惠覆盖范围， 使其对齐原厂策略 。 本次变更涉及以下模型： deepseek-v4.1-flash-1017 deepseek-v4.1-flash deepseek-v4-pro-0813 deepseek-v4-flash-0731 官方表示，本次仅扩充闲时覆盖时段， 上述 DeepSeek 模型的忙时、闲时单价均保持不变 。本次调整同时覆盖 API 按量付费及 Token Plan（个人版与团队版）场景，适用于相关模型已上架的全部地域。 IT之家附阿里云百炼 DeepSeek 模型价格如下：",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/041/573.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T07:55:40.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-4eb9110b3b16",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "剧本签约简化，抖音集团短剧创作者中心缩短剧本撮合周期",
+      "titleZh": "剧本签约简化，抖音集团短剧创作者中心缩短剧本撮合周期",
+      "summary": "上周五，抖音集团短剧创作者中心发布《真人剧本合作流程优化公告》，将真人剧本的签约流程从过去的两次简化为一次；同一天，红果短剧真人微短剧“千部计划”激励活动的剧本征集阶段也正式收官。 同一天的两件事，均指向了内容创作的源头端：剧本。 一、好剧本的开发效率，进一步提升 公告指出，为了让优质剧本更快匹配到合适的项目，平台将剧本签约流程从两次简化为一次。 此前，剧本通过平台评估后，需要先签署一份《剧本委托创作协议》再进入撮合环节，等到剧本被投资出品方选中后，还需要再签署一份《编剧方分账协议》，共两个轮次、两份协议。 优化后的流程大幅简化： 剧本成功投稿后不用签署协议，直接进入剧本撮合池，供投资出品方挑选、评估是否投拍。确认投拍后，编剧、平台…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34695134",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-14T07:49:18.232Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-91239811eff4",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "腾讯 WorkBuddy 开放平台上线第三方应用分享能力，支持 Windows、macOS、iOS、Android 和鸿蒙系统",
+      "titleZh": "腾讯 WorkBuddy 开放平台上线第三方应用分享能力，支持 Windows、macOS、iOS、Android 和鸿蒙系统",
+      "summary": "IT之家 12 月 14 日消息，腾讯云 12 月 10 日宣布，WorkBuddy 开放平台开放了「第三方应用分享接入」能力，开发者可以给自己的应用加上一个分享到 WorkBuddy 的入口。 接入后，用户在应用里点一下分享，选中 WorkBuddy， 文本、链接、图片或文件就会自动带入会话输入框 。不仅省去下载、复制、粘贴、上传的操作，也能保留分享信息的原始文件格式。 IT之家注意到，目前，分享能力已支持 Windows、macOS、iOS、Android 和鸿蒙系统。 ▲ 一键把腾讯网盘的文件分享到 WorkBuddy ▲ 一键把 QQ 浏览器中的新闻网页分享到 WorkBuddy 延伸阅读 WorkBuddy 是腾讯于 2026 年 3 月推出的 AI 原生桌面智能体工作台，可自主拆解任务并在用户授权目录内直接读写本地 Word、Excel、PPT、PDF 等文件，默认搭载腾讯混元…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/041/567.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T07:39:36.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-d34ddf0671bc",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 调查：用户担忧丧失独立思考能力",
+      "titleZh": "Anthropic 调查：用户担忧丧失独立思考能力",
+      "summary": "Anthropic 对 180 国近 50 万 Claude 用户的调查显示，超四成受访者主动提及 AI 依赖问题，62% 的人已观察到过度依赖迹象，最担忧丧失独立思考能力。#AI依赖#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/041/275.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T07:19:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "doubao-app-adc3707445f8",
+      "topicId": "ai-mobile",
+      "vendorId": "doubao-app",
+      "title": "v16.2.0 · 上线工作任务模式，开启自动化高效办公",
+      "titleZh": "v16.2.0 · 上线工作任务模式，开启自动化高效办公",
+      "summary": "上线“买前问豆包”购物助手，体验 AI 全新购物方式",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6459478672?v=16.2.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-14T06:56:40.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-5ff6d7954640",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi 将推出首款“Flash”级别模型，支持使用国产芯片进行推理",
+      "titleZh": "Kimi 将推出首款“Flash”级别模型，支持使用国产芯片进行推理",
+      "summary": "月之暗面 Kimi 最近要发布一款 Flash 模型，已有体验版。多个独立信源的说法是：这款模型能用国产芯片推理。 这条消息的分量，得放在 Kimi 一贯的路数里看。去年底，创始人杨植麟在内部信里说，公司要更激进地扩充显卡规模，加快研发 K3，追求智能上限，目前不追求绝对用户量。K3 发布时是全球参数最多的开源模型，接近同...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/504285",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T06:37:58.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-6afd3161278f",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
+      "titleZh": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
+      "summary": "AI 手机的先行者退场 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T04:12:13.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-b4e7b5e72e8e",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic幕后CEO竟是Claude？达里奥亲口承认：遇事不决先「请示」它",
+      "titleZh": "Anthropic幕后CEO竟是Claude？达里奥亲口承认：遇事不决先「请示」它",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4111529128183304",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T03:53:03.388Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-2d5f20772b18",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "被梁文锋震撼到重建80%基建，昨夜闫俊杰团队魔改DeepSeek塞进自家套餐：成本降72%",
+      "titleZh": "被梁文锋震撼到重建80%基建，昨夜闫俊杰团队魔改DeepSeek塞进自家套餐：成本降72%",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4111481546819078",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T03:02:52.711Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-5d2204ee4a9b",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT负责人离职OpenAI，被曝转投Anthropic",
+      "titleZh": "ChatGPT负责人离职OpenAI，被曝转投Anthropic",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4111479486531330",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T02:59:32.358Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-718683b990ee",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax让SSD参与AI推理，个人AI PC终于要迎来春天了？",
+      "titleZh": "MiniMax让SSD参与AI推理，个人AI PC终于要迎来春天了？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4111457391400577",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T02:51:43.776Z",
+      "lang": "zh"
+    },
+    {
+      "id": "coze-app-b9bad6306db2",
+      "topicId": "ai-mobile",
+      "vendorId": "coze-app",
+      "title": "v3.7.0 · 扣子升级为 TRAE轻量版！熟悉的工作，继续在这里完成。",
+      "titleZh": "v3.7.0 · 扣子升级为 TRAE轻量版！熟悉的工作，继续在这里完成。",
+      "summary": "品牌焕新：更新应用名称与图标，原有工作区数据和有效权益不变。",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6747420043?v=3.7.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-14T01:58:23.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-405dcbe0dcef",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "跌破发行价后，MiniMax靠一个模型翻身了",
+      "titleZh": "跌破发行价后，MiniMax靠一个模型翻身了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4111250686133763",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T01:56:52.148Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ima-02d559e0eecd",
+      "topicId": "ai-mobile",
+      "vendorId": "ima",
+      "title": "v2.6.23 · 修复一些已知问题，体验更流畅。",
+      "titleZh": "v2.6.23 · 修复一些已知问题，体验更流畅。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6737188438?v=2.6.23",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-14T01:11:15.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-b437de0fecfc",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "震撼，OpenAI扩展黎曼猜想验证全通过，Claude 23分钟验完",
+      "titleZh": "震撼，OpenAI扩展黎曼猜想验证全通过，Claude 23分钟验完",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4111321727190793",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T00:47:08.420Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-22f02e0c32ce",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "国模双雄联手：MiniMax自部署DeepSeek，打响AI协同战",
+      "titleZh": "国模双雄联手：MiniMax自部署DeepSeek，打响AI协同战",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4111349349991945",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T00:44:24.866Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-22f02e0c32ce",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "国模双雄联手：MiniMax自部署DeepSeek，打响AI协同战",
+      "titleZh": "国模双雄联手：MiniMax自部署DeepSeek，打响AI协同战",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4111349349991945",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T00:44:24.866Z",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-3cac8b5337af",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "用了几天 ChatGPT 的 Dot，我发现它最好用的地方，跟 Muse 和小豆完全不一样",
+      "titleZh": "用了几天 ChatGPT 的 Dot，我发现它最好用的地方，跟 Muse 和小豆完全不一样",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4111232762070785",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T00:17:31.693Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-3cac8b5337af",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "用了几天 ChatGPT 的 Dot，我发现它最好用的地方，跟 Muse 和小豆完全不一样",
+      "titleZh": "用了几天 ChatGPT 的 Dot，我发现它最好用的地方，跟 Muse 和小豆完全不一样",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4111232762070785",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T00:17:31.693Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-19974cc98e0d",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude霸榜最「爹味儿」AI，暗自篡改42.8%人类命令：我这是为你好",
+      "titleZh": "Claude霸榜最「爹味儿」AI，暗自篡改42.8%人类命令：我这是为你好",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4111236986799881",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T00:17:04.458Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-bbbf6c62d691",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "集团电子会计档案系统怎么选？从 IT 系...",
+      "titleZh": "集团电子会计档案系统怎么选？从 IT 系...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3583",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-14T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-f00a96ce223a",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "AI费控制度问答有什么用？看每刻AI如何...",
+      "titleZh": "AI费控制度问答有什么用？看每刻AI如何...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3582",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-14T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-286676ae7ab0",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "出海报销系统怎么选？从海外员工与总部财务...",
+      "titleZh": "出海报销系统怎么选？从海外员工与总部财务...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3581",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-14T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-da358d3e0351",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业应付系统怎么选？从境内发票与海外 I...",
+      "titleZh": "企业应付系统怎么选？从境内发票与海外 I...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3580",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-14T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-602f3ea3b04b",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude users’ biggest request is AI safety",
+      "titleZh": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
       "lang": "en"
     },
     {
@@ -184,14 +604,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -205,21 +625,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -233,7 +653,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -275,14 +695,14 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "id": "claude-code/更新日志",
@@ -317,7 +737,7 @@
       "vendor": "扣子 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "cursor/更新日志",
@@ -352,14 +772,14 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "doubao-app/App Store 版本",
       "vendor": "豆包 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "doubao-study/App Store 版本",
@@ -429,7 +849,7 @@
       "vendor": "ima",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "jimeng/App Store 版本",
@@ -464,7 +884,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 91
+      "items": 31
     },
     {
       "id": "maoxiang/App Store 版本",
@@ -478,7 +898,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -499,7 +919,7 @@
       "vendor": "Muse",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse/IT之家",
@@ -541,7 +961,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 4
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -555,7 +975,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -590,14 +1010,14 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "openai/官方博客",
@@ -618,7 +1038,7 @@
       "vendor": "Perplexity",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qoder-app/App Store 版本",
