@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-14T20:16:56.076Z",
+  "generatedAt": "2026-12-15T15:52:32.106Z",
   "source": "live",
   "items": [
     {
@@ -15,6 +15,491 @@
       "sourceName": "更新日志",
       "sourceType": "changelog",
       "publishedAt": "2026-12-17T00:00:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "openai-49a639f735b6",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI：2027 年将成为智能体企业元年",
+      "titleZh": "OpenAI：2027 年将成为智能体企业元年",
+      "summary": "OpenAI 回顾 AI 发展历程称，从 2022 年 ChatGPT 开启聊天机器人时代，到 2025 年智能体进入软件工程，2026 年成为主流，下一步将是智能体企业。届时人类定方向，AI 持久化追求目标，产品交付效率可从一个月缩短至一两天。#OpenAI# #AI智能体#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/501.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T23:32:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-1865996a762c",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包 App 图标更新：头像 3D 质感增强，网友戏称“豆姐已整容”",
+      "titleZh": "豆包 App 图标更新：头像 3D 质感增强，网友戏称“豆姐已整容”",
+      "summary": "字节跳动于 12 月 14 日推送豆包 iOS 端 16.2.0 版本，同步上线新版头像 Logo。新 Logo 保留核心识别元素，在面部细节、材质渲染上升级，3D 立体感更强，相关#豆包App更新Logo#话题已登上热搜。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/460.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T21:11:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-232cf07abe63",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "GPT-6.3 Astra 被网友直呼“恐怖如斯”，可通过分析声音或动作轨迹判断用户写的字",
+      "titleZh": "GPT-6.3 Astra 被网友直呼“恐怖如斯”，可通过分析声音或动作轨迹判断用户写的字",
+      "summary": "本月 12 日，OpenAI 最强 AI 模型 —— GPT-6.3 Astra 发布。随着使用者增多，模型更多玩法被探索了出来。其中一项能力 —— 看动作猜字（没有拍到纸上所写的内容），让网友直呼“恐怖如斯”。具体来看，GPT-6.3 Astra 可以通过分析声音或动作轨迹，判断出了用户写了什么字。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/380.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T18:16:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "google-a4534d543522",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "How scientists really use AI, according to new data",
+      "titleZh": "How scientists really use AI, according to new data",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "summaryZh": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "meta-muse-2b1a1a902da9",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "佛罗里达州对 Meta 启动调查：智能体 Muse 涉嫌未经许可访问用户短信",
+      "titleZh": "佛罗里达州对 Meta 启动调查：智能体 Muse 涉嫌未经许可访问用户短信",
+      "summary": "当地时间 14 日，佛罗里达州总检察长詹姆斯 · 乌特迈尔宣布向 Meta 旗下的 AI 智能体 Muse 发出调查传票。佛罗里达州由此加入其他州的调查，重点审查 Meta 是否不当获取用户个人数据。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/002.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T14:30:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-dc8f00cc63da",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent",
+      "titleZh": "DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent",
+      "summary": "DeepSeek confirmed for the first time that it had trained its model using Huawei chips.",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8241990.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T14:00:22.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-77ed80f7ef22",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "3 things we learned from 60 million AI interactions",
+      "titleZh": "3 things we learned from 60 million AI interactions",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "summaryZh": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "eastmoney-miaoxiang-d2413cd6a3d8",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "妙想Work机构专区首批集结！4家机构携15款Skill重磅上线",
+      "titleZh": "妙想Work机构专区首批集结！4家机构携15款Skill重磅上线",
+      "summary": "近期，首批头部机构的专业特色投研能力已在妙想Work技能广场一站式集结！打开妙想，即可一键调用多家机构的“看家本领”。 截至目前，已有广发证券、中国银河证券、光大证券、信堡投研等4家机构及专业团队入驻妙想技能广场合作机构专区；15项专业投研Skill，覆盖市场复盘、行业研究、信用分析、行情资讯、特色金融数据等多个研究场景。 无论你是需要准备晨会的研究员、跟踪行业变化的投资经理，还是希望快速了解市场...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20261215131837482328910",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-15T13:18:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "google-8ac64f7a48c5",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Google unveils its new Gemini Agent",
+      "titleZh": "Google unveils its new Gemini Agent",
+      "summary": "Google unveils it's Gemini agent to help with daily tasks and organization, but it isn't available in the UK or EEA just yet.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/google-geminis-new-ai-agent-can-make-phone-calls-shop-online-and-generally-keep-your-life-on-track-but-once-again-there-is-a-catch-for-uk-and-european-users",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T12:44:19.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-8f3a8ef89255",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI's new Skydive AI can control your Mac in real time",
+      "titleZh": "OpenAI's new Skydive AI can control your Mac in real time",
+      "summary": "OpenAI's new Skydive AI lets you control your Mac with your voice at remarkable speeds — and early users are seriously impressed.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/it-responds-to-commands-faster-than-a-human-with-a-mouse-could-openais-new-skydive-ai-can-control-your-computer-in-real-time-and-its-blowing-peoples-minds",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T12:38:53.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-81906828a5ee",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "titleZh": "Claude now lets you create widgets on iOS and Android",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T12:24:20.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-55045116f71a",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic CEO 阿莫迪：AI 发展必须建立“熔断机制”",
+      "titleZh": "Anthropic CEO 阿莫迪：AI 发展必须建立“熔断机制”",
+      "summary": "当被问及 Anthropic 是否开发过危险程度过高、或不可预测性太强而无法发布的模型时，阿莫迪回答得十分简短：“没有。”不过他强调：“我们认为，要对这些模型的安全性有充分把握，需要投入时间。”",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/041/951.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T11:34:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-b98546e8ecbd",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT正式上线重大改版，Chat与Work合二为一",
+      "titleZh": "ChatGPT正式上线重大改版，Chat与Work合二为一",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4113327277999622",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T11:00:22.217Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-55b088773d10",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包手机智能体今晚下线，先行者的试错换来了什么？",
+      "titleZh": "豆包手机智能体今晚下线，先行者的试错换来了什么？",
+      "summary": "字节旗下备受瞩目的手机智能体服务正式宣布下线，这场耗费真金白银的先锋探索为何会以退场告终。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8239965.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T10:16:30.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-8fa2669e9fca",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude 新增个性化小组件生成功能：安卓苹果设备均可用，Pro 订阅起步",
+      "titleZh": "Claude 新增个性化小组件生成功能：安卓苹果设备均可用，Pro 订阅起步",
+      "summary": "Anthropic 旗下聊天机器人 Claude 宣布新增个性化小组件生成功能，可以根据用户的自然语言指令，为手机或平板电脑主屏幕创建定期更新的小组件。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/041/875.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T10:07:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-9ee479ba5215",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 整合 Chat 与 Work 功能，简化 ChatGPT 使用体验",
+      "titleZh": "OpenAI 整合 Chat 与 Work 功能，简化 ChatGPT 使用体验",
+      "summary": "OpenAI 将 ChatGPT 原有的聊天与 Work 工作模式整合到统一界面，自动适配推理等级，Plus、Pro 等套餐用户将率先体验，ChatGPT 与 Codex 将共享使用额度，纯文字即时聊天仍保持不限量。#ChatGPT#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/041/870.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T09:42:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-727ff84cc89c",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "阅文CEO侯晓楠：管事比管人更重要，激发一线活力",
+      "titleZh": "阅文CEO侯晓楠：管事比管人更重要，激发一线活力",
+      "summary": "12月14日，阅文集团CEO兼总裁侯晓楠发布全员信，提出推进组织扁平化、严格执行“负责人制”，并成立业务委员会。全员信提出，从一线同事到公司负责人，原则上汇报关系不超过三层；所有干部都要深入一线，亲自带业务和项目。鼓励一线同事主动举手，发起有价值的新项目、开拓新方向。 根据全员信，阅文将设置公司负责人、业务（职能）负责人、项目负责人三类负责人。业务负责人对经营结果和团队负责，项目负责人对项目成效负责。新成立的业务委员会将横向拉通公司资源、灵活协调跨团队协作，统筹重点项目和攻坚任务。 侯晓楠在信中提出“管事比管人更重要”，并将其作为组织调整的管理导向。全员信提出以战场和贡献为核心，鼓励专业骨干发挥专业价值，也提出启用有能力、能担责任、…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34698257",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-15T08:05:52.144Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-f82fb0989562",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "2026，DeepSeek们的“过日子时代”",
+      "titleZh": "2026，DeepSeek们的“过日子时代”",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4112969850472200",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T07:37:18.819Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-50af32a9d076",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 推出 Skydive：语音操控电脑，速度比现有语音功能快 17 倍",
+      "titleZh": "OpenAI 推出 Skydive：语音操控电脑，速度比现有语音功能快 17 倍",
+      "summary": "OpenAI 发布桌面版 ChatGPT 新功能 Skydive，可通过语音指令操控电脑完成数字任务。现场演示中工程师用它玩游戏、写邮件、画示意图，低延迟结合 AI 操控与语音交互，但 Token 消耗极大，高额套餐每周仅够用数小时。#OpenAI# #AI语音操控#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/041/825.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T06:56:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-72788f35d573",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "「豆包手机」系统级智能体服务已下线",
+      "titleZh": "「豆包手机」系统级智能体服务已下线",
+      "summary": "12 月 14 日晚 22 点，豆包手机助手下线了系统级智能体服务。涉及努比亚 M153 和 NaviX Ultra 两款机型。两款机上的豆包 App 和语音助手还能正常用，下线的只是「替用户操作手机」那部分。 这件事的标志性在于，被下线的是产品最大的卖点。 2025 年 12 月 1 日，字节跳动发布豆包手机助手技术预览版，和中兴合作推出工程...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/504303",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T03:30:48.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-a200b812d9d6",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "梁文锋憋了两个月，DeepSeek发布V4.1-Flash-1214",
+      "titleZh": "梁文锋憋了两个月，DeepSeek发布V4.1-Flash-1214",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4112876825020166",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T03:13:43.167Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-d30d9499ed30",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "英伟达20年筑起CUDA高墙，DeepSeek用这个方法给华为芯片抄近道",
+      "titleZh": "英伟达20年筑起CUDA高墙，DeepSeek用这个方法给华为芯片抄近道",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4112820392871687",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T02:36:01.283Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-c52728492782",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek V4.1-Flash-1214 发布，强化模型执行长程复杂任务的 CUA 能力",
+      "titleZh": "DeepSeek V4.1-Flash-1214 发布，强化模型执行长程复杂任务的 CUA 能力",
+      "summary": "DeepSeek V4.1 Flash 昨晚更新到了 1214 版本（版本号里的 1214 是日期，上一次更新是 1017）。官方网页端、APP 和 API 已经同步换成新模型，调用方式不用改。 根据官方公告，V4.1-Flash-1214 增强了 CUA 能力，也就是 Computer Use Agent。模型可以通过 Agent 框架，在后台使用电脑、读取屏幕信息、完成一系列操作，替用...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/504301/deepseek-v4-1-flash-1214",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T02:34:03.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "jimeng-4870b16b9399",
+      "topicId": "ai-mobile",
+      "vendorId": "jimeng",
+      "title": "v2.4.6 · 全新 Seedance 2.5 模型上线，30秒超长视频直出。",
+      "titleZh": "v2.4.6 · 全新 Seedance 2.5 模型上线，30秒超长视频直出。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6503676563?v=2.4.6",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-15T02:17:19.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-d2b97025151e",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线",
+      "titleZh": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4112695271638529",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T00:03:21.175Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-63d431df8bda",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业电子会计档案系统怎么选？从资料变更与...",
+      "titleZh": "企业电子会计档案系统怎么选？从资料变更与...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3600",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-4651731add46",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "AI费控如何识别费用异常？看每刻AI报销...",
+      "titleZh": "AI费控如何识别费用异常？看每刻AI报销...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3599",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-b0ced1ec155d",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "出海企业报销系统怎么选？多币种费用如何连...",
+      "titleZh": "出海企业报销系统怎么选？多币种费用如何连...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3598",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-e36dc415fd21",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业应收应付系统如何处理账款变动？看每刻...",
+      "titleZh": "企业应收应付系统如何处理账款变动？看每刻...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3597",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "vscode-e92e341cf7f4",
+      "topicId": "ai-coding",
+      "vendorId": "vscode",
+      "title": "Visual Studio Code 1.151",
+      "titleZh": "Visual Studio Code 1.151",
+      "summary": "Release highlights This week, keep agent work moving when you switch devices or disconnect, and spend less time writing Markdown syntax. Watch release highlights GitHub environments are generally available: Share your development machine so you can pick up an agent session from another device or Copilot experience. Automations (Preview): Manage recurring tasks remotely or keep scheduled tasks runn…",
+      "summaryZh": "",
+      "url": "https://code.visualstudio.com/updates",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-12-15T00:00:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "openai-d6c099e4c32a",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+      "titleZh": "刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4112662698002179",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T23:45:53.492Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-83fb3898851c",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+      "titleZh": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4112686417806855",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T23:44:53.366Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-1d30d9eddddb",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+      "titleZh": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+      "summary": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T22:52:57.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-7fe0a1ba1b25",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI’s Skydive is so much more than voice control for your Mac — and its demo nearly brought me to tears",
+      "titleZh": "OpenAI’s Skydive is so much more than voice control for your Mac — and its demo nearly brought me to tears",
+      "summary": "OpenAI unveils Skydive, a natural-language, voice-controlled AI for your Mac, with some major accessibility implications.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/openais-skydive-is-so-much-more-than-voice-control-for-your-mac-and-its-demo-nearly-brought-me-to-tears",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-14T20:47:24.000Z",
       "lang": "en"
     },
     {
@@ -37,7 +522,7 @@
       "vendorId": "openai",
       "title": "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use",
       "titleZh": "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
       "summaryZh": "",
       "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "sourceName": "TechCrunch",
@@ -638,7 +1123,7 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "id": "anthropic/IT之家",
@@ -659,7 +1144,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -701,7 +1186,7 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "bytedance-doubao/科技媒体",
@@ -736,14 +1221,14 @@
       "vendor": "Codex",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "coze-app/App Store 版本",
       "vendor": "扣子 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "cursor/更新日志",
@@ -778,14 +1263,14 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 7
     },
     {
       "id": "doubao-app/App Store 版本",
       "vendor": "豆包 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-study/App Store 版本",
@@ -799,7 +1284,7 @@
       "vendor": "妙想 Work",
       "label": "妙想官方号",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ernie-app/App Store 版本",
@@ -813,7 +1298,7 @@
       "vendor": "Expensify",
       "label": "官方博客",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "github-copilot/官方 Changelog",
@@ -827,21 +1312,21 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "google/官方博客",
       "vendor": "Gemini",
       "label": "官方博客",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "google/海外媒体",
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "id": "hose/官方博客",
@@ -855,14 +1340,14 @@
       "vendor": "ima",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "jimeng/App Store 版本",
       "vendor": "即梦",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "kimi-app/App Store 版本",
@@ -890,7 +1375,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 91
+      "items": 88
     },
     {
       "id": "maoxiang/App Store 版本",
@@ -904,7 +1389,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -925,14 +1410,14 @@
       "vendor": "Muse",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "meta-muse/IT之家",
       "vendor": "Muse",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse/Meta Newsroom",
@@ -967,7 +1452,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -981,7 +1466,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -1023,7 +1508,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 4
     },
     {
       "id": "openai/官方博客",
@@ -1121,7 +1606,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -1156,7 +1641,7 @@
       "vendor": "VS Code",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "workbuddy-app/App Store 版本",
