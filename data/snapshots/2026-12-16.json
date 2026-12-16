@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T23:58:11.587Z",
+  "generatedAt": "2026-12-16T09:40:14.864Z",
   "source": "live",
   "items": [
     {
@@ -16,6 +16,132 @@
       "sourceType": "changelog",
       "publishedAt": "2026-12-17T00:00:00+08:00",
       "lang": "en"
+    },
+    {
+      "id": "anthropic-4214b39a1292",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
+      "titleZh": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
+      "summary": "克拉克表示，明年人工智能的发展节奏与带来的体感冲击将是 2026 年的十倍，并预计 AI 将像颠覆编程领域一样，对科学研究与机器人领域带来变革性影响。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/966.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T17:23:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-d97b6c15f5f9",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "字节：大模型业务 ARR 突破 500 亿元，豆包大模型日均 Token 调用量超 400 万亿同比增长 6 倍",
+      "titleZh": "字节：大模型业务 ARR 突破 500 亿元，豆包大模型日均 Token 调用量超 400 万亿同比增长 6 倍",
+      "summary": "截至今年 12 月，豆包大模型日均 Token 调用量超过 400 万亿，同比去年增长 6 倍。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/722.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T14:31:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-4543d21877ce",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "字节跳动发布豆包世界模型 Seed-World 1.0 Preview，支持单图构建可交互场景",
+      "titleZh": "字节跳动发布豆包世界模型 Seed-World 1.0 Preview，支持单图构建可交互场景",
+      "summary": "在火山引擎原动力大会上，字节跳动正式发布豆包世界模型 Seed-World 1.0 Preview。该模型支持单张图片构建交互场景，用户可通过键鼠、对话指令或拖拽改变场景，并长时间保持空间结构一致。#豆包世界模型# #字节跳动#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/670.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T12:40:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-137a4dcb81bb",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "千问办公上线“应用”与生态开放平台，想让 Agent 直接站进 SaaS 的业务现场",
+      "titleZh": "千问办公上线“应用”与生态开放平台，想让 Agent 直接站进 SaaS 的业务现场",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T10:27:21.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-d4a8eab7fdd6",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "4.3 万个！Anthropic 内部 AI 智能体数量达员工数 8 倍",
+      "titleZh": "4.3 万个！Anthropic 内部 AI 智能体数量达员工数 8 倍",
+      "summary": "Anthropic 发布就业报告，截至 2026 年 10 月其内部 AI 智能体达 4.3 万个，远超 5300 名员工规模，智能体完成复杂任务占比从 5% 升至 41%，内部 99% 的信息由智能体收发。#人工智能#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/572.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T09:53:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-233df8dd5e94",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic：公司内部公共频道 97% 的消息由 AI 智能体发出，两个智能体团队一天沟通超 6 万次",
+      "titleZh": "Anthropic：公司内部公共频道 97% 的消息由 AI 智能体发出，两个智能体团队一天沟通超 6 万次",
+      "summary": "Anthropic 披露内部 AI 智能体运行现状：目前内部 Slack 频道 97% 的消息由智能体发送，但其为完成任务衍生出冗余审批流程，单日跨智能体请求许可超 6 万次，同时大规模智能体团队可将药物设计研发效率提升约 3.3 倍。#AI智能体#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/555.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T08:58:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-coze-d09990102f4d",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-coze",
+      "title": "TRAE 匿名模型 Kuka-T 身份揭晓：字节火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo",
+      "titleZh": "TRAE 匿名模型 Kuka-T 身份揭晓：字节火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo",
+      "summary": "IT之家 12 月 16 日消息，字节跳动旗下 AI 编程工具 TRAE 于 12 月 3 日上线匿名大语言模型 Kuka-T，全部用户限免两周。 IT之家注意到，TRAE 今日公布了 TRAE 匿名模型 Kuka-T 身份，是火山方舟 基于 Seed 模型打造的 Coze-2.2-Turbo 。 据介绍，Coze-2.2-Turbo 专为企业生产场景打造， 围绕 Coding 与 Agent 两大方向进行专项优化 ，全面提升数据分析、代码开发及 Agent 任务执行能力，同时进一步提升 Token 使用效率。 官方宣称，目前该模型已在全栈开发、游戏开发、芯片开发等实际工程场景中得到客户充分验证。 延伸阅读 TRAE 是字节跳动推出的 AI 原生 IDE（智能开发环境），深度集成 Doubao、Kimi、DeepSeek 等前沿模型；而火山方舟则是火山引擎推出的一站式大模型服务平台，提供模…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/944.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T08:49:26.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-33de0c204b64",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
+      "titleZh": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
+      "summary": "OpenAI 工程师 @samirism 昨日（12 月 15 日）在 X 平台发布推文，称应用户反馈需求，更新 Dotmail 功能，让 ChatGPT dot 可以代表用户主动向他人发送电子邮件。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/545.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T08:14:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-285e0df01637",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与",
+      "titleZh": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与",
+      "summary": "Anthropic CEO 达里奥 · 阿莫迪已深度投入 AI 生物研究项目，亲自参与生命科学团队每日例会，该公司今年已推出科研专用模型 Claude Science，并启动内部 AI 药物研发项目。#人工智能#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/042/543.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T08:02:00+08:00",
+      "lang": "zh"
     },
     {
       "id": "anthropic-fd80a36f3ecd",
@@ -60,11 +186,147 @@
       "lang": "zh"
     },
     {
+      "id": "hongguo-9ade5c733efa",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "11月真人短剧：行业转向高效型投放，现代与都市日常题材稳居前二",
+      "titleZh": "11月真人短剧：行业转向高效型投放，现代与都市日常题材稳居前二",
+      "summary": "2026年11月，投放端与抖音原生端热度均创新低，红果热度则创近3月新高。目前，市场的规模红利已逐渐消退，行业逐渐向高效精品转型。 投放端：热力值走低，行业转向高效型投放 （1）热力值大盘 2026年11月，微短剧热力值达3.95亿，较10月下降0.51亿，降幅约11%。 其中，新剧热力值达3.16亿，老剧热力值达0.79亿，新剧热力值占比达80%。今年以来，新剧热力值占比整体呈上升趋势，由1月的59%涨至11月的80%。 （2）热投题材 11月共有7类题材关联热力值破亿，现代与都市日常题材霸榜TOP2，大女主题材升温。题材方面，现代题材第一，凭借612部短剧共计关联3.24亿热力值；都市日常题材稳居榜二，关联短剧数达265部，关联…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34709275",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-16T05:24:47.811Z",
+      "lang": "zh",
+      "metrics": [
+        {
+          "label": "《做兄弟，在心中》",
+          "value": "热力值 818.1万"
+        },
+        {
+          "label": "《重生后我当场撕下闺蜜伪装》",
+          "value": "热力值 383.8万"
+        }
+      ]
+    },
+    {
+      "id": "meta-muse-c51ae7de0f68",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "titleZh": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "summary": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom .",
+      "summaryZh": "",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+      "sourceName": "Meta Newsroom",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-16T05:24:13.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-d91a2acc4902",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "titleZh": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "summary": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
+      "summaryZh": "",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "sourceName": "Meta Newsroom",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-16T05:16:27.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-bdbf3bef2122",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "titleZh": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T03:42:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "alibaba-qwen-953495017170",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "苹果AI终于进入中国：阿里千问拿下了什么？",
+      "titleZh": "苹果AI终于进入中国：阿里千问拿下了什么？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4113604189640580",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T01:39:15.019Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-7865058a3611",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业电子会计档案系统怎么选？每刻档案与竞...",
+      "titleZh": "企业电子会计档案系统怎么选？每刻档案与竞...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3623",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-441ffc42a348",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "AI费控系统哪家好？每刻与竞品B、C能力...",
+      "titleZh": "AI费控系统哪家好？每刻与竞品B、C能力...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3622",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-0be096a5de2f",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "出海报销系统怎么选？每刻与竞品B能力对比...",
+      "titleZh": "出海报销系统怎么选？每刻与竞品B能力对比...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3621",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-e62658d8dd21",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "2026企业应收应付系统哪家好？每刻与竞...",
+      "titleZh": "2026企业应收应付系统哪家好？每刻与竞...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3620",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-16T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "openai-7bb051d5bf71",
       "topicId": "llm-update",
       "vendorId": "openai",
-      "title": "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1B valuation",
-      "titleZh": "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1B valuation",
+      "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+      "titleZh": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
       "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
       "summaryZh": "",
       "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
@@ -314,6 +576,34 @@
       "sourceType": "official-post",
       "publishedAt": "2026-12-15T13:18:00+08:00",
       "lang": "zh"
+    },
+    {
+      "id": "google-8ac64f7a48c5",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Google unveils its new Gemini Agent",
+      "titleZh": "Google unveils its new Gemini Agent",
+      "summary": "Google unveils it's Gemini agent to help with daily tasks and organization, but it isn't available in the UK or EEA just yet.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/google-geminis-new-ai-agent-can-make-phone-calls-shop-online-and-generally-keep-your-life-on-track-but-once-again-there-is-a-catch-for-uk-and-european-users",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T12:44:19.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-8f3a8ef89255",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI's new Skydive AI can control your Mac in real time",
+      "titleZh": "OpenAI's new Skydive AI can control your Mac in real time",
+      "summary": "OpenAI's new Skydive AI lets you control your Mac with your voice at remarkable speeds — and early users are seriously impressed.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/it-responds-to-commands-faster-than-a-human-with-a-mouse-could-openais-new-skydive-ai-can-control-your-computer-in-real-time-and-its-blowing-peoples-minds",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-15T12:38:53.000Z",
+      "lang": "en"
     },
     {
       "id": "anthropic-81906828a5ee",
@@ -593,7 +883,7 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
@@ -607,14 +897,14 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 6
     },
     {
       "id": "anthropic/Newsroom",
       "vendor": "Claude",
       "label": "Newsroom",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "anthropic/海外媒体",
@@ -656,21 +946,21 @@
       "vendor": "扣子 Coze",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "bytedance-doubao/IT之家",
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -740,7 +1030,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 5
+      "items": 0
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -789,7 +1079,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "google/官方博客",
@@ -803,7 +1093,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "hose/官方博客",
@@ -824,7 +1114,7 @@
       "vendor": "即梦",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "kimi-app/App Store 版本",
@@ -866,7 +1156,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -894,21 +1184,21 @@
       "vendor": "Muse",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "meta-muse/Meta Newsroom",
       "vendor": "Muse",
       "label": "Meta Newsroom",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "meta-muse/海外媒体",
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "metaso/App Store 版本",
@@ -999,7 +1289,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "perplexity/App Store 版本",
@@ -1062,7 +1352,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ramp/Product Releases",
