@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:40:14.864Z",
+  "generatedAt": "2026-12-16T14:59:31.480Z",
   "source": "live",
   "items": [
     {
@@ -18,17 +18,59 @@
       "lang": "en"
     },
     {
+      "id": "openai-ccb9302156e2",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "光听也能识字：李楠曝 GPT-6.3 Astra 可通过键盘打字音来猜测输入内容，直呼“太可怕了”",
+      "titleZh": "光听也能识字：李楠曝 GPT-6.3 Astra 可通过键盘打字音来猜测输入内容，直呼“太可怕了”",
+      "summary": "OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力。据 Angry Miao 创始人李楠分享，GPT-6.3 Astra 还可以通过键盘打字音来猜测输入内容。李楠建议，以后可以使用静音键盘，避免输入的内容被 AI 捕捉。#AI安全# #GPT-6.3#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/143.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T21:17:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-b7e6bb4b0ce5",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
+      "titleZh": "美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
+      "summary": "美国四州两党联合起诉 OpenAI、DeepSeek 等多家 AI 企业，指控其明知产品有安全隐患仍推进研发，要求法院暂停新模型训练开发，同时提出多项安全监管限制措施。#人工智能安全#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/119.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T20:10:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-4214b39a1292",
       "topicId": "llm-update",
       "vendorId": "anthropic",
-      "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
-      "titleZh": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
+      "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍，所以趁圣诞节多睡会儿觉吧",
+      "titleZh": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍，所以趁圣诞节多睡会儿觉吧",
       "summary": "克拉克表示，明年人工智能的发展节奏与带来的体感冲击将是 2026 年的十倍，并预计 AI 将像颠覆编程领域一样，对科学研究与机器人领域带来变革性影响。",
       "summaryZh": "",
       "url": "https://www.ithome.com/1/042/966.htm",
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-16T17:23:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "eastmoney-miaoxiang-11dd487cebae",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "妙想Work机构专区再添新成员！国泰海通7款投研Skill来了",
+      "titleZh": "妙想Work机构专区再添新成员！国泰海通7款投研Skill来了",
+      "summary": "继广发、银河、光大、信堡之后，妙想Work机构专区再添重磅成员——国泰海通证券正式入驻，带来「灵犀」系列7款专业投研Skill，全面覆盖实时行情、金融数据、市场热榜、研报公告检索、智能选股及自选跟踪等核心投研场景。从盘面异动捕捉，到深度基本面核查，再到策略回测与标的跟踪，无需繁琐切换工具，在妙想Work中即可一键调用头部券商的投研能力。 Part01 灵犀7款Skill，解锁投研新工具 国泰海通灵...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20261216160132333484780",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-16T16:01:00+08:00",
       "lang": "zh"
     },
     {
@@ -46,6 +88,34 @@
       "lang": "zh"
     },
     {
+      "id": "openai-3e457bc6400d",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "titleZh": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T14:29:01.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-8e2b8662f772",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI has merged ChatGPT Work and Chat usage, angering subscribers",
+      "titleZh": "OpenAI has merged ChatGPT Work and Chat usage, angering subscribers",
+      "summary": "OpenAI has combined ChatGPT's Work and Chat usage quotas into a single pool, and users are burning through their tokens quicker than ever before.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/theyve-ruined-the-very-thing-that-made-me-use-and-pay-for-chatgpt-for-years-chatgpts-new-usage-limits-have-left-some-paying-subscribers-feeling-shortchanged",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T14:26:42.000Z",
+      "lang": "en"
+    },
+    {
       "id": "bytedance-doubao-4543d21877ce",
       "topicId": "super-agent",
       "vendorId": "bytedance-doubao",
@@ -60,6 +130,118 @@
       "lang": "zh"
     },
     {
+      "id": "bytedance-doubao-7190bce4fd64",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "四个月干到行业第一，豆包工作没有什么魔法",
+      "titleZh": "四个月干到行业第一，豆包工作没有什么魔法",
+      "summary": "没有什么一夜改写行业的奇迹，不过是别人还在PPT里画Agent的终局，豆包工作先弯下腰，替打工人和老板把眼前最烦人的活干了。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8243539.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T12:25:58.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "workbuddy-app-ea2a32e99369",
+      "topicId": "ai-mobile",
+      "vendorId": "workbuddy-app",
+      "title": "v2.14.0 · 支持在会话中预览资料库附件",
+      "titleZh": "v2.14.0 · 支持在会话中预览资料库附件",
+      "summary": "支持长按云端定时任务进行快捷操作 · 会话产物支持分享文件副本或保存到本地 · 体验和稳定性提升",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6761374913?v=2.14.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-16T12:23:47.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-e8bd252e034e",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案",
+      "titleZh": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案",
+      "summary": "IT之家 12 月 16 日消息，华为昇腾官方今日宣布，清程极智联合昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案。 该方案在一台搭载 8 张昇腾 950DT 加速卡的服务器上部署 DeepSeek-V4.1-Flash 大模型，面向单用户单请求提供推理服务。 清程极智称，在文本生成场景下输出速度最高可达 1321 Token/s，在面向智能体任务的 AgentX 测试中平均输出速度为 843 Token/s，刷新国内算力运行数千亿参数旗舰大模型的单请求生成速度记录。 国内算力优化多聚焦 Prefill 预填充阶段，Decode 解码阶段成为瓶颈。随着 Token 需求增长，使用国内算力提供高性能 Decode 服务成为待解决问题。 清程极智介绍，超高速推理场景生成一个 Token 的时间不足 1 毫秒，单请求每步数据量少，难以通过增加算力卡并行分摊，要求每张卡都足够快…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/130.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T12:22:40.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-cae0bbd1e356",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "titleZh": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "summaryZh": "",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "sourceName": "Ars Technica",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T12:15:53.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-2974fa0cdcd9",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT reconstructed 4 shredded documents from a pile of paper fragments",
+      "titleZh": "ChatGPT reconstructed 4 shredded documents from a pile of paper fragments",
+      "summary": "A demonstration of OpenAI's GPT-6.3 Astra reconstructing four shredded documents in just 20 minutes raises some uncomfortable questions about the security of our personal information.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T12:00:05.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "maoxiang-5ba678866356",
+      "topicId": "ai-mobile",
+      "vendorId": "maoxiang",
+      "title": "v2.39.0 · 优化产品体验，修复产品问题",
+      "titleZh": "v2.39.0 · 优化产品体验，修复产品问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6475000292?v=2.39.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-16T11:29:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-4fee7d68464f",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Lexar Muse portable SSD review",
+      "titleZh": "Lexar Muse portable SSD review",
+      "summary": "The Lexar Muse is the thinnest external SSD available. It's an engineering triumph, but that doesn't make it a great device or cheap.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/lexar-muse-1tb-portable-ssd-review",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T11:20:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-466c26b8dc63",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "titleZh": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "lang": "en"
+    },
+    {
       "id": "qwen-office-137a4dcb81bb",
       "topicId": "super-agent",
       "vendorId": "qwen-office",
@@ -71,6 +253,20 @@
       "sourceName": "InfoQ 中文",
       "sourceType": "media",
       "publishedAt": "2026-12-16T10:27:21.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-5c999b74de7f",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "梁文锋憋了两个月，用1214重新划定DeepSeek关键点",
+      "titleZh": "梁文锋憋了两个月，用1214重新划定DeepSeek关键点",
+      "summary": "DeepSeek V5可能马上就来了。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8241887.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T09:55:16.000Z",
       "lang": "zh"
     },
     {
@@ -155,6 +351,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-16T07:45:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-4b25672312af",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包工作DAU超过1200万，它解了企业Agent极难的一道题",
+      "titleZh": "豆包工作DAU超过1200万，它解了企业Agent极难的一道题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4114581493515783",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T07:30:57.629Z",
       "lang": "zh"
     },
     {
@@ -263,6 +473,20 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-12-16T01:39:15.019Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-59d1bf53fb72",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "Workbuddy、千问办公爆火后争议不止，AI办公是大厂模型瓶颈期的中间态产品吗？",
+      "titleZh": "Workbuddy、千问办公爆火后争议不止，AI办公是大厂模型瓶颈期的中间态产品吗？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4114132018923010",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T01:06:08.046Z",
       "lang": "zh"
     },
     {
@@ -897,7 +1121,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "id": "anthropic/Newsroom",
@@ -911,7 +1135,7 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -946,21 +1170,21 @@
       "vendor": "扣子 Coze",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "bytedance-doubao/IT之家",
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "claude-code/更新日志",
@@ -1030,7 +1254,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -1086,14 +1310,14 @@
       "vendor": "Gemini",
       "label": "官方博客",
       "ok": true,
-      "items": 7
+      "items": 5
     },
     {
       "id": "google/海外媒体",
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "hose/官方博客",
@@ -1142,14 +1366,14 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 88
+      "items": 90
     },
     {
       "id": "maoxiang/App Store 版本",
       "vendor": "猫箱",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "maycur/新闻资讯",
@@ -1198,7 +1422,7 @@
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "metaso/App Store 版本",
@@ -1268,7 +1492,7 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/IT之家",
@@ -1289,7 +1513,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 6
     },
     {
       "id": "perplexity/App Store 版本",
@@ -1352,7 +1576,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "ramp/Product Releases",
@@ -1415,7 +1639,7 @@
       "vendor": "WorkBuddy App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "worldlabs/官方博客",
