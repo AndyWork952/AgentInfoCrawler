@@ -1,8 +1,193 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T01:59:46.346Z",
+  "generatedAt": "2026-12-17T10:43:19.263Z",
   "source": "live",
   "items": [
+    {
+      "id": "anthropic-f6dc3c215dea",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证",
+      "titleZh": "数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证",
+      "summary": "Claude 前几天给数学界整的大活儿，有后续了！！！41 个数学命题的证明，全部通过 Lean 内核验证。包括大名鼎鼎的 abc 猜想、扩展黎曼猜想、Vojta 猜想……",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/583.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T17:29:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-a5f100e39130",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "“AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所以备“末日”",
+      "titleZh": "“AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所以备“末日”",
+      "summary": "据报道，从 OpenAI 前研究员斥 15 万美元购废弃矿井改造避难所，到 Anthropic 员工囤资购枪，硅谷 AI 从业者正广泛筹备应对 AI 失控或大规模失业引发的社会动荡。#人工智能#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/506.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T15:50:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-0c7d3d143a78",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "对标谷歌、苹果，Anthropic 推出 Claude 一键登录功能",
+      "titleZh": "对标谷歌、苹果，Anthropic 推出 Claude 一键登录功能",
+      "summary": "Anthropic 推出“使用 Claude 登录”功能，用户可通过 Claude 账号快速注册登录第三方网站、应用，首批支持 22 款插件，免费及以上套餐用户均可使用，目前处于测试阶段。#人工智能#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/490.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T15:16:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-c6c59379abfe",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 高管定调 2027：AI 智能体进入“精简之年”",
+      "titleZh": "OpenAI 高管定调 2027：AI 智能体进入“精简之年”",
+      "summary": "OpenAI 核心产品负责人 Thibault Sottiaux 将明年定义为“精简之年”，目标是把 ChatGPT 功能整合到单一界面，让智能体无缝处理邮件、订餐、购物等日常任务。同时公司战略远离视频生成等“支线任务”，聚焦企业与编程收入，并计划 2027 年初 IPO。#OpenAI# #AI智能体#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/489.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T15:15:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "eastmoney-miaoxiang-0830300091ca",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "东方财富妙想亮相火山引擎FORCE 原动力大会，携手共探金融AI新范式！",
+      "titleZh": "东方财富妙想亮相火山引擎FORCE 原动力大会，携手共探金融AI新范式！",
+      "summary": "今日，备受瞩目的字节跳动旗下火山引擎FORCE原动力大会盛大启幕，东方财富旗下核心AI产品——妙想Work重磅亮相火山AI生态展区，向来自全国各地的技术专家、企业领袖与行业生态伙伴，全面展示“AI+金融”的前沿应用成果与数智化转型实践。01能力底座：12大金融数据Tools+5大投研Skills为提升AI在金融专业场景下的可用性与规范性，东方财富妙想将金融数据接口与研究分析框架封装为两大标准化能力...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20261217131008185806930",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-17T13:10:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-d58a6f727992",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "从 2.74 万亿参数到 4 KiB，MiniMax 为什么要重做 Attention？",
+      "titleZh": "从 2.74 万亿参数到 4 KiB，MiniMax 为什么要重做 Attention？",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/NTxq8Uv8WvrSYGxUdrCH?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T12:31:59.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-acb2d24bf1d8",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+      "titleZh": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T11:56:28.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "meta-muse-07fda6db4550",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
+      "titleZh": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
+      "summary": "Muse 初期以测试版面向美国用户开放，支持唤醒词激活与自定义名称，可跨设备延续对话并连接第三方服务。它能调用眼镜摄像头和麦克风后台处理任务，但访问敏感信息仍需解锁手机。#Meta智能眼镜# #AI智能体Muse#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/311.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T11:20:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-0e46b0a0bffb",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同",
+      "titleZh": "圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同",
+      "summary": "全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 16 日）在 X 平台转发推文，赞同 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）观点，认为 2027 年的 AI 发展速度将大幅加快。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/294.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T10:58:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-3e457bc6400d",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "titleZh": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T10:30:41.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "deepseek-ea08ddbfb323",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s",
+      "titleZh": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s",
+      "summary": "IT之家 12 月 17 日消息，AI 研究团队 Pluralis Research 今日宣布其通过普通公网连接分布在欧洲 7 个国家的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式成功部署运行 1.6 万亿参数的 DeepSeek V4 Pro 模型。 Pluralis 团队公布的测试结果显示，该模型单路生成速度中位数达到每秒 17.8 个 Token；规模较小的 DeepSeek V4 Flash 则在 3 张显卡上达到每秒 76.4 个 Token。 Pluralis Research 将这套系统命名为 Lampas，其核心思路是将模型的不同层切分到多张显卡上，每张显卡只负责其中一部分计算，再通过公网将中间激活值传递给下一张显卡，最终形成一个环形流水线。整个过程中，模型请求需要经过环上的各个节点，而不是由单台服务器独立完成推理。 为降低跨地域通信带来的延迟…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/642.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T10:13:02.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-97fe230ef2f0",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "中科闻歌磐石・智研 ScienceOra 平台接入阿里巴巴千问办公",
+      "titleZh": "中科闻歌磐石・智研 ScienceOra 平台接入阿里巴巴千问办公",
+      "summary": "ScienceOra 接入后，用户打开千问办公，点击 “技能・扩展，选择「连接器」，搜索「ScienceOra」，点击添加并安装连接器” ... ScienceOra 依托磐石・科学基础大模型，整合专业科学知识、科研数据、科学计算工具与智能体能力，覆盖文献调研、假设提出、方案设计、建模仿真、验证分析及成果产出等科研环节 ... 在研究实施环节，平台支持系统综述与 Meta 分析、实验设计、建模仿真",
+      "summaryZh": "",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkemupz0394382.shtml",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T10:11:28.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-e768daea4257",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "果粉等了两年的苹果 AI，还是少了千问的拿手本事",
+      "titleZh": "果粉等了两年的苹果 AI，还是少了千问的拿手本事",
+      "summary": "苹果正式向中国大陆用户推出 Apple Intelligence（苹果智能），千问也同步进入苹果生态 ... 对一些关注 AI 的苹果用户来说，苹果手机这次也终于可以实现相册涂抹消除路人、给通话和录音提炼摘要、选中文字直接润色，以及拿镜头对准眼前物品提问、喊 Siri 读文档做攻略等一系列 AI 功能，总算跟上时代的潮流了 ... 看似「诚意满满」苹果的 AI，有一丝丝尴尬：本次助力最多的千问 A",
+      "summaryZh": "",
+      "url": "https://www.huxiu.com/article/4914339.html?f=rss",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T10:05:31.000Z",
+      "lang": "zh"
+    },
     {
       "id": "anthropic-8856a7348ad7",
       "topicId": "llm-update",
@@ -18,6 +203,23 @@
       "lang": "zh"
     },
     {
+      "id": "minimax-93e7ea4eeb78",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax M4 Highspeed 上线：输出速度超 200 Token/s，API 价格翻倍",
+      "titleZh": "MiniMax M4 Highspeed 上线：输出速度超 200 Token/s，API 价格翻倍",
+      "summary": "IT之家 12 月 17 日消息，MiniMax 已于 12 月 14 日上线 M4 的高速版本 M4 Highspeed，并同步开放 API 调用。 官方称其输出速度可达每秒 200 Token 以上，约为标准版的 2~3 倍。同时，其国内 API 输入、输出及缓存读取价格均为标准版的两倍。 MiniMax M4 Highspeed 国内 API 输入价格为每百万 Token 10 元，输出价格为 40 元，缓存读取价格为 0.6 元。作为对比，标准版 M4 对应价格分别为 5 元、20 元和 0.3 元，三项费用均为高速版的一半。 IT之家注：MiniMax M4 Highspeed 可通过 HTTP 请求、Anthropic SDK 或 OpenAI SDK 接入，其中官方推荐使用 Anthropic SDK。 此前已经接入 MiniMax M4 的开发者，无需更换调用协议，只需根据…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/566.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T08:55:55.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "anthropic-0b15590f6636",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -29,6 +231,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-17T08:35:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-e49647d44016",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
+      "titleZh": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
+      "summary": "IT之家 12 月 17 日消息，在今日的 2026 火山引擎 FORCE 原动力大会 AI+ 具身智能论坛上， 赛力斯 AIROB 首款消费级四足机器人 Brio 首次亮相 。 Brio 定位“ 全能物理 AI 助手 ”，采用类似机器狗的造型，底部为轮足设计，头部有两个用于显示眼睛的小屏幕，可以进行语音对话、显示表情。 据官方介绍， Brio 能够自主参与生活 ，管理好自身的状态，适应真实的物理世界，主动参与具体事务。 Brio 还可以主动建立关系 ，在被授权的前提下留存共同的记忆，甚至反馈校准与人的相处分寸。 出门在外，它是世界探索的驴友，提供路线，建议沿途讲解风景。 在工作和个人事务中，它是个人的成长助理，记得住事情，能够适时提醒，临时改期也能听懂取舍，自动为你更新安排。 运动时，他又是你的运动健康搭档，跟得上配速；在夜跑的时候是安全守卫者。 夜幕降临了，他是孩子的睡前故事专家，顺着…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/534.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T08:27:02.000Z",
       "lang": "zh"
     },
     {
@@ -46,6 +262,20 @@
       "lang": "zh"
     },
     {
+      "id": "ai-drama-insight-47abea556543",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "报告称红果短剧 11 月日活达 2.24 亿，人均单日使用时长接近 3 小时",
+      "titleZh": "报告称红果短剧 11 月日活达 2.24 亿，人均单日使用时长接近 3 小时",
+      "summary": "IT之家 12 月 17 日消息，中金公司今日发布《AI 应用参考（8）：AI 短剧》报告，分析 AI 短剧行业现状、竞争及发展空间。 数据显示， 红果平台在 11 月的日活跃用户（DAU）达到了惊人的 2.24 亿，用户人均单日使用时长高达 173 分钟 ，持续高于抖音、B站、微信和小红书。 在此基础上，字节通过 Seedance 和即梦提供制作工具、番茄承接 IP 供给，并由抖音和红果完成内容分发与商业变现，形成从 IP、制作到发行的闭环。 值得注意的是， 10 月红果的总榜前五名均由 AI 短剧包揽 ，字节旗下的 PineDrama 在海外市场的月活跃用户（MAU）更是超过了 4500 万。 报告还称，腾讯绿泡泡短剧依托微信生态快速起量，微信多元化入口开启追赶进程，估测目前微信生态内的短剧时长 约为红果的 10% 左右 。 综合IT之家此前报道，《 中国网络视听发展研究报告（2026…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/507.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T07:51:08.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "openai-2c43c311a9fa",
       "topicId": "llm-update",
       "vendorId": "openai",
@@ -57,6 +287,34 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-17T07:21:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-97b682665bfc",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "知名电影人杨涧华与申浩男、姜十七同框：当短剧已经拥有自己的大众现场，电影节更看重什么？",
+      "titleZh": "知名电影人杨涧华与申浩男、姜十七同框：当短剧已经拥有自己的大众现场，电影节更看重什么？",
+      "summary": "2026年12月11日晚，第三届“剧查查之夜”在深圳湾体育中心“春茧”体育馆落幕。活动由DataEye与深圳卫视联合主办，亚洲艺术电影节作为战略合作伙伴提供支持，组委会主席杨涧华出席。 以下为杨涧华主席参会感受与自述。 刷短剧是一个非常私人的事 它跟看电影不同。它不需要出门、买票、共享，甚至不要求观看群体具备相似的成长经历与文化背景作为认同前提。它更多是状态是一部手机，你可以等车时看两集，也可以在睡下之后，把喜欢的一场戏倒回去再看。什么时候看、要不要接着看，自己就能决定。 所以“剧查查之夜”把这些平时各自追剧的人聚到了一起，本身就是一件值得关注的事。你熟悉的角色，旁边素不相识的人张口就叫出了名字。观众既是来见“偶像”的，也是来确认一…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34718549",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-17T04:33:25.620Z",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-e63dd0c8a6b8",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta 突发 Muse Video 2 与 Muse Image 2，屠榜 Arena 视频第一",
+      "titleZh": "Meta 突发 Muse Video 2 与 Muse Image 2，屠榜 Arena 视频第一",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4115692492310277",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-17T02:57:54.966Z",
       "lang": "zh"
     },
     {
@@ -164,8 +422,8 @@
       "id": "moonshot-kimi-5679b9f22ea4",
       "topicId": "llm-update",
       "vendorId": "moonshot-kimi",
-      "title": "Kimi K3退场、Flash接棒，杨植麟向现实低头？",
-      "titleZh": "Kimi K3退场、Flash接棒，杨植麟向现实低头？",
+      "title": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
+      "titleZh": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
       "summary": "",
       "summaryZh": "",
       "url": "https://36kr.com/p/4115502612612873",
@@ -189,6 +447,104 @@
       "lang": "en"
     },
     {
+      "id": "maycur-21350f12deda",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "2026企业电子会计档案系统哪家好？每刻...",
+      "titleZh": "2026企业电子会计档案系统哪家好？每刻...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3639",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-80dc8313be62",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "2026年AI费控系统怎么选？每刻与竞品...",
+      "titleZh": "2026年AI费控系统怎么选？每刻与竞品...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3638",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-95742114bcec",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "2026出海报销系统哪家好？每刻与竞品B...",
+      "titleZh": "2026出海报销系统哪家好？每刻与竞品B...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3637",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-c9c8b2268960",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "2026企业应收应付系统哪家好？从CFO...",
+      "titleZh": "2026企业应收应付系统哪家好？从CFO...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3636",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-b7e48648d555",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "5.13.2 版本发布 🚀（2026-12-17）[灰度中]",
+      "titleZh": "5.13.2 版本发布 🚀（2026-12-17）[灰度中]",
+      "summary": "优化桌面端个人微信分享检测机制，改为展开分享菜单时按需检测，减少窗口切换与文件预览时的界面卡顿优化长会话历史消息恢复能力，默认可保留并回放的历史记录上限提升至 2000 条修复分享会话后点击「回 WorkBuddy 继续聊」未回到首页且输入框预填内容丢失的问题修复任务分组关联 Git 目录后创建分支失败的问题修复资料库页面使用「一键做同款」时因数据权限校验受阻导致无法正常复刻的问题修复资料库产物上传及分享时默认可见范围未遵循系统默认权限设置的问题修复长会话短暂停顿后继续对话时历史上下文被异常裁剪、导致积分消耗异常升高的问题修复专家团及子任务在会话间来回切换或查看成员详情时，已完成任务的积分消耗重复累计并异常上涨的问题修复本地会话使用资料库上传等内置工具时偶现提示「工具不存在」导致写入失败的问题修复已发布的存量网页应用因类型校验被限制而无法继续发布的问题，同时明确新建应用仅支持绑定单一类型修复多图预览与页面优化任务中 AI 反复看图、进度停滞并导致积分异常高消耗的问题",
+      "summaryZh": "",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-13-2-版本发布-🚀-2026-12-17-灰度中",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-12-17T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "expensify-906973acf14e",
+      "topicId": "finance-ai",
+      "vendorId": "expensify",
+      "title": "December 17, 2026",
+      "titleZh": "December 17, 2026",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://use.expensify.com/blog/one-big-beautiful-bill-act-tax-cuts-for-small-business",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "expensify-3e3e8f44719a",
+      "topicId": "finance-ai",
+      "vendorId": "expensify",
+      "title": "December 17, 2026",
+      "titleZh": "December 17, 2026",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://use.expensify.com/blog/qbi-deduction",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "lang": "en"
+    },
+    {
       "id": "google-aa89d45f3f73",
       "topicId": "llm-update",
       "vendorId": "google",
@@ -200,6 +556,20 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-12-16T23:42:25.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-de0363e422d1",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包的生态攻防战",
+      "titleZh": "豆包的生态攻防战",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4115094188738049",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-16T23:39:59.910Z",
       "lang": "zh"
     },
     {
@@ -406,20 +776,6 @@
       "tags": [
         "llm"
       ]
-    },
-    {
-      "id": "openai-3e457bc6400d",
-      "topicId": "llm-update",
-      "vendorId": "openai",
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "titleZh": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's [&#8230;]",
-      "summaryZh": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "sourceName": "The Verge",
-      "sourceType": "media",
-      "publishedAt": "2026-12-16T14:58:08.000Z",
-      "lang": "en"
     },
     {
       "id": "kling-5da5ecd3cfba",
@@ -739,7 +1095,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -753,21 +1109,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 5
+      "items": 8
     },
     {
       "id": "anthropic/Newsroom",
@@ -823,7 +1179,7 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "bytedance-doubao/科技媒体",
@@ -844,7 +1200,7 @@
       "vendor": "Codex",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "codex/更新日志",
@@ -935,7 +1291,7 @@
       "vendor": "Expensify",
       "label": "官方博客",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "github-copilot/官方 Changelog",
@@ -1026,7 +1382,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -1047,28 +1403,28 @@
       "vendor": "Muse",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse/IT之家",
       "vendor": "Muse",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse/Meta Newsroom",
       "vendor": "Muse",
       "label": "Meta Newsroom",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "id": "meta-muse/海外媒体",
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 5
+      "items": 4
     },
     {
       "id": "metaso/App Store 版本",
@@ -1089,7 +1445,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -1145,7 +1501,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "id": "openai/官方博客",
@@ -1243,14 +1599,14 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/更新日志",
       "vendor": "WorkBuddy",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/科技媒体",
