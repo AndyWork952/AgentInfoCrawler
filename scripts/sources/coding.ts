@@ -317,3 +317,93 @@ export async function collectCodex(ctx: CollectContext): Promise<RawItem[]> {
   }
   return out;
 }
+
+/* ─────────────── Google Antigravity ─────────────── */
+
+/**
+ * 官方 changelog 提供 Markdown（/docs/changelog.md），比 HTML 稳。
+ * 结构：`### [v2.42.0](...)` → 日期 → `### 短标题` → 正文 bullet。
+ */
+export async function collectAntigravity(ctx: CollectContext): Promise<RawItem[]> {
+  const url = 'https://antigravity.google/docs/changelog.md';
+  const md = await fetchText(url);
+  const out: RawItem[] = [];
+  const blocks = md.split(/\n(?=###\s+\[v)/);
+
+  for (const block of blocks) {
+    const head = block.match(/^###\s+\[(v[\d.]+)\]\(([^)]+)\)/);
+    if (!head) continue;
+    const version = head[1];
+    const d = parseDate(block.slice(0, 400));
+    if (!d || d.precision !== 'day') continue;
+    const iso = partsToIso(d);
+    if (!inWindow(iso, ctx)) continue;
+
+    const titleMatch = block.match(/\n###\s+(?!\[)(.+)\n/);
+    const titleLine = titleMatch ? clean(titleMatch[1]) : '';
+
+    const body = SHORT(
+      block
+        .split('\n')
+        .map((l) => l.trim())
+        .filter((l) => l.startsWith('*') || l.startsWith('-'))
+        .map((l) => l.replace(/^[-*]\s+/, ''))
+        .join(' '),
+    );
+
+    out.push({
+      vendorId: 'google-antigravity',
+      title: titleLine ? `Antigravity ${version} · ${titleLine}` : `Antigravity ${version}`,
+      url: `https://antigravity.google/docs/changelog/#${version}`,
+      publishedAt: iso,
+      summary: body,
+      lang: 'en',
+    });
+  }
+
+  return out;
+}
+
+/* ─────────────── Devin Desktop ─────────────── */
+
+/**
+ * Mintlify 文档站提供 Markdown：docs.devin.ai/desktop/changelog.md
+ * 结构：`**v3.17.21**` + `December 15, 2026` + New/Fixed 列表。
+ * 发版极勤，过滤掉只有「A release was made.」的空版本。
+ */
+export async function collectDevinDesktop(ctx: CollectContext): Promise<RawItem[]> {
+  const url = 'https://docs.devin.ai/desktop/changelog.md';
+  const md = await fetchText(url);
+  const out: RawItem[] = [];
+  const blocks = md.split(/\n(?=\*\*v[\d.]+\*\*)/);
+
+  for (const block of blocks) {
+    const vm = block.match(/^\*\*(v[\d.]+)\*\*/);
+    if (!vm) continue;
+    const version = vm[1];
+    const d = parseDate(block.slice(0, 300));
+    if (!d || d.precision !== 'day') continue;
+    const iso = partsToIso(d);
+    if (!inWindow(iso, ctx)) continue;
+
+    const bullets = block
+      .split('\n')
+      .map((l) => l.trim())
+      // 版本标题是 `**v3.17.20**`，也会以 * 开头，必须排掉
+      .filter((l) => (/^[-*]\s+/.test(l) || l.startsWith('- ')) && !/^\*\*v[\d.]+\*\*$/.test(l))
+      .map((l) => l.replace(/^[-*]\s+/, '').replace(/^\[([^\]]+)\]\([^)]+\)/, '$1'))
+      .filter((l) => l && !/^Download\b/i.test(l) && !/^A release was made\.?$/i.test(l));
+    if (bullets.length === 0) continue;
+
+    out.push({
+      vendorId: 'cognition-devin',
+      title: `Devin Desktop ${version}`,
+      url: `https://docs.devin.ai/desktop/changelog#${version}`,
+      publishedAt: iso,
+      summary: SHORT(bullets.join(' ')),
+      lang: 'en',
+    });
+  }
+
+  return out;
+}

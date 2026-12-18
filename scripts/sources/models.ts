@@ -341,6 +341,25 @@ export async function collectHunyuan(ctx: CollectContext): Promise<RawItem[]> {
   return items.map((it) => ({ ...it, tags: classifyModelType(it.title, it.summary ?? '') }));
 }
 
+/* ─────────────── 阶跃星辰 StepFun ─────────────── */
+
+/**
+ * 官网 /news 与详情页都是纯前端 SPA，静态抓取拿不到正文与日期。
+ * 与腾讯混元同策略：科技媒体关键词聚合（「阶跃星辰 / StepFun / Step 5」），再打模型类型标签。
+ */
+const STEPFUN_MEDIA_RULE: MediaRule = {
+  vendorId: 'stepfun',
+  keywords: ['阶跃星辰', 'StepFun', 'Step 5', 'Step-5'],
+  matchIn: 'title',
+  locale: 'zh',
+  exclude: /WorkBuddy|千问办公|TRAE/,
+};
+
+export async function collectStepFun(ctx: CollectContext): Promise<RawItem[]> {
+  const items = await collectFromMedia(STEPFUN_MEDIA_RULE, ctx);
+  return items.map((it) => ({ ...it, tags: classifyModelType(it.title, it.summary ?? '') }));
+}
+
 /* ─────────────── 百度文心 ERNIE ─────────────── */
 
 /**

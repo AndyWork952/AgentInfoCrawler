@@ -24,10 +24,11 @@ import { collectFromMedia, MEDIA_FEEDS, MEDIA_FEEDS_EN, type MediaRule } from '.
 import { collectTagPage, ITHOME_TAGS, type TagPage } from './ithome-tag';
 import { collectMiaoxiang } from './caifuhao';
 import { collectAiDrama } from './dataeye';
-import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHunyuan, collectErnie, collectWorldLabs, collectXaiGrok, collectXaiGrokMedia, classifyModelType } from './models';
-import { collectCursor, collectTrae, collectClaudeCode, collectCopilot, collectVscode, collectReplit, collectCodex } from './coding';
+import { collectDeepSeek, collectKimi, collectZhipu, collectMiniMax, collectHunyuan, collectErnie, collectWorldLabs, collectXaiGrok, collectXaiGrokMedia, collectStepFun, classifyModelType } from './models';
+import { collectCursor, collectTrae, collectClaudeCode, collectCopilot, collectVscode, collectReplit, collectCodex, collectAntigravity, collectDevinDesktop } from './coding';
 import { collectMetaMuse, collectMetaMuseSpark, collectMetaMuseSparkMedia } from './meta';
 import { collectKukuRelease } from './kuku';
+import { collectBaiduDazi, collectManus, collectPerplexityComputer, collectKimiWork } from './workbench';
 import { collectFinanceDetail, collectFinanceList } from './finance';
 import { collectAppStore, APPSTORE_APPS } from './appstore';
 import type { CollectContext, RawItem, SourceDef } from './types';
@@ -176,7 +177,21 @@ const MEDIA_RULES: MediaRule[] = [
    * 「Kimi」「DeepSeek」「MiniMax」辨识度足够；智谱用「GLM」系列名 +「智谱」。
    * 澎湃新闻 RSS 已下线，它的稿件由 Readhub 聚合兜底。
    * 都是模型厂商 → 条目落「大模型更新」（topicId 覆盖缺省的 AI 工作台）。 */
-  { vendorId: 'moonshot-kimi', locale: 'zh', matchIn: 'title', topicId: 'llm-update', keywords: ['Kimi', '月之暗面'] },
+  {
+    vendorId: 'moonshot-kimi',
+    locale: 'zh',
+    matchIn: 'title',
+    topicId: 'llm-update',
+    keywords: ['Kimi', '月之暗面'],
+    // 桌面 Agent 产品动态归「AI 工作台 · Kimi Work」，这里排掉避免两边抢同一条
+    exclude: /Kimi\s*Work|Kimi\s*Code/i,
+  },
+  {
+    vendorId: 'kimi-work',
+    locale: 'zh',
+    matchIn: 'title',
+    keywords: ['Kimi Work'],
+  },
   { vendorId: 'deepseek', locale: 'zh', matchIn: 'title', topicId: 'llm-update', keywords: ['DeepSeek', '深度求索'] },
   { vendorId: 'minimax', locale: 'zh', matchIn: 'title', topicId: 'llm-update', keywords: ['MiniMax'] },
   { vendorId: 'zhipu', locale: 'zh', matchIn: 'title', topicId: 'llm-update', keywords: ['智谱', 'GLM'] },
@@ -188,6 +203,52 @@ const MEDIA_RULES: MediaRule[] = [
     matchIn: 'title',
     keywords: ['库库AI', '库库 AI', 'GenFlow', 'Kooko'],
     exclude: /小库|库库商城/,
+  },
+  {
+    vendorId: 'baidu-dazi',
+    locale: 'zh',
+    matchIn: 'title',
+    keywords: ['百度搭子', 'DuMate'],
+  },
+  {
+    vendorId: 'wps-lingxi',
+    locale: 'zh',
+    matchIn: 'title',
+    keywords: ['WPS 灵犀', 'WPS灵犀', 'WPS Comate', '灵犀专业版'],
+    exclude: /灵犀系统|华为灵犀/,
+  },
+  {
+    vendorId: 'manus',
+    locale: 'zh',
+    matchIn: 'title',
+    keywords: ['Manus'],
+  },
+  {
+    vendorId: 'manus',
+    locale: 'en',
+    matchIn: 'title',
+    keywords: ['Manus'],
+  },
+  {
+    vendorId: 'perplexity-computer',
+    locale: 'en',
+    matchIn: 'title',
+    keywords: ['Perplexity Computer'],
+  },
+  {
+    vendorId: 'google-antigravity',
+    locale: 'en',
+    matchIn: 'title',
+    topicId: 'ai-coding',
+    keywords: ['Antigravity'],
+  },
+  {
+    vendorId: 'cognition-devin',
+    locale: 'en',
+    matchIn: 'title',
+    topicId: 'ai-coding',
+    keywords: ['Devin Desktop', 'Devin', 'Windsurf'],
+    exclude: /scuba|ocean|windsurf\s*board/i,
   },
 
   /* 36氪热榜是中文媒体里 AI 报道密度最高的源之一，但内容以海外大模型厂商为主
@@ -570,6 +631,38 @@ export const SOURCES: SourceDef[] = [
   },
 
   {
+    vendorId: 'baidu-dazi',
+    ...VENDOR_SOURCES['baidu-dazi'],
+    sourceType: 'changelog',
+    topicId: 'super-agent',
+    collect: collectBaiduDazi,
+  },
+
+  {
+    vendorId: 'manus',
+    ...VENDOR_SOURCES.manus,
+    sourceType: 'official-blog',
+    topicId: 'super-agent',
+    collect: collectManus,
+  },
+
+  {
+    vendorId: 'perplexity-computer',
+    ...VENDOR_SOURCES['perplexity-computer'],
+    sourceType: 'official-blog',
+    topicId: 'super-agent',
+    collect: collectPerplexityComputer,
+  },
+
+  {
+    vendorId: 'kimi-work',
+    ...VENDOR_SOURCES['kimi-work'],
+    sourceType: 'changelog',
+    topicId: 'super-agent',
+    collect: collectKimiWork,
+  },
+
+  {
     vendorId: 'alibaba-qwen',
     ...VENDOR_SOURCES['alibaba-qwen'],
     sourceType: 'release-note',
@@ -760,6 +853,13 @@ export const SOURCES: SourceDef[] = [
     collect: collectHunyuan,
   },
   {
+    vendorId: 'stepfun',
+    ...VENDOR_SOURCES.stepfun,
+    sourceType: 'media',
+    topicId: 'llm-update',
+    collect: collectStepFun,
+  },
+  {
     vendorId: 'baidu-ernie',
     ...VENDOR_SOURCES['baidu-ernie'],
     sourceType: 'official-blog',
@@ -859,6 +959,20 @@ export const SOURCES: SourceDef[] = [
     sourceType: 'changelog',
     topicId: 'ai-coding',
     collect: collectReplit,
+  },
+  {
+    vendorId: 'google-antigravity',
+    ...VENDOR_SOURCES['google-antigravity'],
+    sourceType: 'changelog',
+    topicId: 'ai-coding',
+    collect: collectAntigravity,
+  },
+  {
+    vendorId: 'cognition-devin',
+    ...VENDOR_SOURCES['cognition-devin'],
+    sourceType: 'changelog',
+    topicId: 'ai-coding',
+    collect: collectDevinDesktop,
   },
 
   /* ═══════════════ 财务 AI ═══════════════

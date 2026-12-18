@@ -120,6 +120,41 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     caveat:
       '库库AI（原 GenFlow）官网是纯前端 SPA，没有公开的更新日志，公众号也没有公开的文章列表接口；主信源监控官网首页的 app-version，只在版本号变化时产出一条发版记录；另挂科技媒体关键词检索作补充（媒体对它的独立报道还很少，命中稀疏）',
   },
+  manus: {
+    status: 'active',
+    label: 'Product 博客',
+    url: 'https://manus.im/blog/product',
+    caveat:
+      '官方 Product 博客；列表不带日期，进详情页用 og:image 路径里的 YYYY/MM/DD；另有科技媒体关键词检索作补充',
+  },
+  'wps-lingxi': {
+    status: 'active',
+    label: '科技媒体',
+    url: 'https://www.ithome.com/rss/',
+    caveat:
+      '灵犀 / Comate 没有稳定可抓的公开更新日志（社区帖与 WPS 365 文稿为主），改走科技媒体关键词聚合（灵犀 / WPS Comate / WPS灵犀）',
+  },
+  'baidu-dazi': {
+    status: 'active',
+    label: '更新动态',
+    url: 'https://cloud.baidu.com/doc/Dumate/s/cmmu7shvw',
+    caveat:
+      '百度智能云文档中心「个人版更新动态」；官网是 Gatsby SPA，改读 page-data.json 里的版本条目；过滤掉只有「优化了众多体验问题」的空版本；另有科技媒体关键词检索作补充',
+  },
+  'perplexity-computer': {
+    status: 'active',
+    label: '官方博客',
+    url: 'https://www.perplexity.ai/hub/blog',
+    caveat:
+      '只收 hub 博客里与 Computer 相关的产品稿；与「AI 移动端 · Perplexity」的 App 版本发版互不覆盖；另有英文媒体关键词检索作补充',
+  },
+  'kimi-work': {
+    status: 'active',
+    label: '发布日志',
+    url: 'https://www.kimi.com/help/kimi-work/release-notes',
+    caveat:
+      'Kimi 桌面端 Agent 的官方发布日志（版本号 + 日期切段）；与「大模型更新 · Kimi」的模型发版互不覆盖；另有科技媒体「Kimi Work」关键词检索作补充',
+  },
   /* ─────────────── AI 漫剧 ─────────────── */
 
   hongguo: {
@@ -162,7 +197,8 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     status: 'active',
     label: '更新日志',
     url: 'https://www.kimi.com/en/blog/',
-    caveat: '官方博客；2026-10 改版后列表迁到 /en/blog（旧 /blog/<slug> 需带 en 前缀），详情页日期在正文第 1300 字之后，解析按放宽后的窗口取',
+    caveat:
+      '官方博客；2026-10 改版后列表迁到 /en/blog（旧 /blog/<slug> 需带 en 前缀），详情页日期在正文第 1300 字之后，解析按放宽后的窗口取。桌面 Agent 产品动态在「AI 工作台 · Kimi Work」下',
   },
   zhipu: {
     status: 'active',
@@ -210,6 +246,13 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     caveat:
       'xAI 官方 API 更新日志，日期在每条左侧（月+日）、年份按月份分组推算，可精确到天；x.ai/news 首页有 Cloudflare 拦截（403）、无 RSS，故以文档站为准。Grok Bot 这类产品条目也在这条日志里，暂归「大模型更新」',
   },
+  stepfun: {
+    status: 'active',
+    label: '科技媒体',
+    url: 'https://www.ithome.com/rss/',
+    caveat:
+      '阶跃星辰官网 /news 是纯前端 SPA，静态抓取拿不到正文与日期；与腾讯混元同策略，走科技媒体「阶跃星辰 / StepFun / Step 5」关键词聚合',
+  },
 
   /* ─────────────── AI 编程 ─────────────── */
 
@@ -248,6 +291,20 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     label: '更新日志',
     url: 'https://docs.replit.com/updates',
     caveat: '官方产品更新日志',
+  },
+  'google-antigravity': {
+    status: 'active',
+    label: '更新日志',
+    url: 'https://antigravity.google/docs/changelog/',
+    caveat:
+      'Google 的 agentic 开发平台（不是基座模型），归「AI 编程」；官方提供 Markdown changelog，按版本号 + 日期切段；另有英文媒体关键词检索作补充',
+  },
+  'cognition-devin': {
+    status: 'active',
+    label: '更新日志',
+    url: 'https://docs.devin.ai/desktop/changelog',
+    caveat:
+      'Devin Desktop（原 Windsurf）官方 changelog.md；发版很勤，过滤掉只有「A release was made」的空版本；另有英文媒体关键词检索作补充',
   },
   /* ─────────────── 财务 AI ───────────────
    * 这一主题的官网普遍没有标准更新日志：要么是营销式资源中心，要么是前端渲染的 changelog。
@@ -323,7 +380,8 @@ export const VENDOR_SOURCES: Record<VendorId, VendorSource> = {
     status: 'active',
     label: 'App Store 版本',
     url: 'https://apps.apple.com/us/app/id1668000334',
-    caveat: '取美区商店（国内未上架），发布说明为英文',
+    caveat:
+      '取美区商店（国内未上架），发布说明为英文；产品动态与 Computer Agent 在「AI 工作台 · Perplexity Computer」下',
   },
   'doubao-app': {
     status: 'active',

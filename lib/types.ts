@@ -25,6 +25,16 @@ export type VendorId =
   | 'qwen-office'
   /* 百度文库 / 网盘的通用办公智能体（原 GenFlow） */
   | 'baidu-kuku'
+  /* 通用云端 Agent 工作台（蝴蝶效应） */
+  | 'manus'
+  /* 金山办公 AI 办公助手（灵犀 / Comate） */
+  | 'wps-lingxi'
+  /* 百度智能云通用办公智能体（DuMate） */
+  | 'baidu-dazi'
+  /* Perplexity 的研究 / 执行型 Agent（与移动端 App 分列） */
+  | 'perplexity-computer'
+  /* 月之暗面桌面 Agent（与「大模型更新 · Kimi」分列） */
+  | 'kimi-work'
   /* AI 漫剧 */
   | 'hongguo'
   | 'douyin-drama'
@@ -41,6 +51,8 @@ export type VendorId =
   | 'worldlabs'
   /* xAI：Grok 系列模型（官方 API 更新日志） */
   | 'xai-grok'
+  /* 阶跃星辰：Step 系列基座模型 */
+  | 'stepfun'
   /* AI 编程 */
   | 'cursor'
   | 'trae'
@@ -48,6 +60,10 @@ export type VendorId =
   | 'github-copilot'
   | 'vscode'
   | 'replit'
+  /* Google 的 agentic 开发平台（不是基座模型） */
+  | 'google-antigravity'
+  /* Cognition：Devin Desktop（原 Windsurf） */
+  | 'cognition-devin'
   /* 财务 AI */
   | 'hose'
   | 'maycur'
