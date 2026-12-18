@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T01:06:31.279Z",
+  "generatedAt": "2026-12-18T03:14:37.058Z",
   "source": "live",
   "items": [
     {
@@ -15,6 +15,34 @@
       "sourceName": "更新日志",
       "sourceType": "changelog",
       "publishedAt": "2027-01-05T00:00:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-d8730e9dce21",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "砸 1 亿美元求验证：Anthropic 动用数千个智能体挖出数百条生物学线索，开放目录 Claude Conjectures 让人类跑实验",
+      "titleZh": "砸 1 亿美元求验证：Anthropic 动用数千个智能体挖出数百条生物学线索，开放目录 Claude Conjectures 让人类跑实验",
+      "summary": "Anthropic 利用数千个 Claude 智能体分析基因组数据，整理数百条未经实验验证的生物学推论开放目录，同步推出最高 1 亿美元科研资助计划，邀请全球科学家参与验证。#AI与科研#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/043/850.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-18T10:13:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-314173d4f39d",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "titleZh": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-18T00:37:57.000Z",
       "lang": "en"
     },
     {
@@ -201,20 +229,6 @@
       "sourceType": "media",
       "publishedAt": "2026-12-17T20:16:22.000Z",
       "lang": "zh"
-    },
-    {
-      "id": "openai-314173d4f39d",
-      "topicId": "llm-update",
-      "vendorId": "openai",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "titleZh": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
-      "summaryZh": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "sourceName": "The Verge",
-      "sourceType": "media",
-      "publishedAt": "2026-12-17T20:01:21.000Z",
-      "lang": "en"
     },
     {
       "id": "anthropic-bd3f7bc849b7",
@@ -685,7 +699,21 @@
       "vendor": "Claude",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 3
+    },
+    {
+      "id": "baidu-dazi/更新动态",
+      "vendor": "百度搭子",
+      "label": "更新动态",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "baidu-dazi/科技媒体",
+      "vendor": "百度搭子",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -741,7 +769,7 @@
       "vendor": "Claude Code",
       "label": "更新日志",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "codex/36氪",
@@ -760,6 +788,20 @@
     {
       "id": "codex/海外媒体",
       "vendor": "Codex",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cognition-devin/更新日志",
+      "vendor": "Devin Desktop",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cognition-devin/海外媒体",
+      "vendor": "Devin Desktop",
       "label": "海外媒体",
       "ok": true,
       "items": 0
@@ -804,7 +846,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -849,6 +891,20 @@
       "items": 0
     },
     {
+      "id": "google-antigravity/更新日志",
+      "vendor": "Antigravity",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google-antigravity/海外媒体",
+      "vendor": "Antigravity",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
       "id": "google/36氪",
       "vendor": "Gemini",
       "label": "36氪",
@@ -867,7 +923,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "hose/官方博客",
@@ -898,6 +954,20 @@
       "items": 0
     },
     {
+      "id": "kimi-work/发布日志",
+      "vendor": "Kimi Work",
+      "label": "发布日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "kimi-work/科技媒体",
+      "vendor": "Kimi Work",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
       "id": "kling/App Store 版本",
       "vendor": "可灵 AI",
       "label": "App Store 版本",
@@ -917,6 +987,27 @@
       "label": "trending 页抓取",
       "ok": true,
       "items": 86
+    },
+    {
+      "id": "manus/Product 博客",
+      "vendor": "Manus",
+      "label": "Product 博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "manus/海外媒体",
+      "vendor": "Manus",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "manus/科技媒体",
+      "vendor": "Manus",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
     },
     {
       "id": "maoxiang/App Store 版本",
@@ -951,7 +1042,7 @@
       "vendor": "Muse",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "meta-muse/IT之家",
@@ -972,7 +1063,7 @@
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "metaso/App Store 版本",
@@ -1063,7 +1154,21 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 2
+    },
+    {
+      "id": "perplexity-computer/官方博客",
+      "vendor": "Perplexity Computer",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "perplexity-computer/海外媒体",
+      "vendor": "Perplexity Computer",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
     },
     {
       "id": "perplexity/App Store 版本",
@@ -1143,6 +1248,13 @@
       "items": 0
     },
     {
+      "id": "stepfun/科技媒体",
+      "vendor": "阶跃星辰",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
       "id": "tencent-hunyuan/科技媒体",
       "vendor": "腾讯混元",
       "label": "科技媒体",
@@ -1195,6 +1307,13 @@
       "id": "worldlabs/官方博客",
       "vendor": "World Labs",
       "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "wps-lingxi/科技媒体",
+      "vendor": "WPS 灵犀",
+      "label": "科技媒体",
       "ok": true,
       "items": 0
     },
