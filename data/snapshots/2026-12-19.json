@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T00:58:32.909Z",
+  "generatedAt": "2026-12-19T09:47:04.335Z",
   "source": "live",
   "items": [
     {
@@ -32,6 +32,62 @@
       "lang": "en"
     },
     {
+      "id": "anthropic-f2d973a790e8",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "《金融时报》评选 2026 年度人物：Anthropic 阿莫迪兄妹当选",
+      "titleZh": "《金融时报》评选 2026 年度人物：Anthropic 阿莫迪兄妹当选",
+      "summary": "英国《金融时报》公布 2026 年度人物，AI 公司 Anthropic 的首席执行官达里奥 · 阿莫迪（Dario Amodei）与其妹妹丹妮拉 · 阿莫迪（Daniela Amodei）共同当选。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/490.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T13:51:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-521a6abc2e8f",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "人均年薪 120 万英镑：Anthropic 英国 2025 年 103 个人干出 1.2 亿英镑薪酬，同比增 114.29%",
+      "titleZh": "人均年薪 120 万英镑：Anthropic 英国 2025 年 103 个人干出 1.2 亿英镑薪酬，同比增 114.29%",
+      "summary": "英国卫报昨日（12 月 18 日）发布博文，称根据英国公司注册处披露的文件，Anthropic 公司 2025 年在英国的员工人均薪酬达 120 万英镑（IT之家注：现汇率约合 1,028.3 万元人民币），较 2024 年（56 英镑（现汇率约合 479.9 元人民币））增长 114.29%。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/448.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T12:40:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-a6f282f26a04",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
+      "titleZh": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
+      "summary": "Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制：从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/408.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T11:20:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-a3824633ab6a",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
+      "titleZh": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
+      "summary": "Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/403.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T10:51:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-20e5fb005cc6",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -57,6 +113,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-19T07:40:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-ffb778690404",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率",
+      "titleZh": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率",
+      "summary": "IT之家 12 月 19 日消息，在最新开源存储系统 3FS 技术论文中， 深度求索（DeepSeek）公开了 V4 系列大模型生产环境下的 KV 缓存实测数据。 根据论文表述， 整套 3FS 多集群总存储规模达到 1EiB，折合约 115 万 TB ，为了摆脱完全依赖昂贵内存做缓存的局限，其中专门划出 100PiB 存储空间用于存放大模型推理 KV 缓存。 用于 KV Cache 的 3FS 实例有 300 个存储节点，每个存储节点的硬件配置如下： 组件 规格 数量 单项参数 节点合计 CPU AMD EPYC 9A85 1 颗 96 核 96 核 DRAM DDR5 6400 MHz 12 条 每条 96 GB 1,152 GB (约 1.125 TB) SSD PCIe 5.0 ×4 20 块 每块 30.72 TB 614.4 TB RNIC Mellanox ConnectX-7…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/511.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T07:31:34.000Z",
       "lang": "zh"
     },
     {
@@ -88,6 +158,20 @@
       "lang": "zh"
     },
     {
+      "id": "deepseek-ad495bfc1f59",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
+      "titleZh": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
+      "summary": "IT之家 12 月 19 日消息，深度求索（DeepSeek）昨日（12 月 18 日）更新自研开源分布式文件系统 3FS（Fire-Flyer File System，2025 年 2 月首次开源）， 并将 GitHub 默认分支迁移至 vnext。 此次更新面向数据清洗、训练和在线推理等环节，同时发布了一份 15 页的系统论文，披露了其大模型训练和推理背后的存储基础设施规模。 根据最新披露的系统论文，DeepSeek 日均服务超过 100 万亿 Token。多套 3FS 集群合计存储约 1 EiB 数据，约合 115 万 TB，其中约 100 PiB 专用于推理缓存。 在线推理方面，超过 10% 的请求上下文超过 15 万 Token。为此，团队用 300 台固态硬盘服务器搭建缓存池，单日读带宽峰值达 10.8 TiB/s，单请求中位读延迟为 14.7 毫秒。 缓存容量增大后，缓存留存…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/502.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T06:49:39.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-e22fa6bccc87",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -99,6 +183,110 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-19T06:43:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-ad098dd56157",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI短剧，吃不了IP这碗“饭”",
+      "titleZh": "AI短剧，吃不了IP这碗“饭”",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4118658869563401",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T06:38:27.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-06886c69c336",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "OpenAI 携手 Etched 芯片，让 DeepSeek-V3.1 AI 解码速度最高提升 116%",
+      "titleZh": "OpenAI 携手 Etched 芯片，让 DeepSeek-V3.1 AI 解码速度最高提升 116%",
+      "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文， 宣布联合芯片公司 Etched，优化 Kimi-K3 2.8T、DeepSeek-V3.1 671B 等模型的推理表现，解码性能最高提升 116%。 Etched 是一家美国 AI 推理芯片初创公司 ，2022 年成立，总部在加州圣何塞。它的路线是放弃 GPU 的通用性，专门为大模型推理做硬件。 IT之家援引博文介绍，开发者过去为一款新芯片开发和优化内核，必须先吃透目标硬件，再在内核工程上反复打磨细节。这类工作历来依赖专家经验，团队往往要花上数周甚至数月。 而在最新联合研究成果中，研究人员只需要向模型提供 Etched 编程模型与架构的文档，且不需要没有额外的专门训练。 模型据此自动写出数值精确的 Kimi-K3 门控 MLA 内核， 这个内核与参考结果的余弦相似度超过 0.999。 门控 MLA 是 K…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/481.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T05:06:47.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "alibaba-qwen-eec0549dc313",
+      "topicId": "llm-update",
+      "vendorId": "alibaba-qwen",
+      "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
+      "titleZh": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
+      "summary": "IT之家 12 月 19 日消息，腾讯 WorkBuddy 今天（19 日）宣布，内置模型正式接入阿里的 Qwen4-Max。该模型是最新一代千问大模型，拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。 据悉，因资源紧张，当前订阅用户优先调用， 未来有资源会逐步面向所有用户开放 。 IT之家获悉，WorkBuddy 已接入的模型包括不限于 DeepSeek-V4.1-Flash、MiniMax-M4、GLM-5.4、GLM-5.3、Kimi-K3.1-Pro 等。 根据介绍，基于模型架构和训练方案的创新，Qwen4-Max 模型效率更高，在智能体和编程等关键能力项上持续进化，具备更强的专业工具运用、长程任务执行与成果交付能力。从 3D 建模、游戏开发到复杂精密的工业制造，从金融、法律、医疗到前沿科学探索，Qwen4-Max 都能理解工作全貌并持续推进项目，实现人…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/423.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T04:06:28.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "tencent-workbuddy-eec0549dc313",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
+      "titleZh": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
+      "summary": "IT之家 12 月 19 日消息，腾讯 WorkBuddy 今天（19 日）宣布，内置模型正式接入阿里的 Qwen4-Max。该模型是最新一代千问大模型，拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。 据悉，因资源紧张，当前订阅用户优先调用， 未来有资源会逐步面向所有用户开放 。 IT之家获悉，WorkBuddy 已接入的模型包括不限于 DeepSeek-V4.1-Flash、MiniMax-M4、GLM-5.4、GLM-5.3、Kimi-K3.1-Pro 等。 根据介绍，基于模型架构和训练方案的创新，Qwen4-Max 模型效率更高，在智能体和编程等关键能力项上持续进化，具备更强的专业工具运用、长程任务执行与成果交付能力。从 3D 建模、游戏开发到复杂精密的工业制造，从金融、法律、医疗到前沿科学探索，Qwen4-Max 都能理解工作全貌并持续推进项目，实现人…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/423.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T04:06:28.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "bytedance-doubao-6fe443be1907",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+      "titleZh": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+      "summary": "何谓AI汽车，有了新的答案",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8246158.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T03:18:48.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-83897744172e",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI首份公益报告出炉，12亿人在用的ChatGPT，被奥特曼紧急踩刹车",
+      "titleZh": "OpenAI首份公益报告出炉，12亿人在用的ChatGPT，被奥特曼紧急踩刹车",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4118368645189897",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T01:44:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "google-0f184bd8ebb7",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "刚刚，Gemini Helium来了",
+      "titleZh": "刚刚，Gemini Helium来了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4118320609660928",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-19T00:51:14.268Z",
       "lang": "zh"
     },
     {
@@ -717,14 +905,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -738,21 +926,21 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/36氪",
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 10
+      "items": 8
     },
     {
       "id": "anthropic/Newsroom",
@@ -794,7 +982,7 @@
       "vendor": "库库AI",
       "label": "官网版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "baidu-kuku/科技媒体",
@@ -822,14 +1010,14 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -913,14 +1101,14 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "doubao-app/App Store 版本",
       "vendor": "豆包 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-study/App Store 版本",
@@ -1018,7 +1206,7 @@
       "vendor": "Kimi App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "kimi-work/发布日志",
@@ -1151,7 +1339,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -1200,14 +1388,14 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 2
     },
     {
       "id": "openai/官方博客",
@@ -1340,7 +1528,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "trae-app/App Store 版本",
@@ -1452,7 +1640,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ]
 }
