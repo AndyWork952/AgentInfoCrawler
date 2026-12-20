@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T00:18:26.273Z",
+  "generatedAt": "2026-12-20T09:51:10.462Z",
   "source": "live",
   "items": [
     {
@@ -30,6 +30,152 @@
       "sourceType": "changelog",
       "publishedAt": "2027-01-05T00:00:00+08:00",
       "lang": "en"
+    },
+    {
+      "id": "anthropic-f32f5d83670b",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
+      "titleZh": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
+      "summary": "针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为 MITNC 的新许可证。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/724.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T15:09:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-0a8fb6042f7e",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+      "titleZh": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+      "summary": "Robinhood 于 12 月 17 日宣布在 Muse、ChatGPT、Grok Bot 中推出智能体交易功能，用户仅需不到 1 分钟即可完成连接配置，功能采用隔离账户设计保障资金安全，截至目前已有超 25 万客户开通该服务。#Robinhood 智能体交易#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/716.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T14:49:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-c7445a1ed70e",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
+      "titleZh": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
+      "summary": "Anthropic 宣布下一代 Opus 模型将禁止外部用户借助 Claude 开展 AI 预训练研究，自家内部研究却豁免。此举引发杨立昆、马斯克、Hugging Face CEO 等集体抗议。 #Claude## #AI大模型#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/706.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T13:10:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-051f532831d5",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+      "titleZh": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+      "summary": "a16z 报告显示，美国 AI 付费家庭占比年内翻倍，达 6.1%，超三分之二付费家庭使用 ChatGPT，户均月支出约 30 美元，高收入家庭贡献近半支出。#美国家庭AI付费占比年内翻倍#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/691.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T11:39:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-33222f9d6fb0",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+      "titleZh": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+      "summary": "五位重度用户的产品观察。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8246734.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T09:00:32.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-33222f9d6fb0",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+      "titleZh": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+      "summary": "五位重度用户的产品观察。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8246734.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T09:00:32.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-33222f9d6fb0",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+      "titleZh": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+      "summary": "五位重度用户的产品观察。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8246734.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T09:00:32.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-b254211ec18a",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "马斯克解释 Grok 使用限制：拒绝数据训练且无法盈利的模式不可持续",
+      "titleZh": "马斯克解释 Grok 使用限制：拒绝数据训练且无法盈利的模式不可持续",
+      "summary": "Odaily 星球日报讯 马斯克发文解释 Grok 使用限制表示，关于 Grok Bot 的使用限制，遵循的原则是，要么收入至少实现盈亏平衡，要么用户必须允许 Grok 使用数据进行训练 ... 既亏损又无法通过训练让 Grok 变得更好，显然是不可持续的。",
+      "summaryZh": "",
+      "url": "https://www.odaily.news/newsflash/549101",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T08:55:13.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "deepseek-547f4674c070",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+      "titleZh": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+      "summary": "梁文锋把幻方量化挣钱的秘密“开源”了",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8246901.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T08:46:15.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-7bc02444f9cb",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持",
+      "titleZh": "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持",
+      "summary": "IT之家 12 月 20 日消息，Grok Build 云端智能体功能近日迎来两项升级，新增 macOS 虚拟机及 Linux 嵌套虚拟化支持，进一步拓展移动应用开发能力。 IT之家了解到，Grok Build 云端智能体新增了 Beta 版 macOS 独立虚拟机，预装 Xcode 和 iOS 模拟器，无需 Apple 账户或代码签名即可运行 iOS 应用程序。智能体能够自主完成应用构建、测试，并提供截图和录屏，方便开发者审查代码更改。该环境还支持 macOS、iPadOS 和 watchOS 应用开发。 同时，Grok Build 在 Linux 平台新增了嵌套虚拟化支持，可运行安卓模拟器，带完整硬件加速。开发者可借助这项功能复现 Bug、验证修复效果，该技术还支持 QEMU、Firecracker 微型虚拟机等工具。 据官方介绍，开发者只需输入一条提示词，协调智能体便会自动规划任务，…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/775.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T08:40:54.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
     },
     {
       "id": "anthropic-cd112a7d85ac",
@@ -85,6 +231,51 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-20T07:28:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-0a8fb6042f7e",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+      "titleZh": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+      "summary": "IT之家 12 月 20 日消息，美国互联网券商 Robinhood 本周（12 月 17 日）宣布在 Muse、ChatGPT 和 Grok Bot 中推出智能体交易。用户可将自己的智能体连接到 Robinhood MCP（模型上下文协议）服务器，用于研究资产、分析投资组合或支出、提议或发起交易等。 据介绍，用户只需要在移动端或桌面端 App 进入 Robinhood Muse 连接器、ChatGPT 插件或 Grok Bot 插件，然后按照提示完成操作，整个过程最快不到一分钟。 Robinhood 表示，其 MCP 交易功能的设计核心是让客户掌握控制权，IT之家附详情如下： 交易只能在专用账户中进行。该账户与客户投资组合的其他资产相互独立， 智能体只能使用存入隔离账户的资金 。 通过 Robinhood Muse 连接器和 ChatGPT 插件进行的所有智能体交易，均需获得人工批准。 …",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/716.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T06:49:52.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "ernie-app-8d7f18c2df42",
+      "topicId": "ai-mobile",
+      "vendorId": "ernie-app",
+      "title": "v5.25.0 · 修复已知问题，提升用户体验。",
+      "titleZh": "v5.25.0 · 修复已知问题，提升用户体验。",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6446882473?v=5.25.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-20T06:13:28.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-a56f28a122c6",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+      "titleZh": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4120028047153027",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-20T04:49:27.539Z",
       "lang": "zh"
     },
     {
@@ -311,7 +502,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -339,7 +530,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 9
+      "items": 6
     },
     {
       "id": "anthropic/Newsroom",
@@ -416,7 +607,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -500,7 +691,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -528,7 +719,7 @@
       "vendor": "文心 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "expensify/官方博客",
@@ -563,7 +754,7 @@
       "vendor": "Gemini",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "google/官方博客",
@@ -787,14 +978,14 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 4
     },
     {
       "id": "openai/官方博客",
@@ -885,7 +1076,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ramp/Product Releases",
@@ -927,7 +1118,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "trae-app/App Store 版本",
@@ -983,7 +1174,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "id": "xero/官方博客",
@@ -1025,7 +1216,7 @@
       "vendor": "元宝",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "zhipu/发布记录",
