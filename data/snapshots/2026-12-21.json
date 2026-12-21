@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T00:51:24.754Z",
+  "generatedAt": "2026-12-21T11:24:56.734Z",
   "source": "live",
   "items": [
     {
@@ -29,6 +29,292 @@
       "sourceName": "更新日志",
       "sourceType": "changelog",
       "publishedAt": "2027-01-05T00:00:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "openai-df82f9fc8cf8",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI Tibo 称 GPT-6.3 Astra 需求增长速度前所未见，否认模型“降智”",
+      "titleZh": "OpenAI Tibo 称 GPT-6.3 Astra 需求增长速度前所未见，否认模型“降智”",
+      "summary": "有网友质疑 GPT-6.3 Astra 是否被“降智”，Tibo 对此明确予以否认。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/193.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T17:09:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-9da6259ac287",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT 订阅忠诚计划曝光，取消将失去奖励",
+      "titleZh": "ChatGPT 订阅忠诚计划曝光，取消将失去奖励",
+      "summary": "OpenAI 被曝正在开发一项名为“Persimmon”的 ChatGPT 用户忠诚度计划。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/165.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T16:06:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-d12801de68f6",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
+      "titleZh": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
+      "summary": "在今天的“AIVA ME7 ⽣命进化⽇”上，首款“纯血豆包汽车”AIVA ME7 正式亮相。该车还拥有游戏专属位。简单来说，AIVA ME7 车内拥有专属空间，可以放入 PS5 游戏机和手柄配件。官方演示视频显示，该车拥有后排娱乐屏，并支持边玩边问豆包要攻略等功能。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/157.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T15:49:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-624e2245de09",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
+      "titleZh": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
+      "summary": "据拆解新版 ChatGPT 安卓应用发现，OpenAI 正为三星 Galaxy 设备开发 Hey ChatGPT 语音唤醒功能，还将打通三星多款原生应用，目前相关功能仍在开发中，尚未正式上线。#OpenAI#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/036.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T14:44:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-4ff5b4037bee",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "停工前夕出事：消息称 Nscale 为 Anthropic 建设的数据中心发生局部结构倒塌事故",
+      "titleZh": "停工前夕出事：消息称 Nscale 为 Anthropic 建设的数据中心发生局部结构倒塌事故",
+      "summary": "受强风影响，该项目已搭建的钢架倒塌，致设备受损。目前 Nscale 正调查施工合规性，该项目为 450 亿美元 AI 算力协议核心，若未按时融资交付将面临合同终止风险。#英伟达投资AI数据中心项目发生结构倒塌#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/010.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T14:19:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-8497a8948fe3",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 旗下 Bun 1.5 发布：新增提前编译，Claude Code 内存和 CPU 占用均大降 40%",
+      "titleZh": "Anthropic 旗下 Bun 1.5 发布：新增提前编译，Claude Code 内存和 CPU 占用均大降 40%",
+      "summary": "Bun 是用于执行 JavaScript 和 TypeScript 程序的运行时，Claude Code 虽以独立可执行文件形式分发，但其程序底层使用 Bun 作为运行环境。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/931.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T11:14:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-78ba6e659eb1",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
+      "titleZh": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
+      "summary": "独立开发者 Rozz Games 耗时 5 年打造的 Steam 好评赛车游戏，被人用 ChatGPT 花 11 美元、20 分钟仿制并免费发布，还遭对方挑衅。他宣布 2027 年 2 月退出游戏行业，引发大量玩家购买正版支持。#AI仿制侵权#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/927.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T11:02:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-bd306fa1f4fb",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份",
+      "titleZh": "蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份",
+      "summary": "IT之家 12 月 21 日消息，汤臣倍健今日发布公告称，公司及子公司投资标的因 Moonshot AI Ltd 股权架构重组变更为北京月之暗面科技股份有限公司，投资金额及持股比例未变。公司已正式签署 F 轮《增资协议》， 以 7,000 万元认购标的公司 F 轮股份，完成后合计持有标的公司 0.13% 股权 。 汤臣倍健表示，本次投资进展不会对公司生产经营产生重大影响。 IT之家查询公开资料获悉，汤臣倍健是国内膳食补充剂品牌，产品线覆盖维生素、矿物质、蛋白粉、护肝、关节养护、褪黑素等多个品类。 据彭博社今年 10 月报道 ，知情人士消息，月之暗面（Moonshot AI）已经完成上市前最后一轮私募融资，估值约 500 亿美元 （IT之家注：现汇率约合 3,354.2 亿元人民币） ；该公司计划于明年第一季度在香港进行首次公开募股（IPO）。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/288.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T10:28:15.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-5b66e593095e",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
+      "titleZh": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
+      "summary": "杨植麟的战略转向。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8247588.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T10:27:41.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "eastmoney-miaoxiang-3a40a07be38e",
+      "topicId": "super-agent",
+      "vendorId": "eastmoney-miaoxiang",
+      "title": "妙想机构专区重磅上新｜解锁全球市场、债券估值与信用分析，直击机构核心投研场景",
+      "titleZh": "妙想机构专区重磅上新｜解锁全球市场、债券估值与信用分析，直击机构核心投研场景",
+      "summary": "妙想Work机构专区持续拓展专业能力供给，本周又迎来银河金汇、微京科技两家机构入驻。这一次，银河金汇、微京、信堡3家合作机构带来6款专业Skill，覆盖全球市场跟踪、债券数据查询、深度文章分析、债市复盘、城市信用研究及资产证券化项目评估等投研场景。从机构沉淀的研究方法，到可以直接调用的AI投研能力，更多专业工作流正在妙想Work上线。 Part01 银河金汇：全球视野与深度洞察 从全球市场动态到深...",
+      "summaryZh": "",
+      "url": "https://caifuhao.eastmoney.com/news/20261221100659389527370",
+      "sourceName": "妙想官方号",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-21T10:06:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-8372870d546a",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "腾讯混元 Hy4.1 flash 开放公测，以 1/12 的成本略好于 Hy4",
+      "titleZh": "腾讯混元 Hy4.1 flash 开放公测，以 1/12 的成本略好于 Hy4",
+      "summary": "IT之家 12 月 21 日消息，腾讯混元今日宣布，Hy4.1 flash 已经完成研发， 即日起开放公测体验申请 。 Hy4.1 flash 是腾讯混元最新研发的轻量级模型，尤其适用于日常办公任务等生产力场景。在维持较小模型尺寸等前提下，模型性能与推理效率取得了更好的平衡： 在日常办公任务上，Hy4.1 flash 相比 Hy4 flash 显著提升，并且以 1/12 的成本略好于 Hy4 。 使用方式： 前往官网下载并安装 WorkBuddy 注册并登录。 选择模型：Hy4 flash dev（只有申请成功的用户可见）。 测试方向：任务完成情况、Agent 能力、前端生成能力、办公任务均可。 据介绍，由于名额有限， 官方将按照申请时间顺序，为报名体验的用户开放测试白名单 。 IT之家附报名入口： https://doc.weixin.qq.com/forms/AJEAIQdfAAoAJ…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/233.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T09:59:48.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "deepseek-1a7853ab3d05",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
+      "titleZh": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
+      "summary": "IT之家 12 月 21 日消息，OpenRouter 最新测算显示，12 月 14 日至 12 月 20 日（上周）全球 AI 大模型总调用量 308 万亿 Token，环比增 23.20%。 其中，中国模型周调用量 192.63 万亿 Token，环比增 47.21%，居全球首位；同期美国 AI 大模型周调用量为 26.88 万亿 Token，环比下滑 22.09%。中国大模型周调用量继续稳居全球首位，且整体体量是美国模型的 7 倍以上。 上周，全球调用量排名前五的模型中，中国 AI 大模型占据四席。其中，12 月 14 日发布的 DeepSeek V4.1 Flash 1214 上线首周即登顶， 周调用量达 110 万亿 Token ，占全球总盘子的三分之一以上。 DeepSeek V4.1 Flash 1017 退居第二，周调用量达 50.7 万亿 Token，环比下滑 40%；D…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/217.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T09:48:42.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "anthropic-8a6e51530916",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
+      "titleZh": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
+      "summary": "Anthropic 同意为一笔五年期 52.5 亿美元债券支付 1.6875% 利息，Terawulf 则承担剩下的 8.5625%。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/889.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T09:36:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "baidu-dazi-b5069e8a3e8a",
+      "topicId": "super-agent",
+      "vendorId": "baidu-dazi",
+      "title": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+      "titleZh": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+      "summary": "12月21日消息，AI产品榜（AICPB）发布2026年11月桌面榜，百度搭子月活达到1229.79万，环比增长50.18%，位列国内AI办公智能体增速榜第一。月活规模方面，腾讯WorkBuddy以1779.66万位列第一，百度搭子位列第二。 在企业级AI市场，百度搭子已覆盖70余个行业、7000余家企业。近期，百度搭子中标华润员工智能助手采购项目，并在招商局集团企业级智能体平台采购项目中位列第一中标候选人。此前，百度搭子已在恒丰银行、光大永明人寿、中信建投等五个采购项目中位列第一候选人。 作为百度布局智能组织的核心产品，百度搭子定位为“支持组织进化的智能体”，面向企业打造以任务为中心的统一工作入口。通过打通企业内部知识、业务规则和既有系统，百度搭子可深入采购决策、生产调度、金融分析等核心业务流程，让不同岗位的员工与智能体协同完成复杂任务，并将个人经验转化为组织可复用的能力。",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T08:40:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-209ae20b6ba7",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "首款“纯血豆包车型”来了：赛力斯赛豆科技 AIVA ME7 开启预订，预售价 25-35 万元",
+      "titleZh": "首款“纯血豆包车型”来了：赛力斯赛豆科技 AIVA ME7 开启预订，预售价 25-35 万元",
+      "summary": "IT之家 12 月 21 日消息，在今天进行的“AIVA 生命进化日”活动中，“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 开启预订，该车是赛豆科技（重庆市沙坪坝区与赛力斯共同投资）旗下首款量产车型， 预售价格区间 25 万元-35 万元，12 月展车将到店 。 外观方面，该车采用流线型设计，风阻系数为 0.242，为了兼顾行驶稳定性与操控表现，车辆标配了 275mm 宽度的后轮，并提供了 305mm 宽度的后轮作为选装配置。 座舱方面， 该车舱内有效长度达到 3339mm，轴长比为 61% ，针对前排乘客的日常使用需求，车辆还设计了前排升舱功能，具备 480mm 的行程调节，可以进一步拓展前排的活动与休息空间。 官方强调，该车配备了 AI 自适应舒憩座椅，能够根据乘客的情绪和状态进行适应性调整，例如通过语音指令“抱抱我”即可触发相应的舒缓联动。车辆还内置了观影模式，在乘客观影并逐渐入…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/159.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T07:53:40.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "doubao-app-54a51c3c56f7",
+      "topicId": "ai-mobile",
+      "vendorId": "doubao-app",
+      "title": "v16.3.0 · 上线工作任务模式，开启自动化高效办公",
+      "titleZh": "v16.3.0 · 上线工作任务模式，开启自动化高效办公",
+      "summary": "上线“买前问豆包”购物助手，体验 AI 全新购物方式",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6459478672?v=16.3.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-21T05:58:19.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-app-a7d2eb66fd11",
+      "topicId": "ai-mobile",
+      "vendorId": "deepseek-app",
+      "title": "v2.10.3 · 修复部分已知问题",
+      "titleZh": "v2.10.3 · 修复部分已知问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6737597349?v=2.10.3",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-21T05:52:11.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "hongguo-51f55199c1b2",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "郭德纲入局AI剧：神鬼志怪相声改AI，竟还是系列剧！",
+      "titleZh": "郭德纲入局AI剧：神鬼志怪相声改AI，竟还是系列剧！",
+      "summary": "12月18日晚，郭德纲在微博宣布：把长篇单口相声《张小乙下南京》做成AI剧。 DataEye研究院发现，目前红果上该剧已在红果“德云剧场”开放预约。 郭德纲在红果上的预热视频还提到：《张小乙下南京》的姊妹篇《张小乙回北京》《张小乙下南洋》马上就要开工录制——好家伙，还是系列剧，郭老师挺紧跟时代啊 德云社入局AI剧，拿出来试水的不是一部剧，而是一个系列故事，乃至一批讲了多年的相声/评书老故事。 传统曲艺+AI短剧=？ 一段神鬼题材相声，天生就是AI剧本 《张小乙下南京》不是新写的故事。它是郭德纲2017年在爱奇艺《坑王驾到》里说的第五部长篇单口相声，又名《皮裤胡同凶宅奇案》。 清末更夫张小乙，受雇郑亲王府看夜，遇上无头尸与冤魂，受托把…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34751631",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-21T04:19:37.167Z",
+      "lang": "zh"
+    },
+    {
+      "id": "codex-b602ce31d96d",
+      "topicId": "ai-coding",
+      "vendorId": "codex",
+      "title": "奥特曼送圣诞大礼，ChatGPT接管Windows电脑，Codex额度回满",
+      "titleZh": "奥特曼送圣诞大礼，ChatGPT接管Windows电脑，Codex额度回满",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4121336880631814",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T03:00:43.664Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-305e0e084d57",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "titleZh": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T02:08:49.000Z",
       "lang": "en"
     },
     {
@@ -74,6 +360,62 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-12-21T00:02:27.374Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-0f4f92ebe1e4",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "连锁零售企业电子会计档案系统哪家好？每刻...",
+      "titleZh": "连锁零售企业电子会计档案系统哪家好？每刻...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3651",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-7b52458b782a",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "AI费控系统怎么选？从CFO经营视角看每...",
+      "titleZh": "AI费控系统怎么选？从CFO经营视角看每...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3650",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-f244e85ed0a2",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "出海企业报销系统怎么选？从海外员工垫付与...",
+      "titleZh": "出海企业报销系统怎么选？从海外员工垫付与...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3649",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-1a75d0bf8347",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "制造业企业应收应付系统哪家好？每刻与竞品...",
+      "titleZh": "制造业企业应收应付系统哪家好？每刻与竞品...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3648",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-21T00:00:00+08:00",
       "lang": "zh"
     },
     {
@@ -377,14 +719,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -412,7 +754,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "id": "anthropic/Newsroom",
@@ -440,7 +782,7 @@
       "vendor": "百度搭子",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -482,14 +824,14 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "bytedance-doubao/科技媒体",
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "claude-code/更新日志",
@@ -503,7 +845,7 @@
       "vendor": "Codex",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "codex/更新日志",
@@ -559,7 +901,7 @@
       "vendor": "DeepSeek App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "deepseek/更新日志",
@@ -573,14 +915,14 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "doubao-app/App Store 版本",
       "vendor": "豆包 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "doubao-study/App Store 版本",
@@ -594,14 +936,14 @@
       "vendor": "妙想 Work",
       "label": "妙想官方号",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ernie-app/App Store 版本",
       "vendor": "文心 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "expensify/官方博客",
@@ -699,7 +1041,7 @@
       "vendor": "可灵 AI",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "line/reading",
@@ -748,7 +1090,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -825,7 +1167,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -867,7 +1209,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 4
     },
     {
       "id": "openai/官方博客",
@@ -958,7 +1300,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "ramp/Product Releases",
@@ -986,7 +1328,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/更新日志",
@@ -1000,7 +1342,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "trae-app/App Store 版本",
@@ -1056,7 +1398,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "xero/官方博客",
