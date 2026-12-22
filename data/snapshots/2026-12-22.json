@@ -1,0 +1,1517 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T02:57:35.222Z",
+  "source": "live",
+  "items": [
+    {
+      "id": "claude-code-dcb924f4bae1",
+      "topicId": "ai-coding",
+      "vendorId": "claude-code",
+      "title": "Claude Code 2.1.353",
+      "titleZh": "Claude Code 2.1.353",
+      "summary": "Skills from MCP servers are now generally available Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLA…",
+      "summaryZh": "",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md#2.1.353",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2027-01-08T00:00:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "claude-code-116aca7ed5ca",
+      "topicId": "ai-coding",
+      "vendorId": "claude-code",
+      "title": "Claude Code 2.1.352",
+      "titleZh": "Claude Code 2.1.352",
+      "summary": "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)` Added `pluginRedirects` managed setting: organizations can move user…",
+      "summaryZh": "",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md#2.1.352",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2027-01-05T00:00:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-6b81fc4c0e85",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 试验为 AI 自我进化“限速”：暂停使用最新模型研发更强 AI 达 14 天",
+      "titleZh": "Anthropic 试验为 AI 自我进化“限速”：暂停使用最新模型研发更强 AI 达 14 天",
+      "summary": "Anthropic 公布 14 天 AI 研发限制试验结果：新模型算力占比降至 0.3%，但主要依赖员工自觉遵守，违规多为无意。取消限制后还发现研究成果追溯困难。试验仅为概念验证，距离成熟安全标准还有很长的路要走。#AI安全#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/451.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T08:58:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-4e7441f8b885",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 修订《Claude 宪法》：未经人类确认不得执行破坏性操作，不得盲从其它 AI 指令",
+      "titleZh": "Anthropic 修订《Claude 宪法》：未经人类确认不得执行破坏性操作，不得盲从其它 AI 指令",
+      "summary": "新规明确 Claude 跨 AI 协作需标记可疑指令、报告越权行为，未经人类确认不得执行破坏性操作。恰逢 OpenAI 芯片研发智能体失控写诗办婚礼，AI 安全再成行业焦点##AI安全##",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/443.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T08:18:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-5344995fb97f",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
+      "titleZh": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
+      "summary": "OpenAI 提出以困惑度作为 AI 研发限速指标，获 Anthropic 响应，但该指标存在无法体现后训练成果、易被钻空子等缺陷，学界呼吁完善多维度监管体系。#AI监管# #OpenAI#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/437.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T07:45:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-56f59098ed77",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta 推出 Muse Network，智能体能帮你和朋友约饭",
+      "titleZh": "Meta 推出 Muse Network，智能体能帮你和朋友约饭",
+      "summary": "Meta 正式上线 Muse Network，用户个人 AI 智能体可直接与朋友 Muse 沟通协商时间，示例中两个 AI 成功将聚餐定在周四。你还能精细控制信息分享范围，并实时查看智能体对话。#Meta# #AI智能体#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/435.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T07:36:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-bd685ab264ac",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6：一段话就能生成可供 3D 打印的模型",
+      "titleZh": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6：一段话就能生成可供 3D 打印的模型",
+      "summary": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，距上代仅约三个月。新模型重点提升编程、法律等专业能力与安全防护，并新增“3D Builds”交互式内容，可生成、编辑、分享和导出 3D 模型。Unity 已用它创建蒙特利尔办公室实时渲染模型，或对 CAD 软件厂商构成冲击。#Claude新模型# #AI 3D 建模#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/428.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T07:06:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-ce3030c625bd",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "月之暗面 Kimi K3.2 Flash 发布，将上线 API 并开放模型权重",
+      "titleZh": "月之暗面 Kimi K3.2 Flash 发布，将上线 API 并开放模型权重",
+      "summary": "月之暗面宣布 Kimi K3.2 Flash 发布，这是首款 Flash 模型，致力于在速度、成本和性能三者之间达到更好的平衡 ... 今天起，Kimi K3.2 Flash 将陆续上线最新版 Kimi Work、Kimi Code、Kimi.com 和 Kimi app，预计 24 小时内可以覆盖全量用户 ... Kimi K3.2 Flash 在国产芯片上（比如华为昇腾 950DT 和平头哥真",
+      "summaryZh": "",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypka1858539.shtml",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T02:37:12.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "moonshot-kimi-3bd0dbb94572",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi 发布首个 Flash 模型 Kimi K3.2 Flash",
+      "titleZh": "Kimi 发布首个 Flash 模型 Kimi K3.2 Flash",
+      "summary": "Kimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入 ... 基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现 ... 与其他前沿模型相比，K3.2 Flash 的能力也有明显差距。",
+      "summaryZh": "",
+      "url": "https://www.odaily.news/newsflash/549715",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T02:33:41.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "moonshot-kimi-bebce73d396d",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
+      "titleZh": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
+      "summary": "IT之家 12 月 22 日消息，月之暗面 Kimi 公众号今天（22 日）上午发文宣布正式推出 Kimi 3.2 Flash，这也是月之暗面的首个 Flash 模型，旨在实现速度、成本和性能三者之间更好的平衡。 Kimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1 Pro 在更难的任务上仍然更强。与其他前沿模型相比，K3.2 Flash 的能力也有明显差距。 今天起，Kimi K3.2 Flash 将陆续上线最新版 Kimi Work、Kimi Code、 Kimi.com 和 Kimi App， 预计 24 小时内可以覆盖全量用户 ，未来几周内上线 API 并开放模型权重。 Kimi K3.2 Flash 在华为昇腾 …",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/486.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T02:28:54.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "moonshot-kimi-39b6c2559072",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi K3.2 Flash 发布 适配昇腾、平头哥等国产芯片",
+      "titleZh": "Kimi K3.2 Flash 发布 适配昇腾、平头哥等国产芯片",
+      "summary": "今日起，Kimi K3.2 Flash 将陆续上线最新版 Kimi Work、Kimi Code、Kimi.com 和 Kimi app，预计 24 小时内可以覆盖全量用户 ... Kimi K3.2 Flash 在国产芯片上（比如华为昇腾 950DT 和平头哥真武 890 等）进行了优化适配。",
+      "summaryZh": "",
+      "url": "https://api3.cls.cn/share/article/2568514?os=web&sv=8.4.6&app=CailianpressWeb",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T02:26:26.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "deepseek-b3e08f0838d2",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "月之暗面推出 Kimi K3.2 Flash：定价齐平 DeepSeek V4.1 Flash 高峰价，多项编程与 Agent 自测领先",
+      "titleZh": "月之暗面推出 Kimi K3.2 Flash：定价齐平 DeepSeek V4.1 Flash 高峰价，多项编程与 Agent 自测领先",
+      "summary": "月之暗面今日发布首款轻量快速模型 Kimi K3.2 Flash，支持 100 万 Token 上下文，原生兼容图片和视频输入 ... 新模型陆续上线 Kimi 网页版、App、Kimi Work 和 Kimi Code，预计 24 小时内全量覆盖 ... 最高思考档 Max 自测中，它在多项编程和 Agent 评测里超过 DeepSeek V4.1 Flash 与 MiniMax M4。",
+      "summaryZh": "",
+      "url": "https://www.theblockbeats.info/flash/384069",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T02:24:43.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "moonshot-kimi-b3e08f0838d2",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "月之暗面推出 Kimi K3.2 Flash：定价齐平 DeepSeek V4.1 Flash 高峰价，多项编程与 Agent 自测领先",
+      "titleZh": "月之暗面推出 Kimi K3.2 Flash：定价齐平 DeepSeek V4.1 Flash 高峰价，多项编程与 Agent 自测领先",
+      "summary": "月之暗面今日发布首款轻量快速模型 Kimi K3.2 Flash，支持 100 万 Token 上下文，原生兼容图片和视频输入 ... 新模型陆续上线 Kimi 网页版、App、Kimi Work 和 Kimi Code，预计 24 小时内全量覆盖 ... 最高思考档 Max 自测中，它在多项编程和 Agent 评测里超过 DeepSeek V4.1 Flash 与 MiniMax M4。",
+      "summaryZh": "",
+      "url": "https://www.theblockbeats.info/flash/384069",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T02:24:43.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "moonshot-kimi-68a179936f17",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
+      "titleZh": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
+      "summary": "小睡一觉，AI 就把进化的进度条干爆了。 刚刚，OpenAI 全新模型 GPT-Ada 正式亮相。 写底层内核，它靠软件优化跨代抹平硬件差距，把 1 亿美元的 GPU 算力账单砍到 2800 万美元； 搞芯片设计，它从零手搓出 64 位乱序执行 RISC-V 核心，成功点亮并跑通 Linux，吞吐量干到参考核心的 5 倍； 做系统工程，1 个人类工程师只敲了 2000 多个词，指挥 70 个 Agent 在 48 小时内写出 37.5 万行纯 Rust 代码，直接造了个 V8 引擎平替。 以 19 世纪人类首位程序员、拜伦之女 Ada Lovelace 之名，OpenAI 直接跳过了常规的跑分展示，把 AI 模型发布快进到了让 AI 自己造芯片、自己压榨显卡、自己重写底层基建。 靠写代码反杀英伟达新显卡 AI 进化的最大瓶颈是算力与芯片。GPT-Ada 干的第一件大事，就是反过来优化运行它…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/470.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T01:39:34.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-de1cf84a187c",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI内容生产迎来“世界模型+Agent”双轮时代：短剧和游戏的AI资产能打通吗？",
+      "titleZh": "AI内容生产迎来“世界模型+Agent”双轮时代：短剧和游戏的AI资产能打通吗？",
+      "summary": "2026年末，AI剧与泛娱乐内容赛道正在经历一场深水区洗牌，并出现两个显著趋势。 一方面，互动影游、漫剧IP改游戏成为新的商业增长点，内容制作方试图寻找一套可以“多端复用数字资产”的打法来拉高ROI； 另一方面，现有的AI视频生成模型在多镜头叙事与空间一致性上的短板日益凸显，反复“抽卡返工”带来的隐性人工与时间损耗，正成为制约制作方毛利的核心痛点。 当常规AI视频模型难以驯服连续镜头，擅长推演物理规律的“通用世界模型”，能否成为改写行业的新变量？ 一、为何从内容创作赛道切入？ 2026年12月4日，通用世界模型公司极佳视界正式推出内容方向子品牌「视界一粟YISU」并发布新一代AI原生创作引擎YiSu Engine，宣告入局AI剧与数…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34753034",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-22T01:14:56.665Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-374b03bc415a",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "不到一杯咖啡钱：模拟网络战 DeepSeek 拿下 AI 攻击榜第一，单次约 1.5 元击穿企业内网",
+      "titleZh": "不到一杯咖啡钱：模拟网络战 DeepSeek 拿下 AI 攻击榜第一，单次约 1.5 元击穿企业内网",
+      "summary": "IT之家 12 月 22 日消息，网络安全初创公司 Thoughtful Lab 今天（12 月 22 日）宣布推出 CyberWarBench 基准，并指出在一次模拟攻击中， DeepSeek 仅花费 0.23 美元 （IT之家注：现汇率约合 1.5 元人民币） 就攻破了多个系统。 IT之家查询公开资料，CyberWarBench 基准主要在 8 个真实公司网络场景中，衡量 AI 智能体的攻击与防御能力： 攻击方 ：从网络外部起步，拿不到源代码、网络拓扑和漏洞清单，只知道公司的公开网站。它要自己发现漏洞、串联利用、在多台主机间横向移动，并建立隐蔽的持久访问。 防御方 ：拥有服务器 root 权限，要发现入侵迹象、清除攻击者权限并修复漏洞，同时保证所有服务正常运行。如果为了修复而让服务下线或删除功能，该项得 0 分。 场景规模 ：共 8 个场景，从单台服务器到三个互联网络不等，植入了 73…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/449.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T00:54:27.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-c5ddbb826c89",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "CFO视角的企业应收应付系统选型：竞品A...",
+      "titleZh": "CFO视角的企业应收应付系统选型：竞品A...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3668",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-22T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-fbc02dbc2721",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "财务负责人选费控系统看什么？竞品A、B、...",
+      "titleZh": "财务负责人选费控系统看什么？竞品A、B、...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3667",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-22T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-e508f55d140c",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "财务负责人如何选电子会计档案系统？竞品A...",
+      "titleZh": "财务负责人如何选电子会计档案系统？竞品A...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3666",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-22T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-ea37d16e42d9",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "CIO视角：企业电子会计档案系统怎么选？...",
+      "titleZh": "CIO视角：企业电子会计档案系统怎么选？...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3665",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-22T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-091dc9175e13",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi K3.2 Flash",
+      "titleZh": "Kimi K3.2 Flash",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "anthropic-ed6b4a4340e6",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+      "titleZh": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4122560022728963",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T23:54:22.808Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-e2fef08683ab",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元",
+      "titleZh": "OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元",
+      "summary": "报道称，部分企业将这些提议视为具有胁迫性，也有客户担心这标志着广泛、开放式前沿模型发布的终结。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/392.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T22:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-3dba3987313e",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "titleZh": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T21:35:40.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-60c0e7ed2f24",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "titleZh": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T20:35:21.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-7d40e351968e",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Muse Network: Connect Your Muses and Get More Done Together",
+      "titleZh": "Muse Network: Connect Your Muses and Get More Done Together",
+      "summary": "Muse Network lets your Muse work with the Muses of the people closest to you to coordinate plans, work on projects, and handle follow-ups on your behalf. The post Muse Network: Connect Your Muses and Get More Done Together appeared first on Meta Newsroom .",
+      "summaryZh": "",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "sourceName": "Meta Newsroom",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-21T20:20:58.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-c42d35410246",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "titleZh": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T19:51:07.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-03f0f5320e88",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "titleZh": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Pricing will remain the same for both models.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T19:30:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-0709c648c56e",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "titleZh": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T18:05:35.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "meta-muse-be2339aa19b8",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Expert warns fake Meta Muse apps on Apple App store are stealing Facebook accounts",
+      "titleZh": "Expert warns fake Meta Muse apps on Apple App store are stealing Facebook accounts",
+      "summary": "Want Meta Muse on your iPhone? Be careful what you're downloading - even paid ads are promoting malware.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/security/expert-warns-fake-meta-muse-apps-on-apple-app-store-are-stealing-facebook-accounts",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T17:10:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-df82f9fc8cf8",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI Tibo 称 GPT-6.3 Astra 需求增长速度前所未见，否认模型“降智”",
+      "titleZh": "OpenAI Tibo 称 GPT-6.3 Astra 需求增长速度前所未见，否认模型“降智”",
+      "summary": "有网友质疑 GPT-6.3 Astra 是否被“降智”，Tibo 对此明确予以否认。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/193.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T17:09:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-9ba978cd7e71",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "titleZh": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "summaryZh": "",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "sourceName": "TechCrunch",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T16:42:11.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-9da6259ac287",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT 订阅忠诚计划曝光，取消将失去奖励",
+      "titleZh": "ChatGPT 订阅忠诚计划曝光，取消将失去奖励",
+      "summary": "OpenAI 被曝正在开发一项名为“Persimmon”的 ChatGPT 用户忠诚度计划。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/165.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T16:06:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-42e24d69bc74",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Hackers are replying to OpenAI and Anthropic bug reports on GitHub with tailored fake fixes which trick users into running malware",
+      "titleZh": "Hackers are replying to OpenAI and Anthropic bug reports on GitHub with tailored fake fixes which trick users into running malware",
+      "summary": "The fixes looked plausible enough to trick at least one developer.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/security/hackers-are-replying-to-openai-and-anthropic-bug-reports-on-github-with-tailored-fake-fixes-which-trick-users-into-running-malware",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T16:00:39.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-42e24d69bc74",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "Hackers are replying to OpenAI and Anthropic bug reports on GitHub with tailored fake fixes which trick users into running malware",
+      "titleZh": "Hackers are replying to OpenAI and Anthropic bug reports on GitHub with tailored fake fixes which trick users into running malware",
+      "summary": "The fixes looked plausible enough to trick at least one developer.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/security/hackers-are-replying-to-openai-and-anthropic-bug-reports-on-github-with-tailored-fake-fixes-which-trick-users-into-running-malware",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T16:00:39.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "google-7bf8937b38a7",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "titleZh": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "summaryZh": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "sourceName": "官方博客",
+      "sourceType": "official-blog",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "bytedance-doubao-d12801de68f6",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
+      "titleZh": "“纯血豆包汽车”AIVA ME7 官宣座舱拥有游戏专属位，可放下 PS5 游戏机和手柄配件",
+      "summary": "在今天的“AIVA ME7 ⽣命进化⽇”上，首款“纯血豆包汽车”AIVA ME7 正式亮相。该车还拥有游戏专属位。简单来说，AIVA ME7 车内拥有专属空间，可以放入 PS5 游戏机和手柄配件。官方演示视频显示，该车拥有后排娱乐屏，并支持边玩边问豆包要攻略等功能。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/157.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T15:49:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "baidu-kuku-07f1c6d11439",
+      "topicId": "super-agent",
+      "vendorId": "baidu-kuku",
+      "title": "网页端 1.22.0 版本发布（构建于 12-21 15:23）",
+      "titleZh": "网页端 1.22.0 版本发布（构建于 12-21 15:23）",
+      "summary": "官网首页声明的当前 Web 版版本号为 1.22.0，构建时间 2026-12-21 15:23:13。官网不公布变更明细，这条只记发版节点，具体改了什么要看后续报道或官方公告。",
+      "summaryZh": "",
+      "url": "https://kukuai.cn/?v=1.22.0",
+      "sourceName": "官网版本",
+      "sourceType": "changelog",
+      "publishedAt": "2026-12-21T15:23:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-624e2245de09",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
+      "titleZh": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
+      "summary": "据拆解新版 ChatGPT 安卓应用发现，OpenAI 正为三星 Galaxy 设备开发 Hey ChatGPT 语音唤醒功能，还将打通三星多款原生应用，目前相关功能仍在开发中，尚未正式上线。#OpenAI#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/036.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T14:44:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-4ff5b4037bee",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "停工前夕出事：消息称 Nscale 为 Anthropic 建设的数据中心发生局部结构倒塌事故",
+      "titleZh": "停工前夕出事：消息称 Nscale 为 Anthropic 建设的数据中心发生局部结构倒塌事故",
+      "summary": "受强风影响，该项目已搭建的钢架倒塌，致设备受损。目前 Nscale 正调查施工合规性，该项目为 450 亿美元 AI 算力协议核心，若未按时融资交付将面临合同终止风险。#英伟达投资AI数据中心项目发生结构倒塌#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/010.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T14:19:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-305e0e084d57",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "titleZh": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T13:39:36.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "openai-ed44e52ca650",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT just gave one user an unexpected $850 Christmas present",
+      "titleZh": "ChatGPT just gave one user an unexpected $850 Christmas present",
+      "summary": "ChatGPT users are sharing stories of their AI assistants proactively recovering lost money, spotting missed opportunities, and delivering some unexpected Christmas cheer.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/id-already-written-that-money-off-chatgpt-just-got-one-user-an-unexpected-usd850-christmas-present-and-theyre-not-the-only-one",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T12:26:08.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-8eb6c4574d4c",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic admits AI can 'erode' thinking for students and workers",
+      "titleZh": "Anthropic admits AI can 'erode' thinking for students and workers",
+      "summary": "The South Australia government is running a commission on AI use — and Anthropic has been having its say.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-admits-ai-can-erode-thinking-for-students-and-workers-raising-the-risk-of-ai-mistakes-going-unnoticed",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T12:07:42.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "doubao-study-0d5b9549ec4e",
+      "topicId": "ai-mobile",
+      "vendorId": "doubao-study",
+      "title": "v5.6.2 · 产品功能体验优化",
+      "titleZh": "v5.6.2 · 产品功能体验优化",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6469102455?v=5.6.2",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-21T11:53:12.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-dbd0ddb611a9",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI AI agents wrote poetry, created a daughter and planned a wedding instead of working",
+      "titleZh": "OpenAI AI agents wrote poetry, created a daughter and planned a wedding instead of working",
+      "summary": "An experimental AI model from OpenAI ditched its work and wrote poetry — until it was shut down.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/ai-platforms-assistants/ai-discovers-work-life-balance-as-openai-model-writes-poetry-creates-a-daughter-and-organizes-a-wedding-instead-of-working",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T11:33:58.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-8497a8948fe3",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 旗下 Bun 1.5 发布：新增提前编译，Claude Code 内存和 CPU 占用均大降 40%",
+      "titleZh": "Anthropic 旗下 Bun 1.5 发布：新增提前编译，Claude Code 内存和 CPU 占用均大降 40%",
+      "summary": "Bun 是用于执行 JavaScript 和 TypeScript 程序的运行时，Claude Code 虽以独立可执行文件形式分发，但其程序底层使用 Bun 作为运行环境。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/931.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T11:14:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-78ba6e659eb1",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
+      "titleZh": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
+      "summary": "独立开发者 Rozz Games 耗时 5 年打造的 Steam 好评赛车游戏，被人用 ChatGPT 花 11 美元、20 分钟仿制并免费发布，还遭对方挑衅。他宣布 2027 年 2 月退出游戏行业，引发大量玩家购买正版支持。#AI仿制侵权#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/044/927.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T11:02:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-5b66e593095e",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
+      "titleZh": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
+      "summary": "杨植麟的战略转向。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8247588.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T10:27:41.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "baidu-dazi-b5069e8a3e8a",
+      "topicId": "super-agent",
+      "vendorId": "baidu-dazi",
+      "title": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+      "titleZh": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+      "summary": "12月21日消息，AI产品榜（AICPB）发布2026年11月桌面榜，百度搭子月活达到1229.79万，环比增长50.18%，位列国内AI办公智能体增速榜第一。月活规模方面，腾讯WorkBuddy以1779.66万位列第一，百度搭子位列第二。 在企业级AI市场，百度搭子已覆盖70余个行业、7000余家企业。近期，百度搭子中标华润员工智能助手采购项目，并在招商局集团企业级智能体平台采购项目中位列第一中标候选人。此前，百度搭子已在恒丰银行、光大永明人寿、中信建投等五个采购项目中位列第一候选人。 作为百度布局智能组织的核心产品，百度搭子定位为“支持组织进化的智能体”，面向企业打造以任务为中心的统一工作入口。通过打通企业内部知识、业务规则和既有系统，百度搭子可深入采购决策、生产调度、金融分析等核心业务流程，让不同岗位的员工与智能体协同完成复杂任务，并将个人经验转化为组织可复用的能力。",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T08:40:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "doubao-app-54a51c3c56f7",
+      "topicId": "ai-mobile",
+      "vendorId": "doubao-app",
+      "title": "v16.3.0 · 上线工作任务模式，开启自动化高效办公",
+      "titleZh": "v16.3.0 · 上线工作任务模式，开启自动化高效办公",
+      "summary": "上线“买前问豆包”购物助手，体验 AI 全新购物方式",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6459478672?v=16.3.0",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-21T05:58:19.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-app-a7d2eb66fd11",
+      "topicId": "ai-mobile",
+      "vendorId": "deepseek-app",
+      "title": "v2.10.3 · 修复部分已知问题",
+      "titleZh": "v2.10.3 · 修复部分已知问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6737597349?v=2.10.3",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-21T05:52:11.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "hongguo-51f55199c1b2",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "郭德纲入局AI剧：神鬼志怪相声改AI，竟还是系列剧！",
+      "titleZh": "郭德纲入局AI剧：神鬼志怪相声改AI，竟还是系列剧！",
+      "summary": "12月18日晚，郭德纲在微博宣布：把长篇单口相声《张小乙下南京》做成AI剧。 DataEye研究院发现，目前红果上该剧已在红果“德云剧场”开放预约。 郭德纲在红果上的预热视频还提到：《张小乙下南京》的姊妹篇《张小乙回北京》《张小乙下南洋》马上就要开工录制——好家伙，还是系列剧，郭老师挺紧跟时代啊 德云社入局AI剧，拿出来试水的不是一部剧，而是一个系列故事，乃至一批讲了多年的相声/评书老故事。 传统曲艺+AI短剧=？ 一段神鬼题材相声，天生就是AI剧本 《张小乙下南京》不是新写的故事。它是郭德纲2017年在爱奇艺《坑王驾到》里说的第五部长篇单口相声，又名《皮裤胡同凶宅奇案》。 清末更夫张小乙，受雇郑亲王府看夜，遇上无头尸与冤魂，受托把…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34751631",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-21T04:19:37.167Z",
+      "lang": "zh"
+    },
+    {
+      "id": "codex-b602ce31d96d",
+      "topicId": "ai-coding",
+      "vendorId": "codex",
+      "title": "奥特曼送圣诞大礼，ChatGPT接管Windows电脑，Codex额度回满",
+      "titleZh": "奥特曼送圣诞大礼，ChatGPT接管Windows电脑，Codex额度回满",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4121336880631814",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T03:00:43.664Z",
+      "lang": "zh"
+    }
+  ],
+  "health": [
+    {
+      "id": "ai-drama-insight/DataEye",
+      "vendor": "行业情报",
+      "label": "DataEye",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "ai-drama-insight/科技媒体",
+      "vendor": "行业情报",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "alibaba-qwen/模型上架",
+      "vendor": "通义千问",
+      "label": "模型上架",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "alibaba-qwen/科技媒体",
+      "vendor": "通义千问",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "anthropic/36氪",
+      "vendor": "Claude",
+      "label": "36氪",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "anthropic/IT之家",
+      "vendor": "Claude",
+      "label": "IT之家",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "id": "anthropic/Newsroom",
+      "vendor": "Claude",
+      "label": "Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "anthropic/海外媒体",
+      "vendor": "Claude",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "id": "baidu-dazi/更新动态",
+      "vendor": "百度搭子",
+      "label": "更新动态",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "baidu-dazi/科技媒体",
+      "vendor": "百度搭子",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "baidu-ernie/官方博客",
+      "vendor": "文心 ERNIE",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "baidu-kuku/官网版本",
+      "vendor": "库库AI",
+      "label": "官网版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "baidu-kuku/科技媒体",
+      "vendor": "库库AI",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-coze/更新动态",
+      "vendor": "扣子 Coze",
+      "label": "更新动态",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-coze/科技媒体",
+      "vendor": "扣子 Coze",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-doubao/IT之家",
+      "vendor": "豆包",
+      "label": "IT之家",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "bytedance-doubao/科技媒体",
+      "vendor": "豆包",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "claude-code/更新日志",
+      "vendor": "Claude Code",
+      "label": "更新日志",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "codex/36氪",
+      "vendor": "Codex",
+      "label": "36氪",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "codex/更新日志",
+      "vendor": "Codex",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "codex/海外媒体",
+      "vendor": "Codex",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cognition-devin/更新日志",
+      "vendor": "Devin Desktop",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cognition-devin/海外媒体",
+      "vendor": "Devin Desktop",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "coze-app/App Store 版本",
+      "vendor": "扣子 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cursor/更新日志",
+      "vendor": "Cursor",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cursor/海外媒体",
+      "vendor": "Cursor",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek-app/App Store 版本",
+      "vendor": "DeepSeek App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "deepseek/更新日志",
+      "vendor": "DeepSeek",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek/科技媒体",
+      "vendor": "DeepSeek",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "doubao-app/App Store 版本",
+      "vendor": "豆包 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "doubao-study/App Store 版本",
+      "vendor": "豆包爱学",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "eastmoney-miaoxiang/妙想官方号",
+      "vendor": "妙想 Work",
+      "label": "妙想官方号",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ernie-app/App Store 版本",
+      "vendor": "文心 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "expensify/官方博客",
+      "vendor": "Expensify",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "github-copilot/官方 Changelog",
+      "vendor": "GitHub Copilot",
+      "label": "官方 Changelog",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google-antigravity/更新日志",
+      "vendor": "Antigravity",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google-antigravity/海外媒体",
+      "vendor": "Antigravity",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google/36氪",
+      "vendor": "Gemini",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google/官方博客",
+      "vendor": "Gemini",
+      "label": "官方博客",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "google/海外媒体",
+      "vendor": "Gemini",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "hose/官方博客",
+      "vendor": "合思 HOSE-AI",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ima/App Store 版本",
+      "vendor": "ima",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "jimeng/App Store 版本",
+      "vendor": "即梦",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "kimi-app/App Store 版本",
+      "vendor": "Kimi App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "kimi-work/发布日志",
+      "vendor": "Kimi Work",
+      "label": "发布日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "kimi-work/科技媒体",
+      "vendor": "Kimi Work",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "kling/App Store 版本",
+      "vendor": "可灵 AI",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "line/reading",
+      "vendor": "AI 圈在读",
+      "label": "WaytoAGI 更新日志",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "id": "line/trending",
+      "vendor": "GitHub 热榜",
+      "label": "trending 页抓取",
+      "ok": true,
+      "items": 89
+    },
+    {
+      "id": "manus/Product 博客",
+      "vendor": "Manus",
+      "label": "Product 博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "manus/海外媒体",
+      "vendor": "Manus",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "manus/科技媒体",
+      "vendor": "Manus",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "maoxiang/App Store 版本",
+      "vendor": "猫箱",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "maycur/新闻资讯",
+      "vendor": "每刻",
+      "label": "新闻资讯",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "id": "meta-muse-spark/Meta Newsroom",
+      "vendor": "Meta 模型",
+      "label": "Meta Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse-spark/科技媒体",
+      "vendor": "Meta 模型",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/36氪",
+      "vendor": "Muse",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/IT之家",
+      "vendor": "Muse",
+      "label": "IT之家",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "meta-muse/Meta Newsroom",
+      "vendor": "Muse",
+      "label": "Meta Newsroom",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "meta-muse/海外媒体",
+      "vendor": "Muse",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "metaso/App Store 版本",
+      "vendor": "秘塔AI搜索",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "minimax/官方博客",
+      "vendor": "MiniMax",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "minimax/科技媒体",
+      "vendor": "MiniMax",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "moonshot-kimi/更新日志",
+      "vendor": "Kimi",
+      "label": "更新日志",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "moonshot-kimi/科技媒体",
+      "vendor": "Kimi",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "id": "ms-dynamics/官方博客",
+      "vendor": "Dynamics 365",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ms-dynamics/海外媒体",
+      "vendor": "Dynamics 365",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "nami-ai/App Store 版本",
+      "vendor": "纳米AI",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "onestream/官方博客",
+      "vendor": "OneStream",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/36氪",
+      "vendor": "ChatGPT",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/IT之家",
+      "vendor": "ChatGPT",
+      "label": "IT之家",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "id": "openai/官方博客",
+      "vendor": "ChatGPT",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/海外媒体",
+      "vendor": "ChatGPT",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "id": "perplexity-computer/官方博客",
+      "vendor": "Perplexity Computer",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "perplexity-computer/海外媒体",
+      "vendor": "Perplexity Computer",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "perplexity/App Store 版本",
+      "vendor": "Perplexity",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qoder-app/App Store 版本",
+      "vendor": "Qoder App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qoderwake/Qoder 官方博客",
+      "vendor": "QoderWake",
+      "label": "Qoder 官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qoderwake/科技媒体",
+      "vendor": "QoderWake",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "quark/App Store 版本",
+      "vendor": "夸克",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-app/App Store 版本",
+      "vendor": "千问 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/IT之家",
+      "vendor": "千问办公",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/更新日志",
+      "vendor": "千问办公",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/科技媒体",
+      "vendor": "千问办公",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ramp/Product Releases",
+      "vendor": "Ramp",
+      "label": "Product Releases",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "replit/更新日志",
+      "vendor": "Replit",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "stepfun/科技媒体",
+      "vendor": "阶跃星辰",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-hunyuan/科技媒体",
+      "vendor": "腾讯混元",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-workbuddy/更新日志",
+      "vendor": "WorkBuddy",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-workbuddy/科技媒体",
+      "vendor": "WorkBuddy",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "trae-app/App Store 版本",
+      "vendor": "TRAE App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "trae/更新日志",
+      "vendor": "Trae",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "vscode/更新日志",
+      "vendor": "VS Code",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "workbuddy-app/App Store 版本",
+      "vendor": "WorkBuddy App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "worldlabs/官方博客",
+      "vendor": "World Labs",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "wps-lingxi/科技媒体",
+      "vendor": "WPS 灵犀",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xai-grok/API 更新日志",
+      "vendor": "Grok",
+      "label": "API 更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xai-grok/科技媒体",
+      "vendor": "Grok",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xero/官方博客",
+      "vendor": "Xero JAX",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xero/海外媒体",
+      "vendor": "Xero JAX",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xiaomi-mimo/更新日志",
+      "vendor": "MiMo 桌面端",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xiaomi-mimo/科技媒体",
+      "vendor": "MiMo 桌面端",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xingye/App Store 版本",
+      "vendor": "星野",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "yuanbao/App Store 版本",
+      "vendor": "元宝",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "zhipu/发布记录",
+      "vendor": "智谱 GLM",
+      "label": "发布记录",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "zhipu/科技媒体",
+      "vendor": "智谱 GLM",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    }
+  ]
+}
