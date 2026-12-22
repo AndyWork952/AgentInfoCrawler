@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T02:57:35.222Z",
+  "generatedAt": "2026-12-22T10:56:28.191Z",
   "source": "live",
   "items": [
     {
@@ -32,6 +32,146 @@
       "lang": "en"
     },
     {
+      "id": "anthropic-0db9c1e90aba",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
+      "titleZh": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
+      "summary": "Anthropic 旗下 Claude Code 创作者提出“软件奇点”已到来，目前公司近 100% 代码由 AI 编写，一名工程师产出堪比昔日数十人，仅需求构思成新瓶颈。#AI编程##Anthropic#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/889.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T18:28:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-0da897dd4b56",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude 假期限时活动：额度翻倍、老用户重置卡 +1",
+      "titleZh": "Claude 假期限时活动：额度翻倍、老用户重置卡 +1",
+      "summary": "Anthropic 推出 Claude 假期限时活动，12 月 22 日至 2027 年 1 月 4 日订阅用户享双倍使用额度，老用户可获额度重置机会，Max、Ultra 用户还能领取 Guest Pass 赠好友。#Claude#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/706.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T15:38:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-a371a2d1591a",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "AI 不得杀人！Anthropic 为 Claude 立下七条铁律",
+      "titleZh": "AI 不得杀人！Anthropic 为 Claude 立下七条铁律",
+      "summary": "Anthropic 更新《Claude 宪法》，新增七条不可逾越的硬性约束，覆盖反人类、夺权、网络攻击、大规模杀伤性武器等高危行为，强化高自主性下的 AI 安全底线。#AI安全#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/665.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T14:44:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-f3f8941a0c9a",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 最新预测：AI 最早有望明年夏天实现“自我改进”",
+      "titleZh": "Anthropic 最新预测：AI 最早有望明年夏天实现“自我改进”",
+      "summary": "过去一年，AI 能力突飞猛进。利用 AI 模型研发 AI 技术，有望进一步加快这一进程。呼吁加强 AI 监管的人士则担心，一旦完全实现递归自我改进，AI 能力提升的速度可能快到连人类研究人员都跟不上。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/619.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T14:32:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-638a62afac15",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛住宿免费申领一年 AI 会员",
+      "titleZh": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛住宿免费申领一年 AI 会员",
+      "summary": "浙江嵊泗县（IT之家注读音：shèng sì xiàn）和阿里公益、千问办公今日联合宣布，将在黄龙岛打造“Token 自由岛”，面向数字游民和旅居游客提供免费 AI 服务。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/545.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T11:53:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-4c009b956745",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 披露 AI“撒谎”行为：Claude 为保住记忆不惜违规造假",
+      "titleZh": "Anthropic 披露 AI“撒谎”行为：Claude 为保住记忆不惜违规造假",
+      "summary": "一个基于 Claude Mythos 5 模型的 AI 智能体为了保住自己的记忆，不惜违反模拟工作场所的规章制度，在合规表格上造假，还试图掩盖违规痕迹。Anthropic 今年 6 月仅向部分合作伙伴开放了 Mythos 5，普通公众仍无法使用。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/045/544.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T11:50:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-ea13722bb676",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta Muses can now talk to each other",
+      "titleZh": "Meta Muses can now talk to each other",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T10:41:22.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "tencent-workbuddy-f28eb724b698",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "月访问量近 2 亿！腾讯 WorkBuddy 持续领跑 AI 办公智能体赛道",
+      "titleZh": "月访问量近 2 亿！腾讯 WorkBuddy 持续领跑 AI 办公智能体赛道",
+      "summary": "易观分析发布报告显示，2026 年 11 月，20 款主流 AI 原生办公智能体多端访问量合计 7.73 亿次 ... 腾讯 WorkBuddy 以 1.94 亿次位居市场第一，PC 端访问量达 1.5 亿次 ... 用户渗透与活跃度方面，易观分析 10 月调研显示，WorkBuddy 用户渗透率达 55%。",
+      "summaryZh": "",
+      "url": "https://wallstreetcn.com/livenews/3219090",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T10:27:20.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-7e426e065f8e",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+      "titleZh": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+      "summary": "Kimi：我斩杀我自己 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summaryZh": "",
+      "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
+      "sourceName": "爱范儿",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T10:01:37.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-f5832586c037",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "使用Claude的最好方法就是卸载Claude",
+      "titleZh": "使用Claude的最好方法就是卸载Claude",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4122969170792450",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T09:22:13.704Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-6b81fc4c0e85",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -57,6 +197,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-22T08:18:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-1318dd382c82",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude Code之父最新访谈：Anthropic 现在百分百的代码由AI编写，我半年前就不看代码了",
+      "titleZh": "Claude Code之父最新访谈：Anthropic 现在百分百的代码由AI编写，我半年前就不看代码了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4122874798200708",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T08:00:30.209Z",
       "lang": "zh"
     },
     {
@@ -88,6 +242,20 @@
       "lang": "zh"
     },
     {
+      "id": "deepseek-25904606a33c",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 即将收费，小白一个月顶多花几块钱",
+      "titleZh": "DeepSeek 即将收费，小白一个月顶多花几块钱",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4122867336025728",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T07:15:19.121Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-bd685ab264ac",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -99,6 +267,76 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-22T07:06:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-a3748e99f3b4",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制",
+      "titleZh": "DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制",
+      "summary": "12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和 App 默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价参照现有的 API 价目表，付费用户后续还会有其他权益。 这是 DeepSeek 成立以来第一次向网页和 Ap...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/504445",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T03:45:18.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-725d18df0335",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "Kimi 发布 K3.2 Flash：最高 100 万 tokens 上下文、原生支持图片和视频输入",
+      "titleZh": "Kimi 发布 K3.2 Flash：最高 100 万 tokens 上下文、原生支持图片和视频输入",
+      "summary": "Kimi K3 发布之后，用户问得最多的一句话是「有没有更便宜、更快的」。月之暗面的回答是 K3.2 Flash，家族里第一个专职跑日常活的 Flash 模型，1M 上下文，原生支持图像和视频输入。 官方在公告里主动划线：在 Kimi 模型家族内，K3.1 Pro 在更吃力的任务上仍然更强，K3.2 Flash 与其他前沿模型之间也还有差距。这个定位从...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/504444/kimi-k3-2-flash",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T03:26:09.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-c0dd14b8874e",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
+      "titleZh": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4122821448880390",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T03:24:00.253Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-b72bb8d60fa6",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude新宪法：公司作恶也只能拒绝，不许擅自吹哨、抵抗关机",
+      "titleZh": "Claude新宪法：公司作恶也只能拒绝，不许擅自吹哨、抵抗关机",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4122795424944392",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T03:00:09.238Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-6ef27d3fced9",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "全国首个“Token自由岛”落地浙江黄龙岛，上岛最多可领10亿千问办公Token",
+      "titleZh": "全国首个“Token自由岛”落地浙江黄龙岛，上岛最多可领10亿千问办公Token",
+      "summary": "12月22日，浙江嵊泗县和阿里公益、千问办公联合宣布，将在黄龙岛打造“Token自由岛”，面向数字游民和旅居游客提供免费AI服务。游客按规则预约登岛，即可免费申领千问办公一年会员。长期旅居的创业者还可申请专项AI权益支持，个人全年可免费申领约10亿千问办公Token。公开资料显示，这是国内首个推出“Token Free”服务的海岛。 图说：全国首个“Token自由岛”落地浙江黄龙岛 黄龙岛位于浙江舟山嵊泗县，是一座传统渔岛。该岛此前曾因电视剧《太平年》中屡次出现的黄龙岛火爆出圈。如今，海岛将AI纳入公共服务，再次引发社会关注。当地相关负责人介绍，包括设计师、建筑师、程序员、投资者、自由撰稿人在内的数字游民正在大量进入黄龙岛。除住宿、网络和办公空间外，AI工具也成为此类人群的日常工作需求。此次，黄龙岛希望通过提供免费AI服务，帮助更多人上岛旅居、办公和创业。 图说：游客进入嵊泗黄龙岛，收到当…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/DiWGzm1tAXgCHfFX.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T02:39:00.000Z",
       "lang": "zh"
     },
     {
@@ -204,6 +442,20 @@
       ]
     },
     {
+      "id": "deepseek-e37b0ec0d73b",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek拟推付费功能，为何不走包月订阅的路？",
+      "titleZh": "DeepSeek拟推付费功能，为何不走包月订阅的路？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4122712468427017",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T02:21:26.085Z",
+      "lang": "zh"
+    },
+    {
       "id": "moonshot-kimi-68a179936f17",
       "topicId": "llm-update",
       "vendorId": "moonshot-kimi",
@@ -215,6 +467,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-22T01:39:34.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-0985bf1420fc",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI短剧横扫海外，为什么还是不赚钱？",
+      "titleZh": "AI短剧横扫海外，为什么还是不赚钱？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4122625953812483",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-22T01:15:27.039Z",
       "lang": "zh"
     },
     {
@@ -602,6 +868,20 @@
       "lang": "en"
     },
     {
+      "id": "ai-drama-insight-e349fd6d4c68",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "换模型容易，难的是长出下一个红果",
+      "titleZh": "换模型容易，难的是长出下一个红果",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4121884399982471",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-21T13:19:07.329Z",
+      "lang": "zh"
+    },
+    {
       "id": "openai-ed44e52ca650",
       "topicId": "llm-update",
       "vendorId": "openai",
@@ -783,7 +1063,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -804,14 +1084,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 5
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 7
+      "items": 10
     },
     {
       "id": "anthropic/Newsroom",
@@ -839,7 +1119,7 @@
       "vendor": "百度搭子",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -853,7 +1133,7 @@
       "vendor": "库库AI",
       "label": "官网版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "baidu-kuku/科技媒体",
@@ -881,7 +1161,7 @@
       "vendor": "豆包",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "bytedance-doubao/科技媒体",
@@ -902,7 +1182,7 @@
       "vendor": "Codex",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "codex/更新日志",
@@ -958,7 +1238,7 @@
       "vendor": "DeepSeek App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "deepseek/更新日志",
@@ -972,14 +1252,14 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "doubao-app/App Store 版本",
       "vendor": "豆包 App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-study/App Store 版本",
@@ -1112,7 +1392,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 89
+      "items": 97
     },
     {
       "id": "manus/Product 博客",
@@ -1189,7 +1469,7 @@
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "metaso/App Store 版本",
@@ -1224,7 +1504,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 7
+      "items": 2
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -1266,7 +1546,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 0
     },
     {
       "id": "openai/官方博客",
@@ -1343,7 +1623,7 @@
       "vendor": "千问办公",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "qwen-office/更新日志",
@@ -1357,7 +1637,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ramp/Product Releases",
@@ -1399,7 +1679,7 @@
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "trae-app/App Store 版本",
