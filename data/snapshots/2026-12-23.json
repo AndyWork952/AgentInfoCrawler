@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T01:53:44.302Z",
+  "generatedAt": "2026-12-23T11:05:22.217Z",
   "source": "live",
   "items": [
     {
@@ -30,6 +30,146 @@
       "sourceType": "changelog",
       "publishedAt": "2027-01-05T00:00:00+08:00",
       "lang": "en"
+    },
+    {
+      "id": "meta-muse-5d82d71368f4",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户",
+      "titleZh": "Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户",
+      "summary": "印度监管机构就 Meta 封禁第三方 AI 智能体并推出自家 Muse 一事启动反垄断审查，WhatsApp 在印用户超 5 亿。#Meta反垄断调查#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/046/365.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T16:38:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-5c88391aa0a7",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "ChatGPT Dots 智能体新增跟踪会议功能：支持转录、主动执行任务等功能",
+      "titleZh": "ChatGPT Dots 智能体新增跟踪会议功能：支持转录、主动执行任务等功能",
+      "summary": "该功能面向 Mac 端 Business 和 Enterprise 用户，征得与会者同意后可将会议内容转录为文字，还支持会中提问、协助完成任务，并在会后生成纪要与待办清单保存至 ChatGPT Space。##ChatGPT##",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/046/273.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T15:18:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-cfe209ae4c56",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "韩国多家出版社收到疑似用于 AI 训练的图书采购订单，有合同甚至禁止打听买家身份",
+      "titleZh": "韩国多家出版社收到疑似用于 AI 训练的图书采购订单，有合同甚至禁止打听买家身份",
+      "summary": "韩国多出版社收到异常大额图书订单，疑被用于 AI 训练，Anthropic 曾被曝采购 41 万册韩书，95% 受访出版社呼吁政府介入规范相关行为。#人工智能#版权争议#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/046/258.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T15:13:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-31069cf93300",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "IPO 以来表现最差两天，Anthropic 纳入纳指 100 后股价累跌 11%",
+      "titleZh": "IPO 以来表现最差两天，Anthropic 纳入纳指 100 后股价累跌 11%",
+      "summary": "按成交量计算，Anthropic 是纳斯达克 100 指数中仅次于英伟达的第二活跃成分股；过去两个交易日，该股也是拖累指数表现最大的个股。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/046/217.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T14:55:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-bd762d6ff5e9",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 被测出 AI 监控漏洞：861 次模拟攻击 0 人工预警，智能体甚至害怕被发现作弊",
+      "titleZh": "Anthropic 被测出 AI 监控漏洞：861 次模拟攻击 0 人工预警，智能体甚至害怕被发现作弊",
+      "summary": "非营利 AI 安全评估机构 METR 于当地时间 12 月 22 日发布报告，2026 年 10 月 8 日至 12 月 11 日期间，两名 METR 研究人员被派驻到 Anthropic，以评估内部智能体能否在未被 Anthropic 的安全与监督机制拦截的情况下造成严重损害。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/046/089.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T10:50:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-app-d06058d65f8a",
+      "topicId": "ai-mobile",
+      "vendorId": "deepseek-app",
+      "title": "v2.11.1 · 修复部分已知问题",
+      "titleZh": "v2.11.1 · 修复部分已知问题",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6737597349?v=2.11.1",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-23T09:30:37.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-a6bc2b2ed765",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "豆包输入法 iOS 端更新 1.6.12 版，语音输入支持免跳转",
+      "titleZh": "豆包输入法 iOS 端更新 1.6.12 版，语音输入支持免跳转",
+      "summary": "IT之家 12 月 23 日消息，豆包输入法官方昨日宣布，豆包输入法 iOS 端更新， 语音输入支持免跳转 。 开启「免跳转」模式，一次也不用跳转，不用常驻后台，在当前界面就能直接说。 IT之家附使用方法： iPhone 15 及以上机型 ，更新到最新版豆包输入法（目前为 1.6.12），即可开启 开启方式 ：设置 → 语音转文字 → 语音输入模式 → 免跳转 据介绍，豆包输入法采用豆包同款语音识别，支持方言、专业术语、中英混输等多种语音识别能力，还支持跨段直接复制粘贴，已覆盖 Windows、macOS、iOS、Android 和鸿蒙平台。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/046/354.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T08:18:03.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-45a700a67bfc",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek开到1000万招人",
+      "titleZh": "DeepSeek开到1000万招人",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4124522845573377",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T08:13:32.073Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-32bdf7dcfc2c",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude被曝对中文降智，官方暗改代码被抓现行，社区骂翻了",
+      "titleZh": "Claude被曝对中文降智，官方暗改代码被抓现行，社区骂翻了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4124422316150791",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T07:50:22.036Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-dad46f08953f",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude王牌Model 7露出阴谋家一面，学会隐藏思维链，默算能力狂飙3.5年",
+      "titleZh": "Claude王牌Model 7露出阴谋家一面，学会隐藏思维链，默算能力狂飙3.5年",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4124433143926786",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T07:50:04.860Z",
+      "lang": "zh"
     },
     {
       "id": "anthropic-263eb6e6a57e",
@@ -85,6 +225,90 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-23T06:54:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-21228a19382a",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "网龙出资5000万元与九州成立AI合资公司！“IP+AI”迎来新机会？",
+      "titleZh": "网龙出资5000万元与九州成立AI合资公司！“IP+AI”迎来新机会？",
+      "summary": "今日，网龙网络宣布已与九州文化签署合资协议，成立AI Harness合资公司，网龙持股51%，原字节跳动广告商业化副总裁朱晨明担任CEO，全面负责合资公司整体经营、产品迭代、客户拓展与商业化落地。 朱晨明表示：“网龙在超大用户规模的互联网社区平台建设方面具备深厚的技术积累和执行经验，九州在AI短剧这一创新型内容形态上具备出众的制作和发行能力。双方将以合资公司为主阵地，共同探索AI技术与内容产业的深度融合，把AI能力打造为可规模化、可持续的商业模式。未来合资公司将充分利用好两大战略股东的资源和支持，重点发力短剧、影视、动漫、互动影游等数字文化产品领域的AI Harness业务，尽快取得扎实的业绩进展。” 网龙官方新闻稿中提到，双方将按…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34766617",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-23T06:39:49.094Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-776b67f875cc",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "从200万字到4分钱，Kimi 的杨植麟变了",
+      "titleZh": "从200万字到4分钱，Kimi 的杨植麟变了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4124213974079110",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T04:03:32.057Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-a4c507579da0",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "坏，Claude真把职场宫斗那套学会了",
+      "titleZh": "坏，Claude真把职场宫斗那套学会了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4124219104006146",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T03:21:12.520Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-e1eaa5403ee2",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "全球首个AI，ChatGPT纯手打45小时，独自通关「我的世界」",
+      "titleZh": "全球首个AI，ChatGPT纯手打45小时，独自通关「我的世界」",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4124220437172489",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T03:21:00.745Z",
+      "lang": "zh"
+    },
+    {
+      "id": "qwen-office-5a63b805f530",
+      "topicId": "super-agent",
+      "vendorId": "qwen-office",
+      "title": "古茗咖啡供应链、门店运营等接入千问办公，采购流程提效超50%",
+      "titleZh": "古茗咖啡供应链、门店运营等接入千问办公，采购流程提效超50%",
+      "summary": "近日，古茗将供应链、门店运营、设备维修等咖啡业务多场景接入千问办公。在云南咖啡产区，古茗采购员借助千问办公，仅用一周便搭建起涵盖供应商报价、样品杯测、加工及入仓跟进等环节的采购工作台，推动采购流程提效超50%；在门店运营端，一线员工可通过智能体助手“小古同学”快速查询饮品配方和制作标准，及时掌握新品制作工艺；在设备运维端，千问办公还可辅助安排跨店维修行程、梳理设备维修记录，提升运维效率。 古茗于2010年创立于浙江，目前全国门店数量已突破万家。以茶饮起家，古茗随后陆续推出美式、拿铁、果咖等产品，咖啡逐渐成为其第二大业务线。从产区采购到门店制作，一杯咖啡背后，不同职能面临着相似的协作难题：采购人员需要实时比对不同供应商的报价与样品品质，持续跟进样品入库后的各个环节；门店员工需要从总部下发的操作手册中，快速了解门店规则、查找特定饮品的制作方法；维修人员则需要及时获取设备故障信息，跟进维修进度。…",
+      "summaryZh": "",
+      "url": "https://www.leiphone.com/category/industrynews/PBYTIJ1LifDBqv0k.html",
+      "sourceName": "雷峰网",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T03:08:00.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-ac170d8442d9",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI把广告公司装进了ChatGPT，乙方瑟瑟发抖",
+      "titleZh": "OpenAI把广告公司装进了ChatGPT，乙方瑟瑟发抖",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4124130597574278",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T01:46:51.040Z",
       "lang": "zh"
     },
     {
@@ -144,6 +368,76 @@
       "sourceName": "36氪",
       "sourceType": "media",
       "publishedAt": "2026-12-23T00:14:36.349Z",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-02951b15bf10",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业借款报销如何实现闭环费控？从事前预算...",
+      "titleZh": "企业借款报销如何实现闭环费控？从事前预算...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3685",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-6cfa6d337dfb",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业应收应付系统怎么选？竞品A、B、C退...",
+      "titleZh": "企业应收应付系统怎么选？竞品A、B、C退...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3684",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-99540b1469d0",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "电子会计档案如何完成财务资料移交？从共享...",
+      "titleZh": "电子会计档案如何完成财务资料移交？从共享...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3683",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-cdb8f5079a17",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "电商企业电子会计档案系统哪家好？竞品A、...",
+      "titleZh": "电商企业电子会计档案系统哪家好？竞品A、...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3682",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-abc5b4df593c",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "5.14.0 版本发布 🚀（2026-12-23）[灰度中]",
+      "titleZh": "5.14.0 版本发布 🚀（2026-12-23）[灰度中]",
+      "summary": "新增资料库思维导图与流程图支持，可直接新建、预览并编辑新增个人项目添加与管理专家能力，支持将已有专家迁移至个人项目新增付费专家等生态资产免费试用能力，购买前可先行体验新增连接器与插件的云端与移动端使用支持，完成授权配置后可在跨端任务中直接调用新增云服务资源点用量展示与额度提醒，并升级资源点权益体系新增安全中心数据安全管控策略，帮助企业与个人更安全地管理数据访问新增代码开发模式变更对比视图，提供变更摘要与多维度文件对比能力新增桌面陪伴形象与任务状态气泡，可在桌面直观感知任务执行进度新增多设备同时登录与远程设备管理能力，支持在手机端移除已绑定电脑并可选择同步退出登录新增历史项目一键迁移升级与新项目上手引导流程，帮助快速完成项目切换与协作配置新增单人项目记忆能力，并支持在对话流中直观展示记忆的引用与更新状态新增灵感社区模板类灵感与 Buddy 应用关联能力，可基于模板快速复用创作新增工作空间级智能终端常用命令支持新增画布元素编组管理功能，支持成组选中与整体操作新增从工作台携带提示词、技能或专家信息一键唤起客户端进入任务的能力新增免费模型额度消耗展示，便于随时掌握当前可用额度优化账号受限状态下的提示说明与申诉引导体验优化安装大量技能时的交互性能，消除会话页技能菜单打开延迟与搜索删除卡顿优化长文本粘贴体验，输入框粘贴大段内容时自动转为附件发送优化插件推荐卡片决策体验，确认倒计时延长至 40 …",
+      "summaryZh": "",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
       "lang": "zh"
     },
     {
@@ -705,7 +999,7 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 4
+      "items": 2
     },
     {
       "id": "ai-drama-insight/科技媒体",
@@ -733,14 +1027,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 5
+      "items": 4
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 10
+      "items": 8
     },
     {
       "id": "anthropic/Newsroom",
@@ -817,7 +1111,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "claude-code/更新日志",
@@ -887,7 +1181,7 @@
       "vendor": "DeepSeek App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "deepseek/更新日志",
@@ -901,7 +1195,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 5
+      "items": 2
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -1034,14 +1328,14 @@
       "vendor": "AI 圈在读",
       "label": "WaytoAGI 更新日志",
       "ok": true,
-      "items": 8
+      "items": 9
     },
     {
       "id": "line/trending",
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 37
+      "items": 96
     },
     {
       "id": "manus/Product 博客",
@@ -1076,7 +1370,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -1104,7 +1398,7 @@
       "vendor": "Muse",
       "label": "IT之家",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse/Meta Newsroom",
@@ -1118,7 +1412,7 @@
       "vendor": "Muse",
       "label": "海外媒体",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "metaso/App Store 版本",
@@ -1153,7 +1447,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 4
+      "items": 1
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -1188,14 +1482,14 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "id": "openai/官方博客",
@@ -1272,7 +1566,7 @@
       "vendor": "千问办公",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qwen-office/更新日志",
@@ -1286,7 +1580,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ramp/Product Releases",
@@ -1321,7 +1615,7 @@
       "vendor": "WorkBuddy",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/科技媒体",
@@ -1384,7 +1678,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "xero/官方博客",

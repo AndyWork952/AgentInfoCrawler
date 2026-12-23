@@ -1,8 +1,32 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T01:53:44.302Z",
+  "generatedAt": "2026-12-23T11:05:22.217Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-12-22",
+      "date": "2026-12-22",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "在即梦实测 Seedance 2.6、可灵 4.5、PixVerse V7、HappyWan，谁才是真神？",
+        "Sip：一款 AI 阅读黑科技产品",
+        "如何用第一性原理思维解决任何问题（扩展版）",
+        "Claude 5.6 模型的灰度实验过程",
+        "如何充分利用 Opus 5.6",
+        "如何稳定做出高质量 AI 短片？拆解我的 Orca 视频工作流",
+        "SEO 排名掉了就 AI 改？你可能连问题都找错了"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/Dgwqw6vk2iAC5vkxJRZcj3thnEf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/DRKBw6gdLixax4kFMQQcScgQnSf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/W1mRwoFbuiOcmZkCdKpcIKwRnGe?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/WDqcwZvRsirU7gk7jW7cjZtjneh?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/LJx6wVkx9ia0PakKeF6c4hYTnEs?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/H8mCwopdmiVmaukOmTdczPPln6b?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/PW8Ww4YNZiVuCfkJ73WcgRLAnwf?from=from_copylink"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-12-21",
       "date": "2026-12-21",
