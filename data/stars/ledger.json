@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:56:28.191Z",
+  "updatedAt": "2026-12-23T01:53:44.302Z",
   "entries": {
     "HKUDS/DeepTutor": [
       {
@@ -3588,6 +3588,10 @@
       {
         "date": "2026-12-22",
         "stars": 355048
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 355489
       }
     ],
     "lightpanda-io/browser": [
@@ -6618,6 +6622,10 @@
       {
         "date": "2026-12-22",
         "stars": 26522
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 26757
       }
     ],
     "ConardLi/garden-skills": [
@@ -9598,6 +9606,10 @@
       {
         "date": "2026-12-22",
         "stars": 59792
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 60021
       }
     ],
     "tailscale/tailcat": [
@@ -17918,6 +17930,10 @@
       {
         "date": "2026-12-22",
         "stars": 22224
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 22684
       }
     ],
     "stablyai/orca": [
@@ -21432,6 +21448,10 @@
       {
         "date": "2026-12-22",
         "stars": 24130
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 24391
       }
     ],
     "BaaRai/ARTEX": [
@@ -21880,6 +21900,10 @@
       {
         "date": "2026-12-22",
         "stars": 15660
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 15780
       }
     ],
     "qbittorrent/qBittorrent": [
@@ -22034,6 +22058,10 @@
       {
         "date": "2026-12-22",
         "stars": 3691
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 3778
       }
     ],
     "openai/plugins": [
@@ -22068,6 +22096,10 @@
       {
         "date": "2026-12-22",
         "stars": 12704
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 12799
       }
     ],
     "walidboulanouar/freefall": [
@@ -22304,6 +22336,10 @@
       {
         "date": "2026-12-22",
         "stars": 74980
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 75189
       }
     ],
     "aquasecurity/trivy": [
@@ -22620,6 +22656,10 @@
       {
         "date": "2026-12-22",
         "stars": 7686
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 7768
       }
     ],
     "commaai/openpilot": [
@@ -22638,6 +22678,10 @@
       {
         "date": "2026-12-22",
         "stars": 66501
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 66572
       }
     ],
     "yushu-ing/MacOverseas": [
@@ -22878,6 +22922,10 @@
       {
         "date": "2026-12-22",
         "stars": 9754
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 10493
       }
     ],
     "unitycatalog/unitycatalog": [
@@ -22912,6 +22960,10 @@
       {
         "date": "2026-12-22",
         "stars": 12892
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 13289
       }
     ],
     "Ray-lea/Argus": [
@@ -22930,6 +22982,10 @@
       {
         "date": "2026-12-22",
         "stars": 32098
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 32982
       }
     ],
     "stefaniaeth2/uncensored-ai-photo-video-generator": [
@@ -22984,6 +23040,10 @@
       {
         "date": "2026-12-22",
         "stars": 7595
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 8269
       }
     ],
     "0x4m4/hexstrike-ai": [
@@ -22994,6 +23054,10 @@
       {
         "date": "2026-12-22",
         "stars": 16317
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 16445
       }
     ],
     "immich-app/immich": [
@@ -23024,6 +23088,10 @@
       {
         "date": "2026-12-22",
         "stars": 53950
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 54225
       }
     ],
     "HKUDS/Vibe-Trading": [
@@ -23038,6 +23106,10 @@
       {
         "date": "2026-12-22",
         "stars": 42059
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 42457
       }
     ],
     "antirez/ds4": [
@@ -23162,6 +23234,10 @@
       {
         "date": "2026-12-22",
         "stars": 4556
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 5045
       }
     ],
     "google-research/harness2": [
@@ -23172,6 +23248,10 @@
       {
         "date": "2026-12-22",
         "stars": 31934
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 32483
       }
     ],
     "SnailSploit/Claude-Red": [
@@ -23188,6 +23268,10 @@
       {
         "date": "2026-12-22",
         "stars": 23600
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 23760
       }
     ],
     "ZigZagBoi1/V14.00-v14.23-Research": [
@@ -23246,6 +23330,10 @@
       {
         "date": "2026-12-22",
         "stars": 12217
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 12546
       }
     ],
     "MengTo/Skills": [
@@ -23256,6 +23344,10 @@
       {
         "date": "2026-12-22",
         "stars": 12831
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 13190
       }
     ],
     "HuskerMinion/techo5": [
@@ -23276,6 +23368,10 @@
       {
         "date": "2026-12-22",
         "stars": 11882
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 12158
       }
     ],
     "GuangYiDing/OPPO-Pad-Mini-macOS-Release": [
@@ -23348,48 +23444,80 @@
       {
         "date": "2026-12-22",
         "stars": 7039
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 8906
       }
     ],
     "nextlevelbuilder/ui-ux-pro-max-skill": [
       {
         "date": "2026-12-22",
         "stars": 166658
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 167397
       }
     ],
     "hacksider/Deep-Live-Cam": [
       {
         "date": "2026-12-22",
         "stars": 100289
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 100713
       }
     ],
     "kalil0321/reverse-api-engineer": [
       {
         "date": "2026-12-22",
         "stars": 6887
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 7927
       }
     ],
     "earendil-works/pi": [
       {
         "date": "2026-12-22",
         "stars": 128257
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 128572
       }
     ],
     "Jakubantalik/transitions.dev": [
       {
         "date": "2026-12-22",
         "stars": 7196
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 7490
       }
     ],
     "vitejs/vite": [
       {
         "date": "2026-12-22",
         "stars": 84637
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 84802
       }
     ],
     "twbs/bootstrap": [
       {
         "date": "2026-12-22",
         "stars": 175235
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 175414
       }
     ],
     "ktiays/UiUi": [
