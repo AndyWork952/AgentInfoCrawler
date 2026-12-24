@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T02:06:35.609Z",
+  "generatedAt": "2026-12-24T11:06:11.925Z",
   "source": "live",
   "items": [
     {
@@ -32,6 +32,104 @@
       "lang": "en"
     },
     {
+      "id": "openai-00fb18851319",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居",
+      "titleZh": "三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居",
+      "summary": "三星正式为 SmartThings 推出 ChatGPT 官方插件，用户安装后可通过自然语言查询设备、切换场景、触发自动化。插件基于 MCP 协议运作，目前免费提供，但智能门锁仅支持查看状态。##ChatGPT## ##智能家居##",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/047/071.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T18:09:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-5bb0344f131f",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”",
+      "titleZh": "Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”",
+      "summary": "该功能目前为 Beta 测试阶段，面向 Pro、Max、Ultra 订阅用户开放，可省去手动切换项目复制粘贴的麻烦，还支持用户授权管控通信权限。#Anthropic# #ClaudeCode#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/046/942.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T15:39:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-6f706a362926",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI 欲让 ChatGPT Dot 成为安卓手机默认助手，长按电源键即可唤醒",
+      "titleZh": "OpenAI 欲让 ChatGPT Dot 成为安卓手机默认助手，长按电源键即可唤醒",
+      "summary": "据 Android Authority 报道，OpenAI 在最新安卓版 ChatGPT 应用的代码中发现了长按电源键唤醒 Dot 的字符串。用户需先将 ChatGPT 设为默认助手，才能通过此方式直接与 Dot 对话。该功能目前尚未开放，何时推出未知。#ChatGPT#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/046/822.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T14:41:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-59aa7564c363",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "titleZh": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T10:50:37.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "ai-drama-insight-6dacc81729d1",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "TVB 进军短剧！短剧版《金枝欲孽》定档，TVB 创作总监：我们作品存量丰富，可以形成 “TV",
+      "titleZh": "TVB 进军短剧！短剧版《金枝欲孽》定档，TVB 创作总监：我们作品存量丰富，可以形成 “TV",
+      "summary": "红果短剧总编辑乐力在该活动上表示，《金枝欲孽之宫墙折柳》项目的核心思路，就是用短剧形态激活经典 IP：保留原作的人物底色、美学风格与叙事质感，同时适配竖屏的叙事节奏，在剧本打磨、表演、服化道上沿用严谨的影视制作标准，拒绝套路化流水线创作 ... TVB 创作总监邵丽琼表示，TVB 的作品存量丰富，在戏剧世界里可以形成一个「TVB 宇宙」... 这些带着回忆的 IP 衍生出来的短剧题材，放到海量短剧",
+      "summaryZh": "",
+      "url": "https://www.nbd.com.cn/articles/2026-12-24/4686690.html",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T10:27:57.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-acd5f0859d87",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元",
+      "titleZh": "Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元",
+      "summary": "科技媒体 newsweek 于 12 月 22 日发布博文，报道称开发者社区强烈反对 Anthropic 限制外部预训练研究行为，兴起名为 DeClaude 的退订 Claude 活动，号召用户以取消订阅的方式抵制 Anthropic。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/046/671.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T10:27:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-be2ffdf213f0",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "消息称 Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
+      "titleZh": "消息称 Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
+      "summary": "IT之家 12 月 24 日消息，据《晚点 LatePost》今日报道，月之暗面（Kimi）已正式组建具身智能研究团队，人员多来自 Kimi 原多模态预训练团队，目前具身智能核心团队约有 10 人， 并有一名来自灵巧手公司舞肌科技的前算法研究员于近期加入 。 据报道，Kimi 已经购入机械臂、3D 打印机并设立专门的实验空间，测试通用大模型驱动机械臂完成书写、搬动物体等基础操作。数据方案上，Kimi 同时在投入两个方向：一是仿真生成的合成数据，二是真机采集。 同时， 新加入 Kimi 的算法研究员在舞肌时曾负责研发灵巧手控制算法 ，去年在卡内基梅隆大学机器人研究所获得硕士学位，研究无人机与机械臂的协同控制，同年进入清华大学交叉信息研究院攻读博士，方向为人形机器人的运动控制与灵巧操作。 据IT之家此前援引《财经》杂志消息 ，月之暗面近期在秘密接触具身智能人才，相比专攻大语言模型或具身基座模型…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/047/100.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T10:25:42.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-418773650c63",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -43,6 +141,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-24T10:04:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "qoder-app-c8cc17d8ca5a",
+      "topicId": "ai-mobile",
+      "vendorId": "qoder-app",
+      "title": "v2.2.1 · 修复多个已知问题，优化使用体验",
+      "titleZh": "v2.2.1 · 修复多个已知问题，优化使用体验",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://apps.apple.com/cn/app/id6768317705?v=2.2.1",
+      "sourceName": "App Store 版本",
+      "sourceType": "release-note",
+      "publishedAt": "2026-12-24T09:44:13.000Z",
       "lang": "zh"
     },
     {
@@ -74,6 +186,20 @@
       "lang": "zh"
     },
     {
+      "id": "anthropic-15e7967dfc93",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应",
+      "titleZh": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4125738043707908",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T07:35:09.098Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-3f03ec538b07",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -99,6 +225,79 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-24T06:51:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-hunyuan-d33ef01b7615",
+      "topicId": "llm-update",
+      "vendorId": "tencent-hunyuan",
+      "title": "腾讯开源 Hy4.1 flash，混元系列迄今性价比最高的多模态模型",
+      "titleZh": "腾讯开源 Hy4.1 flash，混元系列迄今性价比最高的多模态模型",
+      "summary": "腾讯刚刚发布并开源了混元 Hy4.1 flash，称该版本通过进一步扩大后训练的规模，在日常办公、前端生成和电脑操作三类任务上实现了显著改进，同时维持了上一代 Hy4 flash 的定价，Hy4 的价格也没有变。同一批发布里还有 Hy4.1 flash-INT4 量化版。 根据官方介绍，Hy4.1 flash 是混元系列迄今性价比最高的多模态模型，原生支...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/504513/hunyuan-hy-4-1-flash",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T06:37:22.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "hongguo-069277664764",
+      "topicId": "ai-drama",
+      "vendorId": "hongguo",
+      "title": "180亿播放之后，《持械入宋》接连落地两项合作",
+      "titleZh": "180亿播放之后，《持械入宋》接连落地两项合作",
+      "summary": "近日，一部“三无草台班子”——无资本、无投流、无科班的AI仿真人剧《持械入宋》， 接连落地两项合作 ： 12月22日，它与小米Redmi推出品牌定制番外《持机入宋》。 次日晚间，华谊兄弟官宣，将联合《持械入宋》总策划张汉生、挖金客共同开发AI电影《狄仁杰之持械入唐》（暂定名）。 一部草根跑出的爆款短剧，正在跳出短剧流量的局限，验证AI短剧IP商业化的更多可能性。 1.与小米品牌定制番外：短剧IP商业价值的验证 《持械入宋》是瑾叶剧场（老十一剧场）制作的AI仿真人历史穿越短剧，改编自番茄小说作者“茶根儿”的同名小说，讲述五名现代特战队员携械落入北宋末年的故事。 截至12月16日，该剧前11季共1100多集， 全网播放量突破180亿次 …",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34775732",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-24T06:03:41.156Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-47f05f6d3131",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "超一年没手写代码，团队连长期路线图都取消了，Claude Code 之父公开最新AI编程工作流",
+      "titleZh": "超一年没手写代码，团队连长期路线图都取消了，Claude Code 之父公开最新AI编程工作流",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4125665777160704",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T03:39:20.455Z",
+      "lang": "zh"
+    },
+    {
+      "id": "meta-muse-792dfe0dc7b8",
+      "topicId": "super-agent",
+      "vendorId": "meta-muse",
+      "title": "让我的 AI 跟你的 AI 约饭，微信和 Muse 怎么都想干这事",
+      "titleZh": "让我的 AI 跟你的 AI 约饭，微信和 Muse 怎么都想干这事",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4125591131181577",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T02:39:43.045Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-e9f375e9c270",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude Code之父自曝已告别命令行",
+      "titleZh": "Claude Code之父自曝已告别命令行",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4125494060126976",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T01:45:43.118Z",
       "lang": "zh"
     },
     {
@@ -144,6 +343,20 @@
       "lang": "zh"
     },
     {
+      "id": "ai-drama-insight-6ba7d7c65187",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "2026短剧巨变之年：AI超创上桌，真人演员失业",
+      "titleZh": "2026短剧巨变之年：AI超创上桌，真人演员失业",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4125027872527106",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-24T00:15:18.434Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-c1a7c572eb0f",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -156,6 +369,76 @@
       "sourceType": "media",
       "publishedAt": "2026-12-24T00:05:00.000Z",
       "lang": "en"
+    },
+    {
+      "id": "google-antigravity-a00ea29b7d86",
+      "topicId": "ai-coding",
+      "vendorId": "google-antigravity",
+      "title": "Antigravity v2.43.1 · Restores the Language setting in Appearance for returning signed-in users.",
+      "titleZh": "Antigravity v2.43.1 · Restores the Language setting in Appearance for returning signed-in users.",
+      "summary": "**Fixes:** Restores the Settings > Appearance > Language menu after sign-in and late configuration updates without requiring a restart or re-authentication. ---",
+      "summaryZh": "",
+      "url": "https://antigravity.google/docs/changelog/#v2.43.1",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-12-24T00:00:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "maycur-3891cd3f3680",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "发票查验完成后如何开展电子会计档案四性检...",
+      "titleZh": "发票查验完成后如何开展电子会计档案四性检...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3698",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-24T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-362ee2094b8a",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业电子会计档案如何管理敏感财务资料？竞...",
+      "titleZh": "企业电子会计档案如何管理敏感财务资料？竞...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3697",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-24T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-1f8180fe533b",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "专业服务企业电子会计档案如何建设？从项目...",
+      "titleZh": "专业服务企业电子会计档案如何建设？从项目...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3696",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-24T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-2d2ac02cb9d8",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "年终结账期间电子会计档案系统怎么选？竞品...",
+      "titleZh": "年终结账期间电子会计档案系统怎么选？竞品...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3695",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-24T00:00:00+08:00",
+      "lang": "zh"
     },
     {
       "id": "ai-drama-insight-d5d4a498de3e",
@@ -183,6 +466,20 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-23T23:45:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "baidu-kuku-9edb031e6295",
+      "topicId": "super-agent",
+      "vendorId": "baidu-kuku",
+      "title": "网页端 1.23.0 版本发布（构建于 12-23 22:19）",
+      "titleZh": "网页端 1.23.0 版本发布（构建于 12-23 22:19）",
+      "summary": "官网首页声明的当前 Web 版版本号为 1.23.0，构建时间 2026-12-23 22:19:36。官网不公布变更明细，这条只记发版节点，具体改了什么要看后续报道或官方公告。",
+      "summaryZh": "",
+      "url": "https://kukuai.cn/?v=1.23.0",
+      "sourceName": "官网版本",
+      "sourceType": "changelog",
+      "publishedAt": "2026-12-23T22:19:00+08:00",
       "lang": "zh"
     },
     {
@@ -521,7 +818,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -542,14 +839,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 6
+      "items": 5
     },
     {
       "id": "anthropic/Newsroom",
@@ -577,7 +874,7 @@
       "vendor": "百度搭子",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "baidu-ernie/官方博客",
@@ -591,7 +888,7 @@
       "vendor": "库库AI",
       "label": "官网版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "baidu-kuku/科技媒体",
@@ -696,7 +993,7 @@
       "vendor": "DeepSeek App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "deepseek/更新日志",
@@ -710,7 +1007,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -759,7 +1056,7 @@
       "vendor": "Antigravity",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "google-antigravity/海外媒体",
@@ -850,7 +1147,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 97
+      "items": 92
     },
     {
       "id": "manus/Product 博客",
@@ -885,7 +1182,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -906,14 +1203,14 @@
       "vendor": "Muse",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "meta-muse/IT之家",
       "vendor": "Muse",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "meta-muse/Meta Newsroom",
@@ -997,14 +1294,14 @@
       "vendor": "ChatGPT",
       "label": "36氪",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "openai/IT之家",
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "id": "openai/官方博客",
@@ -1018,7 +1315,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "perplexity-computer/官方博客",
@@ -1046,7 +1343,7 @@
       "vendor": "Qoder App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -1067,7 +1364,7 @@
       "vendor": "夸克",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qwen-app/App Store 版本",
@@ -1095,7 +1392,7 @@
       "vendor": "千问办公",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "ramp/Product Releases",
@@ -1123,7 +1420,7 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/更新日志",
