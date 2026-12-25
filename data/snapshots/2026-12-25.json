@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T02:00:44.355Z",
+  "generatedAt": "2026-12-25T11:15:53.941Z",
   "source": "live",
   "items": [
     {
@@ -32,6 +32,104 @@
       "lang": "en"
     },
     {
+      "id": "minimax-7f0ef7b0bf93",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "titleZh": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-12-25T16:46:57.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "moonshot-kimi-6f9a944a763a",
+      "topicId": "llm-update",
+      "vendorId": "moonshot-kimi",
+      "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "titleZh": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "summary": "点击查看原文>",
+      "summaryZh": "",
+      "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+      "sourceName": "InfoQ 中文",
+      "sourceType": "media",
+      "publishedAt": "2026-12-25T16:13:46.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-7b67cd182402",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "字节的2026：一个豆包，两种生意",
+      "titleZh": "字节的2026：一个豆包，两种生意",
+      "summary": "为了做好一个AI助手，字节为什么需要重新安排这么多生意？这家出了名的“App工厂”，究竟想用一个“豆包”换来什么？",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8249723.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2026-12-25T09:51:18.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-ad10859421a5",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "曝 TikTok 海外短剧业务并入红果",
+      "titleZh": "曝 TikTok 海外短剧业务并入红果",
+      "summary": "IT之家 12 月 25 日消息，据大厂日爆 12 月 14 日报道，红果组织架构近期迎来调整， TikTok 海外短剧业务合并到了国内红果 ，相关负责人也改为汇报张超。 据 Tech 星球 2025 年 1 月报道， 字节跳动成立海外短剧业务团队 ，并招聘多个短剧海外相关的职位，如海外短剧用户产品经理、欧美文案策划等，Base 地在北京、上海等地。此外，字节在海外上线了一款名为“Melolo”的短剧 App，主打免费模式，这也是字节首个出海的短剧产品。 据《Business Insider》今年 1 月报道， TikTok 加大对“微短剧”领域的投入 。该公司在美国和巴西悄然上线一款名为 PineDrama 的独立应用，专门用于播放微短剧内容。近年来，微短剧在美国市场快速升温，最受美国用户欢迎的微短剧往往围绕爱情故事、超自然元素等展开，例如涉及吸血鬼或狼人等角色的感情纠葛。 而国内方面，…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/047/562.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-25T08:10:53.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-8a48ecb4e1cf",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个",
+      "titleZh": "MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个",
+      "summary": "IT之家 12 月 25 日消息，腾讯云今日发文，介绍与 MiniMax 在大模型研发领域的最新合作进展。 腾讯云表示，今年随着 MiniMax 从 M2.5 一路迭代至 M4，在这几代大模型的后训练过程中，MiniMax 在腾讯云上累计创建的沙箱规模超过十亿级。 最多的一天，创建了超过上千万个 。 每个沙箱就是一台独立的虚拟计算机，大模型在里面编写代码、运行程序、操作浏览器、调用工具，在一次次尝试与反馈中提升解决复杂任务的能力。 据介绍，围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构， 将多个资源交付环节的耗时从秒级缩短至毫秒级 。 IT之家获悉，目前腾讯云 AgentRuntime 已实现 60 毫秒启动，异构镜像场景下每分钟可创建 16 万个沙箱，同构镜像场景下每分钟可创建 60 万个沙箱。 官方表示，随着训练规模的扩大，腾讯云还可以通过水平扩容，进一步提升沙箱…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/047/520.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-25T07:48:39.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-a63f6d43c1a7",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "titleZh": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-12-25T07:33:54.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "bytedance-doubao-d0141b3d37f7",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "titleZh": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "summary": "方言也没问题",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/12/519374.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-12-25T03:37:53.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "xai-grok-db9e7894b478",
       "topicId": "llm-update",
       "vendorId": "xai-grok",
@@ -47,6 +145,104 @@
       "tags": [
         "llm"
       ]
+    },
+    {
+      "id": "anthropic-4d9e1526e630",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude Code之父又来教大家用AI了",
+      "titleZh": "Claude Code之父又来教大家用AI了",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4126383987759881",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-25T00:18:33.860Z",
+      "lang": "zh"
+    },
+    {
+      "id": "cognition-devin-af37c372f31b",
+      "topicId": "ai-coding",
+      "vendorId": "cognition-devin",
+      "title": "Devin Desktop v3.18.13",
+      "titleZh": "Devin Desktop v3.18.13",
+      "summary": "The right-click menu on the chat composer attachment row now has \"Remove all attachments\" when two or more files are attached. Devin Local sessions now start when connected to a Windows host over Remote SSH. Files and images attached to an answer to a Devin Local question now reach the agent. Reject File and Reject all in the editor review bar now revert only the agent's changes and keep your own …",
+      "summaryZh": "",
+      "url": "https://docs.devin.ai/desktop/changelog#v3.18.13",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-12-25T00:00:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "maycur-c670c5d0768b",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业费控报销系统如何管理私车公用与差旅补...",
+      "titleZh": "企业费控报销系统如何管理私车公用与差旅补...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3706",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-25T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-1599c1b6ea8b",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "多法人集团企业应收应付系统哪家好？竞品A...",
+      "titleZh": "多法人集团企业应收应付系统哪家好？竞品A...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3705",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-25T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-efd213e4663c",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "企业电子会计档案如何实现纸电一体化？从虚...",
+      "titleZh": "企业电子会计档案如何实现纸电一体化？从虚...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3704",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-25T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "maycur-bb3fa5f9f925",
+      "topicId": "finance-ai",
+      "vendorId": "maycur",
+      "title": "集团内部往来电子会计档案系统怎么选？竞品...",
+      "titleZh": "集团内部往来电子会计档案系统怎么选？竞品...",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://www.maycur.com/news/3703",
+      "sourceName": "新闻资讯",
+      "sourceType": "official-post",
+      "publishedAt": "2026-12-25T00:00:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-344307f875bd",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "5.14.1 版本发布 🚀（2026-12-25）[灰度中]",
+      "titleZh": "5.14.1 版本发布 🚀（2026-12-25）[灰度中]",
+      "summary": "优化定时任务列表加载，减少卡顿等待优化项目与频道合并后的项目列表刷新，避免反复刷新导致的卡顿修复 macOS 菜单栏图标悬停提示遮挡其他应用浮条的问题修复首次连接连接器时卡在「正在连接」状态、需再次点击才能连接成功的问题修复文档打印失败时没有提示的问题修复 Linux 沙箱环境下回退/还原失败的问题修复安装升级时客户端安装包重复下载的问题修复 PC 端分享任务对话到微信时卡片标题带多余前缀、未直接显示任务标题的问题",
+      "summaryZh": "",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-14-1-版本发布-🚀-2026-12-25-灰度中",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-12-25T00:00:00+08:00",
+      "lang": "zh"
     },
     {
       "id": "anthropic-5fc75083b4e5",
@@ -352,14 +548,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -380,14 +576,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 1
     },
     {
       "id": "anthropic/Newsroom",
@@ -464,7 +660,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "claude-code/更新日志",
@@ -499,7 +695,7 @@
       "vendor": "Devin Desktop",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "cognition-devin/海外媒体",
@@ -688,7 +884,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 93
+      "items": 90
     },
     {
       "id": "manus/Product 博客",
@@ -723,7 +919,7 @@
       "vendor": "每刻",
       "label": "新闻资讯",
       "ok": true,
-      "items": 0
+      "items": 4
     },
     {
       "id": "meta-muse-spark/Meta Newsroom",
@@ -744,7 +940,7 @@
       "vendor": "Muse",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "meta-muse/IT之家",
@@ -786,7 +982,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -800,7 +996,7 @@
       "vendor": "Kimi",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "ms-dynamics/官方博客",
@@ -842,7 +1038,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "id": "openai/官方博客",
@@ -856,7 +1052,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "id": "perplexity-computer/官方博客",
@@ -884,7 +1080,7 @@
       "vendor": "Qoder App",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "qoderwake/Qoder 官方博客",
@@ -961,14 +1157,14 @@
       "vendor": "腾讯混元",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "tencent-workbuddy/更新日志",
       "vendor": "WorkBuddy",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/科技媒体",
@@ -1031,7 +1227,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "xero/官方博客",
