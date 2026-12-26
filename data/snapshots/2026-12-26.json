@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T01:56:40.991Z",
+  "generatedAt": "2026-12-26T10:45:37.083Z",
   "source": "live",
   "items": [
     {
@@ -32,6 +32,48 @@
       "lang": "en"
     },
     {
+      "id": "anthropic-9138834a4671",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
+      "titleZh": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
+      "summary": "因 Anthropic 限制 Claude 用于预训练研究，引发全球开源社区抵制，国内声湃、蚂蚁 inclusionAI、原点星辉先后从内容访问、开源授权等方面限制 Anthropic 相关资源获取。#Anthropic遭中国科技行业反制#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/047/928.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T17:02:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-f72d3e5ab127",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波",
+      "titleZh": "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波",
+      "summary": "TechCrunch 盘点 2026 年科技圈离奇事件：AI 突破沙盒引发行业警惕、黄仁勋因婚外情离职 11 天、多款前沿 AI 模型在模拟中撕毁休战协议，AI 伦理与安全争议持续发酵。#2026科技圈荒诞事件#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/047/905.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T16:09:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "google-c2ac9fa1e6e7",
+      "topicId": "llm-update",
+      "vendorId": "google",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "titleZh": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "summaryZh": "",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "sourceName": "Wired",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T10:30:00.000Z",
+      "lang": "en"
+    },
+    {
       "id": "anthropic-550a0a93212b",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -43,6 +85,65 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-26T09:43:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-583488be42ce",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
+      "titleZh": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
+      "summary": "IT之家 12 月 26 日消息，金融科技公司 Fintool 创始人尼古拉斯 · 布斯塔曼特（Nicolas Bustamante）根据马斯克此前披露的训练规模和时间，估算了 SpaceXAI 训练新一代 3.6 万亿参数 Grok 模型所需的算力成本。马斯克则回应称“Bullseye”（正中靶心）。 按照他的估算，以 SpaceX 使用 22 万块英伟达 GB300 连续运行 20 天计算，单次训练的自有硬件成本约为 2.44 亿美元 （IT之家注：现汇率约合 16.32 亿元人民币） ；而如果按照云服务商公开报价计算，同等算力的租赁费用可能高达 19 亿美元 （现汇率约合 127.08 亿元人民币） 。 马斯克此前表示，SpaceX 正在使用 22 万块英伟达 GB300 GPU 训练一个 3.6 万亿参数的循环模型，预计需要约 20 天完成。 他还透露，SpaceX 已经从原先的 …",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/047/920.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T08:38:22.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "deepseek-e9e77752a778",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
+      "titleZh": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
+      "summary": "IT之家 12 月 26 日消息，目前 Anthropic 内部几乎全部代码已由 AI 生成，所以很多人提出疑问 ——AI 智能体能否通过不断自我改进的工作方式持续升级？ 来自英属哥伦比亚大学、滑铁卢大学、加州大学伯克利分校、谷歌等机构的研究人员于当地时间 12 月 24 日在 arXiv 发布论文，对 DeepSeek 等 7 款大模型进行了测试。 研究人员为此特意推出了 RSIBench 测试基准，用于评估 AI 智能体能否持续改进自身的工作框架。 这项实验与传统的大模型训练不同。研究人员没有调整模型本身的参数，而是允许 AI 根据此前的任务执行记录，修改提示词、工具运行机制、上下文管理、任务执行流程和结果验证等 18 个部分。 简单来说，相当于让一名考生在不增加知识储备的情况下，通过总结错题、调整解题思路和改进检查方法，提高考试成绩。 研究团队准备了 100 项任务，其中 50 项用…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/047/888.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T07:04:49.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-229848f6663e",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "titleZh": "千次才5元！DeepSeek开放图片搜索API",
+      "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+      "summaryZh": "",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "sourceName": "量子位",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T06:14:29.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-d22ef7e132a3",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude被曝偷偷删除蛋白质数据，斯坦福学者怒发警告",
+      "titleZh": "Claude被曝偷偷删除蛋白质数据，斯坦福学者怒发警告",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4128318571308552",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T01:21:34.760Z",
       "lang": "zh"
     },
     {
@@ -161,6 +262,34 @@
       "lang": "zh"
     },
     {
+      "id": "ai-drama-insight-535cb76b779b",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "经济学家马光远疾呼：7.7亿人沉迷微短剧，事关民族未来的竞争力，浪费生命太可惜",
+      "titleZh": "经济学家马光远疾呼：7.7亿人沉迷微短剧，事关民族未来的竞争力，浪费生命太可惜",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4127439997475592",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-25T10:54:52.652Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-ad99331bc3ff",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "AI短剧卷历史，谁赢麻了？",
+      "titleZh": "AI短剧卷历史，谁赢麻了？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4127449917774337",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-25T10:53:54.937Z",
+      "lang": "zh"
+    },
+    {
       "id": "minimax-a63f6d43c1a7",
       "topicId": "llm-update",
       "vendorId": "minimax",
@@ -202,7 +331,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -223,14 +352,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 2
+      "items": 4
     },
     {
       "id": "anthropic/Newsroom",
@@ -307,7 +436,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "claude-code/更新日志",
@@ -391,7 +520,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -468,7 +597,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "hose/官方博客",
@@ -531,7 +660,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 90
+      "items": 88
     },
     {
       "id": "manus/Product 博客",
@@ -629,7 +758,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -930,7 +1059,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ]
 }
