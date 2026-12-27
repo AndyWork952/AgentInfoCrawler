@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T01:07:34.156Z",
+  "generatedAt": "2026-12-27T10:52:35.754Z",
   "source": "live",
   "items": [
     {
@@ -30,6 +30,82 @@
       "sourceType": "changelog",
       "publishedAt": "2027-01-05T00:00:00+08:00",
       "lang": "en"
+    },
+    {
+      "id": "anthropic-881075a61834",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude",
+      "titleZh": "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude",
+      "summary": "首尔大学生命科学部副教授马丁 · 施泰因内格近日宣布停止使用 Anthropic AI 模型 Claude。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/048/160.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-27T15:12:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-a551b5895acf",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "9 小时连发 3 版本 DeepSeek Harness 疯狂更新：大的真快了",
+      "titleZh": "9 小时连发 3 版本 DeepSeek Harness 疯狂更新：大的真快了",
+      "summary": "本年度还有最后 4 天，国产大模型还有 2 个旗舰产品发布的机会，本来预期是智谱 GLM-5.5，但现在看来 DeepSeek V4.1 Pro 也有可能，DeepSeek Harness 更是连发三版本 ... DeepSeek Harness 在 0.3.4 版之后很快发了 0.4.0-alpha.1，这已经够卷了，没想到过去的这一天才是真疯狂，昨天下午才发了 0.4.0-alpha.2，今天",
+      "summaryZh": "",
+      "url": "https://news.mydrivers.com/1/1176/1176345.htm",
+      "sourceName": "Readhub",
+      "sourceType": "media",
+      "publishedAt": "2026-12-27T10:22:22.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-a6dac376ea38",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶",
+      "titleZh": "特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶",
+      "summary": "IT之家 12 月 27 日消息，据特斯拉软件追踪平台 Teslascope 以及科技媒体 Not a Tesla App 报道，特斯拉已于美国当地时间 12 月 25 日开始向早期体验用户推送版本号为 2026.44.25.15 的软件更新，其中包含最新的 FSD (Supervised) v15.2。此前，特斯拉官方 X 账号已于美国当地时间 12 月 24 日提前预览了新版本的点选泊车特性，员工车辆则在平安夜率先收到测试版本。 从目前公开的更新日志来看， FSD v15.2 带来了两项备受关注的新交互方式：Tap to Go（点选即行 / 点选停车位）和 Start Self-Driving with Grok（通过 Grok 语音启动辅助驾驶）。 在 Tap to Go 功能下，用户只需在车机 Reality View 实景视图中点击任意位置，FSD (Supervised) 就会…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/048/161.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-27T07:12:36.000Z",
+      "lang": "zh",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-31147acff354",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
+      "titleZh": "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
+      "summary": "IT之家 12 月 27 日消息，埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日晚（北京时间 12 月 27 日）在 X 平台连续回复互动时，进一步披露了下一代 AI 模型 Grok 4.8 的最新基准对比与研发进展。 Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）在 X 平台转发了一则有关谷歌“Gemini 4 Neon 2 泄露基准测试”的帖子，并表示很高兴看到 Gemini Neon 排名上升，期待下一代 Grok 模型很快也能在榜单上跃升。马斯克随后回复称：“ Grok 4.8 在多项基准测试中已经超越了 Neon，但如果 Neon 2 的数据属实，我们可能需要 3.6T（3.6 万亿参数）模型才能与 Neon 2 匹敌。 ”（结合上下文，原帖英文将“beating”误拼为“bearing”） 约半小时后，马斯克在自己上述回复下追加…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/048/139.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-27T06:47:24.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "ai-drama-insight-23d75bc48195",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%",
+      "titleZh": "今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%",
+      "summary": "IT之家 12 月 27 日消息，据央视财经今日报道，国家广播电视总局数据显示，今年前 10 个月， 全国上线微短剧近 55 万部 ，是去年全年的近 17 倍（同比增幅约 1600%），其中 AI 剧超过 94%。 研究机构数据显示，2026 年 1—11 月，海外短剧 App 内购收入约 27.22 亿美元 （IT之家注：现汇率约合 182.11 亿元人民币） ，App 双端下载量约 27.1 亿次。最新发布的《中国互联网络发展状况统计报告》显示， 我国微短剧海外应用已突破 300 款 ，预计 2026 年出海规模将达 60 亿至 90 亿美元 （现汇率约合 401.42 亿至 602.13 亿元人民币） 。 DataEye 研究院总监刘尊表示，截至目前， 中国微短剧出海剧目数已经超过 30 万部 。据预估，2026 年海外微短剧市场规模大概为 100 亿美元 （现汇率约合 669.03…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/048/119.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-27T06:36:35.000Z",
+      "lang": "zh"
     },
     {
       "id": "ai-drama-insight-38ceded1f536",
@@ -199,7 +275,7 @@
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -220,14 +296,14 @@
       "vendor": "Claude",
       "label": "36氪",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "anthropic/IT之家",
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 2
     },
     {
       "id": "anthropic/Newsroom",
@@ -373,9 +449,8 @@
       "id": "deepseek-app/App Store 版本",
       "vendor": "DeepSeek App",
       "label": "App Store 版本",
-      "ok": false,
-      "items": 0,
-      "error": "抓取失败 https://apps.apple.com/cn/app/id6737597349 — HTTP 429 Too Many Requests"
+      "ok": true,
+      "items": 0
     },
     {
       "id": "deepseek/更新日志",
@@ -466,7 +541,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "hose/官方博客",
@@ -529,7 +604,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 90
+      "items": 86
     },
     {
       "id": "manus/Product 博客",
@@ -613,9 +688,8 @@
       "id": "metaso/App Store 版本",
       "vendor": "秘塔AI搜索",
       "label": "App Store 版本",
-      "ok": false,
-      "items": 0,
-      "error": "抓取失败 https://apps.apple.com/cn/app/id6478196963 — HTTP 429 Too Many Requests"
+      "ok": true,
+      "items": 0
     },
     {
       "id": "minimax/官方博客",
@@ -663,9 +737,8 @@
       "id": "nami-ai/App Store 版本",
       "vendor": "纳米AI",
       "label": "App Store 版本",
-      "ok": false,
-      "items": 0,
-      "error": "抓取失败 https://apps.apple.com/cn/app/id6737763506 — HTTP 429 Too Many Requests"
+      "ok": true,
+      "items": 0
     },
     {
       "id": "onestream/官方博客",
@@ -875,7 +948,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "xero/官方博客",
