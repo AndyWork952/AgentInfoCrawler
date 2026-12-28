@@ -1,8 +1,30 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T01:51:45.724Z",
+  "generatedAt": "2026-12-28T12:43:30.678Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-12-27",
+      "date": "2026-12-27",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "12.21—12.27｜本周顶级 AI 论文",
+        "2027 春节 AI 轻游戏赛道实战拆解：全平台变现账本、上架路径与视频复刻提示词全案",
+        "如何把更大的任务交给 Claude Code【译】",
+        "KV Cache 管理：大模型如何优化内存并加速推理",
+        "KV Cache 背后的数学：为什么每个 token 要花 128 KB 内存",
+        "从智能体轨迹记录到智能体行为轨迹"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/T8cGwfe3ZihVaakxv6qcx8NunJe?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/IZiywgqtsi91IukNUr4crVMqnDf?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/UEvKw5Mgsi9b7pke9L4cK05Pnac?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/FG3sw4gPNi5uZQkKKs0c1QpqnEs?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/T5cgw77nKiW6yxkJ34jcMdQHnQg?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/UpoMwgw0aiNwmrk2zagcU3ltnQd?from=from_copylink"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-12-26",
       "date": "2026-12-26",
