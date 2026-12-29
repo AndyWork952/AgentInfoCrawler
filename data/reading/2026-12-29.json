@@ -1,8 +1,34 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T04:05:02.123Z",
+  "generatedAt": "2026-12-29T11:54:04.029Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-12-28",
+      "date": "2026-12-28",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "MAGI-2 正式开源！",
+        "GEO 开源 Prompt Research：让 Agent 一条命令就能用",
+        "逼AI优化100倍！看懂xQc和土豆姐后，我把许愿式编程升到2.0。",
+        "全流程拆解：如何用手机实拍做参考生成可控的AI视频",
+        "我们该怎样告别呢？我们的2026",
+        "别真去大睡了，AI不会等你",
+        "用AI复盘一年的微信聊天记录！我把工具开源了（附教程）",
+        "超干货！AI+3D小白教程：从0到1入门3D建模（含提示词）"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/KG71wyPbHi3WsSkPs7ncyVY1n1V?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/AxPvw5q2niykkHkB6xZcFWLJnbb?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/OxOnwgYj8ijjpqkV2YbckDB3nte?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/Zl9ZwnVKYi2UbGkojMxc7zj0nch?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/PHlswKgmZiEwyCkF3sucPbahnkh?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/GqQ4ws8Nki0JlMkPJqecF2XsnUg?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/SxeowgaxKi9RX8ksdtHcNawinTh?from=from_copylink",
+        "https://waytoagi.feishu.cn/wiki/UsvfwqdoUiaCGskjs50c5uqynoe?from=from_copylink"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-12-27",
       "date": "2026-12-27",
