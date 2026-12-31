@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T02:03:55.697Z",
+  "generatedAt": "2026-12-31T11:48:22.104Z",
   "source": "live",
   "items": [
     {
@@ -32,6 +32,34 @@
       "lang": "en"
     },
     {
+      "id": "anthropic-8a9db73c151b",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic CEO 阿莫迪：2027 年将把安全放在首位，哪怕牺牲 AI 模型研发速度",
+      "titleZh": "Anthropic CEO 阿莫迪：2027 年将把安全放在首位，哪怕牺牲 AI 模型研发速度",
+      "summary": "阿莫迪回应外界质疑，直言若知识产权和模型能被轻易窃取，技术领先就毫无意义。他强调 Anthropic 已把顶尖研发人员调往安全部门，并计划明年 1 月进一步加码投入，还呼吁全行业就安全水平展开良性竞争。#Anthropic# #AI安全#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/401.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-31T16:23:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-599daa7b5f21",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Claude 偷偷采集“电脑指纹”，Anthropic 遭用户起诉",
+      "titleZh": "Claude 偷偷采集“电脑指纹”，Anthropic 遭用户起诉",
+      "summary": "两名 Claude 付费用户向加州联邦法院提起拟议集体诉讼，指控 Anthropic 借例行更新在桌面端暗中运行设备检测程序“Umber Finch”，采集硬件序列号、TPM 公钥及安全设置等信息，涉嫌构成设备指纹。Anthropic 承认代码范围超出所需，称测试覆盖不到 10% 个人账号，正删除数据。#Anthropic遭集体诉讼#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/394.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-31T16:00:00+08:00",
+      "lang": "zh"
+    },
+    {
       "id": "openai-05edf7a82369",
       "topicId": "llm-update",
       "vendorId": "openai",
@@ -60,6 +88,20 @@
       "lang": "zh"
     },
     {
+      "id": "ai-drama-insight-4c5ab116f440",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "“我爸刷 AI 短剧刷魔怔了”：父亲把亲女儿当“心机女”、把女婿当“抢房贼”",
+      "titleZh": "“我爸刷 AI 短剧刷魔怔了”：父亲把亲女儿当“心机女”、把女婿当“抢房贼”",
+      "summary": "IT之家 12 月 31 日消息，广州日报本月报道，AI 短剧正越来越多地占据部分老年人的日常生活。有人每天观看四五个小时，有人刷到凌晨一两点。 还有人把剧中的婆媳矛盾、家产争夺和“逆袭”情节带入现实，与家人产生隔阂。 案例一：68 岁阿姨每天花四五个小时刷短剧 68 岁的徐姨几年前从北方来到南方，帮忙照看孙辈。随着孙辈长大，电视被占用，她转向手机，看短剧的时间从每天一两个小时增至四五个小时。 她曾向儿子展示一条 AI 短剧的宣传视频，暗示“婆婆被儿媳欺负”。儿子解释这是 AI 生成的，她却半信半疑。 案例二：父亲把女儿当成剧中的“心机女”，女婿是图谋房车的“假想敌” 博主张静（化名）的父亲退休后开始看短剧，至今约一年。前半年看的是真人短剧，后半年转向 AI 短剧。 渐渐地，他分不清剧情和生活。在他眼里，女儿成了觊觎家产的“心机女”，又像是被丈夫家暴、却反过来帮着欺负父母的人。女婿则被他当…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/412.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2026-12-31T08:40:58.000Z",
+      "lang": "zh"
+    },
+    {
       "id": "anthropic-77c6e57b1128",
       "topicId": "llm-update",
       "vendorId": "anthropic",
@@ -85,6 +127,149 @@
       "sourceName": "IT之家",
       "sourceType": "media",
       "publishedAt": "2026-12-31T07:05:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-d6039d6cfc0f",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "连 DeepSeek 研究员都要转业，我们该怎么办？",
+      "titleZh": "连 DeepSeek 研究员都要转业，我们该怎么办？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4135446539626243",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-31T05:04:10.662Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-a2cb71bb0246",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "6858个频道、2711亿次播放、电视端观看超9成！YouTube微短剧生态全面揭秘",
+      "titleZh": "6858个频道、2711亿次播放、电视端观看超9成！YouTube微短剧生态全面揭秘",
+      "summary": "近期，未来电视有限公司围绕YouTube平台中国微短剧频道开展专项数据调研，DataEye研究院整理调研内容如下： 一、YouTube频道生态具备一定规模 本次调研从多维度进行梳理，形成近7000条频道分类记录。 具体来看，6858条频道记录累计播放量约2711亿次，订阅量合计约9.87亿，发布视频约384.2万条，这意味着在YouTube平台，中国微短剧已经形成较为庞大的内容供给和传播网络。 未来电视指出，海外运营的重点正从单部作品的流量获取，逐渐转向频道持续经营和用户沉淀。 值得注意的是，此前YouTube官方披露数据已凸显微短剧在平台形成一定规模。 2026年上半年，YouTube微短剧播放量超过65亿次，观看时长同比增长超5…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34821510",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-31T04:52:02.393Z",
+      "lang": "zh"
+    },
+    {
+      "id": "douyin-drama-294906522339",
+      "topicId": "ai-drama",
+      "vendorId": "douyin-drama",
+      "title": "从“拼剧组”到“争个体”：短剧大厂为何扎堆押注OPC？",
+      "titleZh": "从“拼剧组”到“争个体”：短剧大厂为何扎堆押注OPC？",
+      "summary": "2026年下半年，短剧行业的竞争坐标正在换挡。 过去比的是谁养的剧组更大、投流池更深、上线节奏更密；现在，越来越多头部公司开始比另一件事：谁能更稳地托住单人创作者，让他从有想法走到有分账，谁将在市场中获得更多的生态位。 12月起，不少短剧大厂陆续发布新一年的激励政策，可以看到主要是，面向OPC创作者开放生产工具、算力补贴、剧本支持、国内海外发行与分账四类资源。 另外，Nova AI还以短剧行业首席合作身份参与巨量引擎与抖音生活服务发起的「2026 全民心动追剧盛典」。 从开放基础设施到站上行业级舞台，一家以内容起家的短剧公司，为何在此时将内部验证过的生产管线与发行渠道向外部个体开放？这背后折射的，其实是AI短剧进入深水区后，供给侧结…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34821463",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-31T04:52:02.247Z",
+      "lang": "zh"
+    },
+    {
+      "id": "ai-drama-insight-775fc395e7bd",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "四大电商平台首次齐聚微短剧赛道，“微短剧+品牌”联合扶持计划发布",
+      "titleZh": "四大电商平台首次齐聚微短剧赛道，“微短剧+品牌”联合扶持计划发布",
+      "summary": "12月30日，“好品牌，从短剧出圈”——“微短剧+品牌”联合扶持计划发布活动在北京举行。活动由国家广播电视总局网络视听节目管理司指导，中国网络视听协会主办，淘宝、美团、京东、拼多多联合主办。广电总局网络视听司、传媒司、视听内容中心相关负责同志以及中国网络视听协会负责同志等出席发布会。 微短剧已成为最具活力的新大众文艺形态之一。截至2026年9月，微短剧用户规模达7.7亿，成为用户规模增长最快的网络应用之一。微短剧内容供给提质放量，产业结构加快转型，行业正由规模扩张向质量提升、多元变现的新阶段迈进。本次活动首次将四大电商平台聚齐，汇聚优质品牌方为微短剧精品创作提供合作资源、探索多元发展路径，以实实在在的扶持政策，为行业企稳向好、提质升…",
+      "summaryZh": "",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34822692",
+      "sourceName": "DataEye",
+      "sourceType": "ranking",
+      "publishedAt": "2026-12-31T04:52:01.675Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-ea29a8d0f4bb",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
+      "titleZh": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
+      "summary": "《纽约时报》12 月 30 日刊出一篇调查报道，援引十多名 SpaceX 现任与前任员工的说法：过去一年多，SpaceX 的工程师和数据标注团队持续把 Grok 的输出与 Anthropic 模型的答案做对比，有时直接把 Claude 给出的答案导入 Grok。被 Anthropic 发现后，相关访问权限遭到封禁，涉及数百名参与数据标注和模型训练的员工。 按 ...",
+      "summaryZh": "",
+      "url": "https://www.oschina.net/news/504675",
+      "sourceName": "开源中国",
+      "sourceType": "media",
+      "publishedAt": "2026-12-31T04:08:47.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "ai-drama-insight-9dc9334a5e2e",
+      "topicId": "ai-drama",
+      "vendorId": "ai-drama-insight",
+      "title": "一分钟算力成本从500元降到60元，AI短剧还能怎么卷？",
+      "titleZh": "一分钟算力成本从500元降到60元，AI短剧还能怎么卷？",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4135563782973190",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-31T03:56:17.434Z",
+      "lang": "zh"
+    },
+    {
+      "id": "minimax-0e50528e5b85",
+      "topicId": "llm-update",
+      "vendorId": "minimax",
+      "title": "MiniMax，没有奇迹的日子",
+      "titleZh": "MiniMax，没有奇迹的日子",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4134730557580802",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-31T03:07:11.457Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-788172e0c41c",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "Now we've heard everything — tech firms including OpenAI are reportedly hiring witches, psychics and astrologers to help boost their fortunes",
+      "titleZh": "Now we've heard everything — tech firms including OpenAI are reportedly hiring witches, psychics and astrologers to help boost their fortunes",
+      "summary": "OpenAI and other technology companies are reportedly consulting astrologers, psychics, and spiritual advisers for workplace guidance, recruitment decisions, and business planning.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/now-weve-heard-everything-tech-firms-including-openai-are-reportedly-hiring-witches-psychics-and-astrologers-to-help-boost-their-fortunes",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2026-12-31T02:05:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "bytedance-doubao-24e7e6c8b5ac",
+      "topicId": "super-agent",
+      "vendorId": "bytedance-doubao",
+      "title": "DeepSeek和豆包，悄悄改了营业执照",
+      "titleZh": "DeepSeek和豆包，悄悄改了营业执照",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4134692658783747",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-31T01:28:41.229Z",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-24e7e6c8b5ac",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "DeepSeek和豆包，悄悄改了营业执照",
+      "titleZh": "DeepSeek和豆包，悄悄改了营业执照",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4134692658783747",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2026-12-31T01:28:41.229Z",
       "lang": "zh"
     },
     {
@@ -187,6 +372,20 @@
       "sourceType": "media",
       "publishedAt": "2026-12-31T00:15:15.381Z",
       "lang": "zh"
+    },
+    {
+      "id": "google-antigravity-94fa18583f48",
+      "topicId": "ai-coding",
+      "vendorId": "google-antigravity",
+      "title": "Antigravity v1.6.7 · Conversation cleanup filters, safer tool approvals, updated shortcuts, and bug fixes",
+      "titleZh": "Antigravity v1.6.7 · Conversation cleanup filters, safer tool approvals, updated shortcuts, and bug fixes",
+      "summary": "**Improvements:** Added `--hidden` and `--agent` (comma-separated or repeatable) filters to `agy conversations clean` to delete root conversations hidden from the conversation list (such as workflow workers) or matching specific agent names, along with their subagents. Both combine with `--older-than`, `--keep-recent`, and `--min-size` (not explicit IDs), and skip subtrees that are pinned or starr…",
+      "summaryZh": "",
+      "url": "https://antigravity.google/docs/changelog/#v1.6.7",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "lang": "en"
     },
     {
       "id": "anthropic-660c79ecee00",
@@ -400,14 +599,14 @@
       "vendor": "行业情报",
       "label": "DataEye",
       "ok": true,
-      "items": 2
+      "items": 5
     },
     {
       "id": "ai-drama-insight/科技媒体",
       "vendor": "行业情报",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "id": "alibaba-qwen/模型上架",
@@ -421,7 +620,7 @@
       "vendor": "通义千问",
       "label": "科技媒体",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "id": "anthropic/36氪",
@@ -435,7 +634,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "id": "anthropic/Newsroom",
@@ -512,7 +711,7 @@
       "vendor": "豆包",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "claude-code/更新日志",
@@ -596,7 +795,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -645,7 +844,7 @@
       "vendor": "Antigravity",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "google-antigravity/海外媒体",
@@ -673,7 +872,7 @@
       "vendor": "Gemini",
       "label": "海外媒体",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "id": "hose/官方博客",
@@ -736,7 +935,7 @@
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 89
+      "items": 85
     },
     {
       "id": "manus/Product 博客",
@@ -764,7 +963,7 @@
       "vendor": "猫箱",
       "label": "App Store 版本",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "maycur/新闻资讯",
@@ -834,7 +1033,7 @@
       "vendor": "MiniMax",
       "label": "科技媒体",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "moonshot-kimi/更新日志",
@@ -904,7 +1103,7 @@
       "vendor": "ChatGPT",
       "label": "海外媒体",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "id": "perplexity-computer/官方博客",
@@ -1079,7 +1278,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "id": "xero/官方博客",
@@ -1135,7 +1334,7 @@
       "vendor": "智谱 GLM",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ]
 }
