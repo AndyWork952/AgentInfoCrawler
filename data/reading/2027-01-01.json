@@ -1,8 +1,32 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T02:20:17.668Z",
+  "generatedAt": "2027-01-01T12:01:37.196Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2026-12-31",
+      "date": "2026-12-31",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "2026，我这一年。",
+        "2026 年底，Agent 让我们再也回不到从前了",
+        "2026年AI大事记：这一年，比你记忆中更疯狂",
+        "混合专家模型（MoE）：完整 LLM 架构详解",
+        "Personal Agent的长期记忆该如何设计？",
+        "从 LLM-as-a-Judge 到 Agent-as-a-Judge：Agent 任务的验收方法",
+        "内向者如何打造个人品牌"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/WzLBw5v3DiGwpPkTPetc7EkenAd",
+        "https://waytoagi.feishu.cn/wiki/WqT1wCAOOixLUGkJFmcctkYNn3g",
+        "https://waytoagi.feishu.cn/wiki/RpBqw9ka9iYLa7kEtPecov87nXg",
+        "https://waytoagi.feishu.cn/wiki/AX1uwQ5j4iiulCkzGG5cMd57nYd",
+        "https://waytoagi.feishu.cn/wiki/DRSywMODZiIGQckRhulcn7WCnBg",
+        "https://waytoagi.feishu.cn/wiki/MA4KwWwO4iwQKEkb91bcA0Apnjc",
+        "https://waytoagi.feishu.cn/wiki/RmtDwcHwni6wGlklB2EcOSobnvh"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-12-30",
       "date": "2026-12-30",
