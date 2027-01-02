@@ -1,8 +1,30 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T02:21:09.613Z",
+  "generatedAt": "2027-01-02T11:00:08.793Z",
   "source": "live",
   "entries": [
+    {
+      "id": "waytoagi:2027-01-01",
+      "date": "2027-01-01",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "posts": [
+        "万字长文复盘：一周时间增长百万的网站是如何裂变起来的",
+        "爆肝实测 Qwen-Image-3.5，一口气解锁 8 种神仙玩法！（附完整提示词）",
+        "迟到的2026年度小结，带你看工具人之外的阿真。",
+        "虚拟员工团队实践（2）协作网络",
+        "潜空间编程：让 AI 视频兼顾了编程的确定性和视频模型的真实感。",
+        "2027多见面！第一届「开始AI」创造者大会，全回顾 ～"
+      ],
+      "links": [
+        "https://waytoagi.feishu.cn/wiki/BI48wzz6EiGRcDkZsN0cuqS3nBd",
+        "https://waytoagi.feishu.cn/wiki/IFT5wKI5di9yNskY9R3cAVlWnHd",
+        "https://waytoagi.feishu.cn/wiki/V3vvwd0B0idvAqkhnFOceQy2nxh",
+        "https://waytoagi.feishu.cn/wiki/Q0WPwCKeKiZJSIkI1fOcrJlWn6Y",
+        "https://waytoagi.feishu.cn/wiki/MSqzw4XMEiQBE7kpYAvcMsbgn1k",
+        "https://waytoagi.feishu.cn/wiki/FoEkwmLuPi5FzbkScEUc6oexnId"
+      ],
+      "source": "WaytoAGI"
+    },
     {
       "id": "waytoagi:2026-12-31",
       "date": "2026-12-31",

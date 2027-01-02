@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T02:21:09.613Z",
+  "generatedAt": "2027-01-02T11:00:08.793Z",
   "source": "live",
   "items": [
     {
@@ -678,6 +678,37 @@
       "lang": "en"
     },
     {
+      "id": "anthropic-ad37d0607b2c",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
+      "titleZh": "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
+      "summary": "为响应美国加州、科罗拉多、纽约三州新规，网页端与桌面端新用户需通过邮箱评估、自拍估龄或证件核验才能使用，服务商核验完成后删除生物信息，官方暂未公布扩围计划。#AI平台监管#",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/973.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2027-01-02T17:06:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-9e304c8441fb",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+      "titleZh": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+      "summary": "IT之家 1 月 2 日消息，马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每天都会多次修复 Bug，本周晚些时候还将为大家带来更好的游戏画面和音效。 与此同时，首批开发者及测试用户的体验反馈也陆续出炉。Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）今日在 X 平台上分享了自己的使用感受，马斯克随后转发了这条帖文。 斯威尼表示，Grok 5 比谷歌 Gemini 4 Neon 速度略快，而可靠性则高出不少，同样擅长简明扼要地解释高层次推理过程，而非罗列大量事实和公式。就目前的体验而言，其智能水平与 Opus 5.6 和 Astra 6.3 相当，速度却约为后两者的 3 倍之高。 在 3D 编程盲测平台 Three.js Eval 于 2027 年 1 月 1 日更新的榜单中，Grok 5 …",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/968.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2027-01-02T08:27:36.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "xai-grok-4c9f82aeb18b",
       "topicId": "llm-update",
       "vendorId": "xai-grok",
@@ -724,6 +755,20 @@
       "tags": [
         "llm"
       ]
+    },
+    {
+      "id": "tencent-workbuddy-0cac9df03076",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "5.14.3 版本发布 🚀（2027-01-02）[灰度中]",
+      "titleZh": "5.14.3 版本发布 🚀（2027-01-02）[灰度中]",
+      "summary": "优化语音输入后的划词选择体验，开麦输入内容也可正常划词操作修复 Windows 沙箱环境下偶现的启动失败问题修复模型输出长时间无响应时被错误提示为网络超时的问题，避免任务被误判失败修复插件连接失败需手动重连才能恢复的问题",
+      "summaryZh": "",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog#_5-14-3-版本发布-🚀-2027-01-02-灰度中",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2027-01-02T00:00:00+08:00",
+      "lang": "zh"
     },
     {
       "id": "openai-3e0e455749a3",
@@ -927,7 +972,7 @@
       "vendor": "Claude",
       "label": "IT之家",
       "ok": true,
-      "items": 4
+      "items": 1
     },
     {
       "id": "anthropic/Newsroom",
@@ -1088,7 +1133,7 @@
       "vendor": "DeepSeek",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "doubao-app/App Store 版本",
@@ -1221,14 +1266,14 @@
       "vendor": "AI 圈在读",
       "label": "WaytoAGI 更新日志",
       "ok": true,
-      "items": 8
+      "items": 7
     },
     {
       "id": "line/trending",
       "vendor": "GitHub 热榜",
       "label": "trending 页抓取",
       "ok": true,
-      "items": 89
+      "items": 88
     },
     {
       "id": "manus/Product 博客",
@@ -1382,7 +1427,7 @@
       "vendor": "ChatGPT",
       "label": "IT之家",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "openai/官方博客",
@@ -1508,14 +1553,14 @@
       "vendor": "WorkBuddy",
       "label": "更新日志",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "id": "tencent-workbuddy/科技媒体",
       "vendor": "WorkBuddy",
       "label": "科技媒体",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "id": "trae-app/App Store 版本",
@@ -1571,7 +1616,7 @@
       "vendor": "Grok",
       "label": "科技媒体",
       "ok": true,
-      "items": 4
+      "items": 2
     },
     {
       "id": "xero/官方博客",
