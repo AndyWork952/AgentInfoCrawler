@@ -1,0 +1,1633 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T02:21:09.613Z",
+  "source": "live",
+  "items": [
+    {
+      "id": "xai-grok-b9215b45f2c8",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Ramp limits",
+      "titleZh": "Ramp limits",
+      "summary": "Sudden sharp increases in usage on a model can return a 429 with code slow_down. See Rate limits.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#ramp-limits",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-12-14T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-7774f263ac0f",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "grok-build-0.1 end of life",
+      "titleZh": "grok-build-0.1 end of life",
+      "summary": "grok-build-0.1 reached end of life on November 19, 2026 and is no longer served on the API.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-build-01-end-of-life",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-11-19T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-a6675eb238ef",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "grok-imagine-image-quality retired",
+      "titleZh": "grok-imagine-image-quality retired",
+      "summary": "Requests to grok-imagine-image-quality and grok-imagine-image-pro are now served by grok-imagine-image-2.0-low: grok-imagine-image-2.0 with quality set to low, at a lower per-image price. No request changes are needed. usage.cost_in_usd_ticks on each response reflects the lower price, and gRPC responses (xAI SDK) report grok-imagine-image-2.0-low as the model. See the migration guide.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-imagine-image-quality-retired",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-11-02T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-7a3d797cb9c1",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Custom moderation controls",
+      "titleZh": "Custom moderation controls",
+      "summary": "You can now set content guidelines on text API requests. Add a guidelines array to a Chat Completions or Responses API request to set how Grok handles content in the nsfw, violence, and profanity categories. Grok follows the guidelines as it writes its response. See Custom Moderation Controls.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#custom-moderation-controls",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-10-27T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-376c083fc1b5",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok Voice 3.0 is available",
+      "titleZh": "Grok Voice 3.0 is available",
+      "summary": "grok-voice-3.0 is now available with Speech to Speech, at the same price as Grok Voice 2.0. grok-voice-latest now points to grok-voice-3.0, so sessions that use the alias are upgraded automatically. The API is unchanged. To get started, see the Speech to Speech docs.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-voice-30-is-available",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-10-14T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-ff85e931e84b",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok Voice 2.0 deprecation",
+      "titleZh": "Grok Voice 2.0 deprecation",
+      "summary": "grok-voice-2.0 is deprecated. To upgrade, set model to grok-voice-3.0 or grok-voice-latest, at the same price. See Upgrading from Grok Voice 2.0.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-voice-20-deprecation",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-10-14T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-5609f598745b",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "grok-voice-transcribe-1.0 end of life",
+      "titleZh": "grok-voice-transcribe-1.0 end of life",
+      "summary": "grok-voice-transcribe-1.0 is deprecated and reaches end of life on October 2, 2026. All requests to that slug are routed to grok-voice-transcribe-2.0 at the same price, with higher accuracy. See the Speech to Text docs.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-voice-transcribe-10-end-of-life",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-10-02T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-bdc4b53e1536",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "safety_identifier request field",
+      "titleZh": "safety_identifier request field",
+      "summary": "You can now send safety_identifier, an opaque end-user identifier assigned by your application, on Chat Completions, the Responses API, deferred chat completions, the Batch API, and the gRPC GetCompletionsRequest. It lets SpaceXSI attribute a policy violation to one of your end users rather than to your API key. The legacy user field is still accepted. See the Security FAQ.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#safety_identifier-request-field",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-09-25T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-955ca3f6cfc8",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok 4.7",
+      "titleZh": "Grok 4.7",
+      "summary": "Grok 4.7, SpaceXSI's frontier model for coding, agentic tasks, and knowledge work, is now available on the xAI API as grok-4.7. It has a 500k context window, text and image inputs with text-only output, and no text output limit. Pricing is $2 / $0.50 / $6 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4 / $1 / $12 above. Reasoning effort supports low, medium, high (de…",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-47",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-09-21T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-f093e2922849",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok Voice Transcribe 2.0",
+      "titleZh": "Grok Voice Transcribe 2.0",
+      "summary": "grok-voice-transcribe-2.0 is now available. Use grok-voice-transcribe-1.0 or grok-voice-transcribe-2.0; the default is grok-voice-transcribe-2.0. See the Speech to Text docs.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-voice-transcribe-20",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-09-17T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-4e2e6347cd9e",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "grok-imagine-image-quality retirement on November 2",
+      "titleZh": "grok-imagine-image-quality retirement on November 2",
+      "summary": "On November 2, 2026, grok-imagine-image-quality is retired. Requests to the slug will be served by grok-imagine-image-2.0 with quality set to low, with no change to the request or response shape and at a lower per-image price. grok-imagine-image (1.0) is not affected. See the migration guide.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-imagine-image-quality-retirement-on-november-2",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-09-02T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-0ef1c5bed51c",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Image API updates",
+      "titleZh": "Image API updates",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#image-api-updates",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-08-28T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-7e65fc664edb",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok 4.6",
+      "titleZh": "Grok 4.6",
+      "summary": "Grok 4.6, SpaceXSI's frontier model for coding, agentic tasks, and knowledge work, is now available on the xAI API. It has a 500k context window, text and image inputs with text-only output, and no text output limit. Pricing is $2 / $0.50 / $6 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4 / $1 / $12 above. Reasoning effort supports low, medium, high (default), and …",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-46",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-08-12T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-48b4092551da",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok Bot",
+      "titleZh": "Grok Bot",
+      "summary": "Grok Bot is now available. Durable AI teammates that work on a persistent cloud computer, with messaging, approvals, connectors, and routines. See the Grok Bot overview and Get started.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-bot",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-08-11T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-b15c24e879ed",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "grok-imagine-video-1.5 modalities",
+      "titleZh": "grok-imagine-video-1.5 modalities",
+      "summary": "grok-imagine-video-1.5 now supports text-to-video, image-to-video, and reference-to-video (including optional preset voices), with native 1080p for T2V and I2V. Text-to-video on this model runs as text-to-image then image-to-video under the hood. See Video Generation, Image-to-Video, and Reference-to-Video.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-imagine-video-15-modalities",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-07-31T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-1b47334b8af9",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok Voice 2.0 is available",
+      "titleZh": "Grok Voice 2.0 is available",
+      "summary": "grok-voice-2.0 is now available with Speech to Speech. grok-voice-latest will route to this model starting August 5, 2026. To get started, see the Speech to Speech docs. For more details, see our announcement.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-voice-20-is-available",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-07-29T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-62847345eb61",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Adjustable VAD threshold for Speech to Text",
+      "titleZh": "Adjustable VAD threshold for Speech to Text",
+      "summary": "Speech to Text now accepts a vad_threshold parameter (streaming query param and batch multipart field) to tune the voice-activity gate that skips non-speech audio. Lower values transcribe quieter or noisier speech — useful for narrowband telephony — and 0 disables the gate. See the Speech to Text docs.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#adjustable-vad-threshold-for-speech-to-text",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-07-23T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-8fbbde42c577",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok 4.5 available in the EU",
+      "titleZh": "Grok 4.5 available in the EU",
+      "summary": "Grok 4.5 is now available in the API console for EU users. See the Grok 4.5 model page.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-45-available-in-the-eu",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-07-17T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-a8559fed4cff",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok 4.5",
+      "titleZh": "Grok 4.5",
+      "summary": "Grok 4.5, SpaceXSI's model for coding, agentic tasks, and knowledge work, is now available on the xAI API. Priced at $2 / 1M input tokens and $6 / 1M output tokens, with configurable reasoning effort (low, medium, or high; default high). See the Grok 4.5 model page and the announcement.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-45",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-07-08T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-19236cc63bb5",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Priority processing",
+      "titleZh": "Priority processing",
+      "summary": "You can now request higher scheduling priority per request by setting service_tier: \"priority\" on text inference endpoints (Chat Completions and Responses). The response's service_tier field reports the tier actually applied, and priority rates are billed only when priority is used. For more details, see the Priority Processing docs.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#priority-processing",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-06-15T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-25559b5880ee",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Public URLs and Files API ↔ image & video integration",
+      "titleZh": "Public URLs and Files API ↔ image & video integration",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#public-urls-and-files-api--image--video-integration",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-06-10T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-083b25b189f7",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Smart turn for streaming STT",
+      "titleZh": "Smart turn for streaming STT",
+      "summary": "The streaming Speech to Text API now supports Smart Turn end-of-turn detection. When enabled via the smart_turn query parameter, an ML model predicts whether the speaker has finished their thought at silence boundaries — reducing false endpointing during dictation, number sequences, and mid-sentence pauses. Use smart_turn_timeout to set a maximum silence fallback. For more details, see the Smart T…",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#smart-turn-for-streaming-stt",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-05-29T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-e4a495a67633",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Context compaction",
+      "titleZh": "Context compaction",
+      "summary": "The Context Compaction API is now available. You can shrink long conversations into a shorter context and reuse it in follow-up requests for lower cost, faster time-to-first-token, and sharper responses on long agent loops. For more details, see the Context Compaction docs.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#context-compaction",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-05-29T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-567580fc06e8",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "WebSocket Responses API mode",
+      "titleZh": "WebSocket Responses API mode",
+      "summary": "WebSocket Responses API mode is now available. Drive the Responses API over a single, long-lived WebSocket connection for lower end-to-end latency on tool-heavy agent workloads. For more details, see the WebSocket Mode docs.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#websocket-responses-api-mode",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-05-29T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-233bd45bf7a9",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Image search in web search",
+      "titleZh": "Image search in web search",
+      "summary": "Web Search now supports explicitly searching for images. Enable enable_image_search to let Grok search directly for relevant images; responses can include returned images as Markdown image embeds. For details, see Enable Image Search.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#image-search-in-web-search",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-05-27T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-2078c0af999c",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok Build 0.1",
+      "titleZh": "Grok Build 0.1",
+      "summary": "SpaceXSI's coding model, trained specifically for agentic coding workflows. Released in early access.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-build-01",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-05-19T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-2771c5ccb743",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok Build",
+      "titleZh": "Grok Build",
+      "summary": "Grok Build is now available in beta. Use the interactive TUI, run headlessly in scripts, or build apps and orchestrators with the Agent Client Protocol.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-build",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-05-14T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-5c9a8eb0a9e1",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Custom voices",
+      "titleZh": "Custom voices",
+      "summary": "You can now clone a voice from a short audio clip and use it across the Text-to-Speech and Speech to Speech APIs. Create and manage your voice catalog from the SpaceXSI console. For more details, check out the Custom Voices docs and our blog post.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#custom-voices",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-05-01T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-a6cf0d4d8479",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Cost tracking",
+      "titleZh": "Cost tracking",
+      "summary": "Every API response now includes the exact cost of the request via a cost_in_usd_ticks field in the usage object. Works across chat completions, Responses API, image generation, video generation, and streaming. For more details, see the Cost Tracking docs.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#cost-tracking",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-04-30T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-b0ef0e75f92a",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Files API TTL",
+      "titleZh": "Files API TTL",
+      "summary": "You can now set an expiration policy on uploaded files using expires_after or an explicit expires_at timestamp. Expired files are automatically deleted. For more details, see the Files API docs.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#files-api-ttl",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-04-28T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-acc646dd65a5",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok Voice 1.0 is available",
+      "titleZh": "Grok Voice 1.0 is available",
+      "summary": "Grok Voice 1.0 is now available with the Speech to Speech API. To get started, check out the Speech to Speech docs. For more details, see our blog post.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-voice-10-is-available",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-04-23T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-b89e8e7f1235",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Speech to Text is available",
+      "titleZh": "Speech to Text is available",
+      "summary": "The SpaceXSI Speech to Text API is now generally available. Transcribe audio to text in 25 languages with batch and streaming modes. For more details, check out the Speech to Text docs.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#speech-to-text-is-available",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-04-15T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-58cf92a31edd",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Text-to-speech is available",
+      "titleZh": "Text-to-speech is available",
+      "summary": "The Text-to-Speech API is now generally available. Generate natural-sounding speech from text with Grok. For more details, check out the Text-to-Speech docs.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#text-to-speech-is-available",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-03-16T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-5d0d8a30ac23",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Batch API supports image and video generation",
+      "titleZh": "Batch API supports image and video generation",
+      "summary": "The Batch API now supports image generation, image editing, and video generation in addition to chat completions. Both server-side tools and client-side function tools are also now supported in batch requests. Image and video URLs in batch results expire after 1 hour.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#batch-api-supports-image-and-video-generation",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-03-15T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-35ec1cc13d14",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Batch API JSONL file upload",
+      "titleZh": "Batch API JSONL file upload",
+      "summary": "You can now create batches by uploading a JSONL file via the Files API. Supports all batch endpoints including chat, image, and video in a single file.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#batch-api-jsonl-file-upload",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-03-15T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-257c184a44ec",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok 4.20 and Grok 4.20 multi-agent are live",
+      "titleZh": "Grok 4.20 and Grok 4.20 multi-agent are live",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#grok-420-and-grok-420-multi-agent-are-live",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-03-10T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-9bcf892b58e4",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Video generation & next-gen image generation",
+      "titleZh": "Video generation & next-gen image generation",
+      "summary": "Video Generation and a revamped Image Generation are now available.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#video-generation--next-gen-image-generation",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-01-28T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "multimodal"
+      ]
+    },
+    {
+      "id": "xai-grok-50d663ebfb13",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Batch API is released",
+      "titleZh": "Batch API is released",
+      "summary": "Batch API is available for all customers. It enables efficient batch processing of multiple requests, providing a better experience for users who need to submit large volumes of requests at once.",
+      "summaryZh": "",
+      "url": "https://docs.x.ai/docs/release-notes#batch-api-is-released",
+      "sourceName": "API 更新日志",
+      "sourceType": "release-note",
+      "publishedAt": "2027-01-28T00:00:00+08:00",
+      "lang": "en",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "claude-code-dcb924f4bae1",
+      "topicId": "ai-coding",
+      "vendorId": "claude-code",
+      "title": "Claude Code 2.1.353",
+      "titleZh": "Claude Code 2.1.353",
+      "summary": "Skills from MCP servers are now generally available Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLA…",
+      "summaryZh": "",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md#2.1.353",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2027-01-08T00:00:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "claude-code-116aca7ed5ca",
+      "topicId": "ai-coding",
+      "vendorId": "claude-code",
+      "title": "Claude Code 2.1.352",
+      "titleZh": "Claude Code 2.1.352",
+      "summary": "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)` Added `pluginRedirects` managed setting: organizations can move user…",
+      "summaryZh": "",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md#2.1.352",
+      "sourceName": "更新日志",
+      "sourceType": "changelog",
+      "publishedAt": "2027-01-05T00:00:00+08:00",
+      "lang": "en"
+    },
+    {
+      "id": "xai-grok-4c9f82aeb18b",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌",
+      "titleZh": "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌",
+      "summary": "这比拿到第一名更接近商业意义上的变化，而这是马斯克一直以来最擅长的事。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8260199.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2027-01-02T01:05:56.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "anthropic-393e7db06b20",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "突发，Anthropic新规：今日起未满18岁禁用Claude",
+      "titleZh": "突发，Anthropic新规：今日起未满18岁禁用Claude",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4138259945448967",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2027-01-02T01:00:23.149Z",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-4efb151a7309",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
+      "titleZh": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
+      "summary": "IT之家 1 月 2 日消息，能否拿别家的 AI 改进自家的 AI？硅谷最近围绕这一问题争论不休。最近，埃隆 · 马斯克也加入了讨论。 北京时间 1 日凌晨，马斯克透露，即便用户拿 Grok 5 去研究 与 SpaceX 存在竞争关系的 AI ，SpaceX 也不会对模型加以限制。“重要的是，Grok 5 在帮助大家开展 AI 和超级智能（SI）研发方面， 丝毫没有被刻意削弱 ，而且这方面的成绩位居全球第一。特斯拉开放了所有专利，SpaceX 甚至愿意为与自己直接竞争的卫星星座提供发射服务。道理是一样的，我们相信 同行之间就应该相互帮助 。” Anthropic 上月宣布，从下一代 Claude Opus 开始，如果用户想研究如何从零开始训练模型， Claude 将拒绝提供帮助 。 据IT之家了解，Anthropic 宣称此举可以 放缓潜在危险 AI 模型的研发步伐 。不过，部分业内高管批…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/862.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2027-01-02T00:45:32.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "openai-3e0e455749a3",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "OpenAI's GPT-6.3 Astra can apparently guess what you're writing simply by listening to the sound of your pen",
+      "titleZh": "OpenAI's GPT-6.3 Astra can apparently guess what you're writing simply by listening to the sound of your pen",
+      "summary": "OpenAI's GPT-6.3 Astra reportedly decoded handwritten words through pen sounds, but questions about accuracy and potential privacy implications loom.",
+      "summaryZh": "",
+      "url": "https://www.techradar.com/pro/openais-gpt-6-3-astra-can-apparently-guess-what-youre-writing-simply-by-listening-to-the-sound-of-your-pen",
+      "sourceName": "TechRadar",
+      "sourceType": "media",
+      "publishedAt": "2027-01-01T23:15:00.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-953292800cf8",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "titleZh": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]",
+      "summaryZh": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "sourceName": "The Verge",
+      "sourceType": "media",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "lang": "en"
+    },
+    {
+      "id": "anthropic-1fc9eb44dfce",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "美国白宫要打造“世界最安全 SI 模型”，OpenAI、Anthropic 等头部科技公司已聘请独立监管机构",
+      "titleZh": "美国白宫要打造“世界最安全 SI 模型”，OpenAI、Anthropic 等头部科技公司已聘请独立监管机构",
+      "summary": "作为白宫超级智能（Super Intelligence）协议签署方，这些公司还指定了内部审核团队，并成立了独立的董事会级委员会以监督内部控制。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/780.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2027-01-01T16:18:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "deepseek-779baf280c4f",
+      "topicId": "llm-update",
+      "vendorId": "deepseek",
+      "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+      "titleZh": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+      "summary": "IT之家 1 月 1 日消息，中国联通今日宣布，联通元景算力自 2027 年 1 月 1 日起正式接入腾讯 WorkBuddy。 根据官方活动页面，中国联通用户可在 WorkBuddy 桌面端或手机端直接调用元景 MaaS 平台的模型完成资料整理、内容创作、报告生成等任务，无需再单独配置第三方 API。 据中国联通介绍，公司为此次接入设计了以“元铢”为单位的独立计费体系，并在试商用期间推出“买一赠二”活动。 IT之家注：中国联通将元铢定义为跨模型统一定价标准下的 AI 词元计量单位，官方标称“1 元 = 1,000 元铢，1,000 元铢≈80 万 Tokens”。 联通元景资费分为两档面向开发者的 MaaS 套餐，以及一档面向数字员工场景的套餐。 元景 MaaS 词元包为 10 元 / 月，含 10,000 元铢基础额度，次月自动续订，当月额度不结转； 加油包为 30 元 / 次，含 3…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/822.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2027-01-01T13:26:39.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "tencent-workbuddy-779baf280c4f",
+      "topicId": "super-agent",
+      "vendorId": "tencent-workbuddy",
+      "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+      "titleZh": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+      "summary": "IT之家 1 月 1 日消息，中国联通今日宣布，联通元景算力自 2027 年 1 月 1 日起正式接入腾讯 WorkBuddy。 根据官方活动页面，中国联通用户可在 WorkBuddy 桌面端或手机端直接调用元景 MaaS 平台的模型完成资料整理、内容创作、报告生成等任务，无需再单独配置第三方 API。 据中国联通介绍，公司为此次接入设计了以“元铢”为单位的独立计费体系，并在试商用期间推出“买一赠二”活动。 IT之家注：中国联通将元铢定义为跨模型统一定价标准下的 AI 词元计量单位，官方标称“1 元 = 1,000 元铢，1,000 元铢≈80 万 Tokens”。 联通元景资费分为两档面向开发者的 MaaS 套餐，以及一档面向数字员工场景的套餐。 元景 MaaS 词元包为 10 元 / 月，含 10,000 元铢基础额度，次月自动续订，当月额度不结转； 加油包为 30 元 / 次，含 3…",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/822.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2027-01-01T13:26:39.000Z",
+      "lang": "zh"
+    },
+    {
+      "id": "openai-e32a161c2f5c",
+      "topicId": "llm-update",
+      "vendorId": "openai",
+      "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+      "titleZh": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+      "summary": "网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 ChatGPT Desktop 应用之后，发现存在隐私控制失效的问题。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/743.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2027-01-01T13:19:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-cd022d22dec1",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+      "titleZh": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+      "summary": "Anthropic 正为所有用户修复这一问题。欺诈防控服务提供商 Sift 正迅速从其系统中删除相关数据。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/742.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2027-01-01T13:17:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-7ea3f0b7980e",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+      "titleZh": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+      "summary": "路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点，称网络安全成为新风口，Claude 母公司 Anthropic 有望成为这一趋势的主要受益者。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/727.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2027-01-01T11:48:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "anthropic-fb87268504ae",
+      "topicId": "llm-update",
+      "vendorId": "anthropic",
+      "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
+      "titleZh": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
+      "summary": "Anthropic 工程负责人拉胡尔 · 帕蒂尔就旗下 Claude 系列 AI 产品涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计，并加大在隐私保护方面的投入。",
+      "summaryZh": "",
+      "url": "https://www.ithome.com/1/050/716.htm",
+      "sourceName": "IT之家",
+      "sourceType": "media",
+      "publishedAt": "2027-01-01T11:03:00+08:00",
+      "lang": "zh"
+    },
+    {
+      "id": "xai-grok-555a11312afd",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+      "titleZh": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+      "summary": "22万卡狂飙11天，更大的还在路上。",
+      "summaryZh": "",
+      "url": "https://www.tmtpost.com/8259885.html",
+      "sourceName": "钛媒体",
+      "sourceType": "media",
+      "publishedAt": "2027-01-01T02:34:06.000Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "xai-grok-5e4c95280f42",
+      "topicId": "llm-update",
+      "vendorId": "xai-grok",
+      "title": "Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队",
+      "titleZh": "Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队",
+      "summary": "",
+      "summaryZh": "",
+      "url": "https://36kr.com/p/4136905972392453",
+      "sourceName": "36氪",
+      "sourceType": "media",
+      "publishedAt": "2027-01-01T02:27:41.695Z",
+      "lang": "zh",
+      "tags": [
+        "llm"
+      ]
+    }
+  ],
+  "health": [
+    {
+      "id": "ai-drama-insight/DataEye",
+      "vendor": "行业情报",
+      "label": "DataEye",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ai-drama-insight/科技媒体",
+      "vendor": "行业情报",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "alibaba-qwen/模型上架",
+      "vendor": "通义千问",
+      "label": "模型上架",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "alibaba-qwen/科技媒体",
+      "vendor": "通义千问",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "anthropic/36氪",
+      "vendor": "Claude",
+      "label": "36氪",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "anthropic/IT之家",
+      "vendor": "Claude",
+      "label": "IT之家",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "id": "anthropic/Newsroom",
+      "vendor": "Claude",
+      "label": "Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "anthropic/海外媒体",
+      "vendor": "Claude",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "baidu-dazi/更新动态",
+      "vendor": "百度搭子",
+      "label": "更新动态",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "baidu-dazi/科技媒体",
+      "vendor": "百度搭子",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "baidu-ernie/官方博客",
+      "vendor": "文心 ERNIE",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "baidu-kuku/官网版本",
+      "vendor": "库库AI",
+      "label": "官网版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "baidu-kuku/科技媒体",
+      "vendor": "库库AI",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-coze/更新动态",
+      "vendor": "扣子 Coze",
+      "label": "更新动态",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-coze/科技媒体",
+      "vendor": "扣子 Coze",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-doubao/IT之家",
+      "vendor": "豆包",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "bytedance-doubao/科技媒体",
+      "vendor": "豆包",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "claude-code/更新日志",
+      "vendor": "Claude Code",
+      "label": "更新日志",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "id": "codex/36氪",
+      "vendor": "Codex",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "codex/更新日志",
+      "vendor": "Codex",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "codex/海外媒体",
+      "vendor": "Codex",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cognition-devin/更新日志",
+      "vendor": "Devin Desktop",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cognition-devin/海外媒体",
+      "vendor": "Devin Desktop",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "coze-app/App Store 版本",
+      "vendor": "扣子 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cursor/更新日志",
+      "vendor": "Cursor",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "cursor/海外媒体",
+      "vendor": "Cursor",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek-app/App Store 版本",
+      "vendor": "DeepSeek App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek/更新日志",
+      "vendor": "DeepSeek",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "deepseek/科技媒体",
+      "vendor": "DeepSeek",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "doubao-app/App Store 版本",
+      "vendor": "豆包 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "doubao-study/App Store 版本",
+      "vendor": "豆包爱学",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "eastmoney-miaoxiang/妙想官方号",
+      "vendor": "妙想 Work",
+      "label": "妙想官方号",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ernie-app/App Store 版本",
+      "vendor": "文心 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "expensify/官方博客",
+      "vendor": "Expensify",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "github-copilot/官方 Changelog",
+      "vendor": "GitHub Copilot",
+      "label": "官方 Changelog",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google-antigravity/更新日志",
+      "vendor": "Antigravity",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google-antigravity/海外媒体",
+      "vendor": "Antigravity",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google/36氪",
+      "vendor": "Gemini",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google/官方博客",
+      "vendor": "Gemini",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "google/海外媒体",
+      "vendor": "Gemini",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "hose/官方博客",
+      "vendor": "合思 HOSE-AI",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ima/App Store 版本",
+      "vendor": "ima",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "jimeng/App Store 版本",
+      "vendor": "即梦",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "kimi-app/App Store 版本",
+      "vendor": "Kimi App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "kimi-work/发布日志",
+      "vendor": "Kimi Work",
+      "label": "发布日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "kimi-work/科技媒体",
+      "vendor": "Kimi Work",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "kling/App Store 版本",
+      "vendor": "可灵 AI",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "line/reading",
+      "vendor": "AI 圈在读",
+      "label": "WaytoAGI 更新日志",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "id": "line/trending",
+      "vendor": "GitHub 热榜",
+      "label": "trending 页抓取",
+      "ok": true,
+      "items": 89
+    },
+    {
+      "id": "manus/Product 博客",
+      "vendor": "Manus",
+      "label": "Product 博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "manus/海外媒体",
+      "vendor": "Manus",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "manus/科技媒体",
+      "vendor": "Manus",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "maoxiang/App Store 版本",
+      "vendor": "猫箱",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "maycur/新闻资讯",
+      "vendor": "每刻",
+      "label": "新闻资讯",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse-spark/Meta Newsroom",
+      "vendor": "Meta 模型",
+      "label": "Meta Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse-spark/科技媒体",
+      "vendor": "Meta 模型",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/36氪",
+      "vendor": "Muse",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/IT之家",
+      "vendor": "Muse",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/Meta Newsroom",
+      "vendor": "Muse",
+      "label": "Meta Newsroom",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "meta-muse/海外媒体",
+      "vendor": "Muse",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "metaso/App Store 版本",
+      "vendor": "秘塔AI搜索",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "minimax/官方博客",
+      "vendor": "MiniMax",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "minimax/科技媒体",
+      "vendor": "MiniMax",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "moonshot-kimi/更新日志",
+      "vendor": "Kimi",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "moonshot-kimi/科技媒体",
+      "vendor": "Kimi",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ms-dynamics/官方博客",
+      "vendor": "Dynamics 365",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ms-dynamics/海外媒体",
+      "vendor": "Dynamics 365",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "nami-ai/App Store 版本",
+      "vendor": "纳米AI",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "onestream/官方博客",
+      "vendor": "OneStream",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/36氪",
+      "vendor": "ChatGPT",
+      "label": "36氪",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/IT之家",
+      "vendor": "ChatGPT",
+      "label": "IT之家",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "openai/官方博客",
+      "vendor": "ChatGPT",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "openai/海外媒体",
+      "vendor": "ChatGPT",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "perplexity-computer/官方博客",
+      "vendor": "Perplexity Computer",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "perplexity-computer/海外媒体",
+      "vendor": "Perplexity Computer",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "perplexity/App Store 版本",
+      "vendor": "Perplexity",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qoder-app/App Store 版本",
+      "vendor": "Qoder App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qoderwake/Qoder 官方博客",
+      "vendor": "QoderWake",
+      "label": "Qoder 官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qoderwake/科技媒体",
+      "vendor": "QoderWake",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "quark/App Store 版本",
+      "vendor": "夸克",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-app/App Store 版本",
+      "vendor": "千问 App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/IT之家",
+      "vendor": "千问办公",
+      "label": "IT之家",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/更新日志",
+      "vendor": "千问办公",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "qwen-office/科技媒体",
+      "vendor": "千问办公",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "ramp/Product Releases",
+      "vendor": "Ramp",
+      "label": "Product Releases",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "replit/更新日志",
+      "vendor": "Replit",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "stepfun/科技媒体",
+      "vendor": "阶跃星辰",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-hunyuan/科技媒体",
+      "vendor": "腾讯混元",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-workbuddy/更新日志",
+      "vendor": "WorkBuddy",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "tencent-workbuddy/科技媒体",
+      "vendor": "WorkBuddy",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "id": "trae-app/App Store 版本",
+      "vendor": "TRAE App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "trae/更新日志",
+      "vendor": "Trae",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "vscode/更新日志",
+      "vendor": "VS Code",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "workbuddy-app/App Store 版本",
+      "vendor": "WorkBuddy App",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "worldlabs/官方博客",
+      "vendor": "World Labs",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "wps-lingxi/科技媒体",
+      "vendor": "WPS 灵犀",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xai-grok/API 更新日志",
+      "vendor": "Grok",
+      "label": "API 更新日志",
+      "ok": true,
+      "items": 38
+    },
+    {
+      "id": "xai-grok/科技媒体",
+      "vendor": "Grok",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "id": "xero/官方博客",
+      "vendor": "Xero JAX",
+      "label": "官方博客",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xero/海外媒体",
+      "vendor": "Xero JAX",
+      "label": "海外媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xiaomi-mimo/更新日志",
+      "vendor": "MiMo 桌面端",
+      "label": "更新日志",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xiaomi-mimo/科技媒体",
+      "vendor": "MiMo 桌面端",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "xingye/App Store 版本",
+      "vendor": "星野",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "yuanbao/App Store 版本",
+      "vendor": "元宝",
+      "label": "App Store 版本",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "zhipu/发布记录",
+      "vendor": "智谱 GLM",
+      "label": "发布记录",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "id": "zhipu/科技媒体",
+      "vendor": "智谱 GLM",
+      "label": "科技媒体",
+      "ok": true,
+      "items": 0
+    }
+  ]
+}
